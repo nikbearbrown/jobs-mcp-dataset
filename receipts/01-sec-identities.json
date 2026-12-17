@@ -1,0 +1,414 @@
+{
+  "input_public_commit": "d16542f22bb03626d40b7a7e054f64c82823bf7f",
+  "review_commit": "de1fea4171a9ccc51dd69267434788b6dea5291f",
+  "source": "https://www.sec.gov/files/company_tickers_exchange.json",
+  "new_records": [
+    {
+      "id": "sec-1018724",
+      "cik": "0001018724",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1024478",
+      "cik": "0001024478",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1035267",
+      "cik": "0001035267",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1045810",
+      "cik": "0001045810",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1048477",
+      "cik": "0001048477",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1056696",
+      "cik": "0001056696",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1091587",
+      "cik": "0001091587",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1108524",
+      "cik": "0001108524",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1318605",
+      "cik": "0001318605",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1321655",
+      "cik": "0001321655",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1326801",
+      "cik": "0001326801",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1327567",
+      "cik": "0001327567",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1341439",
+      "cik": "0001341439",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1373715",
+      "cik": "0001373715",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1393052",
+      "cik": "0001393052",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1404655",
+      "cik": "0001404655",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1441816",
+      "cik": "0001441816",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1447669",
+      "cik": "0001447669",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1477333",
+      "cik": "0001477333",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1477449",
+      "cik": "0001477449",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1517413",
+      "cik": "0001517413",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1535527",
+      "cik": "0001535527",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1561550",
+      "cik": "0001561550",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1576280",
+      "cik": "0001576280",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1582961",
+      "cik": "0001582961",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1596532",
+      "cik": "0001596532",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1640147",
+      "cik": "0001640147",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1652044",
+      "cik": "0001652044",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1713683",
+      "cik": "0001713683",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1717115",
+      "cik": "0001717115",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1730168",
+      "cik": "0001730168",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1734722",
+      "cik": "0001734722",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-1932393",
+      "cik": "0001932393",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-2488",
+      "cik": "0000002488",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-320193",
+      "cik": "0000320193",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-50863",
+      "cik": "0000050863",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-51143",
+      "cik": "0000051143",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-769397",
+      "cik": "0000769397",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-789019",
+      "cik": "0000789019",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-796343",
+      "cik": "0000796343",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-804328",
+      "cik": "0000804328",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-813672",
+      "cik": "0000813672",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-877212",
+      "cik": "0000877212",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-883241",
+      "cik": "0000883241",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    },
+    {
+      "id": "sec-97210",
+      "cik": "0000097210",
+      "fields": [
+        "display_name",
+        "external_ids",
+        "description"
+      ]
+    }
+  ],
+  "held_records": [],
+  "record_count": 2250
+}

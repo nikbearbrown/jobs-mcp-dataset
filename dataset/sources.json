@@ -2665,5 +2665,12 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-15",
     "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "sec-ticker-exchange": {
+    "title": "SEC EDGAR CIK, ticker and exchange associations",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Factual registry identifiers only. Not a list of operating employers."
   }
 }

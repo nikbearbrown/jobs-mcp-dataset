@@ -58,6 +58,9 @@ def import_records(dataset, review):
             rid = row.get("organization_id") or row["entity_id"]
             indexed["id",rid].add(rid)
             if row["record_type"] == "organization":
+                for alias in row.get("aliases", []):
+                    if alias.get("review_status") in CHECKED and alias.get("name"):
+                        indexed["name",normalized_name(alias["name"])].add(rid)
                 for field in ("display_name","legal_name"):
                     name = row.get(field, {}).get("value")
                     if name:
@@ -116,12 +119,12 @@ def import_records(dataset, review):
             get(row,field)
             coverage[family][field][status]+=1
     manifest=read(dataset/"manifest.json")
-    manifest.update(record_count=len(ordered),records_by_type=dict(sorted(counts.items())),source_count=len(sources),
+    manifest.update(snapshot_date="2026-12-17",record_count=len(ordered),records_by_type=dict(sorted(counts.items())),source_count=len(sources),
                     paths=[path for path,_ in ordered])
     write(dataset/"manifest.json",manifest)
     write(dataset/"coverage.json",coverage)
     (dataset/"records.jsonl").write_text("".join(json.dumps(row,ensure_ascii=False,separators=(",",":"))+"\n" for _,row in ordered))
-    return {"review_commit":actual,"source":SOURCE_URL,"new_records":added,"held_records":held,"record_count":len(ordered)}
+    return {"input_public_commit":"d16542f22bb03626d40b7a7e054f64c82823bf7f","review_commit":actual,"source":SOURCE_URL,"new_records":added,"held_records":held,"record_count":len(ordered)}
 
 
 if __name__ == "__main__":
