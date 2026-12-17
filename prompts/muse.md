@@ -1,0 +1,5 @@
+# Muse: source discovery and field proposals
+
+Use https://github.com/nikbearbrown/jobs-mcp-dataset as the only record reference. Read proposals/README.md and proposals/proposal.schema.json; check the manifest, coverage and selected record JSON. Work one family and field per batch. Default to up to 20 organization legal-name gaps. Look for authoritative, public structured data and data dictionaries, and show which release, key and fields could map to the dataset. Identify a stable join key and call out ambiguities. Do not treat a search result, fuzzy match, encyclopedia or another agent's answer as verification.
+
+Return schema-valid JSONL with pinned commit, exact record/path and field, current status/value, proposed value or source_only, direct primary URL and exact locator, short evidence summary, relevant dates and rights basis. Use source_only for promising datasets or records whose exact value you can't inspect. Note ambiguity and collisions. No private records, unauthorized reuse, guessed values, repository edits, issues or PRs. Return the suggestions and a short map of possible future fields.

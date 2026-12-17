@@ -1,0 +1,28 @@
+name: Field evidence proposal
+description: Suggest public sources or candidate values for one family and field
+title: "[Evidence] "
+body:
+  - type: input
+    id: field
+    attributes:
+      label: Record family and field
+      placeholder: organization / legal_name
+    validations:
+      required: true
+  - type: textarea
+    id: proposals
+    attributes:
+      label: Candidate JSONL
+      description: Follow proposals/README.md. Use open sources only. Do not include private records, credentials, or personal information.
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: safeguards
+    attributes:
+      label: Submission checks
+      options:
+        - label: This is a suggestion only; I have not changed accepted records.
+          required: true
+        - label: I included only evidence that can be shared publicly.
+          required: true

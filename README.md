@@ -1,6 +1,6 @@
 # Jobs MCP Dataset
 
-Working repository for evidence-backed, machine-readable Jobs MCP records. This repository does not deploy a server, publish a job feed, or accept personal profiles.
+Public research dataset for evidence-backed, machine-readable Jobs MCP records. This repository does not deploy a server, publish a job feed, or accept personal profiles.
 
 - [Actual JSON records](dataset/records/) and [bulk JSONL](dataset/records.jsonl)
 - [Record counts and paths](dataset/manifest.json), [coverage by field](dataset/coverage.json), and [sources](dataset/sources.json)
@@ -17,4 +17,4 @@ python3 -m pip install jsonschema
 python3 scripts/check_public_dataset.py
 ```
 
-The working records use the public record shape as a validation boundary; its visibility flag denotes that contract, not a decision to publish this private repository.
+See [Contributing](CONTRIBUTING.md) to propose source-backed field values. Use the [research prompts](prompts/) for Claude Code, Grok, Muse and independent review. Proposals are separate from accepted records.

@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unverified Jobs MCP field proposal",
+  "type": "object",
+  "properties": {
+    "base_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "record_family": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([-_][a-z0-9]+)*$"
+    },
+    "record_path": {
+      "type": "string",
+      "pattern": "^dataset/records/([a-z0-9][a-z0-9_-]*/)+(record|nonprofit)\\.json$"
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "field_path": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+    },
+    "kind": {
+      "enum": [
+        "source_only",
+        "field_value",
+        "possible_conflict"
+      ]
+    },
+    "current_status": {
+      "enum": [
+        "unknown",
+        "not_researched",
+        "populated",
+        "explicitly_none",
+        "not_applicable",
+        "disputed"
+      ]
+    },
+    "current_value": {},
+    "proposed_value": {},
+    "source": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://[^\\s]+$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "release_or_version": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effective_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "accessed_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "reuse_basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        }
+      },
+      "required": [
+        "url",
+        "locator",
+        "release_or_version",
+        "effective_date",
+        "accessed_on",
+        "reuse_basis"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1500
+    },
+    "ambiguity": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "base_commit",
+    "record_family",
+    "record_path",
+    "record_id",
+    "field_path",
+    "kind",
+    "current_status",
+    "current_value",
+    "proposed_value",
+    "source",
+    "evidence_summary",
+    "ambiguity"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "source_only"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "proposed_value": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "proposed_value": {
+            "not": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
