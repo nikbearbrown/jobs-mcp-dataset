@@ -1,0 +1,170 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "geographers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Geographers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 19-3092.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Study the nature and use of areas of the Earth's surface, relating and interpreting interactions of physical and cultural phenomena. Conduct research on physical aspects of a region, including land forms, climates, soils, plants, and animals, and conduct research on the spatial implications of human activities within a given area, including social characteristics, economic activities, and political organization, as well as researching interdependence between regions at scales ranging from local to global.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 19-3092.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "19-3092.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 19-3092.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Create and modify maps, graphs, or diagrams, using geographical information software and related equipment, and principles of cartography, such as coordinate systems, longitude, latitude, elevation, topography, and map scales.",
+        "Gather and compile geographic data from sources such as censuses, field observations, satellite imagery, aerial photographs, and existing maps.",
+        "Teach geography.",
+        "Write and present reports of research findings.",
+        "Provide geographical information systems support to the private and public sectors.",
+        "Study the economic, political, and cultural characteristics of a specific region's population.",
+        "Analyze geographic distributions of physical and cultural phenomena on local, regional, continental, or global scales.",
+        "Develop, operate, and maintain geographical information computer systems, including hardware, software, plotters, digitizers, printers, and video cameras.",
+        "Locate and obtain existing geographic information databases.",
+        "Collect data on physical characteristics of specified areas, such as geological formations, climates, and vegetation, using surveying or meteorological equipment.",
+        "Conduct field work at outdoor sites.",
+        "Provide consulting services in fields such as resource development and management, business location and market area analysis, environmental hazards, regional cultural history, and urban social planning."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3092.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3092.00",
+        "locator": "evidence/onet-31.0/occupations/19-3092.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3092.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

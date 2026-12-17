@@ -1,0 +1,175 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "production-planning-and-expediting-clerks",
+  "visibility": "public",
+  "display_name": {
+    "value": "Production, Planning, and Expediting Clerks",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 43-5061.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Coordinate and expedite the flow of work and materials within or between departments of an establishment according to production schedule. Duties include reviewing and distributing production, work, and shipment schedules; conferring with department supervisors to determine progress of work and completion dates; and compiling reports on progress of work, inventory levels, costs, and production problems.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 43-5061.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "43-5061.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 43-5061.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Distribute production schedules or work orders to departments.",
+        "Revise production schedules when required due to design changes, labor or material shortages, backlogs, or other interruptions, collaborating with management, marketing, sales, production, or engineering.",
+        "Review documents, such as production schedules, work orders, or staffing tables, to determine personnel or materials requirements or material priorities.",
+        "Arrange for delivery, assembly, or distribution of supplies or parts to expedite flow of materials and meet production schedules.",
+        "Confer with establishment personnel, vendors, or customers to coordinate production or shipping activities and to resolve complaints or eliminate delays.",
+        "Requisition and maintain inventories of materials or supplies necessary to meet production demands.",
+        "Confer with department supervisors or other personnel to assess progress and discuss needed changes.",
+        "Plan production commitments or timetables for business units, specific programs, or jobs, using sales forecasts.",
+        "Compile information, such as production rates and progress, materials inventories, materials used, or customer information, so that status reports can be completed.",
+        "Examine documents, materials, or products and monitor work processes to assess completeness, accuracy, and conformance to standards and specifications.",
+        "Compile and prepare documentation related to production sequences, transportation, personnel schedules, or purchase, maintenance, or repair orders.",
+        "Calculate figures, such as required amounts of labor or materials, manufacturing costs, or wages, using pricing schedules, adding machines, calculators, or computers.",
+        "Contact suppliers to verify shipment details.",
+        "Record production data, including volume produced, consumption of raw materials, or quality control measures.",
+        "Establish and prepare product construction directions and locations and information on required tools, materials, equipment, numbers of workers needed, and cost projections.",
+        "Maintain files, such as maintenance records, bills of lading, or cost reports.",
+        "Provide documentation and information to account for delays, difficulties, or changes to cost estimates."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-5061.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-5061.00",
+        "locator": "evidence/onet-31.0/occupations/43-5061.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-5061.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

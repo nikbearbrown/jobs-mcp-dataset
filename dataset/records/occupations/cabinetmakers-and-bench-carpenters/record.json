@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "cabinetmakers-and-bench-carpenters",
+  "visibility": "public",
+  "display_name": {
+    "value": "Cabinetmakers and Bench Carpenters",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-7011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Cut, shape, and assemble wooden articles or set up and operate a variety of woodworking machines, such as power saws, jointers, and mortisers to surface, cut, or shape lumber or to fabricate parts for wood products.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-7011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "51-7011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 51-7011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Verify dimensions or check the quality or fit of pieces to ensure adherence to specifications.",
+        "Produce or assemble components of articles, such as store fixtures, office equipment, cabinets, or high-grade furniture.",
+        "Trim, sand, or scrape surfaces or joints to prepare articles for finishing.",
+        "Measure and mark dimensions of parts on paper or lumber stock prior to cutting, following blueprints, to ensure a tight fit and quality product.",
+        "Cut timber to the right size, and shape and trim parts of joints to ensure a snug fit, using hand tools, such as planes, chisels, or wood files.",
+        "Match materials for color, grain, or texture, giving attention to knots or other features of the wood.",
+        "Set up or operate machines, including power saws, jointers, mortisers, tenoners, molders, or shapers, to cut, mold, or shape woodstock or wood substitutes.",
+        "Establish the specifications of articles to be constructed or repaired, or plan the methods or operations for shaping or assembling parts, based on blueprints, drawings, diagrams, or oral or written instructions.",
+        "Bore holes for insertion of screws or dowels, by hand or using boring machines.",
+        "Attach parts or subassemblies together to form completed units, using glue, dowels, nails, screws, or clamps.",
+        "Reinforce joints with nails or other fasteners to prepare articles for finishing.",
+        "Install hardware, such as hinges, handles, catches, or drawer pulls, using hand tools.",
+        "Perform final touch-ups with sandpaper or steel wool.",
+        "Repair or alter wooden furniture, cabinetry, fixtures, paneling, or other pieces.",
+        "Design furniture, using computer-aided drawing programs.",
+        "Program computers to operate machinery.",
+        "Dip, brush, or spray assembled articles with protective or decorative finishes, such as stain, varnish, paint, or lacquer.",
+        "Draw up detailed specifications and discuss projects with customers.",
+        "Estimate the amounts, types, or costs of needed materials.",
+        "Apply Masonite, formica, or vinyl surfacing materials."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-7011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-7011.00",
+        "locator": "evidence/onet-31.0/occupations/51-7011.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-7011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

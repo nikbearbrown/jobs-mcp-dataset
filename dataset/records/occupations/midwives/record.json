@@ -1,0 +1,194 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "midwives",
+  "visibility": "public",
+  "display_name": {
+    "value": "Midwives",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 29-9099.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Provide prenatal care and childbirth assistance.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 29-9099.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "29-9099.01",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 29-9099.01"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Monitor maternal condition during labor by checking vital signs, monitoring uterine contractions, or performing physical examinations.",
+        "Identify tubal and ectopic pregnancies and refer patients for treatments.",
+        "Provide necessary medical care for infants at birth, including emergency care such as resuscitation.",
+        "Conduct ongoing prenatal health assessments, tracking changes in physical and emotional health.",
+        "Monitor fetal growth and well-being through heartbeat detection, body measurement, and palpation.",
+        "Establish and follow emergency or contingency plans for mothers and newborns.",
+        "Identify, monitor, or treat pregnancy-related problems such as hypertension, gestational diabetes, pre-term labor, or retarded fetal growth.",
+        "Obtain complete health and medical histories from patients including medical, surgical, reproductive, or mental health histories.",
+        "Evaluate patients' laboratory and medical records, requesting assistance from other practitioners when necessary.",
+        "Maintain documentation of all patients' contacts, reviewing and updating records as necessary.",
+        "Assess the status of post-date pregnancies to determine treatments and interventions.",
+        "Set up or monitor the administration of oxygen or medications.",
+        "Suture perineal lacerations.",
+        "Perform post-partum health assessments of mothers and babies at regular intervals.",
+        "Test patients' hemoglobin, hematocrit, and blood glucose levels.",
+        "Counsel women regarding the nutritional requirements of pregnancy.",
+        "Provide information about the physical and emotional processes involved in the pregnancy, labor, birth, and postpartum periods.",
+        "Refer patients to specialists for procedures such as ultrasounds or biophysical profiles.",
+        "Assist maternal patients to find physical positions that will facilitate childbirth.",
+        "Assess birthing environments to ensure cleanliness, safety, and the availability of appropriate supplies.",
+        "Incorporate research findings into practice as appropriate.",
+        "Estimate patients' due dates and re-evaluate as necessary based on examination results.",
+        "Provide comfort and relaxation measures for mothers in labor through interventions such as massage, breathing techniques, hydrotherapy, or music.",
+        "Provide, or refer patients to other providers for, education or counseling on topics such as genetic testing, newborn care, contraception, or breastfeeding.",
+        "Provide patients with contraceptive and family planning information.",
+        "Collect specimens for use in laboratory tests.",
+        "Inform patients of how to prepare and supply birth sites.",
+        "Respond to breech birth presentations by applying methods such as exercises or external version.",
+        "Perform annual gynecologic exams, including pap smears and breast exams.",
+        "Develop, implement, or evaluate individualized plans for midwifery care.",
+        "Recommend the use of vitamin and mineral supplements to enhance the health of patients and children.",
+        "Provide information about community health and social resources.",
+        "Compile and evaluate clinical practice statistics.",
+        "Treat patients' symptoms with alternative health care methods such as herbs or hydrotherapy.",
+        "Complete birth certificates.",
+        "Collaborate in research studies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-9099.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-9099.01",
+        "locator": "evidence/onet-31.0/occupations/29-9099.01.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-9099.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

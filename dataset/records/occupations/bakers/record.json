@@ -1,0 +1,181 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "bakers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Bakers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-3011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Mix and bake ingredients to produce breads, rolls, cookies, cakes, pies, pastries, or other baked goods.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-3011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "51-3011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 51-3011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Measure or weigh flour or other ingredients to prepare batters, doughs, fillings, or icings, using scales or graduated containers.",
+        "Set oven temperatures, and place items into hot ovens for baking.",
+        "Check products for quality, and identify damaged or expired goods.",
+        "Check equipment to ensure that it meets health and safety regulations, and perform maintenance or cleaning, as necessary.",
+        "Adapt the quantity of ingredients to match the amount of items to be baked.",
+        "Place dough in pans, molds, or on sheets, and bake in production ovens or on grills.",
+        "Observe color of products being baked, and adjust oven temperatures, humidity, or conveyor speeds accordingly.",
+        "Set time and speed controls for mixing machines, blending machines, or steam kettles so that ingredients will be mixed or cooked according to instructions.",
+        "Combine measured ingredients in bowls of mixing, blending, or cooking machinery.",
+        "Check the quality of raw materials to ensure that standards and specifications are met.",
+        "Roll, knead, cut, or shape dough to form sweet rolls, pie crusts, tarts, cookies, or other products.",
+        "Decorate baked goods, such as cakes or pastries.",
+        "Apply glazes, icings, or other toppings to baked goods, using spatulas or brushes.",
+        "Order or receive supplies or equipment.",
+        "Prepare or maintain inventory or production records.",
+        "Direct or coordinate bakery deliveries.",
+        "Operate slicing or wrapping machines.",
+        "Develop new recipes for baked goods."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": "O*NET survey: 53.24% selected “Over 1 year, up to and including 2 years” (n=20, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 51-3011.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-3011.00",
+        "locator": "evidence/onet-31.0/occupations/51-3011.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "populated",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "agricultural-inspectors",
+  "visibility": "public",
+  "display_name": {
+    "value": "Agricultural Inspectors",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 45-2011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Inspect agricultural commodities, processing equipment, and facilities, and fish and logging operations, to ensure compliance with regulations and laws governing health, quality, and safety.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 45-2011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "45-2011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 45-2011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Inspect agricultural commodities or related operations, as well as fish or logging operations, for compliance with laws and regulations governing health, quality, and safety.",
+        "Interpret and enforce government acts and regulations and explain required standards to agricultural workers.",
+        "Inspect the cleanliness and practices of establishment employees.",
+        "Verify that transportation and handling procedures meet regulatory requirements.",
+        "Write reports of findings and recommendations and advise farmers, growers, or processors of corrective action to be taken.",
+        "Collect samples from animals, plants, or products and route them to laboratories for microbiological assessment, ingredient verification, or other testing.",
+        "Examine, weigh, and measure commodities, such as poultry, eggs, meat, or seafood to certify qualities, grades, and weights.",
+        "Provide consultative services in areas such as equipment or product evaluation, plant construction or layout, or food safety systems.",
+        "Inspect food products and processing procedures to determine whether products are safe to eat.",
+        "Monitor the operations and sanitary conditions of slaughtering or meat processing plants.",
+        "Label and seal graded products and issue official grading certificates.",
+        "Take emergency actions, such as closing production facilities, if product safety is compromised.",
+        "Review and monitor foreign product inspection systems in countries of origin to ensure equivalence to the U.S. system.",
+        "Compare product recipes with government-approved formulas or recipes to determine acceptability.",
+        "Monitor the grading performed by company employees to verify conformance to standards.",
+        "Inspect or test horticultural products or livestock to detect harmful diseases, chemical residues, or infestations and to determine the quality of products or animals.",
+        "Set standards for the production of meat or poultry products or for food ingredients, additives, or compounds used to prepare or package products.",
+        "Direct or monitor the quarantine and treatment or destruction of plants or plant products.",
+        "Inquire about pesticides or chemicals to which animals may have been exposed.",
+        "Set labeling standards and approve labels for meat or poultry products.",
+        "Advise farmers or growers of development programs or new equipment or techniques to aid in quality production.",
+        "Testify in legal proceedings."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 45-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 56.17% selected “High School Diploma or the equivalent (such as a GED)” (n=31, 07/2013). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 45-2011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "45-2011.00",
+        "locator": "evidence/onet-31.0/occupations/45-2011.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 45-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "geological-technicians-except-hydrologic-technicians",
+  "visibility": "public",
+  "display_name": {
+    "value": "Geological Technicians, Except Hydrologic Technicians",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 19-4043.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Assist scientists or engineers in the use of electronic, sonic, or nuclear measuring instruments in laboratory, exploration, and production activities to obtain data indicating resources such as metallic ore, minerals, gas, coal, or petroleum. Analyze mud and drill cuttings. Chart pressure, temperature, and other characteristics of wells or bore holes.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 19-4043.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "19-4043.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 19-4043.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Test and analyze samples to determine their content and characteristics, using laboratory apparatus or testing equipment.",
+        "Collect or prepare solid or fluid samples for analysis.",
+        "Compile, log, or record testing or operational data for review and further analysis.",
+        "Prepare notes, sketches, geological maps, or cross-sections.",
+        "Participate in geological, geophysical, geochemical, hydrographic, or oceanographic surveys, prospecting field trips, exploratory drilling, well logging, or underground mine survey programs.",
+        "Prepare or review professional, technical, or other reports regarding sampling, testing, or recommendations of data analysis.",
+        "Adjust or repair testing, electrical, or mechanical equipment or devices.",
+        "Read and study reports in order to compile information and data for geological and geophysical prospecting.",
+        "Interview individuals, and research public databases in order to obtain information.",
+        "Plot information from aerial photographs, well logs, section descriptions, or other databases.",
+        "Assemble, maintain, or distribute information for library or record systems.",
+        "Operate or adjust equipment or apparatus used to obtain geological data.",
+        "Plan and direct activities of workers who operate equipment to collect data.",
+        "Set up or direct set-up of instruments used to collect geological data.",
+        "Record readings in order to compile data used in prospecting for oil or gas.",
+        "Create photographic recordings of information, using equipment.",
+        "Measure geological characteristics used in prospecting for oil or gas, using measuring instruments.",
+        "Participate in the evaluation of possible mining locations.",
+        "Assess the environmental impacts of development projects on subsurface materials.",
+        "Evaluate and interpret core samples and cuttings, and other geological data used in prospecting for oil or gas.",
+        "Supervise well exploration, drilling activities, or well completions.",
+        "Inspect engines for wear or defective parts, using equipment or measuring devices.",
+        "Collaborate with hydrogeologists to evaluate groundwater or well circulation.",
+        "Apply new technologies, such as improved seismic imaging techniques, to locate untapped oil or natural gas deposits.",
+        "Collect data on underground areas, such as reservoirs, that could be used in carbon sequestration operations.",
+        "Collect geological data from potential geothermal energy plant sites.",
+        "Compile data used to address environmental issues, such as the suitability of potential landfill sites.",
+        "Conduct geophysical surveys of potential sites for wind farms or solar installations to determine their suitability.",
+        "Evaluate and interpret seismic data with the aid of computers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4043.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4043.00",
+        "locator": "evidence/onet-31.0/occupations/19-4043.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4043.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "not_researched",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

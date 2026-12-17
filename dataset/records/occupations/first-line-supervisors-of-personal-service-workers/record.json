@@ -1,0 +1,180 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "first-line-supervisors-of-personal-service-workers",
+  "visibility": "public",
+  "display_name": {
+    "value": "First-Line Supervisors of Personal Service Workers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 39-1022.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Supervise and coordinate activities of personal service workers.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 39-1022.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "39-1022.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 39-1022.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Train workers in proper operational procedures and functions and explain company policies.",
+        "Meet with managers or other supervisors to stay informed of changes affecting operations.",
+        "Assign work schedules, following work requirements, to ensure quality and timely delivery of service.",
+        "Recruit and hire staff members.",
+        "Resolve customer complaints regarding worker performance or services rendered.",
+        "Take disciplinary action to address performance problems.",
+        "Inspect work areas or operating equipment to ensure conformance to established standards in areas such as cleanliness or maintenance.",
+        "Investigate employee complaints and resolve problems following management rules and regulations.",
+        "Observe and evaluate workers' appearance and performance to ensure quality service and compliance with specifications.",
+        "Direct or coordinate the activities of workers, such as hotel staff or hair stylists.",
+        "Participate in continuing education to stay abreast of industry trends and developments.",
+        "Inform management about problems, such as employee disputes.",
+        "Arrange worker breaks to ensure services are adequately staffed throughout each shift.",
+        "Apply customer feedback to service improvement efforts.",
+        "Inform workers about interests or special needs of specific groups.",
+        "Requisition necessary supplies, equipment, or services.",
+        "Direct marketing, advertising, or other customer recruitment efforts."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": "O*NET survey: 67.62% selected “Over 2 years, up to and including 4 years” (n=15, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 39-1022.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-1022.00",
+        "locator": "evidence/onet-31.0/occupations/39-1022.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

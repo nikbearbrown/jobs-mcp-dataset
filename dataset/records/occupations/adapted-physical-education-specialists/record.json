@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "adapted-physical-education-specialists",
+  "visibility": "public",
+  "display_name": {
+    "value": "Adapted Physical Education Specialists",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 25-2059.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Provide individualized physical education instruction or services to children, youth, or adults with exceptional physical needs due to gross motor developmental delays or other impairments.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 25-2059.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "25-2059.01",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 25-2059.01"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Provide adapted physical education services to students with intellectual disabilities, autism, traumatic brain injury, orthopedic impairments, or other disabling condition.",
+        "Provide students positive feedback to encourage them and help them develop an appreciation for physical education.",
+        "Provide individual or small groups of students with adapted physical education instruction that meets desired physical needs or goals.",
+        "Instruct students, using adapted physical education techniques, to improve physical fitness, gross motor skills, perceptual motor skills, or sports and game achievement.",
+        "Write reports to summarize student performance, social growth, or physical development.",
+        "Evaluate the motor needs of individual students to determine their need for adapted physical education services.",
+        "Establish and maintain standards of behavior to create safe, orderly, and effective environments for learning.",
+        "Collaborate with other educational personnel to provide inclusive activities or programs for children with disabilities.",
+        "Adapt instructional techniques to the age and skill levels of students.",
+        "Assist in screening or placement of students in adapted physical education programs.",
+        "Maintain thorough student records to document attendance, participation, or progress, ensuring confidentiality of all records.",
+        "Prepare lesson plans in accordance with individualized education plans (IEPs) and the functional abilities or needs of students.",
+        "Assess students' physical progress or needs.",
+        "Write or modify individualized education plans (IEPs) for students with intellectual or physical disabilities.",
+        "Discuss with education professionals the physical abilities or disabilities of students and the accommodations required to enhance their school performance.",
+        "Communicate behavioral observations and student progress reports to students, parents, teachers, or administrators.",
+        "Attend in-service training, workshops, or meetings to keep abreast of current practices or trends in adapted physical education.",
+        "Review adapted physical education programs or practices to ensure compliance with government or other regulations.",
+        "Request or order physical education equipment, following standard procedures.",
+        "Maintain inventory of instructional equipment, materials, or aids."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-2059.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-2059.01",
+        "locator": "evidence/onet-31.0/occupations/25-2059.01.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-2059.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "fashion-designers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Fashion Designers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 27-1022.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Design clothing and accessories. Create original designs or adapt fashion trends.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 27-1022.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "27-1022.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 27-1022.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Sketch rough and detailed drawings of apparel or accessories, and write specifications such as color schemes, construction, material types, and accessory requirements.",
+        "Examine sample garments on and off models, modifying designs to achieve desired effects.",
+        "Confer with sales and management executives or with clients to discuss design ideas.",
+        "Select materials and production techniques to be used for products.",
+        "Provide sample garments to agents and sales representatives, and arrange for showings of sample garments at sales meetings or fashion shows.",
+        "Direct and coordinate workers involved in drawing and cutting patterns and constructing samples or finished garments.",
+        "Identify target markets for designs, looking at factors such as age, gender, and socioeconomic status.",
+        "Collaborate with other designers to coordinate special products and designs.",
+        "Attend fashion shows and review garment magazines and manuals to gather information about fashion trends and consumer preferences.",
+        "Purchase new or used clothing and accessory items as needed to complete designs.",
+        "Visit textile showrooms to keep up-to-date on the latest fabrics.",
+        "Adapt other designers' ideas for the mass market.",
+        "Test fabrics or oversee testing so that garment care labels can be created.",
+        "Determine prices for styles.",
+        "Develop a group of products or accessories, and market them through venues such as boutiques or mail-order catalogs.",
+        "Draw patterns for articles designed, cut patterns, and cut material according to patterns, using measuring instruments and scissors.",
+        "Sew together sections of material to form mockups or samples of garments or articles, using sewing equipment.",
+        "Design custom clothing and accessories for individuals, retailers, or theatrical, television, or film productions.",
+        "Research the styles and periods of clothing needed for film or theatrical productions.",
+        "Read scripts and consult directors and other production staff to develop design concepts and plan productions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 50.67% selected “Bachelor's Degree” (n=22, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-1022.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-1022.00",
+        "locator": "evidence/onet-31.0/occupations/27-1022.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

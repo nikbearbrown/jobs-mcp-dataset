@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "telecommunications-line-installers-and-repairers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Telecommunications Line Installers and Repairers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 49-9052.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Install and repair telecommunications cable, including fiber optics.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 49-9052.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "49-9052.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 49-9052.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Splice cables, using hand tools, epoxy, or mechanical equipment.",
+        "Inspect or test lines or cables, recording and analyzing test results, to assess transmission characteristics and locate faults or malfunctions.",
+        "Clean or maintain tools or test equipment.",
+        "Set up service for customers, installing, connecting, testing, or adjusting equipment, such as digital subscriber line modems.",
+        "Access specific areas to string lines, or install terminal boxes, auxiliary equipment, or appliances, using bucket trucks, climbing poles or ladders, or entering tunnels, trenches, or crawl spaces.",
+        "Lay underground cable directly in trenches, or string it through conduits running through trenches.",
+        "Pull cable through ducts by hand or with winches.",
+        "Pull up cable by hand from large reels mounted on trucks.",
+        "Travel to customers' premises to install, maintain, or repair audio and visual electronic reception equipment or accessories.",
+        "Measure signal strength at utility poles, using electronic test equipment.",
+        "Place insulation over conductors, or seal splices with moisture-proof covering.",
+        "Compute impedance of wires from poles to houses to determine additional resistance needed for reducing signals to desired levels.",
+        "Explain cable service to subscribers after installation, and collect any installation fees due.",
+        "String cables between structures and lines from poles, towers, or trenches, and pull lines to proper tension.",
+        "Fill and tamp holes, using cement, earth, and tamping devices.",
+        "Dig trenches for underground wires or cables.",
+        "Install equipment such as amplifiers or repeaters to maintain the strength of communications transmissions.",
+        "Use a variety of construction equipment to complete installations, such as digger derricks, trenchers, or cable plows.",
+        "Dig holes for power poles, using power augers or shovels, set poles in place with cranes, and hoist poles upright, using winches.",
+        "Participate in the construction or removal of telecommunication towers or associated support structures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9052.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9052.00",
+        "locator": "evidence/onet-31.0/occupations/49-9052.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9052.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

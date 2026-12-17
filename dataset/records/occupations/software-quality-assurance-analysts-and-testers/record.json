@@ -1,0 +1,188 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "software-quality-assurance-analysts-and-testers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Software Quality Assurance Analysts and Testers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 15-1253.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Develop and execute software tests to identify software problems and their causes. Test system modifications to prepare for implementation. Document software and application defects using a bug tracking system and report defects to software or web developers. Create and maintain databases of known defects. May participate in software design reviews to provide input on functional requirements, operational characteristics, product designs, and schedules.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 15-1253.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "15-1253.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 15-1253.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Identify, analyze, and document problems with program function, output, online screen, or content.",
+        "Document software defects, using a bug tracking system, and report defects to software developers.",
+        "Develop testing programs that address areas such as database impacts, software scenarios, regression testing, negative testing, error or bug retests, or usability.",
+        "Design test plans, scenarios, scripts, or procedures.",
+        "Document test procedures to ensure replicability and compliance with standards.",
+        "Provide feedback and recommendations to developers on software usability and functionality.",
+        "Install, maintain, or use software testing programs.",
+        "Test system modifications to prepare for implementation.",
+        "Create or maintain databases of known test defects.",
+        "Develop or specify standards, methods, or procedures to determine product quality or release readiness.",
+        "Monitor bug resolution efforts and track successes.",
+        "Update automated test scripts to ensure currency.",
+        "Participate in product design reviews to provide input on functional requirements, product designs, schedules, or potential problems.",
+        "Plan test schedules or strategies in accordance with project scope or delivery dates.",
+        "Monitor program performance to ensure efficient and problem-free operations.",
+        "Conduct software compatibility tests with programs, hardware, operating systems, or network environments.",
+        "Investigate customer problems referred by technical support.",
+        "Review software documentation to ensure technical accuracy, compliance, or completeness, or to mitigate risks.",
+        "Identify program deviance from standards, and suggest modifications to ensure compliance.",
+        "Perform initial debugging procedures by reviewing configuration files, logs, or code pieces to determine breakdown source.",
+        "Design or develop automated testing tools.",
+        "Install and configure recreations of software production environments to allow testing of software performance.",
+        "Collaborate with field staff or customers to evaluate or diagnose problems and recommend possible solutions.",
+        "Coordinate user or third-party testing.",
+        "Visit beta testing sites to evaluate software performance.",
+        "Conduct historical analyses of test results.",
+        "Evaluate or recommend software for testing or bug tracking.",
+        "Modify existing software to correct errors, allow it to adapt to new hardware, or to improve its performance.",
+        "Recommend purchase of equipment to control dust, temperature, or humidity in area of system installation.",
+        "Store, retrieve, and manipulate data for analysis of system capabilities and requirements."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1253.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1253.00",
+        "locator": "evidence/onet-31.0/occupations/15-1253.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1253.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "cement-masons-and-concrete-finishers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Cement Masons and Concrete Finishers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 47-2051.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Smooth and finish surfaces of poured concrete, such as floors, walks, sidewalks, roads, or curbs using a variety of hand and power tools. Align forms for sidewalks, curbs, or gutters; patch voids; and use saws to cut expansion joints.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 47-2051.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "47-2051.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 47-2051.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Check the forms that hold the concrete to see that they are properly constructed.",
+        "Set the forms that hold concrete to the desired pitch and depth, and align them.",
+        "Spread, level, and smooth concrete, using rake, shovel, hand or power trowel, hand or power screed, and float.",
+        "Monitor how the wind, heat, or cold affect the curing of the concrete throughout the entire process.",
+        "Mold expansion joints and edges, using edging tools, jointers, and straightedge.",
+        "Signal truck driver to position truck to facilitate pouring concrete, and move chute to direct concrete on forms.",
+        "Direct the casting of the concrete and supervise laborers who use shovels or special tools to spread it.",
+        "Produce rough concrete surface, using broom.",
+        "Apply hardening and sealing compounds to cure surface of concrete, and waterproof or restore surface.",
+        "Operate power vibrator to compact concrete.",
+        "Install anchor bolts, steel plates, door sills and other fixtures in freshly poured concrete or pattern or stamp the surface to provide a decorative finish.",
+        "Wet surface to prepare for bonding, fill holes and cracks with grout or slurry, and smooth, using trowel.",
+        "Waterproof or restore concrete surfaces, using appropriate compounds.",
+        "Mix cement, sand, and water to produce concrete, grout, or slurry, using hoe, trowel, tamper, scraper, or concrete-mixing machine.",
+        "Chip, scrape, and grind high spots, ridges, and rough projections to finish concrete, using pneumatic chisels, power grinders, or hand tools.",
+        "Cut out damaged areas, drill holes for reinforcing rods, and position reinforcing rods to repair concrete, using power saw and drill.",
+        "Wet concrete surface, and rub with stone to smooth surface and obtain specified finish.",
+        "Clean chipped area, using wire brush, and feel and observe surface to determine if it is rough or uneven.",
+        "Build wooden molds, and clamp molds around area to be repaired, using hand tools.",
+        "Sprinkle colored marble or stone chips, powdered steel, or coloring powder over surface to produce prescribed finish.",
+        "Fabricate concrete beams, columns, and panels.",
+        "Polish surface, using polishing or surfacing machine.",
+        "Cut metal division strips, and press them into terrazzo base so that top edges form desired design or pattern.",
+        "Push roller over surface to embed chips in surface.",
+        "Apply muriatic acid to clean surface, and rinse with water.",
+        "Spread roofing paper on surface of foundation, and spread concrete onto roofing paper with trowel to form terrazzo base."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 51.7% selected “Less than a High School Diploma” (n=26, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-2051.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2051.00",
+        "locator": "evidence/onet-31.0/occupations/47-2051.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

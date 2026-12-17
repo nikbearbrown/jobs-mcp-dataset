@@ -1,0 +1,191 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "nursing-assistants",
+  "visibility": "public",
+  "display_name": {
+    "value": "Nursing Assistants",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 31-1131.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Provide or assist with basic care or support under the direction of onsite licensed nursing staff. Perform duties such as monitoring of health status, feeding, bathing, dressing, grooming, toileting, or ambulation of patients in a health or nursing facility. May include medication administration and other health-related tasks. Includes nursing care attendants, nursing aides, and nursing attendants.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 31-1131.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "31-1131.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 31-1131.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Turn or reposition bedridden patients.",
+        "Answer patient call signals, signal lights, bells, or intercom systems to determine patients' needs.",
+        "Feed patients or assist patients to eat or drink.",
+        "Measure and record food and liquid intake or urinary and fecal output, reporting changes to medical or nursing staff.",
+        "Provide physical support to assist patients to perform daily living activities, such as getting out of bed, bathing, dressing, using the toilet, standing, walking, or exercising.",
+        "Document or otherwise report observations of patient behavior, complaints, or physical symptoms to nurses.",
+        "Remind patients to take medications or nutritional supplements.",
+        "Review patients' dietary restrictions, food allergies, and preferences to ensure patient receives appropriate diet.",
+        "Undress, wash, and dress patients who are unable to do so for themselves.",
+        "Observe or examine patients to detect symptoms that may require medical attention, such as bruises, open wounds, or blood in urine.",
+        "Lift or assist others to lift patients to move them on or off beds, examination tables, surgical tables, or stretchers.",
+        "Supply, collect, or empty bedpans.",
+        "Communicate with patients to ascertain feelings or need for assistance or social and emotional support.",
+        "Record vital signs, such as temperature, blood pressure, pulse, or respiration rate, as directed by medical or nursing staff.",
+        "Gather information from caregivers, nurses, or physicians about patient condition, treatment plans, or appropriate activities.",
+        "Wash, groom, shave, or drape patients to prepare them for surgery, treatment, or examination.",
+        "Prepare or serve food trays.",
+        "Change bed linens or make beds.",
+        "Exercise patients who are comatose, paralyzed, or have restricted mobility.",
+        "Restock patient rooms with personal hygiene items, such as towels, washcloths, soap, or toilet paper.",
+        "Clean and sanitize patient rooms, bathrooms, examination rooms, or other patient areas.",
+        "Assist nurses or physicians in the operation of medical equipment or provision of patient care.",
+        "Record height or weight of patients.",
+        "Transport patients to treatment units, testing units, operating rooms, or other areas, using wheelchairs, stretchers, or moveable beds.",
+        "Collect specimens, such as urine, feces, or sputum.",
+        "Provide information, such as directions, visiting hours, or patient status information to visitors or callers.",
+        "Position or hold patients in position for surgical preparation.",
+        "Set up treating or testing equipment, such as oxygen tents, portable radiograph (x-ray) equipment, or overhead irrigation bottles, as directed by a physician or nurse.",
+        "Administer medications or treatments, such as catheterizations, suppositories, irrigations, enemas, massages, or douches, as directed by a physician or nurse.",
+        "Apply clean dressings, slings, stockings, or support bandages, under direction of nurse or physician.",
+        "Stock or issue medical supplies, such as dressing packs or treatment trays.",
+        "Explain medical instructions to patients or family members.",
+        "Transport specimens, laboratory items, or pharmacy items, ensuring proper documentation and delivery to authorized personnel."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 31-1131.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "31-1131.00",
+        "locator": "evidence/onet-31.0/occupations/31-1131.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 31-1131.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

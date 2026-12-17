@@ -1,0 +1,180 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "treasurers-and-controllers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Treasurers and Controllers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-3031.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Direct financial activities, such as planning, procurement, and investments for all or part of an organization.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-3031.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "11-3031.01",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 11-3031.01"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Monitor financial activities and details, such as cash flow and reserve levels, to ensure that all legal and regulatory requirements are met.",
+        "Evaluate needs for procurement of funds and investment of surpluses and make appropriate recommendations.",
+        "Develop and maintain relationships with banking, insurance, and external accounting personnel to facilitate financial activities.",
+        "Delegate authority for the receipt, disbursement, banking, protection, and custody of funds, securities, and financial instruments.",
+        "Receive, record, and authorize requests for disbursements in accordance with company policies and procedures.",
+        "Advise management on short-term and long-term financial objectives, policies, and actions.",
+        "Coordinate and direct the financial planning, budgeting, procurement, or investment activities of all or part of an organization.",
+        "Prepare or direct preparation of financial statements, business activity reports, financial position forecasts, annual budgets, or reports required by regulatory agencies.",
+        "Develop internal control policies, guidelines, and procedures for activities, such as budget administration, cash and credit management, and accounting.",
+        "Receive cash and checks and make deposits.",
+        "Analyze the financial details of past, present, and expected operations to identify development opportunities and areas where improvement is needed.",
+        "Maintain current knowledge of organizational policies and procedures, federal and state policies and directives, and current accounting standards.",
+        "Monitor and evaluate the performance of accounting and other financial staff, recommending and implementing personnel actions, such as promotions and dismissals.",
+        "Prepare and file annual tax returns or prepare financial information so that outside accountants can complete tax returns.",
+        "Supervise employees performing financial reporting, accounting, billing, collections, payroll, and budgeting duties.",
+        "Compute, withhold, and account for all payroll deductions.",
+        "Handle all aspects of employee insurance, benefits, and casualty programs, including monitoring changes in health insurance regulations and creating budgets for benefits and worker's compensation.",
+        "Conduct or coordinate audits of company accounts and financial transactions to ensure compliance with state and federal requirements and statutes.",
+        "Perform tax planning work.",
+        "Provide direction and assistance to other organizational units regarding accounting and budgeting policies and procedures and efficient control and utilization of financial resources.",
+        "Determine depreciation rates to apply to capitalized items and advise management on actions regarding the purchase, lease, or disposal of such items.",
+        "Lead staff training and development in budgeting and financial management areas."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-3031.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-3031.01",
+        "locator": "evidence/onet-31.0/occupations/11-3031.01.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-3031.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

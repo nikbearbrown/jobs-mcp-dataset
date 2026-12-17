@@ -1,0 +1,2669 @@
+{
+  "ai2-about": {
+    "title": "Ai2: About",
+    "url": "https://allenai.org/about",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "aws-cloud-exam": {
+    "title": "AWS Certified Cloud Practitioner exam guide",
+    "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "bd-about": {
+    "title": "About Boston Dynamics",
+    "url": "https://bostondynamics.com/about/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "bd-careers": {
+    "title": "Boston Dynamics careers",
+    "url": "https://bostondynamics.com/careers/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "bd-faq": {
+    "title": "Boston Dynamics FAQ",
+    "url": "https://bostondynamics.com/faq/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "bls-about": {
+    "title": "About the Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/about-bls/home.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "bls-agricultural-engineers": {
+    "title": "BLS Occupational Outlook Handbook: Agricultural Engineers",
+    "url": "https://www.bls.gov/ooh/architecture-and-engineering/agricultural-engineers.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Paraphrased factual summary and link."
+  },
+  "csail-official-jobs": {
+    "title": "MIT CSAIL: Jobs at CSAIL",
+    "url": "https://www.csail.mit.edu/about/jobs-csail",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Paraphrased factual summary and link."
+  },
+  "draper-official-about": {
+    "title": "Draper: About Us",
+    "url": "https://www.draper.com/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Paraphrased factual organization information only."
+  },
+  "ihwl-identity": {
+    "title": "Humanitarians AI Irreducibly Human Work Lexicon: pinned concept identities",
+    "url": "https://github.com/nikbearbrown/irreducibly-human-work-lexicon/tree/5a2b44df6f3af543a7c924d27aefd58047a5009f/entries",
+    "source_type": "project_directory_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "Stable identifiers and labels only; no model-drafted descriptions, relationships, Wikipedia text or badge imagery copied."
+  },
+  "ipeds-hd2024": {
+    "title": "NCES IPEDS institutional directory (HD2024)",
+    "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Public U.S. government institutional directory. UNITID, reviewed name and website used; no individual contact information."
+  },
+  "lex-verified-apache-airflow": {
+    "title": "Apache Airflow: What is Airflow?",
+    "url": "https://airflow.apache.org/docs/apache-airflow/stable/index.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-certified-associate-in-project-management": {
+    "title": "PMI: Certified Associate in Project Management",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-data-visualization": {
+    "title": "Tableau: What Is Data Visualization?",
+    "url": "https://www.tableau.com/learn/articles/data-visualization",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-database-design": {
+    "title": "Microsoft Support: Database design basics",
+    "url": "https://support.microsoft.com/en-us/access/database-design-basics",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-design-of-experiments": {
+    "title": "NIST/SEMATECH: Process Improvement",
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/pri.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-digital-accessibility": {
+    "title": "U.S. GSA: ICT accessibility FAQ",
+    "url": "https://www.section508.gov/manage/accessibility-faq/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-docker": {
+    "title": "Docker Docs: Docker Engine",
+    "url": "https://docs.docker.com/engine/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-flask": {
+    "title": "Pallets: Flask documentation",
+    "url": "https://flask.palletsprojects.com/en/stable/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-javascript": {
+    "title": "MDN: JavaScript",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-julia": {
+    "title": "Julia: official project homepage",
+    "url": "https://julialang.org/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-microsoft-certified-azure-solutions-architect-expert": {
+    "title": "Microsoft Learn: Azure Solutions Architect Expert",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-numpy": {
+    "title": "NumPy manual: What is NumPy?",
+    "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-pandas": {
+    "title": "pandas documentation: Package overview",
+    "url": "https://pandas.pydata.org/docs/getting_started/overview.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-postgresql": {
+    "title": "PostgreSQL: About",
+    "url": "https://www.postgresql.org/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-project-management": {
+    "title": "PMI: What is Project Management?",
+    "url": "https://www.pmi.org/about/what-is-project-management",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-prometheus": {
+    "title": "Prometheus: Overview",
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-python": {
+    "title": "Python documentation: General FAQ",
+    "url": "https://docs.python.org/3/faq/general.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-r": {
+    "title": "R Project: What is R?",
+    "url": "https://www.r-project.org/about.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-react": {
+    "title": "React: official project documentation",
+    "url": "https://react.dev/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-ruby": {
+    "title": "Ruby: About",
+    "url": "https://www.ruby-lang.org/en/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-scikit-learn": {
+    "title": "scikit-learn: official documentation",
+    "url": "https://scikit-learn.org/stable/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-selenium": {
+    "title": "Selenium: Overview",
+    "url": "https://www.selenium.dev/documentation/overview/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-software-engineering": {
+    "title": "IEEE Computer Society: SWEBOK V4.0 topics",
+    "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-sql": {
+    "title": "PostgreSQL documentation: The SQL Language",
+    "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-statistics": {
+    "title": "NIST/SEMATECH: e-Handbook of Statistical Methods",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-swift-language": {
+    "title": "Swift: About",
+    "url": "https://www.swift.org/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-typescript": {
+    "title": "TypeScript: official project documentation",
+    "url": "https://www.typescriptlang.org/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-version-control": {
+    "title": "Pro Git: About Version Control",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-vue-js": {
+    "title": "Vue: Introduction",
+    "url": "https://vuejs.org/guide/introduction.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "ma-pe-board": {
+    "title": "Massachusetts Board of Registration of Professional Engineers and Land Surveyors",
+    "url": "https://www.mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "ma-pe-license": {
+    "title": "Massachusetts: professional engineer license application",
+    "url": "https://www.mass.gov/how-to/apply-for-a-professional-engineer-or-professional-land-surveyor-license",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mass-about": {
+    "title": "MassRobotics mission and history",
+    "url": "https://www.massrobotics.org/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-events": {
+    "title": "MassRobotics ecosystem career events",
+    "url": "https://www.massrobotics.org/robotics-ai-job-opportunities/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-home": {
+    "title": "MassRobotics homepage",
+    "url": "https://www.massrobotics.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-jobs": {
+    "title": "MassRobotics resident job listings",
+    "url": "https://www.massrobotics.org/massrobotics-resident-startups/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mit-about": {
+    "title": "About MIT",
+    "url": "https://web.mit.edu/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-csail": {
+    "title": "MIT CSAIL: About",
+    "url": "https://www.csail.mit.edu/about",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-eecs": {
+    "title": "MIT EECS catalog program descriptions",
+    "url": "https://catalog.mit.edu/schools/engineering/electrical-engineering-computer-science/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-six-three": {
+    "title": "MIT: Computer Science and Engineering degree chart",
+    "url": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-subject-six": {
+    "title": "MIT: Course 6 subject catalog",
+    "url": "https://catalog.mit.edu/subjects/6/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "nace-internship": {
+    "title": "NACE internship definition",
+    "url": "https://www.naceweb.org/internships",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "neu-analytics-certificate": {
+    "title": "Northeastern: Data Analytics Engineering Graduate Certificate, Boston",
+    "url": "https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/data-analytics-engineering-graduate-certificate/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "northeastern-about": {
+    "title": "About Northeastern University",
+    "url": "https://www.northeastern.edu/about/about-northeastern/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "onet-31": {
+    "title": "O*NET 31.0 Database (text release)",
+    "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+  },
+  "onet-computers": {
+    "title": "O*NET: Computers and Electronics",
+    "url": "https://www.onetonline.org/find/descriptor/result/2.C.3.a",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "onet-interface-designers": {
+    "title": "O*NET: Web and Digital Interface Designers",
+    "url": "https://www.onetonline.org/link/custom/15-1255.00",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "onet-programming": {
+    "title": "O*NET: Programming",
+    "url": "https://www.onetonline.org/find/descriptor/result/2.B.3.e",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "org-home-beth-israel-deaconess-medical-center": {
+    "title": "Beth Israel Deaconess Medical Center: official homepage",
+    "url": "https://www.bidmc.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-boston-childrens-hospital": {
+    "title": "Boston Children’s Hospital: official homepage",
+    "url": "https://www.childrenshospital.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-boston-college": {
+    "title": "Boston College: official homepage",
+    "url": "https://www.bc.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-boston-university": {
+    "title": "Boston University: official homepage",
+    "url": "https://www.bu.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-brandeis-university": {
+    "title": "Brandeis University: official homepage",
+    "url": "https://www.brandeis.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-brigham-and-womens-hospital": {
+    "title": "Brigham and Women’s Hospital: official homepage",
+    "url": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-broad": {
+    "title": "Broad Institute of MIT and Harvard: official homepage",
+    "url": "https://www.broadinstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-dana-farber-cancer-institute": {
+    "title": "Dana-Farber Cancer Institute: official homepage",
+    "url": "https://www.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-forsyth": {
+    "title": "ADA Forsyth Institute: official homepage",
+    "url": "https://forsyth.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-harvard-university": {
+    "title": "Harvard University: official homepage",
+    "url": "https://www.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-hebrew-seniorlife": {
+    "title": "Hebrew SeniorLife: official homepage",
+    "url": "https://www.hebrewseniorlife.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-joslin-diabetes-center": {
+    "title": "Joslin Diabetes Center: official homepage",
+    "url": "https://www.joslin.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-mass-eye-and-ear": {
+    "title": "Mass Eye and Ear: official homepage",
+    "url": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-mass-general-brigham": {
+    "title": "Mass General Brigham: official homepage",
+    "url": "https://www.massgeneralbrigham.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-massachusetts-general-hospital": {
+    "title": "Massachusetts General Hospital: official homepage",
+    "url": "https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-ragon": {
+    "title": "Ragon Institute of Mass General Brigham, MIT and Harvard: official homepage",
+    "url": "https://ragoninstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-tufts-university": {
+    "title": "Tufts University: official homepage",
+    "url": "https://www.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-umass-boston": {
+    "title": "UMass Boston: official homepage",
+    "url": "https://www.umb.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-whitehead": {
+    "title": "Whitehead Institute for Biomedical Research: official homepage",
+    "url": "https://wi.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-id-check-allen-institute-for-ai": {
+    "title": "Ai2: About us",
+    "url": "https://allenai.org/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-boston-dynamics": {
+    "title": "Boston Dynamics: About",
+    "url": "https://bostondynamics.com/about/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-bu-ctsi": {
+    "title": "Boston University Clinical & Translational Science Institute",
+    "url": "https://www.bu.edu/ctsi/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-draper": {
+    "title": "Draper: About Us",
+    "url": "https://www.draper.com/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-mit-hst": {
+    "title": "Harvard-MIT Health Sciences and Technology",
+    "url": "https://hst.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-mit-isn": {
+    "title": "MIT Institute for Soldier Nanotechnologies",
+    "url": "https://isn.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-mit-jwafs": {
+    "title": "MIT: Abdul Latif Jameel Water and Food Systems Lab",
+    "url": "https://jwafs.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-ragon": {
+    "title": "Ragon Institute",
+    "url": "https://ragoninstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-tufts-circle": {
+    "title": "Tufts University: CIRCLE",
+    "url": "https://circle.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-umass-boston": {
+    "title": "University of Massachusetts Boston",
+    "url": "https://www.umb.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "org-id-check-us-bureau-of-labor-statistics": {
+    "title": "U.S. Bureau of Labor Statistics: About Us",
+    "url": "https://www.bls.gov/about-bls/home.htm",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Official organization or campus name and website only."
+  },
+  "python-faq": {
+    "title": "Python General FAQ",
+    "url": "https://docs.python.org/3/faq/general.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "research-jobs-labs": {
+    "title": "Research Jobs: consolidated research-group directory",
+    "url": "https://github.com/nikbearbrown/research-jobs/blob/858f252a7d7d34b2d424a781d81a124617bf26cf/data/labs.json",
+    "source_type": "project_directory_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "Only named organizational identities and group URLs. This public dataset does not reproduce individual contacts or profile fields."
+  },
+  "research-jobs-targets": {
+    "title": "Research Jobs: reviewed organization discovery targets",
+    "url": "https://github.com/nikbearbrown/research-jobs/blob/858f252a7d7d34b2d424a781d81a124617bf26cf/data/targets.csv",
+    "source_type": "project_directory_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "Organization names, URLs and structural classifications only. No staff profiles or source descriptions copied."
+  },
+  "ror-v2-15": {
+    "title": "Research Organization Registry v2.15",
+    "url": "https://zenodo.org/records/23500708",
+    "source_type": "public_registry_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "ROR release CC0 1.0. Identity and website comparison only; GeoNames location fields are not republished."
+  },
+  "sec-company-identity-activ-surgical": {
+    "title": "Activ Surgical official company identity",
+    "url": "https://www.activsurgical.com/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-acumino": {
+    "title": "ACUMINO official company identity",
+    "url": "https://acumino.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-axoft": {
+    "title": "Axoft official company identity",
+    "url": "https://axoft.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-cambridge-terahertz": {
+    "title": "Cambridge Terahertz official company identity",
+    "url": "https://www.thzcorp.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-code-metal": {
+    "title": "Code Metal official company identity",
+    "url": "https://www.codemetal.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-commonwealth-fusion-systems": {
+    "title": "Commonwealth Fusion Systems official company identity",
+    "url": "https://www.cfs.energy/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-droplet-biosciences": {
+    "title": "Droplet Biosciences official company identity",
+    "url": "https://dropletbiosci.com/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-dusty-robotics": {
+    "title": "Dusty Robotics official company identity",
+    "url": "https://www.dustyrobotics.com/terms-of-use",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-electrified-thermal-solutions": {
+    "title": "Electrified Thermal Solutions official company identity",
+    "url": "https://electrifiedthermal.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-foray-bioscience": {
+    "title": "Foray Bioscience official company identity",
+    "url": "https://foraybio.com/pando-terms",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-form-energy": {
+    "title": "Form Energy official company identity",
+    "url": "https://formenergy.com/terms-of-use/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-glidance": {
+    "title": "Glidance official company identity",
+    "url": "https://www.glidance.io/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-kernal-biologics": {
+    "title": "Kernal Biologics official company identity",
+    "url": "https://www.kernalbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-kraken-robotics": {
+    "title": "Kraken Robotics official company identity",
+    "url": "https://www.krakenrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-kytopen": {
+    "title": "Kytopen official company identity",
+    "url": "https://www.kytopen.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-magnendo": {
+    "title": "Magnendo official company identity",
+    "url": "https://www.magnendo.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-nanopath": {
+    "title": "Nanopath official company identity",
+    "url": "https://nanopath.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-ori": {
+    "title": "Ori official company identity",
+    "url": "https://www.oriliving.com/technical-pages/legal",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-pison-technology": {
+    "title": "Pison Technology official company identity",
+    "url": "https://pison.com/terms-of-use/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-realtime-robotics": {
+    "title": "Realtime Robotics official company identity",
+    "url": "https://rtr.ai/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-tutor-intelligence": {
+    "title": "Tutor Intelligence official company identity",
+    "url": "https://tutorintelligence.com/privacy",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-veir": {
+    "title": "VEIR official company identity",
+    "url": "https://veir.com/suppliertermsandconditions",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-volta-labs": {
+    "title": "Volta Labs official company identity",
+    "url": "https://www.voltalabs.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-wibotic": {
+    "title": "WiBotic official company identity",
+    "url": "https://www.wibotic.com/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-edgar-issuer-0001499289": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001499289",
+    "url": "https://data.sec.gov/submissions/CIK0001499289.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001644020": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001644020",
+    "url": "https://data.sec.gov/submissions/CIK0001644020.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001654719": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001654719",
+    "url": "https://data.sec.gov/submissions/CIK0001654719.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001684728": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001684728",
+    "url": "https://data.sec.gov/submissions/CIK0001684728.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001710426": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001710426",
+    "url": "https://data.sec.gov/submissions/CIK0001710426.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001717130": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001717130",
+    "url": "https://data.sec.gov/submissions/CIK0001717130.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001744079": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001744079",
+    "url": "https://data.sec.gov/submissions/CIK0001744079.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001771953": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001771953",
+    "url": "https://data.sec.gov/submissions/CIK0001771953.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001772585": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001772585",
+    "url": "https://data.sec.gov/submissions/CIK0001772585.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001777277": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001777277",
+    "url": "https://data.sec.gov/submissions/CIK0001777277.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001796214": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001796214",
+    "url": "https://data.sec.gov/submissions/CIK0001796214.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001800077": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001800077",
+    "url": "https://data.sec.gov/submissions/CIK0001800077.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001847243": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001847243",
+    "url": "https://data.sec.gov/submissions/CIK0001847243.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001893758": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001893758",
+    "url": "https://data.sec.gov/submissions/CIK0001893758.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001914755": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001914755",
+    "url": "https://data.sec.gov/submissions/CIK0001914755.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001936497": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001936497",
+    "url": "https://data.sec.gov/submissions/CIK0001936497.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001940981": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001940981",
+    "url": "https://data.sec.gov/submissions/CIK0001940981.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001963324": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001963324",
+    "url": "https://data.sec.gov/submissions/CIK0001963324.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001973958": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001973958",
+    "url": "https://data.sec.gov/submissions/CIK0001973958.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002001452": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002001452",
+    "url": "https://data.sec.gov/submissions/CIK0002001452.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002014349": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002014349",
+    "url": "https://data.sec.gov/submissions/CIK0002014349.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002014351": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002014351",
+    "url": "https://data.sec.gov/submissions/CIK0002014351.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002026763": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002026763",
+    "url": "https://data.sec.gov/submissions/CIK0002026763.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002069942": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002069942",
+    "url": "https://data.sec.gov/submissions/CIK0002069942.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-form-d-2018q1-d": {
+    "title": "SEC 2018Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2018q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2019q3-d": {
+    "title": "SEC 2019Q3_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2019q3_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2021q4-d": {
+    "title": "SEC 2021Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2022q1-d": {
+    "title": "SEC 2022Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2022q2-d": {
+    "title": "SEC 2022Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2022q4-d": {
+    "title": "SEC 2022Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2023q2-d": {
+    "title": "SEC 2023Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2023q4-d": {
+    "title": "SEC 2023Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2024q1-d": {
+    "title": "SEC 2024Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2024q2-d": {
+    "title": "SEC 2024Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2024q4-d": {
+    "title": "SEC 2024Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2025q1-d": {
+    "title": "SEC 2025Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2025q2-d": {
+    "title": "SEC 2025Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2025q3-d": {
+    "title": "SEC 2025Q3_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "startup-jobs-pinned-directory": {
+    "title": "Startup Jobs reviewed company directory",
+    "url": "https://github.com/nikbearbrown/startup-jobs/blob/10277b848a951c7cf48cac1508a5b7435bfffdab/data/companies.json",
+    "source_type": "public_research_directory",
+    "checked_on": "2026-12-15",
+    "reuse": "Discovery key and factual identity corroboration only; no descriptions copied."
+  },
+  "startup-route-able-innovations-1": {
+    "title": "Able Innovations official recruiting navigation",
+    "url": "https://www.ableinnovations.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-active-surfaces-1": {
+    "title": "Active Surfaces official recruiting navigation",
+    "url": "https://www.activesurfaces.xyz/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-acumino-1": {
+    "title": "ACUMINO official recruiting navigation",
+    "url": "https://acumino.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-adden-energy-1": {
+    "title": "Adden Energy official recruiting navigation",
+    "url": "https://addenenergy.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-addis-energy-1": {
+    "title": "Addis Energy official recruiting navigation",
+    "url": "https://addisenergy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-aeroshield-1": {
+    "title": "AeroShield official recruiting navigation",
+    "url": "https://aeroshield.tech/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-airanaculus-1": {
+    "title": "AiRANACULUS official recruiting navigation",
+    "url": "https://airanaculus.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-algorized-1": {
+    "title": "Algorized official recruiting navigation",
+    "url": "https://www.algorized.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-amide-1": {
+    "title": "Amide official recruiting navigation",
+    "url": "https://www.amidetech.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-anthology-1": {
+    "title": "Anthology official recruiting navigation",
+    "url": "https://anthology.bio/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-atdev-1": {
+    "title": "ATDev official recruiting navigation",
+    "url": "https://assistivetech.dev/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-axiomatic-ai-1": {
+    "title": "Axiomatic AI official recruiting navigation",
+    "url": "https://axiomatic.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-cambridge-terahertz-1": {
+    "title": "Cambridge Terahertz official recruiting navigation",
+    "url": "https://www.thzcorp.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-cartesian-systems-1": {
+    "title": "Cartesian Systems official recruiting navigation",
+    "url": "https://www.cartesian.systems/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-cleo-1": {
+    "title": "Cleo official recruiting navigation",
+    "url": "https://cleorobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-commonwealth-fusion-systems-1": {
+    "title": "Commonwealth Fusion Systems official recruiting navigation",
+    "url": "https://www.cfs.energy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-contactile-1": {
+    "title": "Contactile official recruiting navigation",
+    "url": "https://contactile.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-copernic-catalysts-1": {
+    "title": "Copernic Catalysts official recruiting navigation",
+    "url": "https://coperniccatalysts.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-craniosense-1": {
+    "title": "CranioSense official recruiting navigation",
+    "url": "https://www.craniosense.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-dusty-robotics-1": {
+    "title": "Dusty Robotics official recruiting navigation",
+    "url": "https://www.dustyrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-dynocardia-1": {
+    "title": "Dynocardia official recruiting navigation",
+    "url": "https://www.dynocardia.care/contact-1",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-electrified-thermal-solutions-1": {
+    "title": "Electrified Thermal Solutions official recruiting navigation",
+    "url": "https://electrifiedthermal.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-evoloh-1": {
+    "title": "EVOLOH official recruiting navigation",
+    "url": "https://evoloh.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-finwave-1": {
+    "title": "Finwave official recruiting navigation",
+    "url": "https://finwavesemi.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-flexxbotics-1": {
+    "title": "Flexxbotics official recruiting navigation",
+    "url": "https://flexxbotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-foray-bioscience-1": {
+    "title": "Foray Bioscience official recruiting navigation",
+    "url": "https://foraybio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-form-energy-1": {
+    "title": "Form Energy official recruiting navigation",
+    "url": "https://formenergy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-form-energy-2": {
+    "title": "Form Energy official recruiting navigation",
+    "url": "https://formenergy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-foundation-alloy-2": {
+    "title": "Foundation Alloy official recruiting navigation",
+    "url": "https://foundationalloy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-gelsight-1": {
+    "title": "GelSight official recruiting navigation",
+    "url": "https://www.gelsight.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-glidance-1": {
+    "title": "Glidance official recruiting navigation",
+    "url": "https://www.glidance.io/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-greensight-1": {
+    "title": "GreenSight official recruiting navigation",
+    "url": "https://www.greensightag.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-haply-robotics-1": {
+    "title": "Haply Robotics official recruiting navigation",
+    "url": "https://www.haply.co/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-humanoid-1": {
+    "title": "Humanoid official recruiting navigation",
+    "url": "https://thehumanoid.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-hyperlight-1": {
+    "title": "HyperLight official recruiting navigation",
+    "url": "https://hyperlightcorp.com/home",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-innotech-precision-medicine-1": {
+    "title": "InnoTech Precision Medicine official recruiting navigation",
+    "url": "https://innotechprecisionmed.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-isee-1": {
+    "title": "ISEE official recruiting navigation",
+    "url": "https://www.isee.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-kairox-systems-1": {
+    "title": "Kairox Systems official recruiting navigation",
+    "url": "https://www.kairoxsys.com/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-kano-1": {
+    "title": "Kano official recruiting navigation",
+    "url": "https://kanotherapeutics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-kernal-biologics-1": {
+    "title": "Kernal Biologics official recruiting navigation",
+    "url": "https://www.kernalbio.com/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-kinetic-blocks-1": {
+    "title": "Kinetic Blocks official recruiting navigation",
+    "url": "https://kineticblocks.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-kraken-robotics-1": {
+    "title": "Kraken Robotics official recruiting navigation",
+    "url": "https://www.krakenrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-kytopen-1": {
+    "title": "Kytopen official recruiting navigation",
+    "url": "https://www.kytopen.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-limax-biosciences-1": {
+    "title": "Limax Biosciences official recruiting navigation",
+    "url": "https://www.limaxbiosciences.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-macrocycle-1": {
+    "title": "MacroCycle Technologies official recruiting navigation",
+    "url": "https://macrocycle.tech/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-magnendo-1": {
+    "title": "Magnendo official recruiting navigation",
+    "url": "https://www.magnendo.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-mantel-1": {
+    "title": "Mantel official recruiting navigation",
+    "url": "https://mantelcapture.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-modalai-1": {
+    "title": "ModalAI official recruiting navigation",
+    "url": "https://www.modalai.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-mvp-robotics-1": {
+    "title": "MVP Robotics official recruiting navigation",
+    "url": "https://www.mvprobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-nabla-bio-1": {
+    "title": "Nabla Bio official recruiting navigation",
+    "url": "https://www.nabla.bio/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-nanopath-1": {
+    "title": "Nanopath official recruiting navigation",
+    "url": "https://nanopath.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-onyx-1": {
+    "title": "Onyx official recruiting navigation",
+    "url": "https://www.onyxresearch.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-optigon-1": {
+    "title": "Optigon official recruiting navigation",
+    "url": "https://www.optigon.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-osmoses-1": {
+    "title": "Osmoses official recruiting navigation",
+    "url": "https://osmoses.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-pearl-bio-1": {
+    "title": "Pearl Bio official recruiting navigation",
+    "url": "https://www.pearlbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-predicta-1": {
+    "title": "Predicta official recruiting navigation",
+    "url": "https://www.predictabiosciences.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-quantivly-1": {
+    "title": "Quantivly official recruiting navigation",
+    "url": "https://quantivly.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-quera-1": {
+    "title": "QuEra Computing official recruiting navigation",
+    "url": "https://www.quera.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-qunett-1": {
+    "title": "Qunett official recruiting navigation",
+    "url": "https://www.qunett.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-realtime-robotics-1": {
+    "title": "Realtime Robotics official recruiting navigation",
+    "url": "https://rtr.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-robigo-1": {
+    "title": "Robigo official recruiting navigation",
+    "url": "https://www.robigo.bio/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-robot-on-rails-1": {
+    "title": "Robot on Rails official recruiting navigation",
+    "url": "https://www.robotonrails.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-rstream-1": {
+    "title": "rStream official recruiting navigation",
+    "url": "https://www.rstreamrecycling.com/contact",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-sanaheal-1": {
+    "title": "SanaHeal official recruiting navigation",
+    "url": "https://sanaheal.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-sangtera-1": {
+    "title": "Sangtera official recruiting navigation",
+    "url": "https://www.sangtera.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-scalable-robotics-1": {
+    "title": "Scalable Robotics official recruiting navigation",
+    "url": "https://scalablerobotics.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-sereact-1": {
+    "title": "sereact official recruiting navigation",
+    "url": "https://sereact.ai/en",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-skyline-therapeutics-1": {
+    "title": "Skyline Therapeutics official recruiting navigation",
+    "url": "https://www.skytx.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-sora-fuel-1": {
+    "title": "Sora Fuel official recruiting navigation",
+    "url": "https://www.sorafuel.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-spacerake-1": {
+    "title": "SpaceRake official recruiting navigation",
+    "url": "https://spacerake.net/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-synthium-1": {
+    "title": "Synthium official recruiting navigation",
+    "url": "https://www.synthium.xyz/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-tennibot-1": {
+    "title": "Tennibot official recruiting navigation",
+    "url": "https://www.tennibot.com/careers/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-teradar-1": {
+    "title": "Teradar official recruiting navigation",
+    "url": "https://teradar.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-terrestrial-bio-1": {
+    "title": "Terrestrial Bio official recruiting navigation",
+    "url": "https://www.terrestrialbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-tutor-intelligence-1": {
+    "title": "Tutor Intelligence official recruiting navigation",
+    "url": "https://tutorintelligence.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-vectorwave-1": {
+    "title": "VectorWave official recruiting navigation",
+    "url": "https://www.vectorwave.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-veir-1": {
+    "title": "VEIR official recruiting navigation",
+    "url": "https://veir.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-via-separations-1": {
+    "title": "Via Separations official recruiting navigation",
+    "url": "https://viaseparations.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-volta-labs-1": {
+    "title": "Volta Labs official recruiting navigation",
+    "url": "https://www.voltalabs.com/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-whelix-1": {
+    "title": "Whelix official recruiting navigation",
+    "url": "https://whelix.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-route-wibotic-1": {
+    "title": "WiBotic official recruiting navigation",
+    "url": "https://www.wibotic.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "startup-site-able-innovations": {
+    "title": "Able Innovations official website",
+    "url": "https://www.ableinnovations.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-activ-surgical": {
+    "title": "Activ Surgical official website",
+    "url": "https://www.activsurgical.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-active-surfaces": {
+    "title": "Active Surfaces official website",
+    "url": "https://www.activesurfaces.xyz/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-acumino": {
+    "title": "ACUMINO official website",
+    "url": "https://acumino.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-adden-energy": {
+    "title": "Adden Energy official website",
+    "url": "https://addenenergy.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-addis-energy": {
+    "title": "Addis Energy official website",
+    "url": "https://addisenergy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-aeroshield": {
+    "title": "AeroShield official website",
+    "url": "https://aeroshield.tech/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-air-robotics": {
+    "title": "AIR Robotics official website",
+    "url": "https://www.airoboticstudio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-airanaculus": {
+    "title": "AiRANACULUS official website",
+    "url": "https://airanaculus.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-algorized": {
+    "title": "Algorized official website",
+    "url": "https://www.algorized.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-almetra": {
+    "title": "Almetra official website",
+    "url": "https://www.almetra.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-amide": {
+    "title": "Amide official website",
+    "url": "https://www.amidetech.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-anthology": {
+    "title": "Anthology official website",
+    "url": "https://anthology.bio/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-ascend-robotics": {
+    "title": "Ascend Robotics official website",
+    "url": "https://www.ascendrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-atdev": {
+    "title": "ATDev official website",
+    "url": "https://assistivetech.dev/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-aura-intelligent-systems": {
+    "title": "Aura Intelligent Systems official website",
+    "url": "https://www.auraisystems.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-axiomatic-ai": {
+    "title": "Axiomatic AI official website",
+    "url": "https://axiomatic.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-axoft": {
+    "title": "Axoft official website",
+    "url": "https://axoft.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-black-i-robotics": {
+    "title": "Black-I Robotics official website",
+    "url": "https://www.blackirobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-bloomer-tech": {
+    "title": "Bloomer Tech official website",
+    "url": "https://www.bloomertech.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-boost-robotics": {
+    "title": "Boost Robotics official website",
+    "url": "https://www.boostrobotics.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-brecourt-solutions": {
+    "title": "Brecourt Solutions official website",
+    "url": "https://brecourtsolutions.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-bridge-appliances": {
+    "title": "Bridge Appliances official website",
+    "url": "https://www.bridgeappliances.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cambridge-terahertz": {
+    "title": "Cambridge Terahertz official website",
+    "url": "https://www.thzcorp.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-canvair": {
+    "title": "Canvair official website",
+    "url": "https://www.canvair.co/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cartesian-systems": {
+    "title": "Cartesian Systems official website",
+    "url": "https://www.cartesian.systems/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cellarray": {
+    "title": "Cellarray official website",
+    "url": "https://www.cellarraytech.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cellino": {
+    "title": "Cellino official website",
+    "url": "https://cellinobio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cerulion": {
+    "title": "Cerulion official website",
+    "url": "https://cerulion.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-chronospace": {
+    "title": "ChronoSpace official website",
+    "url": "https://chronospace.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cleo": {
+    "title": "Cleo official website",
+    "url": "https://cleorobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cobionix": {
+    "title": "Cobionix official website",
+    "url": "https://www.cobionix.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-code-metal": {
+    "title": "Code Metal official website",
+    "url": "https://www.codemetal.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-commonwealth-fusion-systems": {
+    "title": "Commonwealth Fusion Systems official website",
+    "url": "https://www.cfs.energy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-contactile": {
+    "title": "Contactile official website",
+    "url": "https://contactile.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-copernic-catalysts": {
+    "title": "Copernic Catalysts official website",
+    "url": "https://coperniccatalysts.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-cor-platform": {
+    "title": "COR-Platform official website",
+    "url": "https://www.corp-ldig.com/home",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-crabi-robotics": {
+    "title": "CRABI Robotics official website",
+    "url": "https://www.crabi-robotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-craniosense": {
+    "title": "CranioSense official website",
+    "url": "https://www.craniosense.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-dawn-industries": {
+    "title": "Dawn Industries official website",
+    "url": "https://www.dawnxr.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-dephy": {
+    "title": "Dephy official website",
+    "url": "https://dephy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-droplet-biosciences": {
+    "title": "Droplet Biosciences official website",
+    "url": "https://dropletbiosci.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-dusty-robotics": {
+    "title": "Dusty Robotics official website",
+    "url": "https://www.dustyrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-dynocardia": {
+    "title": "Dynocardia official website",
+    "url": "https://www.dynocardia.care/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-electrified-thermal-solutions": {
+    "title": "Electrified Thermal Solutions official website",
+    "url": "https://electrifiedthermal.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-emvolon": {
+    "title": "Emvolon official website",
+    "url": "https://www.emvolon.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-evodenovo": {
+    "title": "EvoDenovo official website",
+    "url": "https://evodenovo.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-evoloh": {
+    "title": "EVOLOH official website",
+    "url": "https://evoloh.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-finwave": {
+    "title": "Finwave official website",
+    "url": "https://finwavesemi.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-flexxbotics": {
+    "title": "Flexxbotics official website",
+    "url": "https://flexxbotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-foray-bioscience": {
+    "title": "Foray Bioscience official website",
+    "url": "https://foraybio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-form-energy": {
+    "title": "Form Energy official website",
+    "url": "https://formenergy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-foundation-alloy": {
+    "title": "Foundation Alloy official website",
+    "url": "https://foundationalloy.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-g5-labs": {
+    "title": "G5 Labs official website",
+    "url": "https://g5labs.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-gaia-ai": {
+    "title": "Gaia AI official website",
+    "url": "https://www.gaia-ai.eco/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-gelsight": {
+    "title": "GelSight official website",
+    "url": "https://www.gelsight.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-general-robotics": {
+    "title": "General Robotics official website",
+    "url": "https://www.general-robotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-glidance": {
+    "title": "Glidance official website",
+    "url": "https://www.glidance.io/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-greensight": {
+    "title": "GreenSight official website",
+    "url": "https://www.greensightag.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-haply-robotics": {
+    "title": "Haply Robotics official website",
+    "url": "https://www.haply.co/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-highland-instruments": {
+    "title": "Highland Instruments official website",
+    "url": "https://www.highlandinstruments.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-humanoid": {
+    "title": "Humanoid official website",
+    "url": "https://thehumanoid.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-hyperlight": {
+    "title": "HyperLight official website",
+    "url": "https://hyperlightcorp.com/home",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-hypervend": {
+    "title": "HyperVend official website",
+    "url": "https://hypervend.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-idx20": {
+    "title": "IDX20 official website",
+    "url": "https://idx20.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-inndura-therapeutics": {
+    "title": "InnDura Therapeutics official website",
+    "url": "https://www.inndura.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-innotech-precision-medicine": {
+    "title": "InnoTech Precision Medicine official website",
+    "url": "https://innotechprecisionmed.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-isee": {
+    "title": "ISEE official website",
+    "url": "https://www.isee.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-kairox-systems": {
+    "title": "Kairox Systems official website",
+    "url": "https://www.kairoxsys.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-kano": {
+    "title": "Kano official website",
+    "url": "https://kanotherapeutics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-kernal-biologics": {
+    "title": "Kernal Biologics official website",
+    "url": "https://www.kernalbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-kinetic-blocks": {
+    "title": "Kinetic Blocks official website",
+    "url": "https://kineticblocks.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-koi-biotherapeutics": {
+    "title": "Koi Biotherapeutics official website",
+    "url": "https://www.koibiotherapeutics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-kraken-robotics": {
+    "title": "Kraken Robotics official website",
+    "url": "https://www.krakenrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-kytopen": {
+    "title": "Kytopen official website",
+    "url": "https://www.kytopen.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-limax-biosciences": {
+    "title": "Limax Biosciences official website",
+    "url": "https://www.limaxbiosciences.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-logicboots": {
+    "title": "Logicboots official website",
+    "url": "https://logicboots.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-luminous": {
+    "title": "Luminous official website",
+    "url": "https://luminousrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-macrocycle": {
+    "title": "MacroCycle Technologies official website",
+    "url": "https://macrocycle.tech/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-maglev-aero": {
+    "title": "Maglev Aero official website",
+    "url": "https://maglevaero.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-magnendo": {
+    "title": "Magnendo official website",
+    "url": "https://www.magnendo.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-mantel": {
+    "title": "Mantel official website",
+    "url": "https://mantelcapture.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-matrisome-bio": {
+    "title": "Matrisome Bio official website",
+    "url": "https://matrisomebio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-mente": {
+    "title": "Mente official website",
+    "url": "https://www.mentemedical.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-modalai": {
+    "title": "ModalAI official website",
+    "url": "https://www.modalai.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-mvp-robotics": {
+    "title": "MVP Robotics official website",
+    "url": "https://www.mvprobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-nabla-bio": {
+    "title": "Nabla Bio official website",
+    "url": "https://www.nabla.bio/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-nanopath": {
+    "title": "Nanopath official website",
+    "url": "https://nanopath.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-neurobionics": {
+    "title": "Neurobionics official website",
+    "url": "https://neurobionics.io/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-nexterity": {
+    "title": "Nexterity official website",
+    "url": "https://www.nexterity.tech/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-onyx": {
+    "title": "Onyx official website",
+    "url": "https://www.onyxresearch.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-optigon": {
+    "title": "Optigon official website",
+    "url": "https://www.optigon.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-ori": {
+    "title": "Ori official website",
+    "url": "https://www.oriliving.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-osmoses": {
+    "title": "Osmoses official website",
+    "url": "https://osmoses.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-palmr": {
+    "title": "Palmr official website",
+    "url": "https://palmr.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-pearl-bio": {
+    "title": "Pearl Bio official website",
+    "url": "https://www.pearlbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-peke-labs": {
+    "title": "PeKe Labs official website",
+    "url": "https://pekelabs.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-phagepro": {
+    "title": "PhagePro, P.B.C. official website",
+    "url": "https://www.phageproinc.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-pison-technology": {
+    "title": "Pison Technology official website",
+    "url": "https://pison.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-postera": {
+    "title": "PostEra official website",
+    "url": "https://postera.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-predicta": {
+    "title": "Predicta official website",
+    "url": "https://www.predictabiosciences.com",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-prosperous-robotics": {
+    "title": "Prosperous Robotics official website",
+    "url": "https://prosperousrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-quantivly": {
+    "title": "Quantivly official website",
+    "url": "https://quantivly.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-quera": {
+    "title": "QuEra Computing official website",
+    "url": "https://www.quera.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-qunett": {
+    "title": "Qunett official website",
+    "url": "https://www.qunett.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-ras-labs": {
+    "title": "Ras Labs official website",
+    "url": "https://raslabs.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-realtime-robotics": {
+    "title": "Realtime Robotics official website",
+    "url": "https://rtr.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-revimo": {
+    "title": "ReviMo official website",
+    "url": "https://www.revimo.care/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-revolute-robotics": {
+    "title": "Revolute Robotics official website",
+    "url": "https://revoluterobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-rhoman-aerospace": {
+    "title": "Rhoman Aerospace official website",
+    "url": "https://www.rhoman.aero/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-riibotics": {
+    "title": "Riibotics official website",
+    "url": "https://www.riibotics.io",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-rise-robotics": {
+    "title": "RISE Robotics official website",
+    "url": "https://www.riserobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-robigo": {
+    "title": "Robigo official website",
+    "url": "https://www.robigo.bio/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-robot-on-rails": {
+    "title": "Robot on Rails official website",
+    "url": "https://www.robotonrails.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-rowbot-systems": {
+    "title": "Rowbot Systems official website",
+    "url": "https://www.rowbot.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-rstream": {
+    "title": "rStream official website",
+    "url": "https://www.rstreamrecycling.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-sanaheal": {
+    "title": "SanaHeal official website",
+    "url": "https://sanaheal.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-sangtera": {
+    "title": "Sangtera official website",
+    "url": "https://www.sangtera.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-scalable-robotics": {
+    "title": "Scalable Robotics official website",
+    "url": "https://scalablerobotics.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-sereact": {
+    "title": "sereact official website",
+    "url": "https://sereact.ai/en",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-skyline-therapeutics": {
+    "title": "Skyline Therapeutics official website",
+    "url": "https://www.skytx.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-smartdrone": {
+    "title": "SmartDrone official website",
+    "url": "https://smartdrone.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-sora-fuel": {
+    "title": "Sora Fuel official website",
+    "url": "https://www.sorafuel.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-spacerake": {
+    "title": "SpaceRake official website",
+    "url": "https://spacerake.net/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-sublime-systems": {
+    "title": "Sublime Systems official website",
+    "url": "https://sublime-systems.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-synthium": {
+    "title": "Synthium official website",
+    "url": "https://www.synthium.xyz/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-tatum-robotics": {
+    "title": "Tatum Robotics official website",
+    "url": "https://tatumrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-tennibot": {
+    "title": "Tennibot official website",
+    "url": "https://www.tennibot.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-teradar": {
+    "title": "Teradar official website",
+    "url": "https://teradar.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-terrestrial-bio": {
+    "title": "Terrestrial Bio official website",
+    "url": "https://www.terrestrialbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-thinking-robots": {
+    "title": "Thinking Robots official website",
+    "url": "https://thinkingrobots.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-tutor-intelligence": {
+    "title": "Tutor Intelligence official website",
+    "url": "https://tutorintelligence.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-ubiros": {
+    "title": "Ubiros official website",
+    "url": "https://www.ubiros.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-untill": {
+    "title": "untill official website",
+    "url": "https://untill.ag/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-vectorwave": {
+    "title": "VectorWave official website",
+    "url": "https://www.vectorwave.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-veir": {
+    "title": "VEIR official website",
+    "url": "https://veir.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-venova-technologies": {
+    "title": "Venova Technologies official website",
+    "url": "https://www.venovatechnologies.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-via-separations": {
+    "title": "Via Separations official website",
+    "url": "https://viaseparations.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-volta-labs": {
+    "title": "Volta Labs official website",
+    "url": "https://www.voltalabs.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-whelix": {
+    "title": "Whelix official website",
+    "url": "https://whelix.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-wibotic": {
+    "title": "WiBotic official website",
+    "url": "https://www.wibotic.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-window-therapeutics": {
+    "title": "Window Therapeutics official website",
+    "url": "https://windowtx.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-woho": {
+    "title": "WoHo official website",
+    "url": "https://www.woho.us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-xyz-robotics": {
+    "title": "XYZ Robotics official website",
+    "url": "https://www.xyzrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  },
+  "startup-site-zulusolar": {
+    "title": "ZuluSolar official website",
+    "url": "https://www.zulusolar.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company operating name and public homepage URL only; no source prose."
+  }
+}

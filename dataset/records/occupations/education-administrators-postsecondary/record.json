@@ -1,0 +1,185 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "education-administrators-postsecondary",
+  "visibility": "public",
+  "display_name": {
+    "value": "Education Administrators, Postsecondary",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-9033.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Plan, direct, or coordinate student instruction, administration, and services, as well as other research and educational activities, at postsecondary institutions, including universities, colleges, and junior and community colleges.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-9033.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "11-9033.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 11-9033.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Design or use assessments to monitor student learning outcomes.",
+        "Recruit, hire, train, and terminate departmental personnel.",
+        "Direct, coordinate, and evaluate the activities of personnel, including support staff engaged in administering academic institutions, departments, or alumni organizations.",
+        "Advise students on issues such as course selection, progress toward graduation, and career decisions.",
+        "Plan, administer, and control budgets, maintain financial records, and produce financial reports.",
+        "Formulate strategic plans for the institution.",
+        "Establish operational policies and procedures and make any necessary modifications, based on analysis of operations, demographics, and other research information.",
+        "Provide assistance to faculty and staff in duties such as teaching classes, conducting orientation programs, issuing transcripts, and scheduling events.",
+        "Represent institutions at community and campus events, in meetings with other institution personnel, and during accreditation processes.",
+        "Prepare reports on academic or institutional data.",
+        "Promote the university by participating in community, state, and national events or meetings, and by developing partnerships with industry and secondary education institutions.",
+        "Participate in faculty and college committee activities.",
+        "Direct activities of administrative departments, such as admissions, registration, and career services.",
+        "Appoint individuals to faculty positions, and evaluate their performance.",
+        "Develop curricula, and recommend curricula revisions and additions.",
+        "Consult with government regulatory and licensing agencies to ensure the institution's conformance with applicable standards.",
+        "Participate in student recruitment, selection, and admission, making admissions recommendations when required to do so.",
+        "Determine course schedules, and coordinate teaching assignments and room assignments to ensure optimum use of buildings and equipment.",
+        "Teach courses within their department.",
+        "Review student misconduct reports requiring disciplinary action, and counsel students regarding such reports.",
+        "Review registration statistics, and consult with faculty officials to develop registration policies.",
+        "Confer with other academic staff to explain and formulate admission requirements and course credit policies.",
+        "Direct scholarship, fellowship, and loan programs, performing activities such as selecting recipients and distributing aid.",
+        "Direct and participate in institutional fundraising activities, and encourage alumni participation in such activities.",
+        "Coordinate the production and dissemination of university publications, such as course catalogs and class schedules.",
+        "Write grants to procure external funding, and supervise grant-funded projects.",
+        "Plan and promote sporting events and social, cultural, and recreational activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9033.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9033.00",
+        "locator": "evidence/onet-31.0/occupations/11-9033.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9033.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

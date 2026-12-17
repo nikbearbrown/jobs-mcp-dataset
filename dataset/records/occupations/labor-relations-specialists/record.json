@@ -1,0 +1,186 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "labor-relations-specialists",
+  "visibility": "public",
+  "display_name": {
+    "value": "Labor Relations Specialists",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 13-1075.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Resolve disputes between workers and managers, negotiate collective bargaining agreements, or coordinate grievance procedures to handle employee complaints.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 13-1075.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "13-1075.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 13-1075.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Negotiate collective bargaining agreements.",
+        "Investigate and evaluate union complaints or arguments to determine viability.",
+        "Propose resolutions for collective bargaining or other labor or contract negotiations.",
+        "Draft contract proposals or counter-proposals for collective bargaining or other labor negotiations.",
+        "Interpret contractual agreements for employers and employees engaged in collective bargaining or other labor relations processes.",
+        "Prepare evidence for disciplinary hearings, including preparing witnesses to testify.",
+        "Mediate discussions between employer and employee representatives in attempt to reconcile differences.",
+        "Review employer practices or employee data to ensure compliance with contracts on matters such as wages, hours, or conditions of employment.",
+        "Recommend collective bargaining strategies, goals, or objectives.",
+        "Monitor company or workforce adherence to labor agreements.",
+        "Call or meet with union, company, government, or other interested parties to discuss labor relations matters, such as contract negotiations or grievances.",
+        "Assess risk levels associated with collective bargaining strategies.",
+        "Present the position of the company or of labor during arbitration or other labor negotiations.",
+        "Identify alternatives to proposals of unions, employees, companies, or government agencies.",
+        "Draft rules or regulations to govern collective bargaining activities in collaboration with company, government, or employee representatives.",
+        "Research case law or outcomes of previous case hearings.",
+        "Write letters related to labor relations activities, such as letters to amend collective bargaining agreements, letters of dispute or conciliation, or letters to seek clarification of contract terms.",
+        "Schedule or coordinate the details of grievance hearings or other meetings.",
+        "Review and approve employee disciplinary actions, such as written reprimands, suspensions, or terminations.",
+        "Select mediators or arbitrators for labor disputes or contract negotiations.",
+        "Assess the impact of union proposals on company or government operations.",
+        "Advise management on matters related to the administration of contracts or employee discipline or grievance procedures.",
+        "Train managers or supervisors on topics related to labor relations, such as working conditions, safety, or equal opportunity practices.",
+        "Provide expert testimony in legal proceedings related to labor relations or labor contracts.",
+        "Develop employee health and safety policies.",
+        "Develop methods to monitor employee satisfaction with policies or working conditions, including grievance or complaint procedures.",
+        "Prepare reports or presentations to communicate employee satisfaction or related data to management.",
+        "Prepare and submit required governmental reports or forms related to labor relations matters, such as equal employment opportunity (EEO) forms, new hire forms, or minority compensation reports."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1075.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1075.00",
+        "locator": "evidence/onet-31.0/occupations/13-1075.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1075.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

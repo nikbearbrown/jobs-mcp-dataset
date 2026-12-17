@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "clinical-data-managers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Clinical Data Managers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 15-2051.02"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Apply knowledge of health care and database management to analyze clinical data, and to identify and report trends.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 15-2051.02"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "15-2051.02",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 15-2051.02"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Design and validate clinical databases, including designing or testing logic checks.",
+        "Process clinical data, including receipt, entry, verification, or filing of information.",
+        "Generate data queries, based on validation checks or errors and omissions identified during data entry, to resolve identified problems.",
+        "Develop project-specific data management plans that address areas such as coding, reporting, or transfer of data, database locks, and work flow processes.",
+        "Monitor work productivity or quality to ensure compliance with standard operating procedures.",
+        "Prepare appropriate formatting to data sets as requested.",
+        "Design forms for receiving, processing, or tracking data.",
+        "Prepare data analysis listings and activity, performance, or progress reports.",
+        "Confer with end users to define or implement clinical system requirements such as data release formats, delivery schedules, and testing protocols.",
+        "Perform quality control audits to ensure accuracy, completeness, or proper usage of clinical systems and data.",
+        "Analyze clinical data using appropriate statistical tools.",
+        "Evaluate processes and technologies, and suggest revisions to increase productivity and efficiency.",
+        "Develop technical specifications for data management programming and communicate needs to information technology staff.",
+        "Write work instruction manuals, data capture guidelines, or standard operating procedures.",
+        "Track the flow of work forms, including in-house data flow or electronic forms transfer.",
+        "Supervise the work of data management project staff.",
+        "Contribute to the compilation, organization, and production of protocols, clinical study reports, regulatory submissions, or other controlled documentation.",
+        "Read technical literature and participate in continuing education or professional associations to maintain awareness of current database technology and best practices.",
+        "Train staff on technical procedures or software program usage.",
+        "Develop or select specific software programs for various research scenarios.",
+        "Provide support and information to functional areas such as marketing, clinical monitoring, and medical affairs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2051.02"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 85% selected “Bachelor's Degree” (n=20, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-2051.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2051.02",
+        "locator": "evidence/onet-31.0/occupations/15-2051.02.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2051.02"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

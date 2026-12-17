@@ -1,0 +1,182 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "cargo-and-freight-agents",
+  "visibility": "public",
+  "display_name": {
+    "value": "Cargo and Freight Agents",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 43-5011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Expedite and route movement of incoming and outgoing cargo and freight shipments in airline, train, and trucking terminals and shipping docks. Take orders from customers and arrange pickup of freight and cargo for delivery to loading platform. Prepare and examine bills of lading to determine shipping charges and tariffs.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 43-5011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "43-5011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 43-5011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Negotiate and arrange transport of goods with shipping or freight companies.",
+        "Determine method of shipment and prepare bills of lading, invoices, and other shipping documents.",
+        "Track delivery progress of shipments.",
+        "Advise clients on transportation and payment methods.",
+        "Estimate freight or postal rates and record shipment costs and weights.",
+        "Keep records of all goods shipped, received, and stored.",
+        "Notify consignees, passengers, or customers of freight or baggage arrival and arrange for delivery.",
+        "Retrieve stored items and trace lost shipments as necessary.",
+        "Enter shipping information into a computer by hand or by a hand-held scanner that reads bar codes on goods.",
+        "Prepare manifests showing numbers of airplane passengers and baggage, mail, and freight weights, transmitting data to destinations.",
+        "Arrange insurance coverage for goods.",
+        "Install straps, braces, and padding to loads to prevent shifting or damage during shipment.",
+        "Check import or export documentation to determine cargo contents and use tariff coding system to classify goods according to fee or tariff group.",
+        "Coordinate and supervise activities of workers engaged in packing and shipping merchandise.",
+        "Contact vendors or claims adjustment departments to resolve shipment problems or contact service depots to arrange for repairs.",
+        "Inspect and count items received and check them against invoices or other documents, recording shortages and rejecting damaged goods.",
+        "Route received goods to first available flight or to appropriate storage areas or departments, using forklifts, hand trucks, or other equipment.",
+        "Direct delivery trucks to shipping doors or designated marshaling areas and help load and unload goods safely.",
+        "Assemble containers and crates used to transport items, such as machines or vehicles.",
+        "Maintain a supply of packing materials.",
+        "Direct or participate in cargo loading to ensure completeness of load and even distribution of weight.",
+        "Pack goods for shipping, using tools such as staplers, strapping machines, and hammers.",
+        "Attach address labels, identification codes, and shipping instructions to containers.",
+        "Open cargo containers and unwrap contents, using steel cutters, crowbars, or other hand tools."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-5011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-5011.00",
+        "locator": "evidence/onet-31.0/occupations/43-5011.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-5011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

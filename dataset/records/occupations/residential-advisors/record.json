@@ -1,0 +1,198 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "residential-advisors",
+  "visibility": "public",
+  "display_name": {
+    "value": "Residential Advisors",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 39-9041.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Coordinate activities in resident facilities in secondary school and college dormitories, group homes, or similar establishments. Order supplies and determine need for maintenance, repairs, and furnishings. May maintain household records and assign rooms. May assist residents with problem solving or refer them to counseling resources.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 39-9041.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "39-9041.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 39-9041.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Communicate with other staff to resolve problems with individual students.",
+        "Observe students to detect and report unusual behavior.",
+        "Supervise, train, and evaluate residence hall staff, including resident assistants, participants in work-study programs, and other student workers.",
+        "Provide emergency first aid and summon medical assistance when necessary.",
+        "Make regular rounds to ensure that residents and areas are safe and secure.",
+        "Mediate interpersonal problems between residents.",
+        "Enforce rules and regulations to ensure the smooth and orderly operation of dormitory programs.",
+        "Determine the need for facility maintenance and repair, and notify appropriate personnel.",
+        "Collaborate with counselors to develop counseling programs that address the needs of individual students.",
+        "Develop and coordinate educational programs for residents.",
+        "Develop program plans for individuals or assist in plan development.",
+        "Provide requested information on students' progress and the development of case plans.",
+        "Confer with medical personnel to better understand the backgrounds and needs of individual residents.",
+        "Administer, coordinate, or recommend disciplinary and corrective actions.",
+        "Answer telephones, and route calls or deliver messages.",
+        "Counsel students in the handling of issues such as family, financial, and educational problems.",
+        "Hold regular meetings with each assigned unit.",
+        "Compile information such as residents' daily activities and the quantities of supplies used to prepare required reports.",
+        "Chaperone group-sponsored trips and social functions.",
+        "Order supplies for facilities.",
+        "Oversee departmental budget.",
+        "Supervise students' housekeeping work to ensure that it is done properly.",
+        "Process contract cancellations for students who are unable to follow residence hall policies and procedures.",
+        "Accompany and supervise students during meals.",
+        "Supervise the activities of housekeeping personnel.",
+        "Assign rooms to students.",
+        "Provide transportation or escort for expeditions, such as shopping trips or visits to doctors or dentists.",
+        "Direct and participate in on- and off-campus recreational activities for residents of institutions, boarding schools, fraternities or sororities, children's homes, or similar establishments.",
+        "Sort and distribute mail.",
+        "Inventory, pack, and remove items left behind by former residents."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 50.25% selected “Some College Courses” (n=29, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 39-9041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": "O*NET survey: 55.66% selected “None” (n=29, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 39-9041.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-9041.00",
+        "locator": "evidence/onet-31.0/occupations/39-9041.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

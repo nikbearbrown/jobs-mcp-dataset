@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "first-line-supervisors-of-housekeeping-and-janitorial-workers",
+  "visibility": "public",
+  "display_name": {
+    "value": "First-Line Supervisors of Housekeeping and Janitorial Workers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 37-1011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Directly supervise and coordinate work activities of cleaning personnel in hotels, hospitals, offices, and other establishments.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 37-1011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "37-1011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 37-1011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Supervise in-house services, such as laundries, maintenance and repair, dry cleaning, or valet services.",
+        "Select the most suitable cleaning materials for different types of linens, furniture, flooring, and surfaces.",
+        "Advise managers, desk clerks, or admitting personnel of rooms ready for occupancy.",
+        "Inspect work performed to ensure that it meets specifications and established standards.",
+        "Perform or assist with cleaning duties as necessary.",
+        "Plan and prepare employee work schedules.",
+        "Establish and implement operational standards and procedures for the departments supervised.",
+        "Inspect and evaluate the physical condition of facilities to determine the type of work required.",
+        "Inventory stock to ensure that supplies and equipment are available in adequate amounts.",
+        "Issue supplies and equipment to workers.",
+        "Forecast necessary levels of staffing and stock at different times to facilitate effective scheduling and ordering.",
+        "Check and maintain equipment to ensure that it is in working order.",
+        "Maintain required records of work hours, budgets, payrolls, and other information.",
+        "Direct activities for stopping the spread of infections in facilities, such as hospitals.",
+        "Recommend or arrange for additional services, such as painting, repair work, renovations, and the replacement of furnishings and equipment.",
+        "Coordinate activities with other departments to ensure that services are provided in an efficient and timely manner.",
+        "Investigate complaints about service and equipment, and take corrective action.",
+        "Instruct staff in work policies and procedures, and the use and maintenance of equipment.",
+        "Select and order or purchase new equipment, supplies, or furnishings.",
+        "Prepare reports on activity, personnel, and information, such as occupancy, hours worked, facility usage, work performed, and departmental expenses.",
+        "Confer with staff to resolve performance and personnel problems, and to discuss company policies.",
+        "Evaluate employee performance and recommend personnel actions, such as promotions, transfers, and dismissals.",
+        "Recommend changes that could improve service and increase operational efficiency.",
+        "Perform financial tasks, such as estimating costs and preparing and managing budgets.",
+        "Screen job applicants, and hire new employees.",
+        "Perform grounds maintenance tasks, such as removing snow and mowing the lawn."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 37-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "37-1011.00",
+        "locator": "evidence/onet-31.0/occupations/37-1011.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 37-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

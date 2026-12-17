@@ -1,0 +1,187 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "critical-care-nurses",
+  "visibility": "public",
+  "display_name": {
+    "value": "Critical Care Nurses",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 29-1141.03"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Provide specialized nursing care for patients in critical or coronary care units.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 29-1141.03"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "29-1141.03",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 29-1141.03"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Evaluate patients' vital signs or laboratory data to determine emergency intervention needs.",
+        "Monitor patients for changes in status and indications of conditions such as sepsis or shock and institute appropriate interventions.",
+        "Administer medications intravenously, by injection, orally, through gastric tubes, or by other methods.",
+        "Monitor patients' fluid intake and output to detect emerging problems, such as fluid and electrolyte imbalances.",
+        "Prioritize nursing care for assigned critically ill patients, based on assessment data or identified needs.",
+        "Compile and analyze data obtained from monitoring or diagnostic tests.",
+        "Conduct pulmonary assessments to identify abnormal respiratory patterns or breathing sounds that indicate problems.",
+        "Assess patients' pain levels or sedation requirements.",
+        "Collaborate with other health care professionals to develop and revise treatment plans, based on identified needs and assessment data.",
+        "Document patients' medical histories and assessment findings.",
+        "Collect specimens for laboratory tests.",
+        "Set up and monitor medical equipment and devices such as cardiac monitors, mechanical ventilators and alarms, oxygen delivery devices, transducers, or pressure lines.",
+        "Administer blood and blood products, monitoring patients for signs and symptoms related to transfusion reactions.",
+        "Advocate for patients' and families' needs, or provide emotional support for patients and their families.",
+        "Assess family adaptation levels and coping skills to determine whether intervention is needed.",
+        "Perform approved therapeutic or diagnostic procedures, based upon patients' clinical status.",
+        "Assist physicians with procedures such as bronchoscopy, endoscopy, endotracheal intubation, or elective cardioversion.",
+        "Supervise and monitor unit nursing staff.",
+        "Identify malfunctioning equipment or devices.",
+        "Document patients' treatment plans, interventions, outcomes, or plan revisions.",
+        "Identify patients at risk of complications due to nutritional status.",
+        "Assess patients' psychosocial status and needs, including areas such as sleep patterns, anxiety, grief, anger, and support systems.",
+        "Identify patients' age-specific needs and alter care plans as necessary to meet those needs.",
+        "Participate in professional organizations and continuing education to improve practice knowledge and skills.",
+        "Participate in the development, review, or evaluation of nursing practice protocols.",
+        "Coordinate patient care conferences.",
+        "Provide post-mortem care.",
+        "Plan, provide, or evaluate educational programs for nursing staff, interdisciplinary health care team members, or community members.",
+        "Ensure that equipment or devices are properly stored after use."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1141.03"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1141.03",
+        "locator": "evidence/onet-31.0/occupations/29-1141.03.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1141.03"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

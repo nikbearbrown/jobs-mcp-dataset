@@ -1,0 +1,180 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "penetration-testers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Penetration Testers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 15-1299.04"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Evaluate network system security by conducting simulated internal and external cyberattacks using adversary tools and techniques. Attempt to breach and exploit critical systems and gain access to sensitive information to assess system security.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 15-1299.04"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "15-1299.04",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 15-1299.04"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Document penetration test findings.",
+        "Identify security system weaknesses, using penetration tests.",
+        "Write audit reports to communicate technical and procedural findings and recommend solutions.",
+        "Gather cyber intelligence to identify vulnerabilities.",
+        "Maintain up-to-date knowledge of hacking trends.",
+        "Keep up with new penetration testing tools and methods.",
+        "Identify new threat tactics, techniques, or procedures used by cyber threat actors.",
+        "Conduct network and security system audits, using established criteria.",
+        "Develop security penetration testing processes, such as wireless, data networks, and telecommunication security tests.",
+        "Test the security of systems by attempting to gain access to networks, Web-based applications, or computers.",
+        "Evaluate vulnerability assessments of local computing environments, networks, infrastructures, or enclave boundaries.",
+        "Prepare and submit reports describing the results of security fixes.",
+        "Develop and execute tests that simulate the techniques of known cyber threat actors.",
+        "Discuss security solutions with information technology teams or management.",
+        "Collect stakeholder data to evaluate risk and to develop mitigation strategies.",
+        "Update corporate policies to improve cyber security.",
+        "Assess the physical security of servers, systems, or network devices to identify vulnerability to temperature, vandalism, or natural disasters.",
+        "Investigate security incidents, using computer forensics, network forensics, root cause analysis, or malware analysis.",
+        "Develop infiltration tests that exploit device vulnerabilities.",
+        "Design security solutions to address known device vulnerabilities.",
+        "Configure information systems to incorporate principles of least functionality and least access.",
+        "Develop presentations on threat intelligence."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.04"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.04",
+        "locator": "evidence/onet-31.0/occupations/15-1299.04.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.04"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

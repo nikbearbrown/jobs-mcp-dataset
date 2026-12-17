@@ -1,0 +1,186 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "brownfield-redevelopment-specialists-and-site-managers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Brownfield Redevelopment Specialists and Site Managers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-9199.11"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Plan and direct cleanup and redevelopment of contaminated properties for reuse. Does not include properties sufficiently contaminated to qualify as Superfund sites.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-9199.11"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "11-9199.11",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 11-9199.11"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Identify environmental contamination sources.",
+        "Coordinate on-site activities for environmental cleanup or remediation projects to ensure compliance with environmental laws, standards, regulations, or other requirements.",
+        "Identify and apply for project funding.",
+        "Plan or implement brownfield redevelopment projects to ensure safety, quality, and compliance with applicable standards or requirements.",
+        "Estimate costs for environmental cleanup and remediation of land redevelopment projects.",
+        "Conduct quantitative risk assessments for human health, environmental, or other risks.",
+        "Design or implement plans for surface or ground water remediation.",
+        "Design or implement measures to improve the water, air, and soil quality of military test sites, abandoned mine land, or other contaminated sites.",
+        "Review or evaluate environmental remediation project proposals.",
+        "Prepare reports or presentations to communicate brownfield redevelopment needs, status, or progress.",
+        "Inspect sites to assess environmental damage or monitor cleanup progress.",
+        "Maintain records of decisions, actions, and progress related to environmental redevelopment projects.",
+        "Coordinate the disposal of hazardous waste.",
+        "Develop or implement plans for the sustainable regeneration of brownfield sites to ensure regeneration of a wider area by providing environmental protection or economic and social benefits.",
+        "Conduct feasibility or cost-benefit studies for environmental remediation projects.",
+        "Prepare and submit permit applications for demolition, cleanup, remediation, or construction projects.",
+        "Negotiate contracts for services or materials needed for environmental remediation.",
+        "Design or implement plans for structural demolition and debris removal.",
+        "Design or conduct environmental restoration studies.",
+        "Review or evaluate designs for contaminant treatment or disposal facilities.",
+        "Provide training on hazardous material or waste cleanup procedures and technologies.",
+        "Develop or implement plans for revegetation of brownfield sites.",
+        "Provide expert witness testimony on issues such as soil, air, or water contamination and associated cleanup measures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9199.11"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 77.27% selected “Bachelor's Degree” (n=22, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-9199.11; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9199.11",
+        "locator": "evidence/onet-31.0/occupations/11-9199.11.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9199.11"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

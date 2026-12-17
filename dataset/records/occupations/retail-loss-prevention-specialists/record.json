@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "retail-loss-prevention-specialists",
+  "visibility": "public",
+  "display_name": {
+    "value": "Retail Loss Prevention Specialists",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 33-9099.02"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Implement procedures and systems to prevent merchandise loss. Conduct audits and investigations of employee activity. May assist in developing policies, procedures, and systems for safeguarding assets.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 33-9099.02"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "33-9099.02",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 33-9099.02"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Investigate known or suspected internal theft, external theft, or vendor fraud.",
+        "Implement or monitor processes to reduce property or financial losses.",
+        "Identify and report merchandise or stock shortages.",
+        "Maintain documentation or reports on security-related incidents or investigations.",
+        "Apprehend shoplifters in accordance with guidelines.",
+        "Verify proper functioning of physical security systems, such as closed-circuit televisions, alarms, sensor tag systems, or locks.",
+        "Identify and report safety concerns to maintain a safe shopping and working environment.",
+        "Conduct store audits to identify problem areas or procedural deficiencies.",
+        "Monitor compliance with standard operating procedures for loss prevention, physical security, or risk management.",
+        "Inspect buildings, equipment, or access points to determine security risks.",
+        "Perform covert surveillance of areas susceptible to loss, such loading docks, distribution centers, or warehouses.",
+        "Prepare written reports on investigations.",
+        "Collaborate with law enforcement agencies to report or investigate crimes.",
+        "Testify in civil or criminal court proceedings.",
+        "Recommend methods to reduce potential financial fraud losses.",
+        "Train establishment personnel in loss prevention activities.",
+        "Coordinate with risk management, human resources, or other departments to assist in company programs, investigations, or training.",
+        "Respond to critical incidents, such as catastrophic events, violent weather, or civil disorders.",
+        "Recommend new or improved processes or equipment to reduce risk exposure.",
+        "Direct work of contract security officers or other loss prevention agents.",
+        "Conduct employee background investigations and review reports with operational or human resources managers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-9099.02"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 68.63% selected “High School Diploma or the equivalent (such as a GED)” (n=26, 07/2014). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 33-9099.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-9099.02",
+        "locator": "evidence/onet-31.0/occupations/33-9099.02.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-9099.02"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

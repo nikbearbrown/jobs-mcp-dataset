@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "extruding-forming-pressing-and-compacting-machine-setters-operators-and-tenders",
+  "visibility": "public",
+  "display_name": {
+    "value": "Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-9041.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Set up, operate, or tend machines, such as glass-forming machines, plodder machines, and tuber machines, to shape and form products such as glassware, food, rubber, soap, brick, tile, clay, wax, tobacco, or cosmetics.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-9041.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "51-9041.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 51-9041.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Adjust machine components to regulate speeds, pressures, and temperatures, and amounts, dimensions, and flow of materials or ingredients.",
+        "Press control buttons to activate machinery and equipment.",
+        "Examine, measure, and weigh materials or products to verify conformance to standards, using measuring devices such as templates, micrometers, or scales.",
+        "Monitor machine operations and observe lights and gauges to detect malfunctions.",
+        "Clear jams, and remove defective or substandard materials or products.",
+        "Notify supervisors when extruded filaments fail to meet standards.",
+        "Record and maintain production data, such as meter readings, and quantities, types, and dimensions of materials produced.",
+        "Review work orders, specifications, or instructions to determine materials, ingredients, procedures, components, settings, and adjustments for extruding, forming, pressing, or compacting machines.",
+        "Turn controls to adjust machine functions, such as regulating air pressure, creating vacuums, and adjusting coolant flow.",
+        "Clean dies, arbors, compression chambers, and molds, using swabs, sponges, or air hoses.",
+        "Synchronize speeds of sections of machines when producing products involving several steps or processes.",
+        "Move materials, supplies, components, and finished products between storage and work areas, using work aids such as racks, hoists, and handtrucks.",
+        "Activate machines to shape or form products, such as candy bars, light bulbs, balloons, or insulation panels.",
+        "Select and install machine components, such as dies, molds, and cutters, according to specifications, using hand tools and measuring devices.",
+        "Send product samples to laboratories for analysis.",
+        "Couple air and gas lines to machines to maintain plasticity of material and to regulate solidification of final products.",
+        "Pour, scoop, or dump specified ingredients, metal assemblies, or mixtures into sections of machine prior to starting machines.",
+        "Measure, mix, cut, shape, soften, and join materials and ingredients, such as powder, cornmeal, or rubber to prepare them for machine processing.",
+        "Remove materials or products from molds or from extruding, forming, pressing, or compacting machines, and stack or store them for additional processing.",
+        "Feed products into machines by hand or conveyor.",
+        "Measure arbors and dies to verify sizes specified on work tickets.",
+        "Complete work tickets, and place them with products.",
+        "Disassemble equipment to repair it or to replace parts, such as nozzles, punches, and filters.",
+        "Remove molds, mold components, and feeder tubes from machinery after production is complete.",
+        "Swab molds with solutions to prevent products from sticking.",
+        "Install, align, and adjust neck rings, press plungers, and feeder tubes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 78.21% selected “High School Diploma or the equivalent (such as a GED)” (n=30, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-9041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9041.00",
+        "locator": "evidence/onet-31.0/occupations/51-9041.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

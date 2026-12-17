@@ -1,0 +1,182 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "chemical-equipment-operators-and-tenders",
+  "visibility": "public",
+  "display_name": {
+    "value": "Chemical Equipment Operators and Tenders",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-9011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Operate or tend equipment to control chemical changes or reactions in the processing of industrial or consumer products. Equipment used includes devulcanizers, steam-jacketed kettles, and reactor vessels.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-9011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "51-9011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 51-9011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Observe safety precautions to prevent fires or explosions.",
+        "Patrol work areas to detect leaks or equipment malfunctions or to monitor operating conditions.",
+        "Monitor gauges, recording instruments, flowmeters, or products to ensure that specified conditions are maintained.",
+        "Inspect equipment or units to detect leaks or malfunctions, shutting equipment down, if necessary.",
+        "Record operational data, such as temperatures, pressures, ingredients used, processing times, or test results.",
+        "Draw samples of products at specified stages so that analyses can be performed.",
+        "Measure, weigh, and mix chemical ingredients, according to specifications.",
+        "Open valves or start pumps, agitators, reactors, blowers, or automatic feed of materials.",
+        "Test product samples for specific gravity, chemical characteristics, pH levels, concentrations, or viscosities, or send them to laboratories for testing.",
+        "Adjust controls to regulate temperature, pressure, feed, or flow of liquids or gases and times of prescribed reactions, according to knowledge of equipment and processes.",
+        "Control or operate equipment in which chemical changes or reactions take place during the processing of industrial or consumer products.",
+        "Load products into tanks for shipment.",
+        "Estimate materials required for production and manufacturing of products.",
+        "Dump or scoop prescribed solid, granular, or powdered materials into equipment.",
+        "Read plant specifications to determine products, ingredients, or prescribed modifications of plant procedures.",
+        "Notify maintenance engineers of equipment malfunctions.",
+        "Drain equipment, and pump water or other solutions through to flush and clean tanks or equipment.",
+        "Observe and compare colors and consistencies of products to instrument readings and to laboratory and standard test results.",
+        "Add treating or neutralizing agents to products, and pump products through filters or centrifuges to remove impurities or to precipitate products.",
+        "Implement appropriate industrial emergency response procedures.",
+        "Make minor repairs, lubricate, and maintain equipment, using hand tools.",
+        "Flush or clean equipment, using steam hoses or mechanical reamers.",
+        "Direct activities of workers assisting in control or verification of processes or in unloading of materials.",
+        "Inventory supplies received and consumed."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9011.00",
+        "locator": "evidence/onet-31.0/occupations/51-9011.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "mental-health-counselors",
+  "visibility": "public",
+  "display_name": {
+    "value": "Mental Health Counselors",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 21-1014.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Counsel and advise individuals and groups to promote optimum mental and emotional health, with an emphasis on prevention. May help individuals deal with a broad range of mental health issues, such as those associated with addictions and substance abuse; family, parenting, and marital problems; stress management; self-esteem; or aging.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 21-1014.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "21-1014.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 21-1014.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Maintain confidentiality of records relating to clients' treatment.",
+        "Encourage clients to express their feelings and discuss what is happening in their lives, helping them to develop insight into themselves or their relationships.",
+        "Counsel clients or patients, individually or in group sessions, to assist in overcoming dependencies, adjusting to life, or making changes.",
+        "Perform crisis interventions to help ensure the safety of the patients and others.",
+        "Fill out and maintain client-related paperwork, including federal- and state-mandated forms, client diagnostic records, and progress notes.",
+        "Assess patients for risk of suicide attempts.",
+        "Perform crisis interventions with clients.",
+        "Guide clients in the development of skills or strategies for dealing with their problems.",
+        "Prepare and maintain all required treatment records and reports.",
+        "Develop and implement treatment plans based on clinical experience and knowledge.",
+        "Collect information about clients through interviews, observation, or tests.",
+        "Modify treatment activities or approaches as needed to comply with changes in clients' status.",
+        "Evaluate the effectiveness of counseling programs on clients' progress in resolving identified problems and moving towards defined objectives.",
+        "Evaluate clients' physical or mental condition, based on review of client information.",
+        "Supervise other counselors, social service staff, assistants, or graduate students.",
+        "Discuss with individual patients their plans for life after leaving therapy.",
+        "Refer patients, clients, or family members to community resources or to specialists as necessary.",
+        "Act as client advocates to coordinate required services or to resolve emergency problems in crisis situations.",
+        "Collaborate with mental health professionals and other staff members to perform clinical assessments or develop treatment plans.",
+        "Learn about new developments in counseling by reading professional literature, attending courses and seminars, or establishing and maintaining contact with other social service agencies.",
+        "Plan, organize, or lead structured programs of counseling, work, study, recreation, or social activities for clients.",
+        "Gather information about community mental health needs or resources that could be used in conjunction with therapy.",
+        "Monitor clients' use of medications.",
+        "Counsel family members to assist them in understanding, dealing with, or supporting clients or patients.",
+        "Plan or conduct programs to prevent substance abuse or improve community health or counseling services.",
+        "Meet with families, probation officers, police, or other interested parties to exchange necessary information during the treatment process.",
+        "Coordinate or direct employee workshops, courses, or training about mental health issues."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 21-1014.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": "O*NET survey: 89.29% selected “Master's Degree” (n=28, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 21-1014.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "21-1014.00",
+        "locator": "evidence/onet-31.0/occupations/21-1014.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 21-1014.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

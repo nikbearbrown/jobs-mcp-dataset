@@ -1,0 +1,179 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "first-line-supervisors-of-security-workers",
+  "visibility": "public",
+  "display_name": {
+    "value": "First-Line Supervisors of Security Workers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 33-1091.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Directly supervise and coordinate activities of security workers and security guards.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 33-1091.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "33-1091.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 33-1091.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Investigate disturbances on the premises, such as security alarms, altercations, and suspicious activity.",
+        "Patrol the premises to prevent or detect intrusion, protect property, or preserve order.",
+        "Monitor and authorize entry of employees, visitors, or other persons.",
+        "Secure entrances and exits by locking doors and gates.",
+        "Write reports documenting observations made while on patrol.",
+        "Monitor the behavior of security employees to ensure adherence to quality standards, deadlines, or procedures.",
+        "Advise employees in handling problems or resolving complaints from customers, tenants, detainees, or other persons.",
+        "Recruit, interview, and hire security personnel.",
+        "Assign security personnel to posts or patrols.",
+        "Call police or fire departments in cases of emergency, such as fire, bomb threats, and presence of unauthorized persons.",
+        "Apprehend or evict trespassers, rule violators, or other security threats from the premises.",
+        "Screen individuals and belongings to prevent passage of prohibited materials using walkthrough detectors, wands, or bag searches.",
+        "Monitor closed-circuit television cameras.",
+        "Inspect and adjust security equipment to ensure it is operational or to detect evidence of tampering.",
+        "Train security personnel on protective procedures, first aid, fire safety, and other duties.",
+        "Explain company policies and procedures to staff using oral or written communication.",
+        "Develop and document security procedures, policies, or standards.",
+        "Schedule training or drills for emergencies, such as fires, bombs, and other threats.",
+        "Log items distributed to persons, such as keys and key cards.",
+        "Write and present department budgets to upper management or other stakeholders.",
+        "Order materials or supplies, such as keys, uniforms, and badges."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-1091.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-1091.00",
+        "locator": "evidence/onet-31.0/occupations/33-1091.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-1091.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

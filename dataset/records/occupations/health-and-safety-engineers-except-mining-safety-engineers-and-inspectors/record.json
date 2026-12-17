@@ -1,0 +1,185 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "health-and-safety-engineers-except-mining-safety-engineers-and-inspectors",
+  "visibility": "public",
+  "display_name": {
+    "value": "Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 17-2111.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Promote worksite or product safety by applying knowledge of industrial processes, mechanics, chemistry, psychology, and industrial health and safety laws. Includes industrial product safety engineers.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 17-2111.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "17-2111.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 17-2111.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Investigate industrial accidents, injuries, or occupational diseases to determine causes and preventive measures.",
+        "Conduct research to evaluate safety levels for products.",
+        "Evaluate product designs for safety.",
+        "Conduct or coordinate worker training in areas such as safety laws and regulations, hazardous condition monitoring, and use of safety equipment.",
+        "Maintain and apply knowledge of current policies, regulations, and industrial processes.",
+        "Recommend procedures for detection, prevention, and elimination of physical, chemical, or other product hazards.",
+        "Report or review findings from accident investigations, facilities inspections, or environmental testing.",
+        "Evaluate potential health hazards or damage that could occur from product misuse.",
+        "Evaluate adequacy of actions taken to correct health inspection violations.",
+        "Interpret safety regulations for others interested in industrial safety, such as safety engineers, labor representatives, and safety inspectors.",
+        "Review plans and specifications for construction of new machinery or equipment to determine whether all safety requirements have been met.",
+        "Participate in preparation of product usage and precautionary label instructions.",
+        "Interview employers and employees to obtain information about work environments and workplace incidents.",
+        "Provide expert testimony in litigation cases.",
+        "Review employee safety programs to determine their adequacy.",
+        "Conduct or direct testing of air quality, noise, temperature, or radiation levels to verify compliance with health and safety regulations.",
+        "Provide technical advice and guidance to organizations on how to handle health-related problems and make needed changes.",
+        "Develop industry standards of product safety.",
+        "Maintain liaisons with outside organizations, such as fire departments, mutual aid societies, and rescue teams, so that emergency responses can be facilitated.",
+        "Plan and conduct industrial hygiene research.",
+        "Compile, analyze, and interpret statistical data related to occupational illnesses and accidents.",
+        "Write and revise safety regulations and codes.",
+        "Confer with medical professionals to assess health risks and to develop ways to manage health issues and concerns.",
+        "Design and build safety equipment.",
+        "Check floors of plants to ensure that they are strong enough to support heavy machinery.",
+        "Inspect facilities, machinery, or safety equipment to identify and correct potential hazards, and to ensure safety regulation compliance.",
+        "Install safety devices on machinery or direct device installation."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2111.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2111.00",
+        "locator": "evidence/onet-31.0/occupations/17-2111.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2111.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "not_researched",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

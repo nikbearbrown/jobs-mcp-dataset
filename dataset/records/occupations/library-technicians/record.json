@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "library-technicians",
+  "visibility": "public",
+  "display_name": {
+    "value": "Library Technicians",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 25-4031.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Assist librarians by helping readers in the use of library catalogs, databases, and indexes to locate books and other materials; and by answering questions that require only brief consultation of standard reference. Compile records; sort and shelve books or other media; remove or repair damaged books or other media; register patrons; and check materials in and out of the circulation process. Replace materials in shelving area (stacks) or files. Includes bookmobile drivers who assist with providing services in mobile libraries.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 25-4031.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "25-4031.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 25-4031.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Reserve, circulate, renew, and discharge books and other materials.",
+        "Answer routine telephone or in-person reference inquiries, referring patrons to librarians for further assistance, when necessary.",
+        "Help patrons find and use library resources, such as reference materials, audio-visual equipment, computers, and other electronic resources and provide technical assistance when needed.",
+        "Deliver and retrieve items throughout the library by hand or using pushcart.",
+        "Process print and non-print library materials to prepare them for inclusion in library collections.",
+        "Catalogue and sort books and other print and non-print materials according to procedure and return them to shelves, files, or other designated storage areas.",
+        "Enter and update patrons' records on computers.",
+        "Provide assistance to teachers and students by locating materials and helping to complete special projects.",
+        "Compile and maintain records relating to circulation, materials, and equipment.",
+        "Take actions to halt disruption of library activities by problem patrons.",
+        "Maintain and troubleshoot problems with library equipment, including computers, photocopiers, and audio-visual equipment.",
+        "Check for damaged library materials, such as books or audio-visual equipment, and provide replacements or make repairs.",
+        "Collect fines and respond to complaints about fines.",
+        "Train other staff, volunteers, or student assistants and schedule and supervise their work.",
+        "Conduct reference searches, using printed materials and in-house and online databases.",
+        "Compile data and create statistical reports on library usage.",
+        "Design posters and special displays to promote use of library facilities or specific reading programs at libraries.",
+        "Issue identification cards to borrowers.",
+        "Review subject matter of materials to be classified and select classification numbers and headings according to classification systems.",
+        "Process interlibrary loans for patrons.",
+        "Order all print and non-print library materials, checking prices, figuring costs, preparing order slips, and making payments.",
+        "Send out notices about lost or overdue books.",
+        "Retrieve information from central databases for storage in a library's computer.",
+        "Verify bibliographical data for materials, including author, title, publisher, publication date, and edition.",
+        "Plan and conduct children's programs, community outreach programs, and other specialized programs, such as library tours.",
+        "Organize and maintain periodicals and reference materials.",
+        "Claim missing issues of periodicals and journals.",
+        "Compose explanatory summaries of contents of books and other reference materials.",
+        "Sort and deliver library mail and packages.",
+        "Operate and maintain audio-visual equipment, such as projectors, tape recorders, and videocassette recorders.",
+        "Compile bibliographies and prepare abstracts on subjects of interest to particular organizations or groups."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-4031.00",
+        "locator": "evidence/onet-31.0/occupations/25-4031.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

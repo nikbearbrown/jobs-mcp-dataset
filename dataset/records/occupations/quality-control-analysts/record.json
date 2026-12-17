@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "quality-control-analysts",
+  "visibility": "public",
+  "display_name": {
+    "value": "Quality Control Analysts",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 19-4099.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Conduct tests to determine quality of raw materials, bulk intermediate and finished products. May conduct stability sample tests.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 19-4099.01"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "19-4099.01",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 19-4099.01"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Conduct routine and non-routine analyses of in-process materials, raw materials, environmental samples, finished goods, or stability samples.",
+        "Interpret test results, compare them to established specifications and control limits, and make recommendations on appropriateness of data for release.",
+        "Calibrate, validate, or maintain laboratory equipment.",
+        "Ensure that lab cleanliness and safety standards are maintained.",
+        "Perform visual inspections of finished products.",
+        "Complete documentation needed to support testing procedures, including data capture forms, equipment logbooks, or inventory forms.",
+        "Compile laboratory test data and perform appropriate analyses.",
+        "Identify and troubleshoot equipment problems.",
+        "Write technical reports or documentation, such as deviation reports, testing protocols, and trend analyses.",
+        "Investigate or report questionable test results.",
+        "Monitor testing procedures to ensure that all tests are performed according to established item specifications, standard test methods, or protocols.",
+        "Identify quality problems and recommend solutions.",
+        "Participate in out-of-specification and failure investigations and recommend corrective actions.",
+        "Receive and inspect raw materials.",
+        "Train other analysts to perform laboratory procedures and assays.",
+        "Supply quality control data necessary for regulatory submissions.",
+        "Serve as a technical liaison between quality control and other departments, vendors, or contractors.",
+        "Write or revise standard quality control operating procedures.",
+        "Participate in internal assessments and audits as required.",
+        "Perform validations or transfers of analytical methods in accordance with applicable policies or guidelines.",
+        "Evaluate analytical methods and procedures to determine how they might be improved.",
+        "Prepare or review required method transfer documentation including technical transfer protocols or reports.",
+        "Review data from contract laboratories to ensure accuracy and regulatory compliance.",
+        "Develop and qualify new testing methods.",
+        "Coordinate testing with contract laboratories and vendors.",
+        "Evaluate new technologies and methods to make recommendations regarding their use."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4099.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4099.01",
+        "locator": "evidence/onet-31.0/occupations/19-4099.01.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4099.01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

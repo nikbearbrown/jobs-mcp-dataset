@@ -1,0 +1,188 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "occupation",
+  "entity_id": "farmers-ranchers-and-other-agricultural-managers",
+  "visibility": "public",
+  "display_name": {
+    "value": "Farmers, Ranchers, and Other Agricultural Managers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-9013.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Plan, direct, or coordinate the management or operation of farms, ranches, greenhouses, aquacultural operations, nurseries, timber tracts, or other agricultural establishments. May hire, train, and supervise farm workers or contract for services to carry out the day-to-day activities of the managed operation. May engage in or supervise planting, cultivating, harvesting, and financial and marketing activities.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 11-9013.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "11-9013.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 11-9013.00"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "tasks": {
+      "value": [
+        "Collect and record growth, production, and environmental data.",
+        "Manage nurseries that grow horticultural plants for sale to trade or retail customers, for display or exhibition, or for research.",
+        "Direct and monitor trapping and spawning of fish, egg incubation, and fry rearing, applying knowledge of management and fish culturing techniques.",
+        "Direct and monitor the transfer of mature fish to lakes, ponds, streams, or commercial tanks.",
+        "Determine how to allocate resources and to respond to unanticipated problems, such as insect infestation, drought, and fire.",
+        "Determine plant growing conditions, such as greenhouses, hydroponics, or natural settings, and set planting and care schedules.",
+        "Devise and participate in activities to improve fish hatching and growth rates, and to prevent disease in hatcheries.",
+        "Position and regulate plant irrigation systems, and program environmental and irrigation control computers.",
+        "Prepare reports required by state and federal laws.",
+        "Inspect facilities and equipment for signs of disrepair, and perform necessary maintenance work.",
+        "Maintain financial, operational, production, or employment records for farms or ranches.",
+        "Coordinate clerical, record-keeping, inventory, requisitioning, and marketing activities.",
+        "Direct the breeding or raising of stock, such as cattle, poultry, or honeybees, using recognized breeding practices to ensure stock improvement.",
+        "Negotiate with buyers for the sale, storage, or shipment of crops or livestock.",
+        "Coordinate the selection and maintenance of brood stock.",
+        "Analyze soil to determine types or quantities of fertilizer required for maximum crop production.",
+        "Provide information to customers on the care of trees, shrubs, flowers, plants, and lawns.",
+        "Analyze market conditions to determine acreage allocations.",
+        "Supervise the construction of farm or ranch structures, such as buildings, fences, drainage systems, wells, or roads.",
+        "Replace chemical insecticides with environmentally friendly practices, such as adding pest-repelling plants to fields.",
+        "Conduct inspections to determine crop maturity or condition or to detect disease or insect infestation.",
+        "Conduct or supervise stock examinations to identify diseases or parasites.",
+        "Determine types or quantities of crops, plants, or livestock to be grown and raised, based on budgets, federal incentives, market conditions, executive directives, projected sales volumes, or soil conditions.",
+        "Determine, administer, and execute policies relating to operations administration and standards, facility maintenance, and safety.",
+        "Direct crop production operations, such as planning, tilling, planting, fertilizing, cultivating, spraying, and harvesting.",
+        "Evaluate marketing or sales alternatives for products.",
+        "Hire, supervise, and train support workers.",
+        "Monitor activities, such as irrigation, chemical application, harvesting, milking, breeding, and grading, to ensure adherence to safety regulations or standards.",
+        "Monitor environments to ensure maintenance of optimum animal or plant life.",
+        "Obtain financing for and purchase necessary machinery, land, supplies, or livestock."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9013.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_entry_education": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "typical_experience": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "ratings_ref": {
+      "value": {
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9013.00",
+        "locator": "evidence/onet-31.0/occupations/11-9013.00.json"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9013.00"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.classification": "populated",
+    "facts.tasks": "populated",
+    "facts.deliverables": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.typical_entry_education": "not_researched",
+    "facts.typical_experience": "not_researched",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.ratings_ref": "populated",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}
