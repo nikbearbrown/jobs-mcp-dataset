@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.hbs.edu/faculty/positions",
+      "scope": "Parent school's faculty positions page, linked from a shared school-wide card on the unit's page: mainly faculty positions, with links to fellowships and research associate roles. Coverage of this unit not established.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-page-harvard-hbs-finance-unit-page",
+          "locator": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/finance/Pages/default.aspx by 1 redirect"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -202,7 +221,7 @@
     "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",

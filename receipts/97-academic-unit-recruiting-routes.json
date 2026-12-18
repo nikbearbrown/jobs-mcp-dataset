@@ -1,0 +1,488 @@
+{
+  "receipt": "97-academic-unit-recruiting-routes",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5d6bff0f813d99652739d3237e9b86430f59dc7b",
+  "batch": "review/batches/2026-12-18/97-academic-unit-recruiting-routes",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-home-bc-carroll": {
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school.html",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-home-bc-eesc": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc.html",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-home-bc-engineering": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering.html",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), the unit's city and state (and street address as location evidence), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-home-bu-ssw": {
+      "url": "https://www.bu.edu/ssw/",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-bc-biology-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology.html",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-bc-chemistry-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry.html",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-bc-math-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/math.html",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-bc-physics-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics.html",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-bc-psychology-neuroscience-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience.html",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-bc-sociology-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-brandeis-mathematics-undergraduate": {
+      "url": "https://www.brandeis.edu/mathematics/undergraduate/index.html",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-cds-join-us": {
+      "url": "https://www.bu.edu/cds-faculty/culture-community/join-us/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-bu-sargent-home": {
+      "url": "https://www.bu.edu/sargent/",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-dana-farber-cancer-immunology-virology-home": {
+      "url": "https://www.dana-farber.org/research/departments-centers/cancer-immunology-virology",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, opening paragraph under \"Department of Cancer Immunology and Virology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-gsd-home": {
+      "url": "https://www.gsd.harvard.edu/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-harvard-gse-home": {
+      "url": "https://www.gse.harvard.edu/",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-am-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/accounting-and-management",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-bgie-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/business-government-and-the-international-economy",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-em-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/entrepreneurial-management",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-faculty-research": {
+      "url": "https://www.hbs.edu/faculty",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-harvard-hbs-finance-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/finance",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-gm-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/general-management",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-marketing-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/marketing",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, second paragraph under \"About the Unit\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-nom-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/negotiation-organization-and-markets",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-ob-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/organizational-behavior",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-strategy-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/strategy",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-tom-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/technology-and-operations-management",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (unit page, opening paragraph under \"Overview\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-cellbio-home": {
+      "url": "https://cellbio.hms.harvard.edu/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "org-page-harvard-hms-dbmi-home": {
+      "url": "https://dbmi.hms.harvard.edu/",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-hcp-home": {
+      "url": "https://hcp.hms.harvard.edu/",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-biostatistics-home": {
+      "url": "https://hsph.harvard.edu/department/biostatistics/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-ghp-home": {
+      "url": "https://hsph.harvard.edu/department/global-health-population/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-seas-home": {
+      "url": "https://seas.harvard.edu/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 18:06:49 UTC (HTTP 200; html sha256 6cc77acb5179cb5f…)",
+    "Live page fetched with curl 2026-12-18 18:06:56 UTC (HTTP 200; html sha256 8e5bbac1656ce6ad…)",
+    "Live page fetched with curl 2026-12-18 18:07:03 UTC (HTTP 200; html sha256 f7f0f8fe9fc77daf…)",
+    "Live page fetched with curl 2026-12-18 18:07:12 UTC (HTTP 200; html sha256 68bc536011da7a82…)",
+    "Live page fetched with curl 2026-12-18 18:07:16 UTC (HTTP 200; html sha256 7bb280c7025b92ff…)",
+    "Live page fetched with curl 2026-12-18 18:07:18 UTC (HTTP 200; html sha256 a5c6458abc18521b…)",
+    "Live page fetched with curl 2026-12-18 18:07:22 UTC (HTTP 200; html sha256 3abec40a353980ef…)",
+    "Live page fetched with curl 2026-12-18 18:07:23 UTC (HTTP 200; html sha256 6c5cffc2f145a97d…)",
+    "Live page fetched with curl 2026-12-18 18:07:25 UTC (HTTP 200; html sha256 a938790018af174d…)",
+    "Live page fetched with curl 2026-12-18 18:07:29 UTC (HTTP 200; html sha256 f23363d1dc245ae0…)",
+    "Live page fetched with curl 2026-12-18 18:07:31 UTC (HTTP 200; html sha256 7f121642b62f55a8…)",
+    "Live page fetched with curl 2026-12-18 18:07:36 UTC (HTTP 200; html sha256 6443c1c30d5ad4e6…)",
+    "Live page fetched with curl 2026-12-18 18:07:39 UTC (HTTP 200; html sha256 854eb49be9cc7bbd…)",
+    "Live page fetched with curl 2026-12-18 18:07:45 UTC (HTTP 200; html sha256 6fac68748fce853f…)",
+    "Live page fetched with curl 2026-12-18 18:07:47 UTC (HTTP 200; html sha256 18aed6c8e0b5415f…)",
+    "Live page fetched with curl 2026-12-18 18:07:52 UTC (HTTP 200; html sha256 61c1e60f142e742b…)",
+    "Live page fetched with curl 2026-12-18 18:07:53 UTC (HTTP 200; html sha256 0810d64412f61aab…)",
+    "Live page fetched with curl 2026-12-18 18:07:58 UTC (HTTP 200; html sha256 c5689a55ad00a31a…)",
+    "Live page fetched with curl 2026-12-18 18:08:00 UTC (HTTP 200; html sha256 6ce9aec6219da6db…)",
+    "Live page fetched with curl 2026-12-18 18:08:05 UTC (HTTP 200; html sha256 bcb9e6309a10291b…)",
+    "Live page fetched with curl 2026-12-18 18:08:06 UTC (HTTP 200; html sha256 9be6ba7810fd2b3e…)",
+    "Live page fetched with curl 2026-12-18 18:08:11 UTC (HTTP 200; html sha256 4f4c14b51766d8a9…)",
+    "Live page fetched with curl 2026-12-18 18:08:12 UTC (HTTP 200; html sha256 9ce07f344eeab7e9…)",
+    "Live page fetched with curl 2026-12-18 18:08:18 UTC (HTTP 200; html sha256 b6e8c2e5b98fe13c…)",
+    "Live page fetched with curl 2026-12-18 18:08:23 UTC (HTTP 200; html sha256 7781b1518c8775df…)",
+    "Live page fetched with curl 2026-12-18 18:08:30 UTC (HTTP 200; html sha256 d252a5c9661f3642…)",
+    "Live page fetched with curl 2026-12-18 18:08:36 UTC (HTTP 200; html sha256 61142d306abcbf02…)",
+    "Live page fetched with curl 2026-12-18 18:08:39 UTC (HTTP 200; html sha256 7ac66330d0e564ac…)",
+    "Live page fetched with curl 2026-12-18 18:08:44 UTC (HTTP 200; html sha256 7315a504b79858b5…)",
+    "Live page fetched with curl 2026-12-18 18:08:45 UTC (HTTP 200; html sha256 ff865965cd662642…)",
+    "Live page fetched with curl 2026-12-18 18:08:52 UTC (HTTP 200; html sha256 18ec79c261cbb1e6…)",
+    "Live page fetched with curl 2026-12-18 18:08:54 UTC (HTTP 200; html sha256 41fa9992324d0224…)",
+    "Live page fetched with curl 2026-12-18 18:09:07 UTC (HTTP 200; html sha256 be901b22a5210b8e…)",
+    "Live page fetched with curl 2026-12-18 18:11:42 UTC (HTTP 200; html sha256 74b579f8ada6b164…)",
+    "Live page fetched with curl 2026-12-18 18:13:15 UTC (HTTP 200; html sha256 8d319a6042f70f2a…)",
+    "Live page fetched with curl 2026-12-18 18:15:58 UTC (HTTP 200; html sha256 9fd4b6f2a908acda…)"
+  ],
+  "review": "Academic-unit recruiting routes linked from the unit's own navigation or page body: the unit's own careers or faculty-positions page (official_careers_page, employer) or the parent school's page (shared_or_parent_route, parent). A separate reviewer refetched every linking page and target: 33 accepted (12 with corrected scope, 10 with a locator naming the shared HBS card), 3 rejected (student-only, fellowship-only, or a stale board). Units whose only link is the university or school-wide navigation or footer stay held. No job titles, counts or vacancy details recorded.",
+  "counts": {
+    "proposed": 36,
+    "accepted_and_applied": 33,
+    "held_by_reviewer": 3,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-biology",
+      "record_path": "dataset/records/organizations/academic-units/bc-biology/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology.html nav#mainNav > 'About' > 'Open Positions' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology/about/open-positions.html -> HTTP 200, no redirect (2026-12-18T18:27:36Z)"
+    },
+    {
+      "record_id": "bc-carroll",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/carroll-school.html header.school-header nav#mainNav > 'Faculty' > 'Faculty Openings' href https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html -> HTTP 200, no redirect (2026-12-18T18:27:38Z)"
+    },
+    {
+      "record_id": "bc-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/bc-chemistry/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry.html nav#mainNav > 'About' > 'Open Positions' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry/about/open-positions.html -> HTTP 200, no redirect (2026-12-18T18:27:39Z)"
+    },
+    {
+      "record_id": "bc-eesc",
+      "record_path": "dataset/records/organizations/academic-units/bc-eesc/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc.html nav#mainNav > 'About' > 'Job Openings' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc/about/openings.html -> HTTP 200, no redirect (2026-12-18T18:27:41Z)"
+    },
+    {
+      "record_id": "bc-engineering",
+      "record_path": "dataset/records/organizations/academic-units/bc-engineering/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering.html nav#mainNav > 'About' > 'Open Positions' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering/about/open-positions.html -> HTTP 200, no redirect (2026-12-18T18:27:42Z)"
+    },
+    {
+      "record_id": "bc-math",
+      "record_path": "dataset/records/organizations/academic-units/bc-math/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/math.html nav#mainNav > 'About' > 'Open Positions' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/math/about/open-positions.html -> HTTP 200, no redirect (2026-12-18T18:27:43Z)"
+    },
+    {
+      "record_id": "bc-physics",
+      "record_path": "dataset/records/organizations/academic-units/bc-physics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics.html nav#mainNav > 'About' > 'Open Positions' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/about/open-positions.html -> HTTP 200, no redirect (2026-12-18T18:27:45Z)"
+    },
+    {
+      "record_id": "bc-psychology-neuroscience",
+      "record_path": "dataset/records/organizations/academic-units/bc-psychology-neuroscience/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience.html nav#mainNav > 'About' > 'Openings' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience/about/openings.html -> HTTP 200, no redirect (2026-12-18T18:27:46Z)"
+    },
+    {
+      "record_id": "bc-sociology",
+      "record_path": "dataset/records/organizations/academic-units/bc-sociology/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html nav#mainNav > 'About' > 'Open Positions' href https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology/about/open-positions.html -> HTTP 200, no redirect (2026-12-18T18:27:47Z)"
+    },
+    {
+      "record_id": "brandeis-mathematics",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-mathematics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.brandeis.edu/mathematics/undergraduate/index.html sidebar subnav 'Open Positions' href https://www.brandeis.edu/mathematics/jobs-open/index.html -> HTTP 200, no redirect (2026-12-18T18:27:49Z)"
+    },
+    {
+      "record_id": "bu-cds",
+      "record_path": "dataset/records/organizations/academic-units/bu-cds/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bu.edu/cds-faculty/ primary nav 'People' > 'Join Us' -> https://www.bu.edu/cds-faculty/culture-community/join-us/ banner button 'Faculty Positions' -> https://www.bu.edu/cds-faculty/culture-community/join-us/faculty-positions/ HTTP 200, no redirect (2026-12-18T18:27:50Z)"
+    },
+    {
+      "record_id": "bu-sargent",
+      "record_path": "dataset/records/organizations/academic-units/bu-sargent/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bu.edu/sargent/ primary nav 'About Us' > 'Work with Us' href https://www.bu.edu/sargent/about-us/work-with-us/ -> HTTP 200, no redirect (2026-12-18T18:27:53Z)"
+    },
+    {
+      "record_id": "bu-ssw",
+      "record_path": "dataset/records/organizations/academic-units/bu-ssw/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bu.edu/ssw/ primary nav 'About Us' > 'Work with Us' href https://www.bu.edu/ssw/about/work-with-us/ -> HTTP 200, no redirect (2026-12-18T18:27:54Z)"
+    },
+    {
+      "record_id": "dana-farber-cancer-immunology-virology",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-cancer-immunology-virology/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.dana-farber.org/research/departments-centers/cancer-immunology-virology CIV microsite nav 'Careers' href .../cancer-immunology-virology/careers -> HTTP 200, no redirect (2026-12-18T18:27:55Z)"
+    },
+    {
+      "record_id": "harvard-gsd",
+      "record_path": "dataset/records/organizations/academic-units/harvard-gsd/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.gsd.harvard.edu/ header secondary menu 'Open Faculty Positions' (+ People panel button) -> https://www.gsd.harvard.edu/offices-and-facilities/faculty-affairs/open-positions/ HTTP 200, no redirect (2026-12-18T18:27:58Z)"
+    },
+    {
+      "record_id": "harvard-gse",
+      "record_path": "dataset/records/organizations/academic-units/harvard-gse/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.gse.harvard.edu/ header menu modal 'Careers at HGSE' -> https://www.gse.harvard.edu/about/careers HTTP 200, no redirect (2026-12-18T18:28:02Z)"
+    },
+    {
+      "record_id": "harvard-hbs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/ local nav 'Faculty & Research' -> https://www.hbs.edu/faculty local nav 'Faculty' > 'Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-am",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-am/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/accounting-and-management main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:11Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-bgie",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-bgie/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/business-government-and-the-international-economy main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:13Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-em",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-em/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/entrepreneurial-management main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:15Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-finance",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-finance/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/finance main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:16Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-gm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-gm/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/general-management main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:18Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-marketing",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-marketing/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/marketing main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:20Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-nom",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-nom/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/negotiation-organization-and-markets main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:22Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-ob",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-ob/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/organizational-behavior main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:23Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-strategy",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-strategy/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/strategy main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:25Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hbs-tom",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-tom/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hbs.edu/faculty/academic-units/technology-and-operations-management main > hbs-cta-card (shared HBS block) 'More on Faculty Positions' -> https://www.hbs.edu/faculty/positions HTTP 200, no redirect (unit page 2026-12-18T18:27:27Z; target 2026-12-18T18:28:03Z)"
+    },
+    {
+      "record_id": "harvard-hms-cellbio",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-cellbio/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://cellbio.hms.harvard.edu/ main navigation (site header) submenu under 'About Us' 'Careers' -> https://cellbio.hms.harvard.edu/about-us/careers HTTP 200, no redirect (2026-12-18T18:28:06Z)"
+    },
+    {
+      "record_id": "harvard-hms-dbmi",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-dbmi/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://dbmi.hms.harvard.edu/ main navigation (site header) 'Careers' -> https://dbmi.hms.harvard.edu/careers HTTP 200, no redirect (2026-12-18T18:28:08Z)"
+    },
+    {
+      "record_id": "harvard-hms-hcp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-hcp/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://hcp.hms.harvard.edu/ main navigation (site header) submenu under 'About' 'Employment Opportunities' -> https://hcp.hms.harvard.edu/about/employment-opportunities HTTP 200, no redirect (2026-12-18T18:28:09Z)"
+    },
+    {
+      "record_id": "harvard-hsph-biostatistics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-biostatistics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://hsph.harvard.edu/department/biostatistics/ department sub-pages menu (nav aria 'Subpages') inside main 'Job Openings' -> https://hsph.harvard.edu/department/biostatistics/job-openings/ HTTP 200, no redirect (2026-12-18T18:28:10Z)"
+    },
+    {
+      "record_id": "harvard-hsph-ghp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-ghp/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://hsph.harvard.edu/department/global-health-population/ button group in the page body (main) 'Open Positions' -> https://hsph.harvard.edu/department/global-health-population/faculty-academic-and-staff-open-positions/ HTTP 200, no redirect (2026-12-18T18:28:11Z)"
+    },
+    {
+      "record_id": "harvard-seas",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://seas.harvard.edu/ SEAS site menu (off-canvas aside 'Employment & Jobs' -> https://seas.harvard.edu/about-us/employment-jobs HTTP 200, no redirect (2026-12-18T18:28:12Z)"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "bc-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/bc-computer-science/record.json",
+      "verdict": "rejected",
+      "reason": "The link exists as described: anchor 'Job Openings' in the department's own header navigation under 'About' (HTTP 200, 0 redirect(s), 2026-12-18T18:26:44Z, sha256 f23363d1dc245ae0). But the target (HTTP 200, 0 redirect(s), 2026-12-18T18:27:40Z, sha256 6825be205094268f) is student-facing as checked: its only content is student employment (information on undergraduate course-assistant roles for CS majors/minors and a pointer to the Career Center for student jobs and internships), plus BC's employer boilerplate. It carries no faculty, staff or postdoc recruiting content, so under this batch's rule (no student job boards) it is not a recruiting route for the unit. Re-propose if the page later carries faculty or staff postings. Do not widen org-page-bc-computer-science-home. Record at HEAD 5d6bff0f: recruiting_routes [] and value_status not_researched, organization_id matches, no diff since base_commit."
+    },
+    {
+      "record_id": "bu-questrom",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom/record.json",
+      "verdict": "rejected",
+      "reason": "The link exists as described: Questrom homepage main navigation 'Faculty' -> Faculty page (HTTP 200, 0 redirect(s), 2026-12-18T18:26:59Z, sha256 4fab9d35d1212275), whose 'Join Questrom' body section has the button 'Open Full-Time FACULTY POSITIONS' to the bu.silkroad.com ePostings URL. The target answers (HTTP 200, 0 redirect(s), 2026-12-18T18:27:51Z, sha256 8905de8ac3fda0a1) but is an older SilkRoad ePostings board under BU Human Resources branding whose all-positions view is empty, while BU's live boards are on jobs.silkroad.com (BU/External and BU/Faculty, already verified routes on boston-university). An all-positions view with nothing in it at a university of BU's size indicates a legacy board not in use, so recording it as a verified route would mislead. Not a fit as proposed. board_key question moot (would stay null: ePostings URLs carry only company_id). Do not add org-page-bu-questrom-faculty. A later line could cite the Questrom 'Join Questrom' section itself or BU/Faculty as a parent route. Record at HEAD 5d6bff0f: recruiting_routes [] and value_status not_researched, organization_id matches, no diff since base_commit."
+    },
+    {
+      "record_id": "harvard-eps",
+      "record_path": "dataset/records/organizations/academic-units/harvard-eps/record.json",
+      "verdict": "rejected",
+      "reason": "The link exists as described: anchor 'Employment Opportunities' in the EPS main navigation under 'About' (HTTP 200, 0 redirect(s), 2026-12-18T18:27:04Z, sha256 8e5bbac1656ce6ad). But the target (HTTP 200, 0 redirect(s), 2026-12-18T18:27:57Z, sha256 c7c053b055077382) is not a faculty/staff recruiting page as checked: its sections are two postdoctoral fellowship programmes (purpose, application cycle, award, selection, past fellows) and an undergraduate student employment section, with no faculty or staff openings or search. This batch excludes fellowship applications and student job pages, so the scope 'employment opportunities page' overstates it. Re-propose if the page later carries faculty or staff searches. Do not widen org-page-harvard-eps-home. Record at HEAD 5d6bff0f: recruiting_routes [] and value_status not_researched, organization_id matches, no diff since base_commit."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-hbs-am": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/am/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-bgie": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/bgie/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-em": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/em/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-finance": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/finance/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-gm": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/gm/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-marketing": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/marketing/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-nom": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/nom/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-ob": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/ob/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-strategy": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/strategy/Pages/default.aspx by 1 redirect",
+    "harvard-hbs-tom": "Unit page body: shared HBS \"Faculty Positions\" call-to-action card (the same block appears on every HBS academic-unit page and on the HBS Faculty & Research page), link \"More on Faculty Positions\" to https://www.hbs.edu/faculty/positions (HTTP 200 on 2026-12-18, no redirect); the HBS Faculty & Research local navigation also links \"Faculty Positions\" there; page reached from https://www.hbs.edu/faculty/units/tom/Pages/default.aspx by 1 redirect"
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/97-academic-unit-recruiting-routes/held.json"
+}

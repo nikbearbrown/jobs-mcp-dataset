@@ -54,7 +54,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://hsph.harvard.edu/department/biostatistics/job-openings/",
+      "scope": "Unit's own job-openings page. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-page-harvard-hsph-biostatistics-home",
+          "locator": "Homepage, the department's sub-pages menu in the page body: link \"Job Openings\" to https://hsph.harvard.edu/department/biostatistics/job-openings/ (HTTP 200 on 2026-12-18, no redirect)"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -207,7 +226,7 @@
     "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
