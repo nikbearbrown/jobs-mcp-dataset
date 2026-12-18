@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group working across control theory, robotics and deep learning with the aim of building learning machines whose safety, reliability and efficiency can be certified.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-autonomy-and-intelligence-laboratory-home",
+        "locator": "Homepage, second paragraph of body text, beginning \"Our research lies\" (under the heading \"Autonomy & Intelligence Laboratory\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://neu-autonomy.github.io/lab_website/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

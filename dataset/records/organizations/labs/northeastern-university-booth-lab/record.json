@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A group that combines medicinal chemistry and neuropharmacology to develop drug candidates for neuropsychiatric disorders, targeting monoaminergic G protein-coupled receptors.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-northeastern-university-booth-lab",
+        "locator": "Homepage, second paragraph of body text, beginning \"Our group focuses\" (under the heading \"About us\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://boothlab.sites.northeastern.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

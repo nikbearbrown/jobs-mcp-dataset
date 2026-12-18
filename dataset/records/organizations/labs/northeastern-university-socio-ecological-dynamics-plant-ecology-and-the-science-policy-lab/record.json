@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how changes in plant populations and communities affect people's well-being and choices, and how those choices in turn alter ecological dynamics.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab-welcome",
+        "locator": "Welcome page, the h3 statement beginning \"We conduct cutting-edge\" (below the h3 lines giving the lab head's name, title and affiliation, and above the h3 beginning \"Through cross-disciplinary, participatory\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.gabrielamgarcia.com/join-the-lab",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that uses electrophysiology, neuroimaging, brain stimulation and behavioral experiments to study the brain networks behind musical perception, learning, sound production and aesthetic response.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-northeastern-university-mind-lab-music-imaging-and-n",
+        "locator": "Homepage, first and second paragraphs of body text, beginning \"Research at the\" and \"Tools for this\" (under the heading \"Welcome to the MIND Lab\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://mindlab.sites.northeastern.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group that investigates the social, cultural and emotional sides of material systems, drawing on design, critical theory and technology.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-critical-matter-overview",
+        "locator": "Overview page, fifth paragraph of the overview text, beginning \"The Critical Matter Group at\" (the last paragraph before the heading \"CRITICAL MATTER RESEARCH THEMES\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/critical-matter/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies what sets the pace of development in different species, using stem cells differentiated into presomitic mesoderm, whose segmentation clock tracks developmental speed.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-diaz-cuadros-lab-home",
+        "locator": "Faculty page, first paragraph of body text, beginning \"Even though early\" (under the heading \"Margarete Diaz Cuadros, Ph.D.\"): the question sentence beginning \"How species-specific rates\" and the sentences from \"The Diaz Cuadros lab\" to the sentence on the segmentation clock"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://mol.bio/faculty/3217",
@@ -182,7 +187,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

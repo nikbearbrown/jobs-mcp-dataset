@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that develops highly sensitive technologies for analyzing biomolecules and applies them to understanding and diagnosing cancer, neurodegenerative and infectious diseases.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-walt-lab-home",
+        "locator": "Homepage, second paragraph of body text, beginning \"The Walt lab\" (under the heading \"About us\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://waltlab.bwh.harvard.edu/",
@@ -182,7 +187,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

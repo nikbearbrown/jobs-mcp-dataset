@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that develops biocompatible polymers and cell encapsulation methods to build 3D engineered living systems for bio-production, smart materials, therapeutics and space missions.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-altin-yavuzarslan-engineered-living-systems-lab-home",
+        "locator": "Homepage, first paragraph of body text, beginning \"We fabricate 3D-engineered\" (under the heading \"ALTIN-YAVUZARSLAN ENGINEERED LIVING SYSTEMS LAB\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://altinyavuzarslanlab.sites.northeastern.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
