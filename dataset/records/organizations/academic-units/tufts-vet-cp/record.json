@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Cummings School of Veterinary Medicine department that provides core veterinary teaching, graduate training, expertise in diagnostic pathology, and a range of research programs.",
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-vet-cp-location",
+        "locator": "Homepage, opening paragraph of body text (the first under the heading \"About the Department of Comparative Pathobiology\"), beginning \"The Department of\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://vet.tufts.edu/comparative-pathobiology",
@@ -220,7 +225,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

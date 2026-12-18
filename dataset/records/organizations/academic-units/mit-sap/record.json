@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A school at MIT uniting architecture, design, planning and media with research on the built environment, working from buildings to cities.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sap-home",
+        "locator": "Homepage, opening paragraph of body text (the first under the heading \"MIT School of Architecture and Planning\"), beginning \"SA+P brings together\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://sap.mit.edu/",
@@ -216,7 +221,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

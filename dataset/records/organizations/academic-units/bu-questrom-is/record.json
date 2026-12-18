@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An information systems department that studies how information and technology bear on business strategy, public policy and how efficiently organizations run, aiming to develop leaders.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-questrom-is-home",
+        "locator": "Homepage, second paragraph of body text (the first under the heading \"Mission Statement\"), beginning \"Our mission is to produce\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/questrom/faculty/academic-departments/information-systems/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

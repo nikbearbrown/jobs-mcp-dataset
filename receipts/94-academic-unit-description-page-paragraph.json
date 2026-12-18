@@ -1,0 +1,814 @@
+{
+  "receipt": "94-academic-unit-description-page-paragraph",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "906f9034693ae8377dc6220cb2db7cd95e99f0f0",
+  "batch": "review/batches/2026-12-18/94-academic-unit-description-page-paragraph",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-bc-biology-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology.html",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bc-psychology-neuroscience-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience.html",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bc-sociology-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-brandeis-chemistry-home": {
+      "url": "https://www.brandeis.edu/chemistry/index.html",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"A tradition of innovation and excellence\", beginning \"As a chemistry\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-anatneuro-home": {
+      "url": "https://www.bumc.bu.edu/anatneuro/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Home\", beginning \"Anatomy & Neurobiology is\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-me-home": {
+      "url": "https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-mse-home": {
+      "url": "https://www.bu.edu/eng/academics/departments-and-divisions/materials-science-engineering/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-physics-home": {
+      "url": "https://www.bu.edu/physics/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-questrom-is-home": {
+      "url": "https://www.bu.edu/questrom/faculty/academic-departments/information-systems/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-questrom-mo-home": {
+      "url": "https://www.bu.edu/questrom/faculty/academic-departments/management-organizations/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-questrom-mppl-home": {
+      "url": "https://www.bu.edu/questrom/faculty/academic-departments/markets-public-policy-law/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-questrom-otm-home": {
+      "url": "https://www.bu.edu/questrom/faculty/academic-departments/operations-technology-management/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-questrom-si-home": {
+      "url": "https://www.bu.edu/questrom/faculty/academic-departments/strategy-innovation/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-se-home": {
+      "url": "https://www.bu.edu/eng/academics/departments-and-divisions/systems-engineering/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-sph-biostatistics-home": {
+      "url": "https://www.bu.edu/sph/departments/biostatistics/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-sph-chs-home": {
+      "url": "https://www.bu.edu/sph/departments/community-health-sciences/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-sph-envhealth-home": {
+      "url": "https://www.bu.edu/sph/departments/environmental-health/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-sph-epi-home": {
+      "url": "https://www.bu.edu/sph/departments/epidemiology/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-bu-sph-globalhealth-home": {
+      "url": "https://www.bu.edu/sph/departments/global-health/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-biology-home": {
+      "url": "https://www.dana-farber.org/research/departments-centers/cancer-biology",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-immunology-virology-home": {
+      "url": "https://www.dana-farber.org/research/departments-centers/cancer-immunology-virology",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening paragraph under \"Department of Cancer Immunology and Virology\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-dana-farber-data-science-home": {
+      "url": "https://www.dana-farber.org/research/departments-centers/data-science",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-hbs-am-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/accounting-and-management",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-bgie-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/business-government-and-the-international-economy",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-em-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/entrepreneurial-management",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-gm-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/general-management",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-marketing-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/marketing",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, second paragraph under \"About the Unit\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-nom-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/negotiation-organization-and-markets",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-ob-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/organizational-behavior",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-strategy-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/strategy",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-tom-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/technology-and-operations-management",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (unit page, opening paragraph under \"Overview\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-genetics-home": {
+      "url": "https://genetics.hms.harvard.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, the department's introductory paragraph, beginning \"The Department of Genetics\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-sysbio-location": {
+      "url": "https://sysbio.med.harvard.edu/",
+      "reuse": "Name, link, a short paraphrased self-description (homepage, opening paragraph of body text below the page title, beginning \"The Department of Systems\"), and the unit's city and state from the address block named in the headquarters locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-harvard-hsph-molecular-metabolism-home": {
+      "url": "https://hsph.harvard.edu/department/molecular-metabolism/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-seas-applied-physics-home": {
+      "url": "https://seas.harvard.edu/applied-physics",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-seas-bioengineering-home": {
+      "url": "https://seas.harvard.edu/bioengineering",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-seas-cs-home": {
+      "url": "https://seas.harvard.edu/computer-science",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-seas-ece-home": {
+      "url": "https://seas.harvard.edu/electrical-computer-engineering",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-seas-ese-home": {
+      "url": "https://seas.harvard.edu/environmental-science-engineering",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-seas-msme-home": {
+      "url": "https://seas.harvard.edu/materials-science-mechanical-engineering",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mit-dusp-home": {
+      "url": "https://dusp.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mit-sap-home": {
+      "url": "https://sap.mit.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening paragraph under \"MIT School of Architecture and Planning\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-biology-home": {
+      "url": "https://cos.northeastern.edu/biology/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening paragraph under \"Biology\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-chemistry-home": {
+      "url": "https://cos.northeastern.edu/chemistry-chemical-biology/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Research in Chemistry and Chemical Biology\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-mes-home": {
+      "url": "https://cos.northeastern.edu/marine-environmental-sciences/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-pharm-sci-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-and-biomedical-sciences/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-physics-home": {
+      "url": "https://cos.northeastern.edu/physics/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Research Opportunities\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-psychology-home": {
+      "url": "https://cos.northeastern.edu/psychology/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Research in Psychology\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-pt-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening body paragraph, beginning \"The main focus\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-gsbs-home": {
+      "url": "https://gsbs.tufts.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening body paragraph, the PhD-programs card beginning \"GSBS is home\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-neuroscience-home": {
+      "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/neuroscience",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-tufts-phcm-home": {
+      "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/public-health-community-medicine",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-tufts-vet-cp-location": {
+      "url": "https://vet.tufts.edu/comparative-pathobiology",
+      "reuse": "Name, link, a short paraphrased self-description (homepage, opening paragraph of body text under the heading \"About the Department of Comparative Pathobiology\"), and the unit's city and state from the address block named in the headquarters locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-umass-boston-biology-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/biology/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-umass-boston-chemistry-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/chemistry/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-umass-boston-computer-science-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/computer-science/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening paragraph under \"Welcome to the Department of Computer Science\") only; no street address, room, other page text or contact details."
+    },
+    "org-page-umass-boston-engineering-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/engineering/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-umass-boston-mathematics-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/mathematics/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-umass-boston-physics-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/physics/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 17:43:49 UTC (HTTP 200; html sha256 5ab66b04106c61f2…)",
+    "Live page fetched with curl 2026-12-18 17:43:49 UTC (HTTP 200; html sha256 6cc77acb5179cb5f…)",
+    "Live page fetched with curl 2026-12-18 17:43:49 UTC (HTTP 200; html sha256 def73b63985f584b…)",
+    "Live page fetched with curl 2026-12-18 17:43:50 UTC (HTTP 200; html sha256 315bc061c858196f…; redirected from https://www.hbs.edu/faculty/units/am/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:43:52 UTC (HTTP 200; html sha256 462c0983a7a602c6…)",
+    "Live page fetched with curl 2026-12-18 17:43:52 UTC (HTTP 200; html sha256 c5183f493b3fd7f1…)",
+    "Live page fetched with curl 2026-12-18 17:43:52 UTC (HTTP 200; html sha256 c828fe0701d1b506…; redirected from https://www.hbs.edu/faculty/units/bgie/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:43:52 UTC (HTTP 200; html sha256 f23363d1dc245ae0…)",
+    "Live page fetched with curl 2026-12-18 17:43:53 UTC (HTTP 200; html sha256 4b3475bf85b1662b…)",
+    "Live page fetched with curl 2026-12-18 17:43:53 UTC (HTTP 200; html sha256 bcb9e6309a10291b…)",
+    "Live page fetched with curl 2026-12-18 17:43:54 UTC (HTTP 200; html sha256 4f4c14b51766d8a9…)",
+    "Live page fetched with curl 2026-12-18 17:43:54 UTC (HTTP 200; html sha256 83e67cb986791bf3…; redirected from https://www.hbs.edu/faculty/units/em/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:43:54 UTC (HTTP 200; html sha256 f7f0f8fe9fc77daf…)",
+    "Live page fetched with curl 2026-12-18 17:43:55 UTC (HTTP 200; html sha256 7a9b87e08ae29592…)",
+    "Live page fetched with curl 2026-12-18 17:43:55 UTC (HTTP 200; html sha256 cd7c6ecf28bbfc71…)",
+    "Live page fetched with curl 2026-12-18 17:43:56 UTC (HTTP 200; html sha256 707815eee7e0cb86…)",
+    "Live page fetched with curl 2026-12-18 17:43:56 UTC (HTTP 200; html sha256 84b1b768b2c60755…)",
+    "Live page fetched with curl 2026-12-18 17:43:56 UTC (HTTP 200; html sha256 c541de683df2026b…)",
+    "Live page fetched with curl 2026-12-18 17:43:57 UTC (HTTP 200; html sha256 b285a780acebec90…)",
+    "Live page fetched with curl 2026-12-18 17:43:58 UTC (HTTP 200; html sha256 6dca098d0dc4d04c…)",
+    "Live page fetched with curl 2026-12-18 17:43:58 UTC (HTTP 200; html sha256 95c0a5ac41a91ded…)",
+    "Live page fetched with curl 2026-12-18 17:43:58 UTC (HTTP 200; html sha256 fc7c8a517965af89…; redirected from https://www.hbs.edu/faculty/units/gm/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:43:59 UTC (HTTP 200; html sha256 1199e903a09c5de2…)",
+    "Live page fetched with curl 2026-12-18 17:43:59 UTC (HTTP 200; html sha256 755afd2501937722…)",
+    "Live page fetched with curl 2026-12-18 17:44:00 UTC (HTTP 200; html sha256 08f05f9bdf621c48…; redirected from https://cos.northeastern.edu/biology)",
+    "Live page fetched with curl 2026-12-18 17:44:00 UTC (HTTP 200; html sha256 0e3cee0114758b96…)",
+    "Live page fetched with curl 2026-12-18 17:44:00 UTC (HTTP 200; html sha256 ed39f47e4f88c9a0…; redirected from https://www.hbs.edu/faculty/units/marketing/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:44:01 UTC (HTTP 200; html sha256 5ff12903cf23dbca…)",
+    "Live page fetched with curl 2026-12-18 17:44:01 UTC (HTTP 200; html sha256 ab7589e8be813149…)",
+    "Live page fetched with curl 2026-12-18 17:44:01 UTC (HTTP 200; html sha256 c3861d72b6b9c607…; redirected from https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-sciences/)",
+    "Live page fetched with curl 2026-12-18 17:44:02 UTC (HTTP 200; html sha256 dcf63e410882124d…; redirected from https://www.hbs.edu/faculty/units/nom/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:44:03 UTC (HTTP 200; html sha256 21fcecc29f45cab8…)",
+    "Live page fetched with curl 2026-12-18 17:44:03 UTC (HTTP 200; html sha256 6fa0b84fbb27710b…)",
+    "Live page fetched with curl 2026-12-18 17:44:03 UTC (HTTP 200; html sha256 debb4ae1f297b6ee…)",
+    "Live page fetched with curl 2026-12-18 17:44:04 UTC (HTTP 200; html sha256 397412a97875ee47…)",
+    "Live page fetched with curl 2026-12-18 17:44:04 UTC (HTTP 200; html sha256 39c612094d554bb0…)",
+    "Live page fetched with curl 2026-12-18 17:44:04 UTC (HTTP 200; html sha256 47d0105638946228…; redirected from https://www.hbs.edu/faculty/units/ob/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:44:04 UTC (HTTP 200; html sha256 4ef169599a580349…)",
+    "Live page fetched with curl 2026-12-18 17:44:04 UTC (HTTP 200; html sha256 f259541f3414cd85…)",
+    "Live page fetched with curl 2026-12-18 17:44:06 UTC (HTTP 200; html sha256 0dc21ebc5690862a…)",
+    "Live page fetched with curl 2026-12-18 17:44:06 UTC (HTTP 200; html sha256 bcc216b8405a820e…; redirected from https://cos.northeastern.edu/psychology)",
+    "Live page fetched with curl 2026-12-18 17:44:06 UTC (HTTP 200; html sha256 ec867ecf6ebdfc67…; redirected from https://www.hbs.edu/faculty/units/strategy/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:44:07 UTC (HTTP 200; html sha256 7b1a831c52b5f37d…)",
+    "Live page fetched with curl 2026-12-18 17:44:07 UTC (HTTP 200; html sha256 a398ff350d507308…)",
+    "Live page fetched with curl 2026-12-18 17:44:07 UTC (HTTP 200; html sha256 b40e3a9d8d093d77…)",
+    "Live page fetched with curl 2026-12-18 17:44:08 UTC (HTTP 200; html sha256 89f2c9b7a24547c9…; redirected from https://www.hbs.edu/faculty/units/tom/Pages/default.aspx)",
+    "Live page fetched with curl 2026-12-18 17:44:09 UTC (HTTP 200; html sha256 034b17a18af49921…)",
+    "Live page fetched with curl 2026-12-18 17:44:09 UTC (HTTP 200; html sha256 39ace38614bd6f0f…)",
+    "Live page fetched with curl 2026-12-18 17:44:09 UTC (HTTP 200; html sha256 4dc39505b68b690b…)",
+    "Live page fetched with curl 2026-12-18 17:44:10 UTC (HTTP 200; html sha256 2fc33cc25be64837…)",
+    "Live page fetched with curl 2026-12-18 17:44:11 UTC (HTTP 200; html sha256 637187ebfa9aafd3…)",
+    "Live page fetched with curl 2026-12-18 17:44:11 UTC (HTTP 200; html sha256 8cc98825b50b7c97…)",
+    "Live page fetched with curl 2026-12-18 17:44:11 UTC (HTTP 200; html sha256 eeffd50fa20da33d…)",
+    "Live page fetched with curl 2026-12-18 17:44:13 UTC (HTTP 200; html sha256 2483292245c42664…)",
+    "Live page fetched with curl 2026-12-18 17:44:14 UTC (HTTP 200; html sha256 2a59b1c11475c610…)",
+    "Live page fetched with curl 2026-12-18 17:44:16 UTC (HTTP 200; html sha256 0774e7ad883d7a7f…)",
+    "Live page fetched with curl 2026-12-18 17:44:17 UTC (HTTP 200; html sha256 af9148a1b5052811…)",
+    "Live page fetched with curl 2026-12-18 17:44:19 UTC (HTTP 200; html sha256 a859d4e052205dce…)",
+    "Live page fetched with curl 2026-12-18 17:44:21 UTC (HTTP 200; html sha256 aa30e15ddd91b0de…)",
+    "Live page fetched with curl 2026-12-18 17:44:22 UTC (HTTP 200; html sha256 979eaff040becfe1…)",
+    "Live page fetched with curl 2026-12-18 17:44:24 UTC (HTTP 200; html sha256 2dd1ad107a38f385…)"
+  ],
+  "review": "Academic-unit description from one paragraph on the unit's own page: one plain sentence of what the unit is, its subject and what it offers or studies, naming a parent only where the paragraph does. A separate reviewer refetched all 61 pages: 59 accepted (5 with corrected locators), 2 rejected for wording (re-proposed as 94b). Two pages already registered by batch 95 are cited under those ids with merged reuse lines; 21 reused sources' reuse lines now name the paragraph.",
+  "counts": {
+    "proposed": 61,
+    "accepted_and_applied": 59,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-biology",
+      "record_path": "dataset/records/organizations/academic-units/bc-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, 11th paragraph of body text (the first under the heading \"Faculty Expertise\"), beginning \"Our faculty is\""
+    },
+    {
+      "record_id": "bc-psychology-neuroscience",
+      "record_path": "dataset/records/organizations/academic-units/bc-psychology-neuroscience/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (before any h1-h3 heading), beginning \"Our department is\""
+    },
+    {
+      "record_id": "bc-sociology",
+      "record_path": "dataset/records/organizations/academic-units/bc-sociology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Welcome to the Sociology Department\"), beginning \"Sociology is the\""
+    },
+    {
+      "record_id": "brandeis-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-chemistry/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the second under the heading \"A tradition of innovation and excellence\"), beginning \"As a chemistry\""
+    },
+    {
+      "record_id": "bu-anatneuro",
+      "record_path": "dataset/records/organizations/academic-units/bu-anatneuro/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the second under the heading \"Home\"), beginning \"Anatomy & Neurobiology is\""
+    },
+    {
+      "record_id": "bu-me",
+      "record_path": "dataset/records/organizations/academic-units/bu-me/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Redefining What’s Possible\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "bu-mse",
+      "record_path": "dataset/records/organizations/academic-units/bu-mse/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"MSE Research\"), beginning \"MSE research spans\""
+    },
+    {
+      "record_id": "bu-physics",
+      "record_path": "dataset/records/organizations/academic-units/bu-physics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Boston University Physics\"), beginning \"At BU Physics,\""
+    },
+    {
+      "record_id": "bu-se",
+      "record_path": "dataset/records/organizations/academic-units/bu-se/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text (the first under the heading \"Systems Engineering Research\"), beginning \"Research utilizing information\""
+    },
+    {
+      "record_id": "bu-questrom-is",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom-is/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"Mission Statement\"), beginning \"Our mission is to produce\""
+    },
+    {
+      "record_id": "bu-questrom-mo",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom-mo/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"Mission Statement\"), beginning \"Faculty in the\""
+    },
+    {
+      "record_id": "bu-questrom-mppl",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom-mppl/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Markets, Public Policy & Law\"), beginning \"Dedicated to exploring\""
+    },
+    {
+      "record_id": "bu-questrom-otm",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom-otm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text (the first under the heading \"Our Philosophy\"), beginning \"An organization’s ability\""
+    },
+    {
+      "record_id": "bu-questrom-si",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom-si/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"Mission Statement\"), beginning \"We aim to\""
+    },
+    {
+      "record_id": "bu-sph-biostatistics",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-biostatistics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Data lead to answers.\"), beginning \"Fundamental to public\""
+    },
+    {
+      "record_id": "bu-sph-chs",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-chs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Complex issues require comprehensive solutions.\"), beginning \"At the Department\""
+    },
+    {
+      "record_id": "bu-sph-envhealth",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-envhealth/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the second under the heading \"It affects us all.\"), beginning \"For decades, the\""
+    },
+    {
+      "record_id": "bu-sph-epi",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-epi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the second under the heading \"Epidemiology .\"), beginning \"The field of\""
+    },
+    {
+      "record_id": "bu-sph-globalhealth",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-globalhealth/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Global Health .\"), beginning \"The Students, Staff\""
+    },
+    {
+      "record_id": "dana-farber-cancer-biology",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-cancer-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Department of Cancer Biology\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "dana-farber-cancer-immunology-virology",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-cancer-immunology-virology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Department of Cancer Immunology and Virology\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "dana-farber-data-science",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-data-science/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Department of Data Science\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "harvard-hms-genetics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-genetics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the department's introductory paragraph, before the heading \"Recent Research\"; the \"Support Our Research\" heading just before it in the source is a sidebar donation block), beginning \"The Department of Genetics\""
+    },
+    {
+      "record_id": "harvard-hms-sysbio",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-sysbio/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (its own text block below the page title \"Welcome to the Department of Systems Biology\", separate from the \"Protect our Research\" donation block), beginning \"The Department of Systems\""
+    },
+    {
+      "record_id": "harvard-hsph-molecular-metabolism",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-molecular-metabolism/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, sixth paragraph of body text (the fourth under the heading \"Department of Molecular Metabolism\"), beginning \"Metabolism and metabolic\""
+    },
+    {
+      "record_id": "harvard-seas-applied-physics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-physics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text (the second under the heading \"Why Pursue an Applied Physics Degree?\"), beginning \"Applied Physics at\""
+    },
+    {
+      "record_id": "harvard-seas-bioengineering",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-bioengineering/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the second under the heading \"Why Pursue a Bioengineering Degree?\"), beginning \"In bioengineering we\""
+    },
+    {
+      "record_id": "harvard-seas-cs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-cs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Why Pursue a Computer Science Degree?\"), beginning \"Computer Science at\""
+    },
+    {
+      "record_id": "harvard-seas-ece",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-ece/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Why Choose Electrical and Computer Engineering?\"), beginning \"Electrical and Computer\""
+    },
+    {
+      "record_id": "harvard-seas-ese",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-ese/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Environmental Science & Engineering\"), beginning \"Environmental Science and\""
+    },
+    {
+      "record_id": "harvard-seas-msme",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-msme/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Materials Science & Mechanical Engineering\"), beginning \"Materials Science and\""
+    },
+    {
+      "record_id": "harvard-hbs-am",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-am/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"The Accounting &\""
+    },
+    {
+      "record_id": "harvard-hbs-bgie",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-bgie/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"The Business, Government\""
+    },
+    {
+      "record_id": "harvard-hbs-em",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-em/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"The Entrepreneurial Management\""
+    },
+    {
+      "record_id": "harvard-hbs-gm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-gm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"The General Management\""
+    },
+    {
+      "record_id": "harvard-hbs-marketing",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-marketing/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, second paragraph of body text (the second under the heading \"About the Unit\"), beginning \"Our faculty addresses\""
+    },
+    {
+      "record_id": "harvard-hbs-nom",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-nom/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"The Negotiation, Organizations\""
+    },
+    {
+      "record_id": "harvard-hbs-ob",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-ob/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"Through its research,\""
+    },
+    {
+      "record_id": "harvard-hbs-strategy",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-strategy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"The Strategy unit\""
+    },
+    {
+      "record_id": "harvard-hbs-tom",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-tom/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Unit page, opening paragraph of body text (the first under the heading \"Overview\"), beginning \"As the world\""
+    },
+    {
+      "record_id": "mit-dusp",
+      "record_path": "dataset/records/organizations/academic-units/mit-dusp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (before any h1-h3 heading), beginning \"Welcome to the\""
+    },
+    {
+      "record_id": "mit-sap",
+      "record_path": "dataset/records/organizations/academic-units/mit-sap/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"MIT School of Architecture and Planning\"), beginning \"SA+P brings together\""
+    },
+    {
+      "record_id": "northeastern-biology",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Biology\"), beginning \"The science of\""
+    },
+    {
+      "record_id": "northeastern-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-chemistry/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"Research in Chemistry and Chemical Biology\"), beginning \"The chemistry and\""
+    },
+    {
+      "record_id": "northeastern-mes",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-mes/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Marine and Environmental Sciences\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "northeastern-pharm-sci",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-pharm-sci/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first paragraph of the main content, under the page's opening banner heading), beginning \"The Department of Pharmaceutical\""
+    },
+    {
+      "record_id": "northeastern-physics",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-physics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"Research Opportunities\"), beginning \"Our students and\""
+    },
+    {
+      "record_id": "northeastern-psychology",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-psychology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"Research in Psychology\"), beginning \"Our scientific expertise\""
+    },
+    {
+      "record_id": "northeastern-pt",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-pt/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Leading innovation, education, and research in human movement and rehabilitation sciences.\"), beginning \"The main focus\""
+    },
+    {
+      "record_id": "tufts-gsbs",
+      "record_path": "dataset/records/organizations/academic-units/tufts-gsbs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Biomedical Science PhD Programs\"), beginning \"GSBS is home\""
+    },
+    {
+      "record_id": "tufts-neuroscience",
+      "record_path": "dataset/records/organizations/academic-units/tufts-neuroscience/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, 13th paragraph of body text (the first under the heading \"Committed to Training Future Neuroscientists\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "tufts-phcm",
+      "record_path": "dataset/records/organizations/academic-units/tufts-phcm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"About Us\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "tufts-vet-cp",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet-cp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"About the Department of Comparative Pathobiology\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "umass-boston-biology",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the first under the heading \"About Our Department\"), beginning \"Biology is the\""
+    },
+    {
+      "record_id": "umass-boston-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-chemistry/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text (the second under the heading \"Welcome to the Department of Chemistry\"), beginning \"The Department of\""
+    },
+    {
+      "record_id": "umass-boston-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-computer-science/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Welcome to the Department of Computer Science\"), beginning \"UMass Boston's Department\""
+    },
+    {
+      "record_id": "umass-boston-engineering",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-engineering/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, fourth paragraph of body text (the second under the heading \"About Our Department\"), beginning \"Within the expansive\""
+    },
+    {
+      "record_id": "umass-boston-mathematics",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-mathematics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"Welcome to the Department of Mathematics!\"), beginning \"UMass Boston's Department\""
+    },
+    {
+      "record_id": "umass-boston-physics",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-physics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (the first under the heading \"About Our Department\"), beginning \"At UMass Boston,\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "bc-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/bc-computer-science/record.json",
+      "verdict": "rejected",
+      "reason": "The paragraph's specialties list is of faculty 'research and broader scholarship'; it does not say the department's education is in those areas, but 'offering education and research in areas such as ...' attaches the list to both. Paragraph (opening, before any h1-h3; names Boston College) otherwise supports the value. Reworded value: \"A Boston College computer science department that educates students and whose faculty research areas such as natural language processing, programming languages, data visualization, data mining and computing ethics.\" (longest shared run 4: 'boston college computer science'). Fetched 2026-12-18 HTTP 200; record description null and not_researched at HEAD."
+    },
+    {
+      "record_id": "harvard-seas-applied-math",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-math/record.json",
+      "verdict": "rejected",
+      "reason": "'At Harvard SEAS' is not in the cited paragraph (paragraph 2 names only 'Applied Mathematics' and 'the University'; Harvard appears in paragraph 1 and SEAS only in the page title), so the parent may not be named. Rest supported: faculty and students quantitatively describe, predict, design and control phenomena and study relations between models and observations. Reworded value: \"An applied mathematics unit whose faculty and students use mathematics to model, predict and control phenomena, studying how models relate to observations.\" (longest shared run 3: 'faculty and students'). 'Unit' is a neutral word; SEAS's own designation is 'area'. Fetched 2026-12-18 HTTP 200; record description null and not_researched at HEAD."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-hms-genetics": "Homepage, opening paragraph of body text (the department's introductory paragraph, before the heading \"Recent Research\"; the \"Support Our Research\" heading just before it in the source is a sidebar donation block), beginning \"The Department of Genetics\"",
+    "harvard-hms-sysbio": "Homepage, opening paragraph of body text (its own text block below the page title \"Welcome to the Department of Systems Biology\", separate from the \"Protect our Research\" donation block), beginning \"The Department of Systems\"",
+    "northeastern-pharm-sci": "Homepage, opening paragraph of body text (the first paragraph of the main content, under the page's opening banner heading), beginning \"The Department of Pharmaceutical\"",
+    "bu-questrom-is": "Homepage, second paragraph of body text (the first under the heading \"Mission Statement\"), beginning \"Our mission is to produce\"",
+    "bu-anatneuro": "Homepage, second paragraph of body text (the second under the heading \"Home\"), beginning \"Anatomy & Neurobiology is\""
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/94-academic-unit-description-page-paragraph/held.json"
+}
