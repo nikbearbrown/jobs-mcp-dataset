@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-dmsb-location",
+        "locator": "page body, \"Office of the Dean\" block (Dodge Hall, Northeastern University): street line \"360 Huntington Avenue\", city line \"Boston, Massachusetts 02115\"; every office on the page has the same city line"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

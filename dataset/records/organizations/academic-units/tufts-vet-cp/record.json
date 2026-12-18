@@ -31,12 +31,21 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Grafton",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-vet-cp-location",
+        "locator": "page body, \"Contact Us\" block naming the Department of Comparative Pathobiology, Cummings School of Veterinary Medicine at Tufts University: street line \"200 Westboro Road\", postal city line \"North Grafton, MA 01536\""
+      },
+      {
+        "source_id": "census-geocoder-2026-12-18",
+        "locator": "geocoder/geographies/onelineaddress, address '200 Westboro Road, North Grafton, MA 01536' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 a09e4179f4793e8a…): one match '200 WESTBORO RD, NORTH GRAFTON, MA, 01536'; no incorporated or census-designated place; County Subdivisions 'Grafton town' (GEOID 2502726430); Counties 'Worcester County' (GEOID 25027); States 'Massachusetts' (GEOID 25)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -213,7 +222,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

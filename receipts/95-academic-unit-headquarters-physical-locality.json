@@ -1,0 +1,333 @@
+{
+  "receipt": "95-academic-unit-headquarters-physical-locality",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "a459deb445daa22387875abfa45d506b52dc1242",
+  "batch": "review/batches/2026-12-18/95-academic-unit-headquarters-physical-locality",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "census-geocoder-2026-12-18": {
+      "url": "https://geocoding.geo.census.gov/geocoder/",
+      "reuse": "Matched address and the state, county, county subdivision and incorporated or census-designated place names and GEOIDs returned for the institutional address named in the locator only; no other returned geographies used. U.S. government public data."
+    },
+    "org-home-bc-engineering": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering.html",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and the unit's city and state (and street address as location evidence) only; no other page text."
+    },
+    "org-page-bc-computer-science-location": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science/about/contact.html",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-bme-location": {
+      "url": "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/department-resources/contact-us/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-cds-location": {
+      "url": "https://www.bu.edu/cds-faculty/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-physics-location": {
+      "url": "https://www.bu.edu/physics/about/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-sph-biostatistics-location": {
+      "url": "https://www.bu.edu/sph/departments/biostatistics/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-sph-chs-location": {
+      "url": "https://www.bu.edu/sph/departments/community-health-sciences/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-sph-envhealth-location": {
+      "url": "https://www.bu.edu/sph/departments/environmental-health/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-bu-sph-epi-location": {
+      "url": "https://www.bu.edu/sph/departments/epidemiology/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-harvard-government-location": {
+      "url": "https://www.gov.harvard.edu/about/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-harvard-gsd-location": {
+      "url": "https://www.gsd.harvard.edu/about/visit-the-gsd-2/map-directions/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-harvard-hms-bcmp-location": {
+      "url": "https://bcmp.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-harvard-hms-microbiology-location": {
+      "url": "https://micro.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-harvard-hms-sysbio-location": {
+      "url": "https://sysbio.med.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-mit-global-languages-location": {
+      "url": "https://languages.mit.edu/contact-us/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-northeastern-cos-location": {
+      "url": "https://cos.northeastern.edu/about/contact-information/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-northeastern-dmsb-location": {
+      "url": "https://damore-mckim.northeastern.edu/offices-and-locations/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-tufts-vet-cp-location": {
+      "url": "https://vet.tufts.edu/comparative-pathobiology",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-tufts-vet-location": {
+      "url": "https://vet.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18T17:44:13Z (HTTP 200, no redirect); html sha256 prefix 7bb280c7025b",
+    "Live page fetched 2026-12-18T17:44:18Z (HTTP 200, no redirect); html sha256 prefix 6fac68748fce",
+    "Live page fetched 2026-12-18T17:44:23Z (HTTP 200, no redirect); html sha256 prefix d39802c12195",
+    "Live page fetched 2026-12-18T17:44:41Z (HTTP 200, no redirect); html sha256 prefix f204b4a3c64f",
+    "Live page fetched 2026-12-18T17:44:42Z (HTTP 200, no redirect); html sha256 prefix 3b2092b8c3c9",
+    "Live page fetched 2026-12-18T17:44:43Z (HTTP 200, no redirect); html sha256 prefix c1fdafad696c",
+    "Live page fetched 2026-12-18T17:44:44Z (HTTP 200, no redirect); html sha256 prefix 4b3475bf85b1",
+    "Live page fetched 2026-12-18T17:45:21Z (HTTP 200, no redirect); html sha256 prefix 108916b633f2",
+    "Live page fetched 2026-12-18T17:45:22Z (HTTP 200, no redirect); html sha256 prefix b40e3a9d8d09",
+    "Live page fetched 2026-12-18T17:46:04Z (HTTP 200, no redirect); html sha256 prefix 22655a339a4d; the unit's own same-site page, linked from the record website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html",
+    "Live page fetched 2026-12-18T17:46:04Z (HTTP 200, no redirect); html sha256 prefix 990c394e315f; the unit's own same-site page, linked from the record website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics.html",
+    "Live page fetched 2026-12-18T17:46:05Z (HTTP 200, no redirect); html sha256 prefix 4716200f70d3; the unit's own same-site page, linked from the record website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc.html",
+    "Live page fetched 2026-12-18T17:46:09Z (HTTP 200, no redirect); html sha256 prefix 3f36e5b818d6; the unit's own same-site page, linked from the record website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html",
+    "Live page fetched 2026-12-18T17:48:01Z (HTTP 200, no redirect); html sha256 prefix 9b35e93ae706; the unit's own same-site page, linked from the record website_url https://www.gov.harvard.edu/",
+    "Live page fetched 2026-12-18T17:48:02Z (HTTP 200, no redirect); html sha256 prefix 67583b6857b5; the unit's own same-site page, linked from the record website_url https://www.gsd.harvard.edu/",
+    "Live page fetched 2026-12-18T17:48:03Z (HTTP 200, no redirect); html sha256 prefix 1419b6e9f887; the unit's own same-site page, linked from the record website_url https://languages.mit.edu/",
+    "Live page fetched 2026-12-18T17:48:04Z (HTTP 200, no redirect); html sha256 prefix 6ae9762355f4; the unit's own same-site page, linked from the record website_url https://cos.northeastern.edu/",
+    "Live page fetched 2026-12-18T17:48:06Z (HTTP 200, no redirect); html sha256 prefix 9b127730037a; the unit's own same-site page, linked from the record website_url https://damore-mckim.northeastern.edu/",
+    "Live page fetched 2026-12-18T17:48:07Z (HTTP 200, no redirect); html sha256 prefix e28f66b7eaf2; the unit's own same-site page, linked from the record website_url https://www.bu.edu/physics/",
+    "Live page fetched 2026-12-18T17:48:08Z (HTTP 200, no redirect); html sha256 prefix 858912b39f59; the unit's own same-site page, linked from the record website_url https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/",
+    "Live page fetched 2026-12-18T17:48:11Z (HTTP 200, no redirect); html sha256 prefix 856670b7a034; the unit's own same-site page, linked from the record website_url https://www.bu.edu/sph/departments/biostatistics/",
+    "Live page fetched 2026-12-18T17:48:12Z (HTTP 200, no redirect); html sha256 prefix e3e7882ff51a; the unit's own same-site page, linked from the record website_url https://www.bu.edu/sph/departments/community-health-sciences/",
+    "Live page fetched 2026-12-18T17:48:13Z (HTTP 200, no redirect); html sha256 prefix b1cdf1e43530; the unit's own same-site page, linked from the record website_url https://www.bu.edu/sph/departments/environmental-health/",
+    "Live page fetched 2026-12-18T17:48:14Z (HTTP 200, no redirect); html sha256 prefix 9422df025789; the unit's own same-site page, linked from the record website_url https://www.bu.edu/sph/departments/epidemiology/"
+  ],
+  "review": "Academic-unit headquarters by the 2026-12-18 physical-locality rule: city and state from the unit's own address block; where the postal locality is not a municipality (Chestnut Hill, North Grafton) the U.S. Census Bureau Geocoder gives the physical municipality, and the postal locality stays in the evidence. A separate reviewer refetched every page and reran every geocoder query: 19 accepted; 5 need more evidence (four Boston College lines whose address Boston College also labels a mailing address, and an HMS department whose footer is labelled a mailing address).",
+  "counts": {
+    "proposed": 24,
+    "accepted_and_applied": 19,
+    "held_by_reviewer": 5,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-engineering",
+      "record_path": "dataset/records/organizations/academic-units/bc-engineering/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block just above the site footer naming the Engineering Department (Hayden Hall): street line \"245 Beacon St.\" and postal city line \"Chestnut Hill, MA 02467\" (room omitted)"
+    },
+    {
+      "record_id": "bc-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/bc-computer-science/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact\" block naming the Computer Science Department, Boston College: street line \"245 Beacon Street\", postal city line \"Chestnut Hill, Mass. 02467-3859\""
+    },
+    {
+      "record_id": "tufts-vet",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, \"Contact\" block naming Cummings School of Veterinary Medicine at Tufts University: street line \"200 Westboro Road\", postal city line \"North Grafton, MA 01536\""
+    },
+    {
+      "record_id": "tufts-vet-cp",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet-cp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact Us\" block naming the Department of Comparative Pathobiology, Cummings School of Veterinary Medicine at Tufts University: street line \"200 Westboro Road\", postal city line \"North Grafton, MA 01536\""
+    },
+    {
+      "record_id": "bu-cds",
+      "record_path": "dataset/records/organizations/academic-units/bu-cds/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, block naming the Faculty of Computing & Data Sciences (Boston University): line \"665 Comm Ave., Boston MA 02215\""
+    },
+    {
+      "record_id": "bu-bme",
+      "record_path": "dataset/records/organizations/academic-units/bu-bme/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact Us\" block naming the Department of Biomedical Engineering, Boston University: street line \"44 Cummington Mall\", city line \"Boston, MA 02215\" (room omitted)"
+    },
+    {
+      "record_id": "bu-physics",
+      "record_path": "dataset/records/organizations/academic-units/bu-physics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact Us\" block naming the Department of Physics at Boston University: street line \"590 Commonwealth Avenue\", city line \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "bu-sph-biostatistics",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-biostatistics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact Information\" block on the Department of Biostatistics' own contact page (Crosstown Building): street line \"801 Massachusetts Avenue\", city line \"Boston, MA 02118\" (floor omitted)"
+    },
+    {
+      "record_id": "bu-sph-chs",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-chs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, block headed \"Contact the Department of Community Health Sciences\": street line \"801 Massachusetts Avenue\", city line \"Boston, MA 02118\" (building floor omitted)"
+    },
+    {
+      "record_id": "bu-sph-envhealth",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-envhealth/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, block headed \"Department of Environmental Health Contact\" (Talbot Building): street line \"715 Albany Street\", city line \"Boston, MA 02118\" (wing omitted)"
+    },
+    {
+      "record_id": "bu-sph-epi",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-epi/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, block headed \"Department of Epidemiology Contact\" (Talbot Building): street line \"715 Albany Street\", city line \"Boston, MA 02118\" (wings omitted)"
+    },
+    {
+      "record_id": "harvard-government",
+      "record_path": "dataset/records/organizations/academic-units/harvard-government/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Department of Government, Harvard University (CGIS Knafel Building): street line \"1737 Cambridge Street\", city line \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-gsd",
+      "record_path": "dataset/records/organizations/academic-units/harvard-gsd/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Map & Directions\" list of the school's locations, item 1 Gund Hall: street line \"48 Quincy Street\", city line \"Cambridge, MA 02138\"; every other listed GSD location also reads \"Cambridge, MA 02138\", and the driving directions call Gund Hall \"the GSD\""
+    },
+    {
+      "record_id": "harvard-hms-bcmp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-bcmp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer of the department's own site, unlabelled address line: street line \"240 Longwood Avenue\" (room omitted), city line \"Boston MA, 02115\""
+    },
+    {
+      "record_id": "harvard-hms-microbiology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-microbiology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, block naming the Department of Microbiology: street line \"77 Ave Louis Pasteur\" (building and room omitted), city line \"Boston MA 02115\""
+    },
+    {
+      "record_id": "harvard-hms-sysbio",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-sysbio/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body just above the site footer, block naming the Department of Systems Biology: street line \"210 Longwood Avenue\" (building room omitted), city line \"Boston MA, 02115\""
+    },
+    {
+      "record_id": "mit-global-languages",
+      "record_path": "dataset/records/organizations/academic-units/mit-global-languages/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact Us\": the sentence giving where Global Languages headquarters is located, \"at 160 Memorial Drive, Cambridge, MA.\" (room and floor omitted; the separate mailing address below it is not used)"
+    },
+    {
+      "record_id": "northeastern-cos",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-cos/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, first block naming the \"College of Science at Northeastern\": street line \"360 Huntington Avenue\" (hall and room omitted), city line \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-dmsb",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-dmsb/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Office of the Dean\" block (Dodge Hall, Northeastern University): street line \"360 Huntington Avenue\", city line \"Boston, Massachusetts 02115\"; every office on the page has the same city line"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "bc-carroll",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Fetched 2026-12-18T17:54:20Z HTTP 200, no redirect, no bot check, html sha256 prefix 7bb280c7025b. Footer block reads Carroll School of Management, Fulton Hall, Boston College, 140 Commonwealth Avenue, Chestnut Hill, MA 02467-3809; it names the unit. Not accepted as location evidence. 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal address: on pages I fetched, Physics separates 'Campus Address' (a building only) from 'Mailing Address' (140 Commonwealth Ave), Biology labels the same line 'Mailing Address', and Psychology and Neuroscience labels 'McGuinn 300, 140 Commonwealth Ave' its 'Department Mailing Address' (same building-plus-140 format as this block). So the line gives the unit's mailing address, not the named building's own street. The geocoder places the 140 Commonwealth Ave address range (Newton), not Fulton Hall. Chestnut Hill 02467 straddles the city line: my geocodes put 2609 Beacon Street (the address the proposer took from BC Chemistry's contact page) and 2150 Commonwealth Ave in Boston city (the 2609 Beacon St match lies about 170 m from the 245 Beacon St match; the 2150 Commonwealth Ave match about 470 m from 140 Commonwealth Ave). Newton may be right but needs building-level physical evidence (the building's own street address or coordinates from an official BC source, then the geocoder). Owner rule: no headquarters from a mailing address. HEAD a459deb: headquarters_area all null with no evidence, value_status not_researched; display_name matches the block. Source org-home-bc-carroll widening not needed while this line is held."
+    },
+    {
+      "record_id": "bc-economics",
+      "record_path": "dataset/records/organizations/academic-units/bc-economics/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Fetched 2026-12-18T17:54:22Z HTTP 200, no redirect, no bot check, html sha256 prefix 990c394e315f. Page body 'Contact' block: Economics Department, Boston College, Maloney Hall, 140 Commonwealth Avenue, Chestnut Hill, Mass. 02467-3859; the paragraph below places the department in Maloney Hall on BC's main campus, which does not name a municipality. Not accepted as location evidence. 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal address: on pages I fetched, Physics separates 'Campus Address' (a building only) from 'Mailing Address' (140 Commonwealth Ave), Biology labels the same line 'Mailing Address', and Psychology and Neuroscience labels 'McGuinn 300, 140 Commonwealth Ave' its 'Department Mailing Address' (same building-plus-140 format as this block). So the line gives the unit's mailing address, not the named building's own street. The geocoder places the 140 Commonwealth Ave address range (Newton), not Maloney Hall. Chestnut Hill 02467 straddles the city line: my geocodes put 2609 Beacon Street (the address the proposer took from BC Chemistry's contact page) and 2150 Commonwealth Ave in Boston city (the 2609 Beacon St match lies about 170 m from the 245 Beacon St match; the 2150 Commonwealth Ave match about 470 m from 140 Commonwealth Ave). Newton may be right but needs building-level physical evidence (the building's own street address or coordinates from an official BC source, then the geocoder). Owner rule: no headquarters from a mailing address. HEAD a459deb: headquarters_area all null with no evidence, value_status not_researched; display_name matches the block."
+    },
+    {
+      "record_id": "bc-eesc",
+      "record_path": "dataset/records/organizations/academic-units/bc-eesc/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Fetched 2026-12-18T17:54:23Z HTTP 200, no redirect, no bot check, html sha256 prefix 4716200f70d3. Page body 'Contact' block: Department of Earth and Environmental Sciences, Boston College, Devlin Hall (room), 140 Commonwealth Avenue, Chestnut Hill, Massachusetts 02467. Not accepted as location evidence. 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal address: on pages I fetched, Physics separates 'Campus Address' (a building only) from 'Mailing Address' (140 Commonwealth Ave), Biology labels the same line 'Mailing Address', and Psychology and Neuroscience labels 'McGuinn 300, 140 Commonwealth Ave' its 'Department Mailing Address' (same building-plus-140 format as this block). So the line gives the unit's mailing address, not the named building's own street. The geocoder places the 140 Commonwealth Ave address range (Newton), not Devlin Hall. Chestnut Hill 02467 straddles the city line: my geocodes put 2609 Beacon Street (the address the proposer took from BC Chemistry's contact page) and 2150 Commonwealth Ave in Boston city (the 2609 Beacon St match lies about 170 m from the 245 Beacon St match; the 2150 Commonwealth Ave match about 470 m from 140 Commonwealth Ave). Newton may be right but needs building-level physical evidence (the building's own street address or coordinates from an official BC source, then the geocoder). Owner rule: no headquarters from a mailing address. HEAD a459deb: headquarters_area all null with no evidence, value_status not_researched; display_name matches the block."
+    },
+    {
+      "record_id": "bc-sociology",
+      "record_path": "dataset/records/organizations/academic-units/bc-sociology/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Fetched 2026-12-18T17:54:23Z HTTP 200, no redirect, no bot check, html sha256 prefix 3f36e5b818d6. Page body 'Contact' block: Sociology Department, Boston College, McGuinn Hall (room), 140 Commonwealth Avenue, Chestnut Hill, Mass. 02467. Not accepted as location evidence. 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal address: on pages I fetched, Physics separates 'Campus Address' (a building only) from 'Mailing Address' (140 Commonwealth Ave), Biology labels the same line 'Mailing Address', and Psychology and Neuroscience labels 'McGuinn 300, 140 Commonwealth Ave' its 'Department Mailing Address' (same building-plus-140 format as this block). So the line gives the unit's mailing address, not the named building's own street. The geocoder places the 140 Commonwealth Ave address range (Newton), not McGuinn Hall. Chestnut Hill 02467 straddles the city line: my geocodes put 2609 Beacon Street (the address the proposer took from BC Chemistry's contact page) and 2150 Commonwealth Ave in Boston city (the 2609 Beacon St match lies about 170 m from the 245 Beacon St match; the 2150 Commonwealth Ave match about 470 m from 140 Commonwealth Ave). Newton may be right but needs building-level physical evidence (the building's own street address or coordinates from an official BC source, then the geocoder). Owner rule: no headquarters from a mailing address. HEAD a459deb: headquarters_area all null with no evidence, value_status not_researched; display_name matches the block."
+    },
+    {
+      "record_id": "harvard-hms-cellbio",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-cellbio/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Fetched 2026-12-18T17:54:34Z HTTP 200, no redirect, no bot check, html sha256 prefix ee5785cbbf15. Site footer, unlabelled: '240 Longwood Avenue,' / 'Boston MA, 02115', no room or unit name. The department's own Contact Us page (https://cellbio.hms.harvard.edu/about-us/contact-us, fetched by the reviewer, HTTP 200) labels the same address 'Our mailing address' (Department of Cell Biology, Harvard Medical School, 240 Longwood Ave., Boston, MA 02115), and its About Us page gives no physical location. So on the unit's own site this is a mailing address; owner rule: no headquarters from a mailing address. Boston is very likely, but needs a statement of where the department is physically (e.g. a building on the HMS Quadrangle) from an official page. HEAD a459deb: headquarters_area all null with no evidence, value_status not_researched; display_name matches the block."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-gsd": "page body, \"Map & Directions\" list of the school's locations, item 1 Gund Hall: street line \"48 Quincy Street\", city line \"Cambridge, MA 02138\"; every other listed GSD location also reads \"Cambridge, MA 02138\", and the driving directions call Gund Hall \"the GSD\"",
+    "mit-global-languages": "page body, \"Contact Us\": the sentence giving where Global Languages headquarters is located, \"at 160 Memorial Drive, Cambridge, MA.\" (room and floor omitted; the separate mailing address below it is not used)"
+  },
+  "extra_evidence": {
+    "bc-engineering": {
+      "source_id": "census-geocoder-2026-12-18",
+      "locator": "geocoder/geographies/onelineaddress, address '245 Beacon Street, Chestnut Hill, MA 02467' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 c2ac0549f9f7ddc1…): one match '245 BEACON ST, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+    },
+    "bc-computer-science": {
+      "source_id": "census-geocoder-2026-12-18",
+      "locator": "geocoder/geographies/onelineaddress, address '245 Beacon Street, Chestnut Hill, MA 02467' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 c2ac0549f9f7ddc1…): one match '245 BEACON ST, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+    },
+    "tufts-vet": {
+      "source_id": "census-geocoder-2026-12-18",
+      "locator": "geocoder/geographies/onelineaddress, address '200 Westboro Road, North Grafton, MA 01536' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 a09e4179f4793e8a…): one match '200 WESTBORO RD, NORTH GRAFTON, MA, 01536'; no incorporated or census-designated place; County Subdivisions 'Grafton town' (GEOID 2502726430); Counties 'Worcester County' (GEOID 25027); States 'Massachusetts' (GEOID 25)"
+    },
+    "tufts-vet-cp": {
+      "source_id": "census-geocoder-2026-12-18",
+      "locator": "geocoder/geographies/onelineaddress, address '200 Westboro Road, North Grafton, MA 01536' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 a09e4179f4793e8a…): one match '200 WESTBORO RD, NORTH GRAFTON, MA, 01536'; no incorporated or census-designated place; County Subdivisions 'Grafton town' (GEOID 2502726430); Counties 'Worcester County' (GEOID 25027); States 'Massachusetts' (GEOID 25)"
+    }
+  },
+  "held_before_review": "review/batches/2026-12-18/95-academic-unit-headquarters-physical-locality/held.json"
+}
