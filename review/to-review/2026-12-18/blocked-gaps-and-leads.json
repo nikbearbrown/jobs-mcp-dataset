@@ -593,6 +593,66 @@
    "kind": "lead",
    "target": "mass-general-brigham-cuenca-lab (host and identity)",
    "detail": "Batch 87m reviewer: the lab's page (the record's website_url, which redirects once on the same site) is on Boston Children's Hospital's website, while the record id carries a mass-general-brigham prefix. Check the lab's host from its own page before any host_organization_id is set."
+  },
+  {
+   "kind": "conflict",
+   "target": "mass-general-brigham sengupta lab (website_url cetbwh.org)",
+   "detail": "Batch 92: the record's website is a multi-lab Center for Engineered Therapeutics; its homepage never names Sengupta, and its Directors page says one director leads a Sengupta lab. Two reviewers agree it is an identity question.",
+   "next": "Decide whether the record is the Sengupta lab or the center, then set website_url and display_name from an official page."
+  },
+  {
+   "kind": "value_question",
+   "target": "northeastern-university movement neuroscience lab website_url",
+   "detail": "Batch 92: the record's URL redirects to a page saying the site has moved to movementneurosciencelab.sites.northeastern.edu, which is live and not registered as a source.",
+   "next": "Register the new site as a source and update website_url in a reviewed batch, then propose its description."
+  },
+  {
+   "kind": "value_question",
+   "target": "dana-farber-cancer-institute-charlotta-lindvall-lab description",
+   "detail": "Rejected in three review rounds (92, 92b, 92c). Last value is sound except 'computational', which comes from the site tagline rather than the cited paragraph.",
+   "next": "Either drop 'computational' or widen the locator and the new source's reuse line to name the tagline (exact text in 92c-lab-description-reworded/review-notes.md), then one more independent review."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "academic-unit recruiting_routes from school-wide navigation",
+   "detail": "Batch 97 held 27 units whose only recruiting link is in the parent school's site-wide navigation and 34 with only a footer link. Viable leads if school-wide navigation is accepted: 7 SEAS departments, bc-carroll-bls and bc-carroll-mo (department sections on the Carroll faculty-openings page), northeastern-policyschool, tufts-dental-bcts; harvard-scrb's 'Career Opportunities' is also in its flyout navigation.",
+   "next": "Decide whether a link in the parent school's own navigation counts as the unit's route (as shared_or_parent_route, parent)."
+  },
+  {
+   "kind": "value_question",
+   "target": "boston-college headquarters_area evidence",
+   "detail": "Batch 95's reviewer found Boston College labels 140 Commonwealth Avenue a mailing address on several department pages. The university's Newton value (batch 96) also rests on IPEDS's reported campus coordinates, which the batch 96 reviewer geocoded to Newton city, but the record cites only the street-address match.",
+   "next": "Add the coordinate geocode as evidence (the ipeds-hd2024 reuse line would need to allow LATITUDE/LONGITUD as location evidence); four BC units held in 95 need each building's own address."
+  },
+  {
+   "kind": "value_question",
+   "target": "unit_kind follows the unit's own designation",
+   "detail": "Batches 94 and 98: bu-mse and bu-se call themselves divisions (the schema has 'division'); northeastern-policyschool and umass-boston-school-for-environment call themselves schools but are recorded as departments; mit-anthropology calls itself a program, which the schema can only record as 'other'; Harvard SEAS calls its units 'areas', which unit_kind cannot express.",
+   "next": "Propose unit_kind changes in a separate reviewed batch where the schema supports the unit's own word; decide whether to add 'program' to the unit_kind enum (a schema change)."
+  },
+  {
+   "kind": "process_note",
+   "target": "rate-limit and access-denial handling in proposer scripts",
+   "detail": "Batch 97's proposer script sent four queued requests to the Northeastern Workday host after a 429 and one to as.tufts.edu after a 403, before stopping. Nothing from those requests was used and nothing further was sent.",
+   "next": "Fetch one URL at a time and stop a host's queue on the first 403, 429 or challenge page (batch 98 did this)."
+  },
+  {
+   "kind": "note",
+   "target": "'script-rendered' lab holds",
+   "detail": "Batch 92 reviewers found the cited text in the served HTML of all 74 pages; the earlier 'needs scripts' holds came from an HTML parser that missed the text, not from pages that need a browser.",
+   "next": "Treat 'no paragraph text' holds from the overnight run as parser misses first; retry with a tolerant parser before using a browser."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "role facts (tasks, tools, requirements, descriptions) for 1,162 roles",
+   "detail": "Scoping on 2026-12-18 (review/to-review/2026-12-18/role-sources-scoping.md) found no official reusable source that describes roles by their exact title. ESCO matched 7 of 30 sample titles, but only at occupation level, so it is safe only for external_ids and alias evidence; OPM matched 0 of 30; Microsoft and AWS role pages forbid reuse.",
+   "next": "Owner decisions: confirm ESCO's licence terms for reuse, and approve adding an 'esco' scheme to the external_ids enum (a schema change). Then pilot ESCO external_ids on about 100 exact-match roles."
+  },
+  {
+   "kind": "value_question",
+   "target": "brandeis-biochemistry website_url",
+   "detail": "Batches 94 and 98: the record's website_url is the BS in Biochemistry program page; the department's own homepage is https://www.brandeis.edu/biochemistry/index.html. Neither page has a paragraph describing the department as a whole.",
+   "next": "Update website_url in a reviewed batch, then retry the description."
   }
  ]
 }

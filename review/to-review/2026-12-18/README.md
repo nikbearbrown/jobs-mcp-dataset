@@ -4,9 +4,9 @@
 
 ## Files
 
-- [batch-summary.json](batch-summary.json): one row per batch folder (146 folders), with family, field, counts, and whether it was reviewed and applied.
-- [batch-holds.json](batch-holds.json): 4798 held or not-accepted lines, each with its batch, family, field, record id and reason. By kind: applier_hold 142, held_before_review 4341, reviewer_conflict 132, reviewer_duplicate 57, reviewer_needs_evidence 71, reviewer_needs_more_evidence 6, reviewer_rejected 49.
-- [blocked-gaps-and-leads.json](blocked-gaps-and-leads.json): 110 items. By kind: blocked_source 7, conflict 3, convention_needed 25, lead 34, note 15, process_note 1, resolved 1, schema_gap 10, value_question 14.
+- [batch-summary.json](batch-summary.json): one row per batch folder (161 folders), with family, field, counts, and whether it was reviewed and applied.
+- [batch-holds.json](batch-holds.json): 4302 held or not-accepted lines, each with its batch, family, field, record id and reason. By kind: applier_hold 142, held_before_review 3938, reviewer_conflict 131, reviewer_duplicate 57, reviewer_needs_evidence 17, reviewer_needs_more_evidence 11, reviewer_rejected 6.
+- [blocked-gaps-and-leads.json](blocked-gaps-and-leads.json): 120 items. By kind: blocked_source 8, conflict 4, convention_needed 26, lead 34, note 16, process_note 2, resolved 1, schema_gap 10, value_question 19.
 
 ## How to read the hold kinds
 
@@ -75,5 +75,12 @@
 - **value question: academic_unit subtype_details.unit_kind (MIT STS, Sloan IT, Sloan TIES, Sloan WOS).** Batch 89f: the three Sloan units call themselves groups (matching their display names) and are recorded with unit_kind "department"; STS's page calls it both a program and "our department", so no conflict there (reviewer). Same question as mit-hst: decide whether unit_kind should follow the unit's own wording.
 - **conflict: bc-early-childhood-policy (identity).** Batch 83f reviewer: the page at the record's website_url describes Boston College's Center for Child and Family Policy; the record's name, Institute of Early Childhood Policy (from the original targets list), never appears there. Settle identity first (rename with the old name as an alias, or correct the URL); the 83f description can then be applied as written (it is in that batch's proposals.jsonl, verdict conflict).
 - **value question: gelsight description (batch 86d).** Reviewer accepted the description but found a hidden off-screen casino link right after the cited homepage paragraph (likely planted spam). Held by the applier; re-read the page when it is clean, or use another page on the company's own site.
+- **conflict: mass-general-brigham sengupta lab (website_url cetbwh.org).** Batch 92: the record's website is a multi-lab Center for Engineered Therapeutics; its homepage never names Sengupta, and its Directors page says one director leads a Sengupta lab. Two reviewers agree it is an identity question.
+- **value question: northeastern-university movement neuroscience lab website_url.** Batch 92: the record's URL redirects to a page saying the site has moved to movementneurosciencelab.sites.northeastern.edu, which is live and not registered as a source.
+- **value question: dana-farber-cancer-institute-charlotta-lindvall-lab description.** Rejected in three review rounds (92, 92b, 92c). Last value is sound except 'computational', which comes from the site tagline rather than the cited paragraph.
+- **convention needed: academic-unit recruiting_routes from school-wide navigation.** Batch 97 held 27 units whose only recruiting link is in the parent school's site-wide navigation and 34 with only a footer link. Viable leads if school-wide navigation is accepted: 7 SEAS departments, bc-carroll-bls and bc-carroll-mo (department sections on the Carroll faculty-openings page), northeastern-policyschool, tufts-dental-bcts; harvard-scrb's 'Career Opportunities' is also in its flyout navigation.
+- **value question: boston-college headquarters_area evidence.** Batch 95's reviewer found Boston College labels 140 Commonwealth Avenue a mailing address on several department pages. The university's Newton value (batch 96) also rests on IPEDS's reported campus coordinates, which the batch 96 reviewer geocoded to Newton city, but the record cites only the street-address match.
+- **value question: unit_kind follows the unit's own designation.** Batches 94 and 98: bu-mse and bu-se call themselves divisions (the schema has 'division'); northeastern-policyschool and umass-boston-school-for-environment call themselves schools but are recorded as departments; mit-anthropology calls itself a program, which the schema can only record as 'other'; Harvard SEAS calls its units 'areas', which unit_kind cannot express.
+- **value question: brandeis-biochemistry website_url.** Batches 94 and 98: the record's website_url is the BS in Biochemistry program page; the department's own homepage is https://www.brandeis.edu/biochemistry/index.html. Neither page has a paragraph describing the department as a whole.
 
 Treat every item as a lead. Reopen the cited source before changing any data. Unknown is not none.

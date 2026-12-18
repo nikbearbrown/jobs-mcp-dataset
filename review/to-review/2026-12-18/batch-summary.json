@@ -1604,5 +1604,170 @@
   "not_accepted_by_reviewer": 0,
   "held_by_applier": 0,
   "held_before_review": 0
+ },
+ {
+  "batch": "91-lab-description-later-paragraph",
+  "family": "lab",
+  "field": "description",
+  "proposed": 39,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 3,
+  "held_by_applier": 0,
+  "held_before_review": 24
+ },
+ {
+  "batch": "91b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "92-lab-description-browser-rendered",
+  "family": "lab",
+  "field": "description",
+  "proposed": 74,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 6,
+  "held_by_applier": 0,
+  "held_before_review": 6
+ },
+ {
+  "batch": "92b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "proposed": 6,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 2,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "92c-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 1,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "93-lab-description-page-paragraph",
+  "family": "lab",
+  "field": "description",
+  "proposed": 93,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 7,
+  "held_by_applier": 0,
+  "held_before_review": 15
+ },
+ {
+  "batch": "93b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "proposed": 7,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "94-academic-unit-description-page-paragraph",
+  "family": "academic_unit",
+  "field": "description",
+  "proposed": 61,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 2,
+  "held_by_applier": 0,
+  "held_before_review": 61
+ },
+ {
+  "batch": "94b-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 1,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "94c-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "proposed": 1,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "95-academic-unit-headquarters-physical-locality",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "proposed": 24,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 5,
+  "held_by_applier": 0,
+  "held_before_review": 74
+ },
+ {
+  "batch": "96-university-headquarters-physical-locality",
+  "family": "university",
+  "field": "headquarters_area",
+  "proposed": 1,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 0
+ },
+ {
+  "batch": "97-academic-unit-recruiting-routes",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "proposed": 36,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 3,
+  "held_by_applier": 0,
+  "held_before_review": 112
+ },
+ {
+  "batch": "98-academic-unit-description-about-page",
+  "family": "academic_unit",
+  "field": "description",
+  "proposed": 30,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 2,
+  "held_by_applier": 0,
+  "held_before_review": 31
+ },
+ {
+  "batch": "98b-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 0
  }
 ]
