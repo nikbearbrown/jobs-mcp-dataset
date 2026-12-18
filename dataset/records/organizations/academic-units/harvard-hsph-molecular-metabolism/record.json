@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A department whose research teams study the molecular control of metabolism and how defects in it contribute to diseases such as diabetes, obesity and cancer.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-hsph-molecular-metabolism-home",
+        "locator": "Homepage, sixth paragraph of body text (the fourth under the heading \"Department of Molecular Metabolism\"), beginning \"Metabolism and metabolic\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hsph.harvard.edu/department/molecular-metabolism/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

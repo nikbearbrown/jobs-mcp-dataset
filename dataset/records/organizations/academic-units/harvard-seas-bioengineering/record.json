@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Harvard bioengineering unit combining engineering with the life and physical sciences and mathematics to understand living systems and design solutions for medicine and biology.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-seas-bioengineering-home",
+        "locator": "Homepage, second paragraph of body text (the second under the heading \"Why Pursue a Bioengineering Degree?\"), beginning \"In bioengineering we\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://seas.harvard.edu/bioengineering",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

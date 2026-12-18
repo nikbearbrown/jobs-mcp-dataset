@@ -1,0 +1,246 @@
+[
+ {
+  "record_id": "bc-chemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: only a promotional sentence about faculty teaching, addressed to students, plus link labels; no paragraph says what the department studies."
+ },
+ {
+  "record_id": "brandeis-biochemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the record's website_url is the BS in Biochemistry page, which covers one program's requirements only."
+ },
+ {
+  "record_id": "brandeis-biology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs cover only the undergraduate program (careers it prepares for) and promotional text; none describes the department as a whole."
+ },
+ {
+  "record_id": "brandeis-computer-science",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body paragraphs are news items about people; no self-description."
+ },
+ {
+  "record_id": "brandeis-mathematics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the record's website_url is the undergraduate page; its paragraphs cover only undergraduate degrees and courses, not the department as a whole."
+ },
+ {
+  "record_id": "brandeis-physics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are image captions and news; no self-description."
+ },
+ {
+  "record_id": "bu-biochemcellbio",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body has only publication news; no self-description."
+ },
+ {
+  "record_id": "bu-bme",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the opening paragraph is promotional, built on counts and firsts; the rest is news."
+ },
+ {
+  "record_id": "bu-camed",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the page text is promotional program blurbs inside the page header block; no plain self-description paragraph. The 'recaptcha' string is an error-handler script, not a gate."
+ },
+ {
+  "record_id": "bu-cds",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are a ranking, a community slogan and counts; none says what the faculty teaches or studies."
+ },
+ {
+  "record_id": "bu-dental",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the opening is a generic striving-for-excellence line; the only descriptive paragraph covers patient care at its clinics only."
+ },
+ {
+  "record_id": "bu-ece",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the opening is a promotional list of headline topics addressed to applicants; the rest is news."
+ },
+ {
+  "record_id": "bu-eng",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the opening is promotional (a trademarked slogan); the rest is program ads and news."
+ },
+ {
+  "record_id": "bu-pardee",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the opening is promotional and names no subject beyond the school's name; the rest is alumni and magazine text."
+ },
+ {
+  "record_id": "bu-ppb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body has only one-line card captions and news dates; no self-description paragraph."
+ },
+ {
+  "record_id": "bu-questrom",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are promotional program blurbs ('top-tier', 'top-ranked'); none describes the school as a whole."
+ },
+ {
+  "record_id": "bu-sargent",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body paragraphs are news stories; no self-description."
+ },
+ {
+  "record_id": "bu-sph",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body has slogans, statistics and a ranking; no self-description paragraph."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs describe an affiliated policy lab, a school-wide center and MPH certificates, not the department itself."
+ },
+ {
+  "record_id": "bu-vim",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body has only link labels and a contact block; no self-description."
+ },
+ {
+  "record_id": "harvard-eps",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body paragraphs are news items; no self-description."
+ },
+ {
+  "record_id": "harvard-government",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the only descriptive paragraph is promotional ('world leader', 'vibrant', 'greatest strength') and does not say what the department studies."
+ },
+ {
+  "record_id": "harvard-hbs",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are promotional ('most trusted') and program blurbs; none states plainly what the school does."
+ },
+ {
+  "record_id": "harvard-hbs-finance",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the Overview is a strategy statement split across list paragraphs (lead-in, research aim, course and doctoral aims), partly promotional; no single paragraph says what the unit does."
+ },
+ {
+  "record_id": "harvard-hls",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the body paragraphs are news items."
+ },
+ {
+  "record_id": "harvard-hms-cellbio",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: no body paragraph describes the department; the only descriptive text is a promotional slogan outside paragraph elements."
+ },
+ {
+  "record_id": "harvard-hms-microbiology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are research news items."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the only paragraph is a LinkedIn follow prompt; no self-description."
+ },
+ {
+  "record_id": "harvard-hsph-environmental-health",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are promotional ('leading the global charge', 'most critical challenges') and invitations; none states plainly what the department studies."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Not fetched: the host returned HTTP 403 in batch 89c; under the bot-check rule the host was not retried."
+ },
+ {
+  "record_id": "mit-aeroastro",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are a ranking claim and a diversity statement; no self-description."
+ },
+ {
+  "record_id": "mit-anthropology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are news and a SHASS podcast blurb."
+ },
+ {
+  "record_id": "mit-be",
+  "reason": "Not fetched: the host returned HTTP 403 in batch 89c; under the bot-check rule the host was not retried."
+ },
+ {
+  "record_id": "mit-cee",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are a goal slogan and promotional text about people; none says what the department studies."
+ },
+ {
+  "record_id": "mit-economics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the only paragraphs are one-line promotional program cards."
+ },
+ {
+  "record_id": "mit-history",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are news features about named faculty."
+ },
+ {
+  "record_id": "mit-linguistics",
+  "reason": "Not fetched: the host returned HTTP 403 in batch 89c; under the bot-check rule the host was not retried."
+ },
+ {
+  "record_id": "mit-mta",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs each describe one program (music, music technology, theater); none describes Music and Theater Arts as a whole. The 'challenge-platform' string is a script reference; the page served normally."
+ },
+ {
+  "record_id": "mit-physics",
+  "reason": "Not fetched: the host returned HTTP 403 in batch 89c; under the bot-check rule the host was not retried."
+ },
+ {
+  "record_id": "mit-school-of-engineering",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are blurbs about individual departments; none describes the school."
+ },
+ {
+  "record_id": "northeastern-coe",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are promotional text addressed to applicants and a student story."
+ },
+ {
+  "record_id": "northeastern-dmsb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the one descriptive line is about AI in its programs; no self-description."
+ },
+ {
+  "record_id": "northeastern-khoury",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the descriptive paragraph is a belief statement and leadership claim; the rest are news and rankings."
+ },
+ {
+  "record_id": "northeastern-policyschool",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are a slogan and anniversary history with years; no plain statement of what the school teaches or studies."
+ },
+ {
+  "record_id": "tufts-anthropology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are announcements about faculty books."
+ },
+ {
+  "record_id": "tufts-as",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the only paragraph is a link prompt; carousel text is news."
+ },
+ {
+  "record_id": "tufts-bme",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs each describe one degree program or track; none describes the department as a whole."
+ },
+ {
+  "record_id": "tufts-cbe",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs each describe one degree program or the discipline in general; none describes the department as a whole."
+ },
+ {
+  "record_id": "tufts-cee",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs each describe one degree program or the discipline in general; none describes the department as a whole."
+ },
+ {
+  "record_id": "tufts-commhealth",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the only description is one thin line about courses for students at different levels; no paragraph says what the department studies."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are lab blurbs and news; no self-description."
+ },
+ {
+  "record_id": "tufts-ece",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs describe single programs; the only department-level sentence is a generic commitment to collaborative education and research."
+ },
+ {
+  "record_id": "tufts-engineering",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are an international-students note and promotional graduate-program text."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are lab and faculty blurbs; no self-description."
+ },
+ {
+  "record_id": "tufts-me",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs each describe one degree program or minor; none describes the department as a whole."
+ },
+ {
+  "record_id": "tufts-medicine",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are blurbs for single degree programs."
+ },
+ {
+  "record_id": "tufts-sociology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are announcements."
+ },
+ {
+  "record_id": "tufts-vet",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the only paragraphs are one-line promotional program cards."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: identity conflict: the page describes a Biochemistry Program offered by the Departments of Biology and Chemistry, while the record is a Department of Biochemistry. Kept in review rather than described as a department."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are promotional ('nationally recognized leader', 'cutting-edge') and a third-party ranking."
+ },
+ {
+  "record_id": "umass-boston-school-for-environment",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18, HTTP 200: the paragraphs are promotional invitations; none states what the school teaches or studies."
+ }
+]

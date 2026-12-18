@@ -1,0 +1,268 @@
+{
+ "org-page-bc-biology-home": {
+  "title": "Department of Biology (Boston College): homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bc-computer-science-home": {
+  "title": "Department of Computer Science: homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bc-psychology-neuroscience-home": {
+  "title": "Department of Psychology and Neuroscience: homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bc-sociology-home": {
+  "title": "Department of Sociology: homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-me-home": {
+  "title": "Department of Mechanical Engineering: homepage",
+  "url": "https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-mse-home": {
+  "title": "Division of Materials Science & Engineering: homepage",
+  "url": "https://www.bu.edu/eng/academics/departments-and-divisions/materials-science-engineering/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-physics-home": {
+  "title": "Department of Physics (Boston University): homepage",
+  "url": "https://www.bu.edu/physics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-se-home": {
+  "title": "Division of Systems Engineering: homepage",
+  "url": "https://www.bu.edu/eng/academics/departments-and-divisions/systems-engineering/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-questrom-is-home": {
+  "title": "Information Systems Department (Questrom): homepage",
+  "url": "https://www.bu.edu/questrom/faculty/academic-departments/information-systems/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-questrom-mo-home": {
+  "title": "Management & Organizations Department (Questrom): homepage",
+  "url": "https://www.bu.edu/questrom/faculty/academic-departments/management-organizations/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-questrom-mppl-home": {
+  "title": "Markets, Public Policy & Law Department (Questrom): homepage",
+  "url": "https://www.bu.edu/questrom/faculty/academic-departments/markets-public-policy-law/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-questrom-otm-home": {
+  "title": "Operations & Technology Management Department (Questrom): homepage",
+  "url": "https://www.bu.edu/questrom/faculty/academic-departments/operations-technology-management/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-questrom-si-home": {
+  "title": "Strategy & Innovation Department (Questrom): homepage",
+  "url": "https://www.bu.edu/questrom/faculty/academic-departments/strategy-innovation/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-sph-biostatistics-home": {
+  "title": "Department of Biostatistics: homepage",
+  "url": "https://www.bu.edu/sph/departments/biostatistics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-sph-chs-home": {
+  "title": "Department of Community Health Sciences: homepage",
+  "url": "https://www.bu.edu/sph/departments/community-health-sciences/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-sph-envhealth-home": {
+  "title": "Department of Environmental Health: homepage",
+  "url": "https://www.bu.edu/sph/departments/environmental-health/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-sph-epi-home": {
+  "title": "Department of Epidemiology: homepage",
+  "url": "https://www.bu.edu/sph/departments/epidemiology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-bu-sph-globalhealth-home": {
+  "title": "Department of Global Health: homepage",
+  "url": "https://www.bu.edu/sph/departments/global-health/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-biology-home": {
+  "title": "Department of Cancer Biology: homepage",
+  "url": "https://www.dana-farber.org/research/departments-centers/cancer-biology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-dana-farber-data-science-home": {
+  "title": "Department of Data Science: homepage",
+  "url": "https://www.dana-farber.org/research/departments-centers/data-science",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-hsph-molecular-metabolism-home": {
+  "title": "Department of Molecular Metabolism (Harvard HSPH): homepage",
+  "url": "https://hsph.harvard.edu/department/molecular-metabolism/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-applied-math-home": {
+  "title": "Applied Mathematics (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/applied-mathematics",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-applied-physics-home": {
+  "title": "Applied Physics (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/applied-physics",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-bioengineering-home": {
+  "title": "Bioengineering (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/bioengineering",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-cs-home": {
+  "title": "Computer Science (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/computer-science",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-ece-home": {
+  "title": "Electrical and Computer Engineering (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/electrical-computer-engineering",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-ese-home": {
+  "title": "Environmental Science and Engineering (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/environmental-science-engineering",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-harvard-seas-msme-home": {
+  "title": "Materials Science and Mechanical Engineering (Harvard SEAS): homepage",
+  "url": "https://seas.harvard.edu/materials-science-mechanical-engineering",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mit-dusp-home": {
+  "title": "Department of Urban Studies and Planning (DUSP): homepage",
+  "url": "https://dusp.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-mes-home": {
+  "title": "Department of Marine and Environmental Sciences: homepage",
+  "url": "https://cos.northeastern.edu/marine-environmental-sciences/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-pharm-sci-home": {
+  "title": "Department of Pharmaceutical and Biomedical Sciences: homepage",
+  "url": "https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-and-biomedical-sciences/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-tufts-neuroscience-home": {
+  "title": "Department of Neuroscience: homepage",
+  "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/neuroscience",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-tufts-phcm-home": {
+  "title": "Department of Public Health & Community Medicine: homepage",
+  "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/public-health-community-medicine",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-biology-home": {
+  "title": "Department of Biology (UMass Boston): homepage",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/biology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-chemistry-home": {
+  "title": "Department of Chemistry: homepage",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/chemistry/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-engineering-home": {
+  "title": "Department of Engineering: homepage",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/engineering/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-mathematics-home": {
+  "title": "Department of Mathematics: homepage",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/mathematics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-physics-home": {
+  "title": "Department of Physics (UMass Boston): homepage",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/physics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ }
+}

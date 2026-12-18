@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An interdisciplinary program at Harvard SEAS that studies natural environmental systems, how human activity disturbs them, and the technology needed to repair the damage.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-seas-ese-home",
+        "locator": "Homepage, opening paragraph of body text (the first under the heading \"Environmental Science & Engineering\"), beginning \"Environmental Science and\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://seas.harvard.edu/environmental-science-engineering",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

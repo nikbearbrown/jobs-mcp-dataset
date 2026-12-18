@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A department aiming to improve health worldwide by developing physical therapy, movement and rehabilitation science leaders through cross-professional hands-on education, translational research and clinical practice.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-pt-home",
+        "locator": "Homepage, opening paragraph of body text (the first under the heading \"Leading innovation, education, and research in human movement and rehabilitation sciences.\"), beginning \"The main focus\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/",
@@ -197,7 +202,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

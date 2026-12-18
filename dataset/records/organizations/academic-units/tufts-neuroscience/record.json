@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A department that coordinates neuroscience education and research programs, with the training of graduate students and postdoctoral fellows at the center of its work.",
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-neuroscience-home",
+        "locator": "Homepage, 13th paragraph of body text (the first under the heading \"Committed to Training Future Neuroscientists\"), beginning \"The Department of\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://medicine.tufts.edu/about/departments-offices/academic-departments/neuroscience",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
