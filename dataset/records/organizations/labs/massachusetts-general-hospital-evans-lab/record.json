@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab developing optical tools and bringing them into clinical use, using spectroscopy, imaging and microscopy to detect and measure what is otherwise invisible.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-massachusetts-general-hospital-evans-lab",
+        "locator": "Lab page, first paragraph under the heading \"Conor Evans, PhD\", beginning \"The Evans Lab\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://wellman.massgeneral.org/conor_evans",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

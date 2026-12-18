@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group developing new music technologies, including expressive performance instruments, music-making tools for young people, musical AI, sound for wellbeing and collaborative city-scale works.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-opera-of-the-future-overview",
+        "locator": "Overview page, fourth paragraph under the heading \"Exploring the future of music through AI, multisensory expression, creativity, and sonic healing.\", beginning \"The Opera of\" (its first sentence)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/opera-of-the-future/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

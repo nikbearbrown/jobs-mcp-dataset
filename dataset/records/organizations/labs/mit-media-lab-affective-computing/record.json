@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group combining artificial intelligence and digital health with the study of human flourishing to improve people's lives.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-affective-computing-overview",
+        "locator": "Overview page, first paragraph of the group's overview text (after the \"In this Group:\" and \"Group Contact:\" labels; the image-credit and caption paragraphs above it are not counted), beginning \"The Affective Computing\" (under the h1 heading \"Advancing human wellbeing by developing new ways to communicate, understand, and respond to emotion\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/affective-computing/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

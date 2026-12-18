@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how polyomaviruses rewire the regulatory networks of host cells to cause cancer, and looking for ways to treat Merkel cell carcinoma.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-james-decaprio-lab-home",
+        "locator": "Homepage, first paragraph under the heading \"Discovering Cancer Mechanisms Through Tumor Viruses\", beginning \"The DeCaprio Lab\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/decapriolab/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

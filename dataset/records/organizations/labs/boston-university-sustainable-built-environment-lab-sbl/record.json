@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying extreme heat resilience in cities, indoor air quality in homes and schools, and the energy transition in the built environment.",
+    "evidence": [
+      {
+        "source_id": "org-page-boston-university-sustainable-built-environment-lab-sbl-home",
+        "locator": "Homepage, first paragraph under the heading \"Home\", beginning \"Welcome to the\" (its second sentence)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://sites.bu.edu/fabian/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

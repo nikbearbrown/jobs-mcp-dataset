@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying heart and lung allotransplantation and xenotransplantation in large-animal models.",
+    "evidence": [
+      {
+        "source_id": "lab-site-mass-general-brigham-allan-lab",
+        "locator": "Homepage, text block (an <h2> element, below the h5 label \"Our Mission\") under the heading \"The Madsen-Allan Laboratory in the Center for Transplantation Sciences (CTS)\", beginning \"Our laboratory in\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://madsen-allan-lab.mgh.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

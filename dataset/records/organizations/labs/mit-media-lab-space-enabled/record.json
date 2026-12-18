@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group working to widen the use of space technologies, such as satellite earth observation, in support of the UN Sustainable Development Goals.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-space-enabled-overview",
+        "locator": "Overview page, fourth paragraph under the heading \"Advancing justice in Earth's complex systems using designs enabled by space\", beginning \"The mission of\" (its third and fifth sentences)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/space-enabled/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

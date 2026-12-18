@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group inventing personalized AI systems, grounded in psychology and behavioral science, that help people learn, think critically, make decisions and grow personally.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-cyborg-psychology-overview",
+        "locator": "Overview page, first paragraph under the heading \"Our Research Approach:\", beginning \"We invent personalized\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/cyborg-psychology/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how cellular and extracellular tRNA-derived small RNAs are regulated and act in heart, metabolic and neurodegenerative diseases, aiming toward diagnostics and therapies.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-li-tdr-lab-guoping-li-phd-home",
+        "locator": "Homepage, first paragraph under the heading \"Transfer RNA-derived small RNAs in health and disease\", beginning \"My research program\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://tdrlab.mgh.harvard.edu/research/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

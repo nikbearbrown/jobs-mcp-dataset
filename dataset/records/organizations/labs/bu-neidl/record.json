@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A laboratory where virologists, microbiologists and other scientists study emerging infectious diseases, aiming to predict, detect and respond to them promptly.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-neidl-home",
+        "locator": "Homepage, first paragraph under the heading \"Cutting-Edge Research for Global Health\", beginning \"At Boston University’s\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/neidl/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
