@@ -1,0 +1,52 @@
+{
+  "receipt": "91b-lab-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1a278d2538f28a02a28755e442110631d56d769b",
+  "batch": "review/batches/2026-12-18/91b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "org-page-mit-media-lab-sculpting-evolution-overview": {
+      "url": "https://www.media.mit.edu/groups/sculpting-evolution/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (overview page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-umass-boston-ssl-home": {
+      "url": "https://www.umb.edu/ssl/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph and the heading above it) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 17:41:34 UTC (HTTP 200; html sha256 48303693a3982f36…)",
+    "Live page fetched with curl 2026-12-18 17:42:02 UTC (HTTP 200; html sha256 5359421f7c91c158…)"
+  ],
+  "review": "Two batch 91 lab descriptions rejected for wording, re-proposed with that reviewer's sentences and accepted by a second, different reviewer who refetched both pages.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-media-lab-sculpting-evolution",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-sculpting-evolution/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Overview page, div.main-copy second paragraph beginning \"Our laboratory seeks\" (last paragraph before h2 \"Sculpting Evolution in the news\")"
+    },
+    {
+      "record_id": "umass-boston-ssl",
+      "record_path": "dataset/records/organizations/labs/umass-boston-ssl/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage main content, h2 \"Pursuing Climate Justice\" and the first body paragraph directly under it, beginning \"The Sustainable Solutions\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/91b-lab-description-reworded/held.json"
+}
