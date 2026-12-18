@@ -1,0 +1,117 @@
+{
+  "receipt": "93b-lab-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6c40fa121bfdaa349670e2252ae43114252a7674",
+  "batch": "review/batches/2026-12-18/93b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-dana-farber-cancer-institute-joseph-mancias-lab": {
+      "url": "https://labs.dana-farber.org/manciaslab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first paragraph under the heading \"Welcome to the Mancias Lab\") only; no street address, room, phone or other page text."
+    },
+    "org-page-harvard-gsd-vibe-home": {
+      "url": "https://research.gsd.harvard.edu/vibelab/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage h4 text block (no h1–h3 heading above it)) only; no other page text."
+    },
+    "org-page-mass-general-brigham-bo-xia-lab-home": {
+      "url": "https://www.boxialab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage second paragraph (no h1–h3 heading above it)) only; no other page text."
+    },
+    "org-page-massachusetts-general-hospital-castro-lab-home": {
+      "url": "https://csb.mgh.harvard.edu/cesar_castro",
+      "reuse": "Name, link and a short paraphrased self-description (lab page first paragraph under the heading \"Castro Lab\") only; no other page text."
+    },
+    "org-page-mit-media-lab-camera-culture-overview": {
+      "url": "https://www.media.mit.edu/groups/camera-culture/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (overview page, first and second paragraphs of the group's overview text after the \"Group Contact:\" label) only; no other page text."
+    },
+    "org-page-mit-media-lab-signal-kinetics-overview": {
+      "url": "https://www.media.mit.edu/groups/signal-kinetics/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (overview page, first paragraph of the group's overview text after the \"Group Contact:\" label) only; no other page text."
+    },
+    "org-page-mit-sloan-cryptoeconomics-home": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/cryptoeconomics-lab/welcome-mit-cryptoeconomics-lab",
+      "reuse": "Name, link and a short paraphrased self-description (welcome page first paragraph under the heading \"MIT Cryptoeconomics Lab\" and the second paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 17:42:43 UTC (HTTP 200; html sha256 857164c1b8b9c726…)",
+    "Live page fetched with curl 2026-12-18 17:42:47 UTC (HTTP 200; html sha256 e63f0ae90c136a13…)",
+    "Live page fetched with curl 2026-12-18 17:42:54 UTC (HTTP 200; html sha256 f061d6843bda6450…)",
+    "Live page fetched with curl 2026-12-18 17:43:09 UTC (HTTP 200; html sha256 5d675785252428eb…)",
+    "Live page fetched with curl 2026-12-18 17:43:23 UTC (HTTP 200; html sha256 9f49dc8c96e14a7a…)",
+    "Live page fetched with curl 2026-12-18 17:43:29 UTC (HTTP 200; html sha256 1eeeffe86ce9b1ed…)",
+    "Live page fetched with curl 2026-12-18 17:43:31 UTC (HTTP 200; html sha256 b494993d817661e5…)"
+  ],
+  "review": "Lines rejected for wording in an earlier review, re-proposed with that reviewer's sentences and accepted by a third, different reviewer who refetched every page.",
+  "counts": {
+    "proposed": 7,
+    "accepted_and_applied": 7,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "dana-farber-cancer-institute-joseph-mancias-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-joseph-mancias-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph under the h3 heading \"Welcome to the Mancias Lab\", beginning \"The Mancias Lab,\""
+    },
+    {
+      "record_id": "harvard-gsd-vibe",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-vibe/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, the single <h4> text block (no h1–h3 on the page), beginning \"The Laboratory for\""
+    },
+    {
+      "record_id": "mass-general-brigham-bo-xia-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bo-xia-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second body paragraph (after \"JOIN US!\"; no heading elements on the page), beginning \"The Xia Lab\""
+    },
+    {
+      "record_id": "massachusetts-general-hospital-castro-lab",
+      "record_path": "dataset/records/organizations/labs/massachusetts-general-hospital-castro-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Lab page, first non-empty paragraph under the h3 heading \"Castro Lab\" (after the bio link and phone/email lines), beginning \"Our lab conducts\""
+    },
+    {
+      "record_id": "mit-media-lab-camera-culture",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-camera-culture/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Overview page, overview text <p> 1 second sentence (\"The goal is to create…\") and <p> 2 first sentence (\"The group conducts…\"), after the \"In this Group:\" and \"Group Contact:\" labels; image-credit/caption paragraphs not counted"
+    },
+    {
+      "record_id": "mit-media-lab-signal-kinetics",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-signal-kinetics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Overview page, first overview paragraph after the \"In this Group:\" and \"Group Contact:\" labels (image-credit paragraphs not counted), beginning \"The Signal Kinetics\""
+    },
+    {
+      "record_id": "mit-sloan-cryptoeconomics",
+      "record_path": "dataset/records/organizations/labs/mit-sloan-cryptoeconomics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Welcome page, first paragraph under the h1 \"MIT Cryptoeconomics Lab\" (after the lab menu), beginning \"The objective of\", and the second paragraph, beginning \"Cryptoeconomics brings together\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/93b-lab-description-reworded/held.json"
+}
