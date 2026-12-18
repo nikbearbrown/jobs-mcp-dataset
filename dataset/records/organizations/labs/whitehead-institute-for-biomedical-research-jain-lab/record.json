@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab developing biochemical and biophysical methods to study how membrane-free compartments in cells, such as RNA granules, self-organize, function and go wrong in disease.",
+    "evidence": [
+      {
+        "source_id": "org-page-whitehead-institute-for-biomedical-research-jain-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 18:05 UTC: Home page, third non-empty paragraph, under the H1 heading \"How do cells stay organized?\", beginning \"We study how\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.ajainlab.org/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

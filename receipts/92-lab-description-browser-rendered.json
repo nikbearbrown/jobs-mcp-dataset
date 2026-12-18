@@ -1,0 +1,925 @@
+{
+  "receipt": "92-lab-description-browser-rendered",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "ebacda78d9a25ba9770524c324c6b37a0561bcd3",
+  "batch": "review/batches/2026-12-18/92-lab-description-browser-rendered",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-beth-israel-deaconess-medical-center-heng-lab": {
+      "url": "https://research.bidmc.org/janheng",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph beginning \"Our research programs\") only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-kahn-lab": {
+      "url": "https://research.bidmc.org/barbara-kahn",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage heading sentence beginning \"At The Kahn Lab\" and the list under \"Our research interests include:\") only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-gabrieli-lab": {
+      "url": "https://gablab.mit.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page H2 heading named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-ebong-laboratory": {
+      "url": "https://ebonglab.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-plasticity-in-neurodevelopme": {
+      "url": "https://www.plasticityinneurodevelopmentlab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page H3 text block named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-reid-lab": {
+      "url": "https://reid-lab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-social-development-and-wellb": {
+      "url": "https://www.socialdevlab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-tian-research-laboratory": {
+      "url": "https://tianlab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-vahabikashi-lab": {
+      "url": "https://www.vahabikashilab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph and goal lines named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-h-3": {
+      "url": "https://www.ringel-lab.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-whitehead-institute-for-biomedical-research-li-lab": {
+      "url": "https://lilab.wi.mit.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
+    },
+    "lab-site-mass-general-brigham-borges-lab": {
+      "url": "https://borgeslab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage heading beginning \"Our lab investigates\" and the paragraph beginning \"We develop innovative\"); no other page text or media."
+    },
+    "lab-site-mass-general-brigham-genital-tract-biology-research-lab": {
+      "url": "https://fichorovalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage first two items under \"OUR MISSION\"); no other page text or media."
+    },
+    "lab-site-mass-general-brigham-kahle-lab": {
+      "url": "https://www.kahlelab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage paragraphs beginning \"The Kahle Lab conducts\" and \"We are interested in\", under \"About Our Research\"); no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-rezende-lab": {
+      "url": "https://rezendelab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage paragraphs beginning \"THE GUT-BRAIN CONNECTION\" and \"A shift in\"); no other page text or media."
+    },
+    "lab-site-mass-general-brigham-solt-laboratory": {
+      "url": "https://www.soltlab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-the-dwyer-lab": {
+      "url": "https://dwyerlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-hollenhorst-laboratory": {
+      "url": "https://hollenhorst.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-laboratory-for-emotion-and-social-n": {
+      "url": "https://holtlab.wixsite.com/esnlab",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page rich-text block named in the locator, read in a browser); no other page text or media."
+    },
+    "lab-site-mass-general-brigham-vesela-kovacheva-lab": {
+      "url": "https://kovachevalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no street address, room, other page text, contact details or media."
+    },
+    "org-page-beth-israel-deaconess-medical-center-snyder-lab-home": {
+      "url": "https://research.bidmc.org/brian-snyder",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-david-barbie-lab-home": {
+      "url": "https://labs.dana-farber.org/barbielab/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-david-liu-lab-home": {
+      "url": "https://liulab.dana-farber.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-gabriel-griffin-lab-research": {
+      "url": "https://griffin-lab.dana-farber.org/research.html",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraphs named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-haribabu-arthanari-lab-home": {
+      "url": "https://labs.dana-farber.org/artlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-jennifer-brown-lab-home": {
+      "url": "https://labs.dana-farber.org/brownlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page mission list items and H1 title named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-kai-wucherpfennig-lab-home": {
+      "url": "https://labs.dana-farber.org/t-cells-treating-cancer/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-margaret-a-shipp-lab-home": {
+      "url": "https://shipplab.dana-farber.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-myles-brown-lab-home": {
+      "url": "https://labs.dana-farber.org/mylesbrownlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-r-coleman-lindsley-lab-home": {
+      "url": "https://labs.dana-farber.org/lindsleylab/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-ravindra-uppaluri-lab-home": {
+      "url": "https://uppalurilab.dana-farber.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-rizwan-romee-lab-home": {
+      "url": "https://romeelab.dana-farber.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-sarah-hill-lab-home": {
+      "url": "https://hilllab.dana-farber.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-harvard-chen-lab-home": {
+      "url": "https://www.insitubiology.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph and the H4 heading above it named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-harvard-whited-lab-about": {
+      "url": "https://www.whitedlab.com/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-bar-peled-lab-research": {
+      "url": "https://www.barpeledlab.org/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-cynthia-morton-lab-home": {
+      "url": "https://mortonlab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-hwang-lab-home": {
+      "url": "https://whwanglab.mgh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-jan-lab-home": {
+      "url": "https://www.janlabmgh.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page H4 text block named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-laboratory-for-bio-micro-devices-research": {
+      "url": "https://jonaslab.bwh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-lai-lab-research": {
+      "url": "https://www.lai-lab.com/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page H4 heading and project headings named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-mansour-lab-research": {
+      "url": "https://mansourlab.com/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page H1 heading and paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-neuroscience-statistics-research-lab-home": {
+      "url": "https://www.neurostat.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-ogino-lab-home": {
+      "url": "https://oginolab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-ott-lab-research": {
+      "url": "https://ottlab.org/our-science",
+      "reuse": "Name, link and a short paraphrased self-description (Our Science page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-sen-lab-home": {
+      "url": "https://senlab.mgh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-shin-lab-research": {
+      "url": "https://www.suryonshin.com/research-1",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-stern-lab-research": {
+      "url": "https://sternlab.bwh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-stott-lab-home": {
+      "url": "https://stottlab.massgeneral.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-tesfaigzi-lab-overview": {
+      "url": "https://tesfaigzi.bwh.harvard.edu/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (Overview page paragraphs named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-translational-neuro-oncology-lab-home": {
+      "url": "https://cahill.mgh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page H1 text block named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-van-galen-lab-home": {
+      "url": "https://vangalenlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-vazquez-garcia-laboratory-home": {
+      "url": "https://ivazquez.github.io/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mass-general-brigham-wein-lab-research": {
+      "url": "https://weinlab.mgh.harvard.edu/research-projects/",
+      "reuse": "Name, link and a short paraphrased self-description (Research Projects page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mit-dusp-colab-about": {
+      "url": "https://www.colab.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mit-dusp-political-economy-lab-home": {
+      "url": "https://www.politicaleconomylab.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mit-jones-lab-at-mit-home": {
+      "url": "https://www.thejoneslaboratory.com/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page H4 heading and the first two paragraphs under it, named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-collaborative-social-systems-lab-home": {
+      "url": "https://www.christophriedl.net/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-day-laboratory-home": {
+      "url": "https://daylab.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-hughes-lab-home": {
+      "url": "https://hugheslab.squarespace.com/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-mattos-laboratory-home": {
+      "url": "https://mattoslab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-mhealth-research-group-home": {
+      "url": "https://www.mhealthgroup.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-reality-design-lab-home": {
+      "url": "https://realitydesign.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph and research-focus list named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-saavedra-laboratory-of-host-microbe-interactions-home": {
+      "url": "https://www.saavedralab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-sustainability-science-lab-research": {
+      "url": "https://www.sustainabilitysciencelab.org/research.html",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-technology-equity-and-accessibility-lab-home": {
+      "url": "https://tealab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-northeastern-university-weng-laboratory-home": {
+      "url": "https://wenglab.net/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-whitehead-institute-for-biomedical-research-jain-lab-home": {
+      "url": "https://www.ajainlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page read in a browser 2026-12-18 17:41 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:42 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:43 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:43 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:44 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:45 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:46 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:47 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:47 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:48 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:48 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:49 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:49 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:50 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:51 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:52 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:52 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:53 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:54 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page rendered in a browser 2026-12-18 17:54 UTC",
+    "Live page rendered in a browser 2026-12-18 17:55 UTC",
+    "Live page rendered in a browser 2026-12-18 17:55 UTC (a same-site page linked from the record's homepage, read in the same browser session)",
+    "Live page rendered in a browser 2026-12-18 17:56 UTC",
+    "Live page rendered in a browser 2026-12-18 17:56 UTC (scripts required on the record's homepage, where curl showed no paragraph text; this linked same-site page was then read in the same browser session)",
+    "Live page rendered in a browser 2026-12-18 17:57 UTC",
+    "Live page rendered in a browser 2026-12-18 17:58 UTC",
+    "Live page rendered in a browser 2026-12-18 17:58 UTC (scripts required on the record's homepage, where curl showed no paragraph text; this linked same-site page was then read in the same browser session)",
+    "Live page rendered in a browser 2026-12-18 17:59 UTC",
+    "Live page rendered in a browser 2026-12-18 17:59 UTC (a same-site page linked from the record's homepage, read in the same browser session)",
+    "Live page rendered in a browser 2026-12-18 17:59 UTC; final URL https://www.thejoneslaboratory.com/ (the record's website_url without the trailing slash)",
+    "Live page rendered in a browser 2026-12-18 18:00 UTC",
+    "Live page rendered in a browser 2026-12-18 18:00 UTC (a same-site page linked from the record's homepage, read in the same browser session); the record's website_url https://lmrt.mit.edu/ redirected to https://www.lmrt.mit.edu/",
+    "Live page rendered in a browser 2026-12-18 18:01 UTC",
+    "Live page rendered in a browser 2026-12-18 18:02 UTC",
+    "Live page rendered in a browser 2026-12-18 18:03 UTC",
+    "Live page rendered in a browser 2026-12-18 18:03 UTC; final URL https://www.saavedralab.com/ (the record's website_url without the trailing slash)",
+    "Live page rendered in a browser 2026-12-18 18:04 UTC",
+    "Live page rendered in a browser 2026-12-18 18:04 UTC (scripts required on the record's homepage, where curl showed no paragraph text; this linked same-site page was then read in the same browser session)",
+    "Live page rendered in a browser 2026-12-18 18:05 UTC"
+  ],
+  "review": "Lab description for labs whose earlier holds said the page needed scripts. The proposer read each page in a browser; two separate reviewers split the 74 lines, refetched every page and found the cited text in the served HTML of every cited page, so the release notes were corrected. 68 accepted (6 with reviewer locators), 6 rejected for wording (re-proposed as 92b). Reuse lines of 20 reused sources widened to name the text used.",
+  "counts": {
+    "proposed": 74,
+    "accepted_and_applied": 68,
+    "held_by_reviewer": 6,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center-heng-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-heng-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:41 UTC: Home page, first paragraph under the heading \"Bridging the gap between molecular biology and clinical utility\" (the third non-empty <p> in document order), beginning \"Our research programs\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-kahn-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-kahn-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:42 UTC: Home page, the sentence set as an H2 heading under the H1 \"Welcome to the Kahn Lab!\", beginning \"At The Kahn\", together with the H4 list items under the heading \"Our research interests include:\" (headings, not <p> elements)"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-snyder-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-snyder-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:42 UTC: Home page, first body paragraph under the H3 heading \"Snyder Orthopaedic Biomechanics and Imaging Research Group\" (below the H2 \"Team\"; the second non-empty <p>), beginning \"Under the leadership\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-barbie-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-barbie-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:43 UTC: Home page, second non-empty paragraph under the H1 heading \"Barbie Lab\" (the first is the welcome line), beginning \"Our laboratory is\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-liu-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-liu-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:43 UTC: Home page, text block under the H2 heading \"Mission\" (in a text block, not a <p> element), beginning \"To improve patient\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-gabriel-griffin-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-gabriel-griffin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:43 UTC: Research page (linked from the homepage, whose rendered body has only a tagline), first and second text blocks under the heading \"Research in the Griffin Lab\" (text blocks, not <p> elements), beginning \"Our lab seeks\" and \"To achieve this\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-haribabu-arthanari-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-haribabu-arthanari-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:44 UTC: Home page, first paragraph under the H1 heading \"Welcome to the Arthanari Lab\", beginning \"Protein-Protein Interactions (PPIs)\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-jennifer-brown-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-jennifer-brown-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:44 UTC: Home page, first two list items under the H3 heading \"Our Mission\" (below the H1 \"CLL Center Biorepository and Translational Laboratory\"), beginning \"To achieve cure\" and \"To better understand\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kai-wucherpfennig-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kai-wucherpfennig-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:44 UTC: Home page, first paragraph under the H3 heading \"Innovative Research in Cancer Immunology\", beginning \"We study the\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-margaret-a-shipp-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-margaret-a-shipp-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:44 UTC: Home page, first text block under the H2 heading \"Welcome to the Shipp Lab\" (in a text block, not a <p> element), beginning \"The Shipp Laboratory\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-myles-brown-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-myles-brown-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:45 UTC: Home page, first paragraph under the H2 heading \"Center for Functional Cancer Epigenetics\", beginning \"The focus of\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-r-coleman-lindsley-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-r-coleman-lindsley-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:45 UTC: Home page, first body paragraph under the H1 heading \"Welcome to the Lindsley Lab\" (the fourth non-empty <p>; the first three are link lines), beginning \"The Lindsley Lab\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ravindra-uppaluri-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ravindra-uppaluri-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:45 UTC: Home page, first and second text blocks under the H2 heading \"Uppaluri Lab for Head and Neck Cancer Research\" (text blocks, not <p> elements), beginning \"The goal of\" and \"We study the\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rizwan-romee-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rizwan-romee-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:46 UTC: Home page, first text block under the H2 heading \"Welcome to the Romee Lab for Immune Cell Gene Manipulation and Therapy\" (in a text block, not a <p> element), beginning \"Research focus of\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-sarah-hill-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-sarah-hill-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:46 UTC: Home page, third and fourth text blocks under the H2 heading \"Welcome to the Hill Lab\" (text blocks, not <p> elements), beginning \"In pursuit of\" and \"We utilize molecular/cellular\""
+    },
+    {
+      "record_id": "harvard-chen-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-chen-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:46 UTC: Home page, tenth non-empty paragraph (the first after the nine dated news items), under the H4 heading \"We are interested in decoding the spatial organization and temporal dynamics of complex tissues.\" (below the H1 \"Featured Publications\"), beginning \"Our laboratory, at\""
+    },
+    {
+      "record_id": "harvard-whited-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-whited-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:47 UTC: About page (linked from the homepage, whose rendered body has only a tagline), first text block under the H2 heading \"EXPLORING THE BASIC BIOLOGY OF SALAMANDER LIMB REGENERATION\" (in a text block, not a <p> element), beginning \"Humans and other\""
+    },
+    {
+      "record_id": "mass-general-brigham-bar-peled-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bar-peled-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:48 UTC: Research page (linked from the homepage, whose rendered body has only a tagline), the block quotation under the H1 heading \"research\", beginning \"Research in our\""
+    },
+    {
+      "record_id": "mass-general-brigham-borges-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-borges-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:48 UTC: Home page, the H3 heading \"Our lab investigates how innate immunity impacts transplant outcomes\" together with the third non-empty paragraph, beginning \"We develop innovative\""
+    },
+    {
+      "record_id": "mass-general-brigham-cynthia-morton-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-cynthia-morton-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:48 UTC: Home page, third non-empty paragraph under the H1 heading \"Welcome to Morton Laboratory!\", beginning \"At the Morton\""
+    },
+    {
+      "record_id": "mass-general-brigham-genital-tract-biology-research-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-genital-tract-biology-research-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:49 UTC: Home page, second and third non-empty paragraphs under the H1 heading \"OUR MISSION\", beginning \"To advance medical\" and \"To improve reproductive\""
+    },
+    {
+      "record_id": "mass-general-brigham-hwang-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hwang-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:49 UTC: Home page, fifth non-empty paragraph (the first body paragraph after the four items under the H3 heading \"RECENT HIGHLIGHTS\"; site heading \"Laboratory for Spatial and Systems Oncology\"), beginning \"The Hwang Laboratory\""
+    },
+    {
+      "record_id": "mass-general-brigham-jan-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-jan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:50 UTC: Home page, the text block set in an H4 element under the H1 heading \"Welcome to the Jan Lab\", beginning \"We use targeted\""
+    },
+    {
+      "record_id": "mass-general-brigham-kahle-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kahle-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:50 UTC: Home page, the first and second paragraphs under the H1 heading \"About Our Research\", beginning \"The Kahle Lab conducts\" and \"We are interested in\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-bio-micro-devices/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:51 UTC: Research page (linked from the homepage, whose rendered body has no paragraph text), first paragraph under the H1 heading \"Research\", beginning \"Our lab is\""
+    },
+    {
+      "record_id": "mass-general-brigham-lai-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-lai-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:51 UTC: Research page (linked from the homepage, whose rendered body has only a tagline and contact block), the H4 heading beginning \"Cutting-edge pulmonary research\", together with the project headings under the H1 \"Our Projects\""
+    },
+    {
+      "record_id": "mass-general-brigham-mansour-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mansour-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:51 UTC: Research page (linked from the homepage, whose rendered body has only headings), the H1 heading beginning \"The Mansour Lab Explores\", together with the first paragraph, beginning \"Our goals are\""
+    },
+    {
+      "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-neuroscience-statistics-research-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:52 UTC: Home page, third non-empty paragraph under the H1 heading \"Welcome to NSRL @ MIT\" (after the \"RESEARCH\" and \"Neural Signal Processing Algorithms\" label lines), beginning \"Recent technological and\""
+    },
+    {
+      "record_id": "mass-general-brigham-ogino-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-ogino-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:52 UTC: Home page, fourth non-empty paragraph, beginning \"After contributing to\""
+    },
+    {
+      "record_id": "mass-general-brigham-ott-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-ott-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:52 UTC: Our Science page (linked from the homepage, whose rendered body has only the title), first paragraph under the H1 heading \"OTT LAB\", beginning \"Mutations in cancer\""
+    },
+    {
+      "record_id": "mass-general-brigham-rezende-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rezende-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:53 UTC: Home page, third and fourth non-empty paragraphs, beginning \"THE GUT-BRAIN CONNECTION\" and \"A shift in\""
+    },
+    {
+      "record_id": "mass-general-brigham-sen-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-sen-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:53 UTC: Home page, first paragraph under the H3 heading \"Epigenetic Regulation of Immune Dysfunction\", beginning \"Dysfunction of the\""
+    },
+    {
+      "record_id": "mass-general-brigham-shin-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-shin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:54 UTC: Research page (linked from the homepage, whose rendered body has only news), the paragraph directly under the H2 heading \"Shin Laboratory\" (the third non-empty <p> in document order), beginning \"The Shin Lab uses a multi-disciplinary approach\""
+    },
+    {
+      "record_id": "mass-general-brigham-solt-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-solt-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:54 UTC: Home page, sixth non-empty paragraph, under the H3 heading \"How does general anesthesia work?\", beginning \"Our research focuses\""
+    },
+    {
+      "record_id": "mass-general-brigham-stern-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-stern-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:55 UTC: Research page (linked from the homepage, whose rendered body has only a tagline), second non-empty paragraph under the H1 heading \"RESEARCH\", beginning \"We focus on\""
+    },
+    {
+      "record_id": "mass-general-brigham-stott-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-stott-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:55 UTC: Home page, second non-empty paragraph under the H2 heading \"THE STOTT LABORATORY\", beginning \"The Stott laboratory\""
+    },
+    {
+      "record_id": "mass-general-brigham-tesfaigzi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-tesfaigzi-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:56 UTC: Overview page (linked from the homepage, whose rendered body has only an address block), first and second paragraphs under the H1 heading \"WHAT WE DO\", beginning \"We try to\" and \"The mission of\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-dwyer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-dwyer-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:56 UTC: Home page, fourth non-empty paragraph, beginning \"Mast cells are\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-hollenhorst-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-hollenhorst-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:56 UTC: Home page, second non-empty paragraph, beginning \"We are driven\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:56 UTC: Home page, rich-text block under the H1 heading \"Emotion & Social Neuroscience Lab\", after the director line (in a text block, not a <p> element), beginning \"Welcome to the\""
+    },
+    {
+      "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-translational-neuro-oncology-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:57 UTC: Home page, the text block set in an H1 element below the H2 \"CAHILL LAB\" and the line \"Translational Neuro-Oncology\", beginning \"We aim to\""
+    },
+    {
+      "record_id": "mass-general-brigham-van-galen-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-van-galen-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:57 UTC: Home page, fourth non-empty paragraph, beginning \"Hematopoietic stem cells\""
+    },
+    {
+      "record_id": "mass-general-brigham-vazquez-garcia-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-vazquez-garcia-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:57 UTC: Home page, second non-empty paragraph under the H1 heading \"Vazquez-Garcia Lab\", beginning \"Our lab is\""
+    },
+    {
+      "record_id": "mass-general-brigham-vesela-kovacheva-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-vesela-kovacheva-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:58 UTC: Home page, second non-empty paragraph, beginning \"Our lab uses\""
+    },
+    {
+      "record_id": "mass-general-brigham-wein-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-wein-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:58 UTC: Research Projects page (linked from the homepage, whose rendered body has only template text), first paragraph under the H2 heading \"Research Projects\", beginning \"In our aging\""
+    },
+    {
+      "record_id": "mit-dusp-colab",
+      "record_path": "dataset/records/organizations/labs/mit-dusp-colab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:59 UTC: About page (linked from the homepage), first paragraph under the H1 heading \"About Us\", beginning \"The Community Innovators\""
+    },
+    {
+      "record_id": "mit-dusp-political-economy-lab",
+      "record_path": "dataset/records/organizations/labs/mit-dusp-political-economy-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:59 UTC: Home page, first paragraph under the H1 heading \"ABOUT\", beginning \"A research group\""
+    },
+    {
+      "record_id": "mit-gabrieli-lab",
+      "record_path": "dataset/records/organizations/labs/mit-gabrieli-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:59 UTC: Home page, second non-empty paragraph (which repeats the H2 heading above it), beginning \"Our goal is\""
+    },
+    {
+      "record_id": "mit-jones-lab-at-mit",
+      "record_path": "dataset/records/organizations/labs/mit-jones-lab-at-mit/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 17:59 UTC: Home page, the H4 heading \"Computational Cancer Systems Biology\" and the first and second paragraphs under it, beginning \"We are an\" and \"Our unifying goals\""
+    },
+    {
+      "record_id": "northeastern-university-collaborative-social-systems-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-collaborative-social-systems-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:00 UTC: Home page, first text block of the main content (in a font element, not a <p> element), beginning \"Digital business transformation\""
+    },
+    {
+      "record_id": "northeastern-university-day-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-day-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:01 UTC: Home page, second and third non-empty paragraphs under the H2 heading \"Investigating the molecular role of G quadruplex DNA in genome stability and human disease\", beginning \"Our lab studies\" and \"We use a\""
+    },
+    {
+      "record_id": "northeastern-university-ebong-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ebong-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:01 UTC: Home page, second non-empty paragraph under the H3 heading \"Welcome\", beginning \"In vascular regions\""
+    },
+    {
+      "record_id": "northeastern-university-hughes-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-hughes-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:01 UTC: Home page, first paragraph under the H1 heading \"WELCOME TO THE HUGHES LAB\", beginning \"We explore the\""
+    },
+    {
+      "record_id": "northeastern-university-mattos-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-mattos-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:02 UTC: Home page, first paragraph under the H2 heading \"Our Mission\", beginning \"Understanding structural and\""
+    },
+    {
+      "record_id": "northeastern-university-mhealth-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-mhealth-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:02 UTC: Home page, first non-empty paragraph, beginning \"The mHealth Research\""
+    },
+    {
+      "record_id": "northeastern-university-plasticity-in-neurodevelopment-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-plasticity-in-neurodevelopment-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:02 UTC: Home page, the text block set in an H3 element under the H1 heading \"Welcome!\", beginning \"We’re a developmental\""
+    },
+    {
+      "record_id": "northeastern-university-reality-design-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-reality-design-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:03 UTC: Home page, first non-empty paragraph, beginning \"The Reality Design\", together with the two items under the H3 heading \"Research Focus:\""
+    },
+    {
+      "record_id": "northeastern-university-reid-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-reid-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:03 UTC: Home page, second non-empty paragraph under the H2 heading \"Research on Early & Integrated Development\", beginning \"Led by Dr.\", together with the third, under the H2 heading \"Toward Brighter Futures\", beginning \"Our mission is\""
+    },
+    {
+      "record_id": "northeastern-university-saavedra-laboratory-of-host-microbe-interactions",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-saavedra-laboratory-of-host-microbe-interactions/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:03 UTC: Home page, first paragraph under the H1 heading \"Laboratory of Cell Death & Immune Responses\", beginning \"Our research is\""
+    },
+    {
+      "record_id": "northeastern-university-social-development-and-wellbeing-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-social-development-and-wellbeing-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:03 UTC: Home page, first paragraph under the H2 heading \"The Social World of Teens\" (below the H1 \"Adolescent Development in a Social World\"), beginning \"Our work centers\""
+    },
+    {
+      "record_id": "northeastern-university-sustainability-science-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-sustainability-science-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:04 UTC: Research page (linked from the homepage, whose rendered body has only a contact block), first text block under the H2 heading \"Research\" (in a text block, not a <p> element), beginning \"The Sustainability Science\""
+    },
+    {
+      "record_id": "northeastern-university-technology-equity-and-accessibility-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-technology-equity-and-accessibility-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:04 UTC: Home page, first non-empty paragraph (above the H2 heading \"Featured Projects\"), beginning \"At the Technology,\""
+    },
+    {
+      "record_id": "northeastern-university-tian-research-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-tian-research-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:04 UTC: Home page, first paragraph under the H2 heading \"Research Interests\" (below the H1 \"Welcome to the Tian Research Lab\"), beginning \"Our research is\""
+    },
+    {
+      "record_id": "northeastern-university-vahabikashi-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-vahabikashi-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:04 UTC: Home page, third non-empty paragraph under the H3 heading \"Who We Are\" (after the \"Our Research Focus\" label line), beginning \"Our lab operates\", together with the three goal lines that follow it"
+    },
+    {
+      "record_id": "northeastern-university-weng-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-weng-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:05 UTC: Home page, first paragraph under the H3 heading \"Overview\", beginning \"Early plants began\""
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:05 UTC: Home page, second non-empty paragraph (the first body paragraph, after the affiliation line), beginning \"We investigate crosstalk\"; the nearest heading, which follows it, is the H3 \"Molecular adaptations in immune cells enabling function under stress\""
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-jain-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-jain-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:05 UTC: Home page, third non-empty paragraph, under the H1 heading \"How do cells stay organized?\", beginning \"We study how\""
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-li-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-li-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Rendered in a browser 2026-12-18 18:05 UTC: Home page, second non-empty paragraph, under the H1 heading \"Multicellular Information Processing\", beginning \"Living tissues are\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "dana-farber-cancer-institute-charlotta-lindvall-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-charlotta-lindvall-lab/record.json",
+      "verdict": "rejected",
+      "reason": "The text block says the lab's research uses technologies to extract actionable information from clinician-patient 'interactions', with the goal of scalable quality-improvement programs using NLP and deep learning. The value narrows 'interactions' to 'conversations', which the page does not say. Exact replacement (25 words; longest copied run 4, 'scalable quality improvement programs'): A computational palliative care lab using natural language processing and deep learning to extract information from interactions between clinicians and patients, toward scalable quality-improvement programs. New source: id and URL unregistered in dataset/sources.json (scheme, www and trailing slash normalised) and cited once. Re-fetched with curl (generic desktop browser User-Agent) at 2026-12-18 18:16:41 UTC: HTTP 200, no redirect, no bot check; the cited text is in the served HTML, so the browser was not needed to read it. The release note's '(scripts required ... curl showed no paragraph text)' is not true of this page; a replacement is in review-notes-a.md. description is null and not_researched at HEAD 5d6bff0, unchanged since base ebacda7; the page is the record's website_url or a same-site page linked from it."
+    },
+    {
+      "record_id": "harvard-university-liu-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-liu-research-group/record.json",
+      "verdict": "rejected",
+      "reason": "The H2 tagline says the lab integrates chemistry and evolution to illuminate biology and 'enable' new therapeutics; the three area headings are DNA-templated synthesis, protein evolution and delivery, and genome editing. 'Develop new therapies' claims more than 'enable new therapeutics'. The value also has a 5-word run when hyphens are split ('DNA-templated synthesis, protein evolution'), which is two area names and allowed, but the reordering below removes it. Exact replacement (longest copied run 4, 'chemistry and evolution to'; checked against both served and rendered text): A lab that combines chemistry and evolution to probe biology and enable new therapies, working on genome editing, DNA-templated synthesis, and protein evolution and delivery. Reused source registered at this exact URL; its reuse line must be widened (exact text in review-notes-a.md). Re-fetched with curl (generic desktop browser User-Agent) at 2026-12-18 18:16:54 UTC: HTTP 200, no redirect, no bot check; the cited text is in the served HTML, so the browser was not needed to read it; also checked in my own browser tab at 18:24:21 UTC (rendered text and positions match). The release note's '(scripts required ... curl showed no paragraph text)' is not true of this page; a replacement is in review-notes-a.md. description is null and not_researched at HEAD 5d6bff0, unchanged since base ebacda7; the page is the record's website_url or a same-site page linked from it."
+    },
+    {
+      "record_id": "mass-general-brigham-haobo-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-haobo-li-lab/record.json",
+      "verdict": "rejected",
+      "reason": "The Research page list gives three topics: RNA biology in cardiac hypertrophy and heart failure; the molecular mechanism of exercise benefits in heart and brain; and organ crosstalk in 'age- and metabolic-related disease'. The value turns the third into 'aging and metabolic disease', which makes aging itself a topic; the page names age-related disease. The cited text is in the served HTML as well as the rendered page. Exact replacement (25 words; longest copied run 4, 'organ crosstalk in age'): A lab studying RNA in heart failure and cardiac hypertrophy, how exercise benefits the heart and brain, and organ crosstalk in age-related and metabolic disease. New source: id and URL unregistered in dataset/sources.json (scheme, www and trailing slash normalised) and cited once. Re-fetched with curl (generic desktop browser User-Agent) at 2026-12-18 18:17:09 UTC: HTTP 200, no redirect, no bot check; the cited text is in the served HTML, so the browser was not needed to read it; also checked in my own browser tab at 18:24:13 UTC (rendered text and positions match). The release note's '(scripts required ... curl showed no paragraph text)' is not true of this page; a replacement is in review-notes-a.md. description is null and not_researched at HEAD 5d6bff0, unchanged since base ebacda7; the page is the record's website_url or a same-site page linked from it."
+    },
+    {
+      "record_id": "mass-general-brigham-rahimi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rahimi-lab/record.json",
+      "verdict": "rejected",
+      "reason": "The paragraph says the lab defines how allergens regulate CD4+ T cell fate and type 2 immunity in vivo, using mouse genetics, cellular immunology, microscopy and multi-omics. The content is right, but the value shares a 7-word run with the page ('CD4+ T cell fate and type 2'), confirmed against both the served and the rendered page; it copies the page's sentence frame, not only subject terms. Exact replacement (longest copied run 3, 'type 2 immune'): A lab studying how allergens shape type 2 immune responses and CD4+ T cell fates in vivo, using microscopy, mouse genetics, multi-omics and cellular immunology. Reused source registered at this exact URL; its reuse line must be widened (exact text in review-notes-a.md). Re-fetched with curl (generic desktop browser User-Agent) at 2026-12-18 18:17:22 UTC: HTTP 200, no redirect, no bot check; the cited text is in the served HTML, so the browser was not needed to read it; also checked in my own browser tab at 18:24:01 UTC (rendered text and positions match). The release note's '(scripts required ... curl showed no paragraph text)' is not true of this page; a replacement is in review-notes-a.md. description is null and not_researched at HEAD 5d6bff0, unchanged since base ebacda7; the page is the record's website_url or a same-site page linked from it."
+    },
+    {
+      "record_id": "mit-laboratory-for-multiscale-regenerative-technologies",
+      "record_path": "dataset/records/organizations/labs/mit-laboratory-for-multiscale-regenerative-technologies/record.json",
+      "verdict": "rejected",
+      "reason": "curl 18:17:34 UTC, HTTP 200 (record URL lmrt.mit.edu also checked: 1 redirect to www.lmrt.mit.edu); cited text is in the served HTML (a <p> element); no browser needed. Longest shared run: 4 (preventing understanding and treating; cancer and acquired infections). Record at HEAD: description null, not_researched, unchanged since base. REJECTED for an aim stated as fact: the cited P2 says the lab 'seek[s] to leverage these tools' for challenges 'such as preventing, understanding and treating' liver disease, cancer and acquired infections; the value says it 'applies' them. Exact replacement in notes ('seeks to apply'). Otherwise supported; homepage lmrt.mit.edu redirects 1 hop to www.lmrt.mit.edu, which links /research. New source unregistered, cited once. release_or_version: its parenthetical says curl showed no paragraph text, which my fetch contradicts; replace as in review-notes-b.md."
+    },
+    {
+      "record_id": "mit-mrl",
+      "record_path": "dataset/records/organizations/labs/mit-mrl/record.json",
+      "verdict": "rejected",
+      "reason": "curl 18:17:35 UTC, HTTP 200, no redirect, generic browser User-Agent; cited text is in the served HTML (a <p> element); no browser needed. Longest shared run: 4 (materials science and engineering; disciplinary and interdisciplinary research). Record at HEAD: description null, not_researched, unchanged since base. REJECTED for an aim stated as fact: the footer paragraph is plainly MRL's own mission statement ('The mission of the MRL is to support ..., to enable ..., to develop and sustain ... outreach programs, and to engage with industry'); the value restates all four mission items as things the lab does. Exact replacement in notes. Footer text counts here (names MRL, describes the lab); host MIT named and matches 'mit'. Reused source lab-loc-mit-mrl: widened line keeps exclusions and also covers the replacement. release_or_version: its parenthetical says curl showed no paragraph text, which my fetch contradicts; replace as in review-notes-b.md."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mass-general-brigham-kahle-lab": "Rendered in a browser 2026-12-18 17:50 UTC: Home page, the first and second paragraphs under the H1 heading \"About Our Research\", beginning \"The Kahle Lab conducts\" and \"We are interested in\"",
+    "mass-general-brigham-shin-lab": "Rendered in a browser 2026-12-18 17:54 UTC: Research page (linked from the homepage, whose rendered body has only news), the paragraph directly under the H2 heading \"Shin Laboratory\" (the third non-empty <p> in document order), beginning \"The Shin Lab uses a multi-disciplinary approach\"",
+    "mit-jones-lab-at-mit": "Rendered in a browser 2026-12-18 17:59 UTC: Home page, the H4 heading \"Computational Cancer Systems Biology\" and the first and second paragraphs under it, beginning \"We are an\" and \"Our unifying goals\"",
+    "mass-general-brigham-stern-lab": "Rendered in a browser 2026-12-18 17:55 UTC: Research page (linked from the homepage, whose rendered body has only a tagline), first paragraph under the H1 heading \"Research\" (the second non-empty <p> on the page), beginning \"We focus on\"",
+    "northeastern-university-ebong-laboratory": "Rendered in a browser 2026-12-18 18:01 UTC: Home page, first paragraph under the H3 heading \"Welcome\" (the second non-empty <p> on the page), beginning \"In vascular regions\"",
+    "mit-gabrieli-lab": "Rendered in a browser 2026-12-18 17:59 UTC: Home page, the H2 heading below the H1 \"Gabrieli Laboratory\" (its text sits in a <p> inside the H2, the second non-empty <p> on the page), beginning \"Our goal is\""
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/92-lab-description-browser-rendered/held.json"
+}

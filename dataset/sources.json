@@ -2755,7 +2755,7 @@
     "url": "https://kovachevalab.bwh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no street address, room, other page text, contact details or media."
   },
   "lab-site-mass-general-brigham-image-guided-neurosurgery-laboratory": {
     "title": "Image Guided Neurosurgery Laboratory official website",
@@ -2769,14 +2769,14 @@
     "url": "https://hollenhorst.bwh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no other page text or media."
   },
   "lab-site-mass-general-brigham-rezende-lab": {
     "title": "Rezende Lab official website",
     "url": "https://rezendelab.bwh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage paragraphs beginning \"THE GUT-BRAIN CONNECTION\" and \"A shift in\"); no other page text or media."
   },
   "lab-site-mass-general-brigham-hyun-sik-yang-lab": {
     "title": "Hyun-Sik Yang Lab official website",
@@ -2790,7 +2790,7 @@
     "url": "https://dwyerlab.bwh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no other page text or media."
   },
   "lab-site-mass-general-brigham-hero-lab": {
     "title": "Hero Lab official website",
@@ -2846,7 +2846,7 @@
     "url": "https://fichorovalab.bwh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage first two items under \"OUR MISSION\"); no other page text or media."
   },
   "lab-site-mass-general-brigham-psychiatry-neuroimaging-laboratory": {
     "title": "Psychiatry Neuroimaging Laboratory official website",
@@ -2860,7 +2860,7 @@
     "url": "https://borgeslab.mgh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage heading beginning \"Our lab investigates\" and the paragraph beginning \"We develop innovative\"); no other page text or media."
   },
   "lab-site-mass-general-brigham-laboratory-for-neuroimaging-of-coma-and": {
     "title": "Laboratory for Neuroimaging of Coma and Consciousness official website",
@@ -2979,7 +2979,7 @@
     "url": "https://holtlab.wixsite.com/esnlab",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page rich-text block named in the locator, read in a browser); no other page text or media."
   },
   "lab-site-mass-general-brigham-gazzaniga-lab": {
     "title": "Gazzaniga Lab official website",
@@ -3168,7 +3168,7 @@
     "url": "https://www.soltlab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; a short paraphrased self-description (Home page paragraph named in the locator, read in a browser); no street address, room, other page text, contact details or media."
   },
   "lab-site-mass-general-brigham-shin-lab": {
     "title": "Shin Lab official website",
@@ -3266,7 +3266,7 @@
     "url": "https://www.kahlelab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; a short paraphrased self-description (homepage paragraphs beginning \"The Kahle Lab conducts\" and \"We are interested in\", under \"About Our Research\"); no street address, room, other page text, contact details or media."
   },
   "lab-page-mass-general-brigham-tokuda-laboratory": {
     "title": "Tokuda Laboratory official website (contact/about page)",
@@ -4449,7 +4449,7 @@
     "url": "https://research.bidmc.org/janheng",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph beginning \"Our research programs\") only; no street address, room, phone or other page text."
   },
   "lab-loc-beth-israel-deaconess-medical-center-jiang-lab": {
     "title": "Jiang Lab: lab website home page",
@@ -4463,7 +4463,7 @@
     "url": "https://research.bidmc.org/barbara-kahn",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (homepage heading sentence beginning \"At The Kahn Lab\" and the list under \"Our research interests include:\") only; no street address, room, phone or other page text."
   },
   "lab-loc-beth-israel-deaconess-medical-center-kaur-lab": {
     "title": "Kaur Lab: lab website contact page",
@@ -5499,7 +5499,7 @@
     "url": "https://gablab.mit.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page H2 heading named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-mit-ibm-lab": {
     "title": "MIT-IBM Computing Research Lab: lab website home page",
@@ -5618,7 +5618,7 @@
     "url": "https://ebonglab.org/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-northeastern-university-geisinger-laboratory": {
     "title": "Geisinger Laboratory: lab website contact page",
@@ -5709,14 +5709,14 @@
     "url": "https://www.plasticityinneurodevelopmentlab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page H3 text block named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-northeastern-university-reid-lab": {
     "title": "Reid Lab: lab website home page",
     "url": "https://reid-lab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-northeastern-university-ries-lab": {
     "title": "Ries  Lab: lab website contact page",
@@ -5751,7 +5751,7 @@
     "url": "https://www.socialdevlab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-northeastern-university-sustainability-science-lab": {
     "title": "Sustainability    ​Science Lab: lab website contact page",
@@ -5793,14 +5793,14 @@
     "url": "https://tianlab.sites.northeastern.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-northeastern-university-vahabikashi-lab": {
     "title": "Vahabikashi Lab: lab website home page",
     "url": "https://www.vahabikashilab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph and goal lines named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-northeastern-university-venkatachalam-lab": {
     "title": "Venkatachalam Lab: lab website contact page",
@@ -5842,7 +5842,7 @@
     "url": "https://lilab.wi.mit.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-whitehead-institute-for-biomedical-research-sullivan": {
     "title": "Sullivan Lab: lab website home page",
@@ -6248,7 +6248,7 @@
     "url": "https://www.ringel-lab.org/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-h-4": {
     "title": "Wong Lab: lab website home page",
@@ -11030,5 +11030,341 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+  },
+  "org-page-beth-israel-deaconess-medical-center-snyder-lab-home": {
+    "title": "Snyder Lab: Home page",
+    "url": "https://research.bidmc.org/brian-snyder",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-david-barbie-lab-home": {
+    "title": "David Barbie Lab: Home page",
+    "url": "https://labs.dana-farber.org/barbielab/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-david-liu-lab-home": {
+    "title": "David Liu Lab: Home page",
+    "url": "https://liulab.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-gabriel-griffin-lab-research": {
+    "title": "Gabriel Griffin Lab: Research page",
+    "url": "https://griffin-lab.dana-farber.org/research.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraphs named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-haribabu-arthanari-lab-home": {
+    "title": "Haribabu Arthanari Lab: Home page",
+    "url": "https://labs.dana-farber.org/artlab/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-jennifer-brown-lab-home": {
+    "title": "Jennifer Brown Lab: Home page",
+    "url": "https://labs.dana-farber.org/brownlab/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page mission list items and H1 title named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-kai-wucherpfennig-lab-home": {
+    "title": "Kai Wucherpfennig Lab: Home page",
+    "url": "https://labs.dana-farber.org/t-cells-treating-cancer/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-margaret-a-shipp-lab-home": {
+    "title": "Margaret A. Shipp Lab: Home page",
+    "url": "https://shipplab.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-myles-brown-lab-home": {
+    "title": "Myles Brown Lab: Home page",
+    "url": "https://labs.dana-farber.org/mylesbrownlab/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-r-coleman-lindsley-lab-home": {
+    "title": "R. Coleman Lindsley Lab: Home page",
+    "url": "https://labs.dana-farber.org/lindsleylab/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-ravindra-uppaluri-lab-home": {
+    "title": "Ravindra Uppaluri Lab: Home page",
+    "url": "https://uppalurilab.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-rizwan-romee-lab-home": {
+    "title": "Rizwan Romee Lab: Home page",
+    "url": "https://romeelab.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-dana-farber-cancer-institute-sarah-hill-lab-home": {
+    "title": "Sarah Hill Lab: Home page",
+    "url": "https://hilllab.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-harvard-chen-lab-home": {
+    "title": "Chen Lab: Home page",
+    "url": "https://www.insitubiology.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph and the H4 heading above it named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-harvard-whited-lab-about": {
+    "title": "Whited Lab: About page",
+    "url": "https://www.whitedlab.com/about.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-bar-peled-lab-research": {
+    "title": "Bar-Peled Lab: Research page",
+    "url": "https://www.barpeledlab.org/research",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-cynthia-morton-lab-home": {
+    "title": "Cynthia Morton Lab: Home page",
+    "url": "https://mortonlab.bwh.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-hwang-lab-home": {
+    "title": "Hwang Lab: Home page",
+    "url": "https://whwanglab.mgh.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-jan-lab-home": {
+    "title": "Jan Lab: Home page",
+    "url": "https://www.janlabmgh.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page H4 text block named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-laboratory-for-bio-micro-devices-research": {
+    "title": "Laboratory for Bio-Micro Devices: Research page",
+    "url": "https://jonaslab.bwh.harvard.edu/research/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-lai-lab-research": {
+    "title": "Lai Lab: Research page",
+    "url": "https://www.lai-lab.com/research",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page H4 heading and project headings named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-mansour-lab-research": {
+    "title": "Mansour Lab: Research page",
+    "url": "https://mansourlab.com/research/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page H1 heading and paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-neuroscience-statistics-research-lab-home": {
+    "title": "Neuroscience Statistics Research Lab: Home page",
+    "url": "https://www.neurostat.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-ogino-lab-home": {
+    "title": "Ogino Lab: Home page",
+    "url": "https://oginolab.bwh.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-ott-lab-research": {
+    "title": "Ott Lab: Research page",
+    "url": "https://ottlab.org/our-science",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Our Science page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-sen-lab-home": {
+    "title": "Sen Lab: Home page",
+    "url": "https://senlab.mgh.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-shin-lab-research": {
+    "title": "Shin Lab: Research page",
+    "url": "https://www.suryonshin.com/research-1",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-stern-lab-research": {
+    "title": "Stern Lab: Research page",
+    "url": "https://sternlab.bwh.harvard.edu/research/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-stott-lab-home": {
+    "title": "Stott Lab: Home page",
+    "url": "https://stottlab.massgeneral.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-tesfaigzi-lab-overview": {
+    "title": "Tesfaigzi Lab: Overview page",
+    "url": "https://tesfaigzi.bwh.harvard.edu/overview/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Overview page paragraphs named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-translational-neuro-oncology-lab-home": {
+    "title": "Translational Neuro-Oncology Lab: Home page",
+    "url": "https://cahill.mgh.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page H1 text block named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-van-galen-lab-home": {
+    "title": "Van Galen Lab: Home page",
+    "url": "https://vangalenlab.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-vazquez-garcia-laboratory-home": {
+    "title": "Vazquez Garcia Laboratory: Home page",
+    "url": "https://ivazquez.github.io/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mass-general-brigham-wein-lab-research": {
+    "title": "Wein Lab: Research page",
+    "url": "https://weinlab.mgh.harvard.edu/research-projects/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research Projects page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mit-dusp-colab-about": {
+    "title": "Community Innovators Lab (CoLab): About page",
+    "url": "https://www.colab.mit.edu/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mit-dusp-political-economy-lab-home": {
+    "title": "Political Economy Lab: Home page",
+    "url": "https://www.politicaleconomylab.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mit-jones-lab-at-mit-home": {
+    "title": "Jones Lab at MIT: Home page",
+    "url": "https://www.thejoneslaboratory.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page H4 heading and the first two paragraphs under it, named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-collaborative-social-systems-lab-home": {
+    "title": "Collaborative Social Systems Lab: Home page",
+    "url": "https://www.christophriedl.net/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-day-laboratory-home": {
+    "title": "Day Laboratory: Home page",
+    "url": "https://daylab.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraphs named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-hughes-lab-home": {
+    "title": "Hughes Lab: Home page",
+    "url": "https://hugheslab.squarespace.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-mattos-laboratory-home": {
+    "title": "Mattos Laboratory: Home page",
+    "url": "https://mattoslab.sites.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-mhealth-research-group-home": {
+    "title": "mHealth Research Group: Home page",
+    "url": "https://www.mhealthgroup.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-reality-design-lab-home": {
+    "title": "Reality Design Lab: Home page",
+    "url": "https://realitydesign.sites.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph and research-focus list named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-saavedra-laboratory-of-host-microbe-interactions-home": {
+    "title": "Saavedra Laboratory of Host-Microbe Interactions: Home page",
+    "url": "https://www.saavedralab.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-sustainability-science-lab-research": {
+    "title": "Sustainability Science Lab: Research page",
+    "url": "https://www.sustainabilitysciencelab.org/research.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-technology-equity-and-accessibility-lab-home": {
+    "title": "Technology, Equity, and Accessibility Lab: Home page",
+    "url": "https://tealab.sites.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-northeastern-university-weng-laboratory-home": {
+    "title": "Weng Laboratory: Home page",
+    "url": "https://wenglab.net/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-whitehead-institute-for-biomedical-research-jain-lab-home": {
+    "title": "Jain Lab: Home page",
+    "url": "https://www.ajainlab.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph named in the locator, read in a browser) only; no other page text."
   }
 }

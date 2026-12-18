@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying genetic variants letting airway epithelial cells maintain their numbers and protect the lung from environmental harm, aiming at therapies for airway repair.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-tesfaigzi-lab-overview",
+        "locator": "Rendered in a browser 2026-12-18 17:56 UTC: Overview page (linked from the homepage, whose rendered body has only an address block), first and second paragraphs under the H1 heading \"WHAT WE DO\", beginning \"We try to\" and \"The mission of\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://tesfaigzi.bwh.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

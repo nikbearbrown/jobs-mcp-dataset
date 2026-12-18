@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab characterizing molecular signatures, genetic changes, survival pathways and treatment targets of aggressive B-cell lymphomas and of classical Hodgkin lymphoma, including immune evasion.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-margaret-a-shipp-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:44 UTC: Home page, first text block under the H2 heading \"Welcome to the Shipp Lab\" (in a text block, not a <p> element), beginning \"The Shipp Laboratory\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://shipplab.dana-farber.org/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

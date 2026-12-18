@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how tumor innate immunity relates to cancer development, using ex vivo tools on patient tumor samples, aiming at new immunotherapy combinations.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-david-barbie-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:43 UTC: Home page, second non-empty paragraph under the H1 heading \"Barbie Lab\" (the first is the welcome line), beginning \"Our laboratory is\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/barbielab/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

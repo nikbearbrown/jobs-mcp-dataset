@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A CLL biorepository and translational lab aiming to cure CLL through clinical testing of new therapies, and to link disease biology with clinical features.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-jennifer-brown-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:44 UTC: Home page, first two list items under the H3 heading \"Our Mission\" (below the H1 \"CLL Center Biorepository and Translational Laboratory\"), beginning \"To achieve cure\" and \"To better understand\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/brownlab/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

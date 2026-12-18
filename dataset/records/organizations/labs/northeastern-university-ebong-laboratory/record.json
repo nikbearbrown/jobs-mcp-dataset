@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab using biology, bioengineering and chemical engineering to study the endothelial cell glycocalyx and how blood-flow signals shape vascular health, atherosclerosis and related diseases.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-northeastern-university-ebong-laboratory",
+        "locator": "Rendered in a browser 2026-12-18 18:01 UTC: Home page, first paragraph under the H3 heading \"Welcome\" (the second non-empty <p> on the page), beginning \"In vascular regions\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://ebonglab.org/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

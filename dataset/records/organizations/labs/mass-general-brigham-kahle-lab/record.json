@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab combining human genetics and basic science to study brain development mechanisms behind pediatric neurosurgical conditions including congenital hydrocephalus, Chiari malformation and cerebrovascular anomalies.",
+    "evidence": [
+      {
+        "source_id": "lab-site-mass-general-brigham-kahle-lab",
+        "locator": "Rendered in a browser 2026-12-18 17:50 UTC: Home page, the first and second paragraphs under the H1 heading \"About Our Research\", beginning \"The Kahle Lab conducts\" and \"We are interested in\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.kahlelab.com/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

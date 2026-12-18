@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that aims to better understand, prevent and treat inflammatory conditions of the female reproductive tract and to support reproductive and sexual health.",
+    "evidence": [
+      {
+        "source_id": "lab-site-mass-general-brigham-genital-tract-biology-research-lab",
+        "locator": "Rendered in a browser 2026-12-18 17:49 UTC: Home page, second and third non-empty paragraphs under the H1 heading \"OUR MISSION\", beginning \"To advance medical\" and \"To improve reproductive\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://fichorovalab.bwh.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

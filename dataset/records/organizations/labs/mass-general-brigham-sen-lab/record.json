@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how T cell dysfunction is regulated in chronic viral infection and cancer and exploring epigenetic ways to engineer T cells.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-sen-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:53 UTC: Home page, first paragraph under the H3 heading \"Epigenetic Regulation of Immune Dysfunction\", beginning \"Dysfunction of the\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://senlab.mgh.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

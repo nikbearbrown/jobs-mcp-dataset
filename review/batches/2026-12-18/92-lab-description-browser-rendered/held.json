@@ -1,0 +1,26 @@
+[
+  {
+    "record_id": "mass-general-brigham-chitnis-lab",
+    "reason": "Not proposed: the homepage (https://www.tanujachitnis-tnrc.org/) and its /lab page were rendered in a browser 2026-12-18 17:48 UTC. The only descriptive text is a first-person quotation from the lab head, and /lab is a team list; no paragraph describes the lab as a whole."
+  },
+  {
+    "record_id": "mass-general-brigham-image-guided-neurosurgery-laboratory",
+    "reason": "Not proposed: the homepage and its /projects/ page were rendered in a browser 2026-12-18 17:50 UTC and show only a contact block and navigation; no paragraph says what the lab studies."
+  },
+  {
+    "record_id": "mass-general-brigham-scott-rodig-lab",
+    "reason": "Not proposed: the homepage (https://ciopath.dfci.harvard.edu/) was rendered in a browser 2026-12-18 17:53 UTC. It shows only carousel slogans and a network-membership line, with no lab-level paragraph and no About page."
+  },
+  {
+    "record_id": "mass-general-brigham-sengupta-lab",
+    "reason": "Not proposed: identity unresolved. The record's website_url (https://www.cetbwh.org/, rendered in a browser 2026-12-18 17:54 UTC) presents itself as a Center for Engineered Therapeutics and never names Sengupta, so its About text cannot safely be used as this lab's description. Keep in review until the record-to-site link is confirmed."
+  },
+  {
+    "record_id": "mit-dusp-civic-data-design",
+    "reason": "Not proposed: the homepage was rendered in a browser 2026-12-18 17:58 UTC and shows only project tiles; no About page or lab-level paragraph was found."
+  },
+  {
+    "record_id": "northeastern-university-laboratory-for-movement-neuroscience",
+    "reason": "Not proposed: the record's website_url (https://www.northeastern.edu/tuniklab/) redirected on 2026-12-18 18:02 UTC to https://tuniklab.sites.northeastern.edu/, a notice that the lab site has moved to https://movementneurosciencelab.sites.northeastern.edu/. The new site was not followed; the record's website_url needs review first."
+  }
+]

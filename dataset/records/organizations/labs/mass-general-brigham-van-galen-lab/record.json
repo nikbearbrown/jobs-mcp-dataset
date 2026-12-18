@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab combining experiments and computational methods, including single-cell sequencing, to study how aging blood stem cells can drive immune dysfunction and leukemia.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-van-galen-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:57 UTC: Home page, fourth non-empty paragraph, beginning \"Hematopoietic stem cells\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://vangalenlab.org/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

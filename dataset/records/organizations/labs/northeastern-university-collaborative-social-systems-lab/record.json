@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying the future of work, including how crowds, human teams and human-AI groups can be organized for collective intelligence.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-collaborative-social-systems-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 18:00 UTC: Home page, first text block of the main content (in a font element, not a <p> element), beginning \"Digital business transformation\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.christophriedl.net/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
