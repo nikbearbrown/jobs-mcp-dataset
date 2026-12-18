@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company that makes autonomy kits, robotic targets and autonomous ground vehicles for training and field operations.",
+    "evidence": [
+      {
+        "source_id": "startup-site-mvp-robotics",
+        "locator": "page meta description (name=\"description\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.mvprobotics.com/",
@@ -39,12 +44,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Bradford",
+      "region": "Vermont",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mvp-robotics-hq",
+        "locator": "who-we-are page, body text: \"MVP Robotics is an independent, privately held small business headquartered in Bradford, Vermont\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -209,9 +219,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

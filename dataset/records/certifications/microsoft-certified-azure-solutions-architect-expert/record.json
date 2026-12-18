@@ -35,36 +35,67 @@
       "review_status": "source_checked"
     },
     "exam_code": {
-      "value": null,
-      "evidence": [],
-      "review_status": null
+      "value": "AZ-305",
+      "evidence": [
+        {
+          "source_id": "lex-verified-microsoft-certified-azure-solutions-architect-expert",
+          "locator": "Required exams: AZ-305 (AZ-305: Designing Microsoft Azure Infrastructure Solutions)"
+        }
+      ],
+      "review_status": "source_checked"
     },
     "issuer_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "sec-789019",
+      "evidence": [
+        {
+          "source_id": "org-site-microsoft-learn-credentials",
+          "locator": "Heading \"Microsoft Credentials\"; banner link \"Microsoft\" to https://www.microsoft.com; footer \"© Microsoft 2026\""
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuer's own credentials page",
+        "method": "Issuer named on its certification program page"
       }
     },
     "renewal": {
       "value": {
-        "value": null,
-        "unit": null
+        "value": 1,
+        "unit": "years"
       },
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "evidence": [
+        {
+          "source_id": "ms-cert-renewal",
+          "locator": "Six-month renewal window: passing the assessment extends the certification one year from the expiration date; fundamentals certifications do not expire"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuing organization's official certification page (see evidence)",
+        "method": "Validity or maintenance cycle stated on the issuer page; reopened by a separate reviewer"
       }
     },
-    "eligibility": [],
+    "eligibility": [
+      {
+        "target_id": "microsoft-certified-azure-administrator-associate",
+        "jurisdiction": null,
+        "strength": "eligibility",
+        "authority": "Microsoft",
+        "effective_from": null,
+        "effective_to": null,
+        "evidence": [
+          {
+            "source_id": "lex-verified-microsoft-certified-azure-solutions-architect-expert",
+            "locator": "\"Certification prerequisites\" section: the Microsoft Certified: Azure Administrator Associate certification must be earned to become a Microsoft Certified: Azure Solutions Architect Expert; summary line \"Prerequisites: 1 certification\""
+          }
+        ],
+        "review_status": "source_checked"
+      }
+    ],
     "cost": {
       "value": {
         "amount": null,
@@ -82,14 +113,19 @@
       }
     },
     "scope": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "Design identity, governance, and monitoring solutions; Design data storage solutions; Design business continuity solutions; Design infrastructure solutions",
+      "evidence": [
+        {
+          "source_id": "ms-az-305-study-guide",
+          "locator": "study guide for Exam AZ-305, \"Skills measured as of April 17, 2026\", \"Skills at a glance\": Design identity, governance, and monitoring solutions (25–30%); Design data storage solutions (20–25%); Design business continuity solutions (15–20%); Design infrastructure solutions (30–35%)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-04-17",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuer's official exam guide or study guide (see evidence)",
+        "method": "Top-level exam domain or skill-area names for the record's exam_code, verbatim and in the issuer's order; weightings left out; reopened by a separate reviewer"
       }
     },
     "official_url": {
@@ -129,12 +165,12 @@
     "display_name": "populated",
     "description": "populated",
     "facts.issuer_name": "populated",
-    "facts.exam_code": "not_researched",
-    "facts.issuer_organization_id": "not_researched",
-    "facts.renewal": "not_researched",
-    "facts.eligibility": "not_researched",
+    "facts.exam_code": "populated",
+    "facts.issuer_organization_id": "populated",
+    "facts.renewal": "populated",
+    "facts.eligibility": "populated",
     "facts.cost": "not_researched",
-    "facts.scope": "not_researched",
+    "facts.scope": "populated",
     "facts.official_url": "populated",
     "relations": "not_researched",
     "aliases": "not_researched",

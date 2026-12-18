@@ -1,0 +1,198 @@
+{
+ "org-page-boston-municipal-research-bureau-about": {
+  "title": "Boston Municipal Research Bureau: About page",
+  "url": "https://www.bmrb.org/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-cbmm-about": {
+  "title": "Center for Brains, Minds and Machines (CBMM): About page",
+  "url": "https://cbmm.mit.edu/about.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-edgerton-about": {
+  "title": "Edgerton Center: About page",
+  "url": "https://edgerton.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+ },
+ "org-page-mit-cre-about": {
+  "title": "MIT Center for Real Estate: About page",
+  "url": "https://cre.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-dcm-about": {
+  "title": "Division of Comparative Medicine (DCM): About page",
+  "url": "https://comp-med.mit.edu/about-division-comparative-medicine",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-gse-digital-thriving-about": {
+  "title": "Center for Digital Thriving (Harvard HGSE): About page",
+  "url": "https://digitalthriving.gse.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+ },
+ "org-page-hks-ash-about": {
+  "title": "Ash Center for Democratic Governance and Innovation: About page",
+  "url": "https://ash.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-taxpayers-foundation-about": {
+  "title": "Massachusetts Taxpayers Foundation: About page",
+  "url": "https://www.masstaxpayers.org/about-mtf",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-northeastern-kostas-about": {
+  "title": "George J. Kostas Research Institute for Homeland Security: About page",
+  "url": "https://kostas.northeastern.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-lincoln-institute-about": {
+  "title": "Lincoln Institute of Land Policy: About page",
+  "url": "https://www.lincolninst.edu/about-lincoln-institute/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page \"Who We Are\" and \"Mission\" paragraphs) only; no other page text."
+ },
+ "org-page-mit-ccse-about": {
+  "title": "Center for Computational Science and Engineering (CCSE): About page",
+  "url": "https://cse.mit.edu/about-ccse/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-cctr-about": {
+  "title": "Center for Clinical and Translational Research: Who We Are page",
+  "url": "https://cctr.mit.edu/who-we-are",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Who We Are page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-cis-about": {
+  "title": "MIT Center for International Studies: About page",
+  "url": "https://cis.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page \"About\" and \"Programs & Priorities\" paragraphs) only; no other page text."
+ },
+ "org-page-harvard-hls-clp-about": {
+  "title": "Center on the Legal Profession (Harvard HLS): About page",
+  "url": "https://clp.law.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page \"Mission\" paragraph) only; no other page text."
+ },
+ "org-page-mit-ssrc-about": {
+  "title": "Sociotechnical Systems Research Center (SSRC): About page",
+  "url": "https://ssrc.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mgh-wellman-about": {
+  "title": "Wellman Center for Photomedicine: About page",
+  "url": "https://wellman.massgeneral.org/about_us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page, \"Who We Are\" opening two paragraphs) only; no other page text."
+ },
+ "org-page-mit-orc-about": {
+  "title": "Operations Research Center (ORC): About page",
+  "url": "https://orc.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+ },
+ "org-page-tufts-cspa-about": {
+  "title": "Center for State Policy Analysis: About page",
+  "url": "https://cspa.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-cs3-about": {
+  "title": "Center for Sustainability Science and Strategy (CS3): Our Purpose page",
+  "url": "https://cs3.mit.edu/centers-purpose",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Our Purpose page opening paragraph) only; no other page text."
+ },
+ "org-page-forsyth-about": {
+  "title": "ADA Forsyth Institute: About page",
+  "url": "https://forsyth.org/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-ceepr-about": {
+  "title": "Center for Energy and Environmental Policy Research (CEEPR): About page",
+  "url": "https://ceepr.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-hms-bioethics-about": {
+  "title": "Center for Bioethics (Harvard HMS): About page",
+  "url": "https://bioethics.hms.harvard.edu/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-northeastern-cyber-about": {
+  "title": "Cybersecurity and Privacy Institute: About page",
+  "url": "https://cyber.northeastern.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-wyss-about": {
+  "title": "Wyss Institute for Biologically Inspired Engineering: About page",
+  "url": "https://wyss.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph and \"Our Mission\" paragraph) only; no other page text."
+ },
+ "org-page-tufts-hnrca-about": {
+  "title": "USDA Human Nutrition Research Center on Aging: About page",
+  "url": "https://hnrca.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page \"About the Center\" paragraph) only; no other page text."
+ },
+ "org-page-ragon-about": {
+  "title": "Ragon Institute of Mass General Brigham, MIT and Harvard: About page",
+  "url": "https://ragoninstitute.org/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-imes-about": {
+  "title": "Institute for Medical Engineering and Science (IMES): About page",
+  "url": "https://imes.mit.edu/about-imes",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+ },
+ "org-page-harvard-hls-iglp-about": {
+  "title": "Institute for Global Law and Policy (Harvard HLS): About page",
+  "url": "https://iglp.law.harvard.edu/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ }
+}

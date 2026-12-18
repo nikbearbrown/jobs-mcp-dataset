@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab using chemical biology, genetics and computation in human neural cells and mice to study how neurodegenerative diseases develop.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-albers-lab",
+        "locator": "Homepage, second paragraph of body text, beginning \"In the Albers\" (under the heading \"Albers Lab\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.alberslab.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-albers-lab",
+        "locator": "footer contact line of the lab's own site, address ending \"Charlestown, MA 02129\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

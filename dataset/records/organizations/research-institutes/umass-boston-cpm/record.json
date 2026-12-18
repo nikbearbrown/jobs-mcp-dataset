@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A center devoted to improving the effectiveness, efficiency, accountability and governance of government at every level, especially state and local government.",
+    "evidence": [
+      {
+        "source_id": "org-page-umass-boston-cpm-location",
+        "locator": "Homepage, opening paragraph (under the heading \"Helping Government Work Better\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.umb.edu/cpm/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-umass-boston-cpm-location",
+        "locator": "page block headed \"Edward J. Collins, Jr. Center for Public Management\": \"Boston, MA 02125-3393\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -156,14 +166,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "umass-boston",
+      "evidence": [
+        {
+          "source_id": "org-page-umass-boston-cpm-location",
+          "locator": "page text: \"The Collins Center is one of a dozen core centers and institutes in the John W. McCormack Graduate School of Policy and Global Studies at the University of Massachusetts Boston.\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "The institute's own website (or its section of the host university's site)",
+        "method": "Host set to the university record, following the dataset convention (no research institute or lab points to a school-level record)"
       }
     },
     "research_areas": {
@@ -182,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
@@ -198,7 +213,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

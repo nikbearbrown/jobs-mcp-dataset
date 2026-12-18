@@ -1,0 +1,6 @@
+[
+ {
+  "record_id": "tufts-university",
+  "reason": "Tufts homepage links \"Tufts Careers\" to https://jobs.tufts.edu/, which timed out on 2026-12-18 from curl and from the built-in browser. Unreachable, not absent."
+ }
+]

@@ -1,0 +1,3478 @@
+{
+  "receipt": "40-role-identity-soc-45-53",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "e0cbaa4899d708b10531bc5eaf46700c24e1f2b6",
+  "batch": "review/batches/2026-12-18/40-role-identity-soc-45-53",
+  "family": "role",
+  "field": "relations",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 text database (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer re-copied O*NET 31.0 (sha256 matches) and confirmed every cited row (My Next Move = Y), target codes, no same-title row under another code, and no id collisions; re-checked at HEAD 72c819c after the batch 44/44b aliases and batch 34/35 roles landed (no alias matches a proposed title). Not applied: 45 reviewer conflicts, 18 duplicates, and 68 applier holds (generic titles, gendered forms, components of compound occupation names held as alias candidates as in batches 34/35, misleading placements, an implied certification, and apprentice titles under Helpers codes).",
+  "counts": {
+    "proposed": 397,
+    "accepted_and_applied": 266,
+    "held_by_reviewer": 63,
+    "held_by_applier": 68
+  },
+  "applied": [
+    {
+      "record_id": "farm-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-farming-fishing-and-forestry-workers/roles/farm-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-1011.00 | Farm Supervisor"
+    },
+    {
+      "record_id": "logging-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-farming-fishing-and-forestry-workers/roles/logging-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-1011.00 | Logging Supervisor"
+    },
+    {
+      "record_id": "apiary-inspector",
+      "record_path": "dataset/records/occupations/agricultural-inspectors/roles/apiary-inspector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2011.00 | Apiary Inspector"
+    },
+    {
+      "record_id": "dog-breeder",
+      "record_path": "dataset/records/occupations/animal-breeders/roles/dog-breeder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2021.00 | Dog Breeder"
+    },
+    {
+      "record_id": "apple-sorter",
+      "record_path": "dataset/records/occupations/graders-and-sorters-agricultural-products/roles/apple-sorter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2041.00 | Apple Sorter"
+    },
+    {
+      "record_id": "potato-grader",
+      "record_path": "dataset/records/occupations/graders-and-sorters-agricultural-products/roles/potato-grader/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2041.00 | Potato Grader"
+    },
+    {
+      "record_id": "farm-equipment-operator",
+      "record_path": "dataset/records/occupations/agricultural-equipment-operators/roles/farm-equipment-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2091.00 | Farm Equipment Operator"
+    },
+    {
+      "record_id": "rake-operator",
+      "record_path": "dataset/records/occupations/agricultural-equipment-operators/roles/rake-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2091.00 | Rake Operator"
+    },
+    {
+      "record_id": "livestock-handler",
+      "record_path": "dataset/records/occupations/farmworkers-farm-ranch-and-aquacultural-animals/roles/livestock-handler/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2093.00 | Livestock Handler"
+    },
+    {
+      "record_id": "ranch-hand",
+      "record_path": "dataset/records/occupations/farmworkers-farm-ranch-and-aquacultural-animals/roles/ranch-hand/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-2093.00 | Ranch Hand"
+    },
+    {
+      "record_id": "nuisance-trapper",
+      "record_path": "dataset/records/occupations/fishing-and-hunting-workers/roles/nuisance-trapper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-3031.00 | Nuisance Trapper"
+    },
+    {
+      "record_id": "forestry-support-specialist",
+      "record_path": "dataset/records/occupations/forest-and-conservation-workers/roles/forestry-support-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-4011.00 | Forestry Support Specialist"
+    },
+    {
+      "record_id": "tree-planter",
+      "record_path": "dataset/records/occupations/forest-and-conservation-workers/roles/tree-planter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-4011.00 | Tree Planter"
+    },
+    {
+      "record_id": "timber-faller",
+      "record_path": "dataset/records/occupations/fallers/roles/timber-faller/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-4021.00 | Timber Faller"
+    },
+    {
+      "record_id": "tree-faller",
+      "record_path": "dataset/records/occupations/fallers/roles/tree-faller/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 45-4021.00 | Tree Faller"
+    },
+    {
+      "record_id": "construction-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-construction-trades-and-extraction-workers/roles/construction-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-1011.00 | Construction Supervisor"
+    },
+    {
+      "record_id": "roustabout-field-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-construction-trades-and-extraction-workers/roles/roustabout-field-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-1011.00 | Roustabout Field Supervisor"
+    },
+    {
+      "record_id": "solar-installation-crew-foreman",
+      "record_path": "dataset/records/occupations/solar-energy-installation-managers/roles/solar-installation-crew-foreman/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-1011.03 | Solar Installation Crew Foreman"
+    },
+    {
+      "record_id": "solar-installation-manager",
+      "record_path": "dataset/records/occupations/solar-energy-installation-managers/roles/solar-installation-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-1011.03 | Solar Installation Manager"
+    },
+    {
+      "record_id": "boiler-mechanic",
+      "record_path": "dataset/records/occupations/boilermakers/roles/boiler-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2011.00 | Boiler Mechanic"
+    },
+    {
+      "record_id": "block-layer",
+      "record_path": "dataset/records/occupations/brickmasons-and-blockmasons/roles/block-layer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2021.00 | Block Layer"
+    },
+    {
+      "record_id": "carpentry-construction-specialist",
+      "record_path": "dataset/records/occupations/carpenters/roles/carpentry-construction-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2031.00 | Carpentry Construction Specialist"
+    },
+    {
+      "record_id": "finish-carpenter",
+      "record_path": "dataset/records/occupations/carpenters/roles/finish-carpenter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2031.00 | Finish Carpenter"
+    },
+    {
+      "record_id": "form-carpenter",
+      "record_path": "dataset/records/occupations/carpenters/roles/form-carpenter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2031.00 | Form Carpenter"
+    },
+    {
+      "record_id": "scaffold-builder",
+      "record_path": "dataset/records/occupations/carpenters/roles/scaffold-builder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2031.00 | Scaffold Builder"
+    },
+    {
+      "record_id": "carpet-mechanic",
+      "record_path": "dataset/records/occupations/carpet-installers/roles/carpet-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2041.00 | Carpet Mechanic"
+    },
+    {
+      "record_id": "tile-and-marble-installer",
+      "record_path": "dataset/records/occupations/tile-and-stone-setters/roles/tile-and-marble-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2044.00 | Tile and Marble Installer"
+    },
+    {
+      "record_id": "tile-mechanic",
+      "record_path": "dataset/records/occupations/tile-and-stone-setters/roles/tile-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2044.00 | Tile Mechanic"
+    },
+    {
+      "record_id": "terrazzo-installer",
+      "record_path": "dataset/records/occupations/terrazzo-workers-and-finishers/roles/terrazzo-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2053.00 | Terrazzo Installer"
+    },
+    {
+      "record_id": "terrazzo-tile-setter",
+      "record_path": "dataset/records/occupations/terrazzo-workers-and-finishers/roles/terrazzo-tile-setter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2053.00 | Terrazzo Tile Setter"
+    },
+    {
+      "record_id": "construction-worker",
+      "record_path": "dataset/records/occupations/construction-laborers/roles/construction-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2061.00 | Construction Worker"
+    },
+    {
+      "record_id": "post-framer",
+      "record_path": "dataset/records/occupations/construction-laborers/roles/post-framer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2061.00 | Post Framer"
+    },
+    {
+      "record_id": "pile-driver",
+      "record_path": "dataset/records/occupations/pile-driver-operators/roles/pile-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2072.00 | Pile Driver"
+    },
+    {
+      "record_id": "drywall-hanger",
+      "record_path": "dataset/records/occupations/drywall-and-ceiling-tile-installers/roles/drywall-hanger/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2081.00 | Drywall Hanger"
+    },
+    {
+      "record_id": "drywall-taper",
+      "record_path": "dataset/records/occupations/tapers/roles/drywall-taper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2082.00 | Drywall Taper"
+    },
+    {
+      "record_id": "taper-finisher",
+      "record_path": "dataset/records/occupations/tapers/roles/taper-finisher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2082.00 | Taper Finisher"
+    },
+    {
+      "record_id": "industrial-electrician",
+      "record_path": "dataset/records/occupations/electricians/roles/industrial-electrician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2111.00 | Industrial Electrician"
+    },
+    {
+      "record_id": "maintenance-electrician",
+      "record_path": "dataset/records/occupations/electricians/roles/maintenance-electrician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2111.00 | Maintenance Electrician"
+    },
+    {
+      "record_id": "commercial-glazier",
+      "record_path": "dataset/records/occupations/glaziers/roles/commercial-glazier/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2121.00 | Commercial Glazier"
+    },
+    {
+      "record_id": "field-glazier",
+      "record_path": "dataset/records/occupations/glaziers/roles/field-glazier/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2121.00 | Field Glazier"
+    },
+    {
+      "record_id": "industrial-insulator",
+      "record_path": "dataset/records/occupations/insulation-workers-mechanical/roles/industrial-insulator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2132.00 | Industrial Insulator"
+    },
+    {
+      "record_id": "building-trades-painter",
+      "record_path": "dataset/records/occupations/painters-construction-and-maintenance/roles/building-trades-painter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2141.00 | Building Trades Painter"
+    },
+    {
+      "record_id": "sprinkler-fitter",
+      "record_path": "dataset/records/occupations/plumbers-pipefitters-and-steamfitters/roles/sprinkler-fitter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2152.00 | Sprinkler Fitter"
+    },
+    {
+      "record_id": "plaster-mechanic",
+      "record_path": "dataset/records/occupations/plasterers-and-stucco-masons/roles/plaster-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2161.00 | Plaster Mechanic"
+    },
+    {
+      "record_id": "commercial-roofer",
+      "record_path": "dataset/records/occupations/roofers/roles/commercial-roofer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2181.00 | Commercial Roofer"
+    },
+    {
+      "record_id": "roof-mechanic",
+      "record_path": "dataset/records/occupations/roofers/roles/roof-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2181.00 | Roof Mechanic"
+    },
+    {
+      "record_id": "roofing-technician",
+      "record_path": "dataset/records/occupations/roofers/roles/roofing-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2181.00 | Roofing Technician (Roofing Tech)"
+    },
+    {
+      "record_id": "single-ply-roofer",
+      "record_path": "dataset/records/occupations/roofers/roles/single-ply-roofer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2181.00 | Single Ply Roofer"
+    },
+    {
+      "record_id": "hvac-sheet-metal-installer",
+      "record_path": "dataset/records/occupations/sheet-metal-workers/roles/hvac-sheet-metal-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2211.00 | HVAC Sheet Metal Installer (Heating, Ventilation, and Air Conditioning Sheet Metal Installer)"
+    },
+    {
+      "record_id": "solar-pv-integrator",
+      "record_path": "dataset/records/occupations/solar-photovoltaic-installers/roles/solar-pv-integrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2231.00 | Solar PV Integrator (Solar Photovoltaic Integrator)"
+    },
+    {
+      "record_id": "bricklayer-helper",
+      "record_path": "dataset/records/occupations/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters/roles/bricklayer-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-3011.00 | Bricklayer Helper"
+    },
+    {
+      "record_id": "mason-assistant",
+      "record_path": "dataset/records/occupations/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters/roles/mason-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-3011.00 | Mason Assistant"
+    },
+    {
+      "record_id": "mason-tender",
+      "record_path": "dataset/records/occupations/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters/roles/mason-tender/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-3011.00 | Mason Tender"
+    },
+    {
+      "record_id": "carpenter-assistant",
+      "record_path": "dataset/records/occupations/helpers-carpenters/roles/carpenter-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-3012.00 | Carpenter Assistant"
+    },
+    {
+      "record_id": "plaster-helper",
+      "record_path": "dataset/records/occupations/helpers-painters-paperhangers-plasterers-and-stucco-masons/roles/plaster-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-3014.00 | Plaster Helper"
+    },
+    {
+      "record_id": "plaster-tender",
+      "record_path": "dataset/records/occupations/helpers-painters-paperhangers-plasterers-and-stucco-masons/roles/plaster-tender/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-3014.00 | Plaster Tender"
+    },
+    {
+      "record_id": "building-code-administrator",
+      "record_path": "dataset/records/occupations/construction-and-building-inspectors/roles/building-code-administrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4011.00 | Building Code Administrator"
+    },
+    {
+      "record_id": "building-official",
+      "record_path": "dataset/records/occupations/construction-and-building-inspectors/roles/building-official/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4011.00 | Building Official"
+    },
+    {
+      "record_id": "energy-rater",
+      "record_path": "dataset/records/occupations/energy-auditors/roles/energy-rater/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4011.01 | Energy Rater"
+    },
+    {
+      "record_id": "home-performance-consultant",
+      "record_path": "dataset/records/occupations/energy-auditors/roles/home-performance-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4011.01 | Home Performance Consultant"
+    },
+    {
+      "record_id": "elevator-mechanic",
+      "record_path": "dataset/records/occupations/elevator-and-escalator-installers-and-repairers/roles/elevator-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4021.00 | Elevator Mechanic"
+    },
+    {
+      "record_id": "elevator-service-mechanic",
+      "record_path": "dataset/records/occupations/elevator-and-escalator-installers-and-repairers/roles/elevator-service-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4021.00 | Elevator Service Mechanic"
+    },
+    {
+      "record_id": "elevator-service-technician",
+      "record_path": "dataset/records/occupations/elevator-and-escalator-installers-and-repairers/roles/elevator-service-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4021.00 | Elevator Service Technician (Elevator Service Tech)"
+    },
+    {
+      "record_id": "elevator-technician",
+      "record_path": "dataset/records/occupations/elevator-and-escalator-installers-and-repairers/roles/elevator-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4021.00 | Elevator Technician (Elevator Tech)"
+    },
+    {
+      "record_id": "fence-builder",
+      "record_path": "dataset/records/occupations/fence-erectors/roles/fence-builder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4031.00 | Fence Builder"
+    },
+    {
+      "record_id": "fence-installer",
+      "record_path": "dataset/records/occupations/fence-erectors/roles/fence-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4031.00 | Fence Installer"
+    },
+    {
+      "record_id": "fence-laborer",
+      "record_path": "dataset/records/occupations/fence-erectors/roles/fence-laborer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4031.00 | Fence Laborer"
+    },
+    {
+      "record_id": "abatement-worker",
+      "record_path": "dataset/records/occupations/hazardous-materials-removal-workers/roles/abatement-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4041.00 | Abatement Worker"
+    },
+    {
+      "record_id": "asbestos-abatement-worker",
+      "record_path": "dataset/records/occupations/hazardous-materials-removal-workers/roles/asbestos-abatement-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4041.00 | Asbestos Abatement Worker"
+    },
+    {
+      "record_id": "transportation-maintenance-specialist",
+      "record_path": "dataset/records/occupations/highway-maintenance-workers/roles/transportation-maintenance-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4051.00 | Transportation Maintenance Specialist (TMS)"
+    },
+    {
+      "record_id": "track-laborer",
+      "record_path": "dataset/records/occupations/rail-track-laying-and-maintenance-equipment-operators/roles/track-laborer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4061.00 | Track Laborer"
+    },
+    {
+      "record_id": "track-repairer",
+      "record_path": "dataset/records/occupations/rail-track-laying-and-maintenance-equipment-operators/roles/track-repairer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4061.00 | Track Repairer"
+    },
+    {
+      "record_id": "septic-pump-truck-driver",
+      "record_path": "dataset/records/occupations/septic-tank-servicers-and-sewer-pipe-cleaners/roles/septic-pump-truck-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4071.00 | Septic Pump Truck Driver"
+    },
+    {
+      "record_id": "septic-tank-service-technician",
+      "record_path": "dataset/records/occupations/septic-tank-servicers-and-sewer-pipe-cleaners/roles/septic-tank-service-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4071.00 | Septic Tank Service Technician"
+    },
+    {
+      "record_id": "paver-installer",
+      "record_path": "dataset/records/occupations/segmental-pavers/roles/paver-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4091.00 | Paver Installer"
+    },
+    {
+      "record_id": "paving-stone-installer",
+      "record_path": "dataset/records/occupations/segmental-pavers/roles/paving-stone-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-4091.00 | Paving Stone Installer"
+    },
+    {
+      "record_id": "oil-well-driller",
+      "record_path": "dataset/records/occupations/rotary-drill-operators-oil-and-gas/roles/oil-well-driller/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5012.00 | Oil Well Driller"
+    },
+    {
+      "record_id": "pulling-unit-operator",
+      "record_path": "dataset/records/occupations/service-unit-operators-oil-and-gas/roles/pulling-unit-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5013.00 | Pulling Unit Operator"
+    },
+    {
+      "record_id": "service-rig-operator",
+      "record_path": "dataset/records/occupations/service-unit-operators-oil-and-gas/roles/service-rig-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5013.00 | Service Rig Operator"
+    },
+    {
+      "record_id": "explosive-technician",
+      "record_path": "dataset/records/occupations/explosives-workers-ordnance-handling-experts-and-blasters/roles/explosive-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5032.00 | Explosive Technician"
+    },
+    {
+      "record_id": "roof-bolter-operator",
+      "record_path": "dataset/records/occupations/roof-bolters-mining/roles/roof-bolter-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5043.00 | Roof Bolter Operator"
+    },
+    {
+      "record_id": "underground-roof-bolter",
+      "record_path": "dataset/records/occupations/roof-bolters-mining/roles/underground-roof-bolter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5043.00 | Underground Roof Bolter"
+    },
+    {
+      "record_id": "load-haul-dump-operator",
+      "record_path": "dataset/records/occupations/loading-and-moving-machine-operators-underground-mining/roles/load-haul-dump-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5044.00 | Load Haul Dump Operator (LHD Operator)"
+    },
+    {
+      "record_id": "shuttle-car-operator",
+      "record_path": "dataset/records/occupations/loading-and-moving-machine-operators-underground-mining/roles/shuttle-car-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5044.00 | Shuttle Car Operator"
+    },
+    {
+      "record_id": "driller-helper",
+      "record_path": "dataset/records/occupations/helpers-extraction-workers/roles/driller-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5081.00 | Driller Helper"
+    },
+    {
+      "record_id": "miner-helper",
+      "record_path": "dataset/records/occupations/helpers-extraction-workers/roles/miner-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-5081.00 | Miner Helper"
+    },
+    {
+      "record_id": "copier-technician",
+      "record_path": "dataset/records/occupations/computer-automated-teller-and-office-machine-repairers/roles/copier-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2011.00 | Copier Technician (Copier Tech)"
+    },
+    {
+      "record_id": "two-way-radio-technician",
+      "record_path": "dataset/records/occupations/radio-cellular-and-tower-equipment-installers-and-repairers/roles/two-way-radio-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2021.00 | Two-Way Radio Technician (Two-Way Radio Tech)"
+    },
+    {
+      "record_id": "aircraft-electrical-systems-specialist",
+      "record_path": "dataset/records/occupations/avionics-technicians/roles/aircraft-electrical-systems-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2091.00 | Aircraft Electrical Systems Specialist"
+    },
+    {
+      "record_id": "avionics-electronics-technician",
+      "record_path": "dataset/records/occupations/avionics-technicians/roles/avionics-electronics-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2091.00 | Avionics Electronics Technician (Avionics Electronics Tech)"
+    },
+    {
+      "record_id": "avionics-installer",
+      "record_path": "dataset/records/occupations/avionics-technicians/roles/avionics-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2091.00 | Avionics Installer"
+    },
+    {
+      "record_id": "electric-motor-winder",
+      "record_path": "dataset/records/occupations/electric-motor-power-tool-and-related-repairers/roles/electric-motor-winder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2092.00 | Electric Motor Winder"
+    },
+    {
+      "record_id": "locomotive-electrician",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/roles/locomotive-electrician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2093.00 | Locomotive Electrician"
+    },
+    {
+      "record_id": "substation-electrician",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-repairers-powerhouse-substation-and-relay/roles/substation-electrician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2095.00 | Substation Electrician"
+    },
+    {
+      "record_id": "substation-technician",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-repairers-powerhouse-substation-and-relay/roles/substation-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2095.00 | Substation Technician"
+    },
+    {
+      "record_id": "car-stereo-installer",
+      "record_path": "dataset/records/occupations/electronic-equipment-installers-and-repairers-motor-vehicles/roles/car-stereo-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2096.00 | Car Stereo Installer"
+    },
+    {
+      "record_id": "home-theater-installer",
+      "record_path": "dataset/records/occupations/audiovisual-equipment-installers-and-repairers/roles/home-theater-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2097.00 | Home Theater Installer"
+    },
+    {
+      "record_id": "alarm-technician",
+      "record_path": "dataset/records/occupations/security-and-fire-alarm-systems-installers/roles/alarm-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-2098.00 | Alarm Technician"
+    },
+    {
+      "record_id": "aircraft-maintenance-technician",
+      "record_path": "dataset/records/occupations/aircraft-mechanics-and-service-technicians/roles/aircraft-maintenance-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3011.00 | Aircraft Maintenance Technician (Aircraft Maintenance Tech)"
+    },
+    {
+      "record_id": "airframe-and-powerplant-mechanic",
+      "record_path": "dataset/records/occupations/aircraft-mechanics-and-service-technicians/roles/airframe-and-powerplant-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3011.00 | Airframe and Powerplant Mechanic (A and P Mechanic)"
+    },
+    {
+      "record_id": "automotive-body-technician",
+      "record_path": "dataset/records/occupations/automotive-body-and-related-repairers/roles/automotive-body-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3021.00 | Automotive Body Technician (Auto Body Tech)"
+    },
+    {
+      "record_id": "body-technician",
+      "record_path": "dataset/records/occupations/automotive-body-and-related-repairers/roles/body-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3021.00 | Body Technician (Body Tech)"
+    },
+    {
+      "record_id": "auto-glazier",
+      "record_path": "dataset/records/occupations/automotive-glass-installers-and-repairers/roles/auto-glazier/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3022.00 | Auto Glazier (Automotive Glazier)"
+    },
+    {
+      "record_id": "heavy-equipment-technician",
+      "record_path": "dataset/records/occupations/mobile-heavy-equipment-mechanics-except-engines/roles/heavy-equipment-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3042.00 | Heavy Equipment Technician"
+    },
+    {
+      "record_id": "rail-car-mechanic",
+      "record_path": "dataset/records/occupations/rail-car-repairers/roles/rail-car-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3043.00 | Rail Car Mechanic"
+    },
+    {
+      "record_id": "rail-car-welder",
+      "record_path": "dataset/records/occupations/rail-car-repairers/roles/rail-car-welder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3043.00 | Rail Car Welder"
+    },
+    {
+      "record_id": "motorcycle-technician",
+      "record_path": "dataset/records/occupations/motorcycle-mechanics/roles/motorcycle-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3052.00 | Motorcycle Technician"
+    },
+    {
+      "record_id": "outdoor-power-equipment-service-technician",
+      "record_path": "dataset/records/occupations/outdoor-power-equipment-and-other-small-engine-mechanics/roles/outdoor-power-equipment-service-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3053.00 | Outdoor Power Equipment Service Technician"
+    },
+    {
+      "record_id": "bicycle-mechanic",
+      "record_path": "dataset/records/occupations/bicycle-repairers/roles/bicycle-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3091.00 | Bicycle Mechanic"
+    },
+    {
+      "record_id": "bicycle-service-technician",
+      "record_path": "dataset/records/occupations/bicycle-repairers/roles/bicycle-service-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3091.00 | Bicycle Service Technician"
+    },
+    {
+      "record_id": "rv-mechanic",
+      "record_path": "dataset/records/occupations/recreational-vehicle-service-technicians/roles/rv-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3092.00 | RV Mechanic (Recreational Vehicle Mechanic)"
+    },
+    {
+      "record_id": "tire-installer",
+      "record_path": "dataset/records/occupations/tire-repairers-and-changers/roles/tire-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3093.00 | Tire Installer"
+    },
+    {
+      "record_id": "tire-shop-mechanic",
+      "record_path": "dataset/records/occupations/tire-repairers-and-changers/roles/tire-shop-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-3093.00 | Tire Shop Mechanic"
+    },
+    {
+      "record_id": "commercial-door-installer",
+      "record_path": "dataset/records/occupations/mechanical-door-repairers/roles/commercial-door-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9011.00 | Commercial Door Installer"
+    },
+    {
+      "record_id": "garage-door-installer",
+      "record_path": "dataset/records/occupations/mechanical-door-repairers/roles/garage-door-installer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9011.00 | Garage Door Installer"
+    },
+    {
+      "record_id": "garage-door-technician",
+      "record_path": "dataset/records/occupations/mechanical-door-repairers/roles/garage-door-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9011.00 | Garage Door Technician (Garage Door Tech)"
+    },
+    {
+      "record_id": "valve-technician",
+      "record_path": "dataset/records/occupations/control-and-valve-installers-and-repairers-except-mechanical-door/roles/valve-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9012.00 | Valve Technician"
+    },
+    {
+      "record_id": "hvac-mechanic",
+      "record_path": "dataset/records/occupations/heating-air-conditioning-and-refrigeration-mechanics-and-installers/roles/hvac-mechanic/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9021.00 | HVAC Mechanic (Heating, Ventilation, and Air Conditioning Mechanic)"
+    },
+    {
+      "record_id": "hvac-tech",
+      "record_path": "dataset/records/occupations/heating-air-conditioning-and-refrigeration-mechanics-and-installers/roles/hvac-tech/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9021.00 | HVAC Tech (Heating, Ventilation, and Air Conditioning Technician)"
+    },
+    {
+      "record_id": "appliance-technician",
+      "record_path": "dataset/records/occupations/home-appliance-repairers/roles/appliance-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9031.00 | Appliance Technician (Appliance Tech)"
+    },
+    {
+      "record_id": "vacuum-repairer",
+      "record_path": "dataset/records/occupations/home-appliance-repairers/roles/vacuum-repairer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9031.00 | Vacuum Repairer"
+    },
+    {
+      "record_id": "cupola-repairer",
+      "record_path": "dataset/records/occupations/refractory-materials-repairers-except-brickmasons/roles/cupola-repairer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9045.00 | Cupola Repairer"
+    },
+    {
+      "record_id": "refractory-technician",
+      "record_path": "dataset/records/occupations/refractory-materials-repairers-except-brickmasons/roles/refractory-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9045.00 | Refractory Technician"
+    },
+    {
+      "record_id": "biomedical-electronics-technician",
+      "record_path": "dataset/records/occupations/medical-equipment-repairers/roles/biomedical-electronics-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9062.00 | Biomedical Electronics Technician (Biomed Electronics Tech)"
+    },
+    {
+      "record_id": "biomedical-equipment-technician",
+      "record_path": "dataset/records/occupations/medical-equipment-repairers/roles/biomedical-equipment-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9062.00 | Biomedical Equipment Technician (BMET)"
+    },
+    {
+      "record_id": "piano-technician",
+      "record_path": "dataset/records/occupations/musical-instrument-repairers-and-tuners/roles/piano-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9063.00 | Piano Technician (Piano Tech)"
+    },
+    {
+      "record_id": "piano-tuner",
+      "record_path": "dataset/records/occupations/musical-instrument-repairers-and-tuners/roles/piano-tuner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9063.00 | Piano Tuner"
+    },
+    {
+      "record_id": "watch-estimator",
+      "record_path": "dataset/records/occupations/watch-and-clock-repairers/roles/watch-estimator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9064.00 | Watch Estimator"
+    },
+    {
+      "record_id": "wind-farm-support-specialist",
+      "record_path": "dataset/records/occupations/wind-turbine-service-technicians/roles/wind-farm-support-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9081.00 | Wind Farm Support Specialist"
+    },
+    {
+      "record_id": "wind-technician",
+      "record_path": "dataset/records/occupations/wind-turbine-service-technicians/roles/wind-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9081.00 | Wind Technician"
+    },
+    {
+      "record_id": "wind-turbine-technician",
+      "record_path": "dataset/records/occupations/wind-turbine-service-technicians/roles/wind-turbine-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9081.00 | Wind Turbine Technician"
+    },
+    {
+      "record_id": "vending-technician",
+      "record_path": "dataset/records/occupations/coin-vending-and-amusement-machine-servicers-and-repairers/roles/vending-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9091.00 | Vending Technician"
+    },
+    {
+      "record_id": "salvage-diver",
+      "record_path": "dataset/records/occupations/commercial-divers/roles/salvage-diver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9092.00 | Salvage Diver"
+    },
+    {
+      "record_id": "saturation-diver",
+      "record_path": "dataset/records/occupations/commercial-divers/roles/saturation-diver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9092.00 | Saturation Diver"
+    },
+    {
+      "record_id": "lock-technician",
+      "record_path": "dataset/records/occupations/locksmiths-and-safe-repairers/roles/lock-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9094.00 | Lock Technician (Lock Tech)"
+    },
+    {
+      "record_id": "safe-technician",
+      "record_path": "dataset/records/occupations/locksmiths-and-safe-repairers/roles/safe-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9094.00 | Safe Technician (Safe Tech)"
+    },
+    {
+      "record_id": "mobile-home-laborer",
+      "record_path": "dataset/records/occupations/manufactured-building-and-mobile-home-installers/roles/mobile-home-laborer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9095.00 | Mobile Home Laborer"
+    },
+    {
+      "record_id": "mobile-home-set-up-person",
+      "record_path": "dataset/records/occupations/manufactured-building-and-mobile-home-installers/roles/mobile-home-set-up-person/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9095.00 | Mobile Home Set-Up Person"
+    },
+    {
+      "record_id": "motor-rigger",
+      "record_path": "dataset/records/occupations/riggers/roles/motor-rigger/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9096.00 | Motor Rigger"
+    },
+    {
+      "record_id": "signal-maintainer",
+      "record_path": "dataset/records/occupations/signal-and-track-switch-repairers/roles/signal-maintainer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9097.00 | Signal Maintainer"
+    },
+    {
+      "record_id": "train-control-electronic-technician",
+      "record_path": "dataset/records/occupations/signal-and-track-switch-repairers/roles/train-control-electronic-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 49-9097.00 | Train Control Electronic Technician"
+    },
+    {
+      "record_id": "assembly-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-production-and-operating-workers/roles/assembly-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-1011.00 | Assembly Supervisor"
+    },
+    {
+      "record_id": "manufacturing-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-production-and-operating-workers/roles/manufacturing-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-1011.00 | Manufacturing Supervisor"
+    },
+    {
+      "record_id": "aircraft-assembler",
+      "record_path": "dataset/records/occupations/aircraft-structure-surfaces-rigging-and-systems-assemblers/roles/aircraft-assembler/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-2011.00 | Aircraft Assembler"
+    },
+    {
+      "record_id": "sheet-metal-assembler-and-riveter",
+      "record_path": "dataset/records/occupations/aircraft-structure-surfaces-rigging-and-systems-assemblers/roles/sheet-metal-assembler-and-riveter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-2011.00 | Sheet Metal Assembler and Riveter (SMAR)"
+    },
+    {
+      "record_id": "armature-winder",
+      "record_path": "dataset/records/occupations/coil-winders-tapers-and-finishers/roles/armature-winder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-2021.00 | Armature Winder"
+    },
+    {
+      "record_id": "chopper-gun-operator",
+      "record_path": "dataset/records/occupations/fiberglass-laminators-and-fabricators/roles/chopper-gun-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-2051.00 | Chopper Gun Operator"
+    },
+    {
+      "record_id": "wing-scorer",
+      "record_path": "dataset/records/occupations/meat-poultry-and-fish-cutters-and-trimmers/roles/wing-scorer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-3022.00 | Wing Scorer"
+    },
+    {
+      "record_id": "boning-room-worker",
+      "record_path": "dataset/records/occupations/slaughterers-and-meat-packers/roles/boning-room-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-3023.00 | Boning Room Worker"
+    },
+    {
+      "record_id": "coffee-roaster",
+      "record_path": "dataset/records/occupations/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders/roles/coffee-roaster/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-3091.00 | Coffee Roaster"
+    },
+    {
+      "record_id": "fryer-operator",
+      "record_path": "dataset/records/occupations/food-cooking-machine-operators-and-tenders/roles/fryer-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-3093.00 | Fryer Operator"
+    },
+    {
+      "record_id": "kettle-fry-cook-operator",
+      "record_path": "dataset/records/occupations/food-cooking-machine-operators-and-tenders/roles/kettle-fry-cook-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-3093.00 | Kettle Fry Cook Operator"
+    },
+    {
+      "record_id": "retort-operator",
+      "record_path": "dataset/records/occupations/food-cooking-machine-operators-and-tenders/roles/retort-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-3093.00 | Retort Operator"
+    },
+    {
+      "record_id": "roughing-mill-operator",
+      "record_path": "dataset/records/occupations/rolling-machine-setters-operators-and-tenders-metal-and-plastic/roles/roughing-mill-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4023.00 | Roughing Mill Operator"
+    },
+    {
+      "record_id": "tube-mill-operator",
+      "record_path": "dataset/records/occupations/rolling-machine-setters-operators-and-tenders-metal-and-plastic/roles/tube-mill-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4023.00 | Tube Mill Operator"
+    },
+    {
+      "record_id": "drill-setup-operator",
+      "record_path": "dataset/records/occupations/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic/roles/drill-setup-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4032.00 | Drill Setup Operator"
+    },
+    {
+      "record_id": "tool-room-machinist",
+      "record_path": "dataset/records/occupations/machinists/roles/tool-room-machinist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4041.00 | Tool Room Machinist"
+    },
+    {
+      "record_id": "central-melt-specialist",
+      "record_path": "dataset/records/occupations/metal-refining-furnace-operators-and-tenders/roles/central-melt-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4051.00 | Central Melt Specialist"
+    },
+    {
+      "record_id": "vacuum-melter",
+      "record_path": "dataset/records/occupations/metal-refining-furnace-operators-and-tenders/roles/vacuum-melter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4051.00 | Vacuum Melter"
+    },
+    {
+      "record_id": "metal-patternmaker",
+      "record_path": "dataset/records/occupations/patternmakers-metal-and-plastic/roles/metal-patternmaker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4062.00 | Metal Patternmaker"
+    },
+    {
+      "record_id": "cnc-machine-setter",
+      "record_path": "dataset/records/occupations/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic/roles/cnc-machine-setter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4081.00 | CNC Machine Setter (Computer Numerically Controlled Machine Setter)"
+    },
+    {
+      "record_id": "tool-and-fixture-specialist",
+      "record_path": "dataset/records/occupations/tool-and-die-makers/roles/tool-and-fixture-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4111.00 | Tool and Fixture Specialist"
+    },
+    {
+      "record_id": "chrome-plater",
+      "record_path": "dataset/records/occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/roles/chrome-plater/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4193.00 | Chrome Plater"
+    },
+    {
+      "record_id": "electro-plater",
+      "record_path": "dataset/records/occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/roles/electro-plater/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4193.00 | Electro Plater"
+    },
+    {
+      "record_id": "saw-filer",
+      "record_path": "dataset/records/occupations/tool-grinders-filers-and-sharpeners/roles/saw-filer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-4194.00 | Saw Filer"
+    },
+    {
+      "record_id": "electronic-prepress-operator",
+      "record_path": "dataset/records/occupations/prepress-technicians-and-workers/roles/electronic-prepress-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-5111.00 | Electronic Prepress Operator (EPP Operator)"
+    },
+    {
+      "record_id": "prepress-operator",
+      "record_path": "dataset/records/occupations/prepress-technicians-and-workers/roles/prepress-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-5111.00 | Prepress Operator"
+    },
+    {
+      "record_id": "book-binder",
+      "record_path": "dataset/records/occupations/print-binding-and-finishing-workers/roles/book-binder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-5113.00 | Book Binder"
+    },
+    {
+      "record_id": "laundry-aide",
+      "record_path": "dataset/records/occupations/laundry-and-dry-cleaning-workers/roles/laundry-aide/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6011.00 | Laundry Aide"
+    },
+    {
+      "record_id": "laundry-attendant",
+      "record_path": "dataset/records/occupations/laundry-and-dry-cleaning-workers/roles/laundry-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6011.00 | Laundry Attendant"
+    },
+    {
+      "record_id": "pants-presser",
+      "record_path": "dataset/records/occupations/pressers-textile-garment-and-related-materials/roles/pants-presser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6021.00 | Pants Presser"
+    },
+    {
+      "record_id": "shirt-presser",
+      "record_path": "dataset/records/occupations/pressers-textile-garment-and-related-materials/roles/shirt-presser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6021.00 | Shirt Presser"
+    },
+    {
+      "record_id": "side-laster",
+      "record_path": "dataset/records/occupations/shoe-machine-operators-and-tenders/roles/side-laster/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6042.00 | Side Laster"
+    },
+    {
+      "record_id": "dye-operator",
+      "record_path": "dataset/records/occupations/textile-bleaching-and-dyeing-machine-operators-and-tenders/roles/dye-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6061.00 | Dye Operator"
+    },
+    {
+      "record_id": "twister-operator",
+      "record_path": "dataset/records/occupations/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders/roles/twister-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6064.00 | Twister Operator"
+    },
+    {
+      "record_id": "spindraw-operator",
+      "record_path": "dataset/records/occupations/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers/roles/spindraw-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6091.00 | Spindraw Operator"
+    },
+    {
+      "record_id": "box-spring-upholsterer",
+      "record_path": "dataset/records/occupations/upholsterers/roles/box-spring-upholsterer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6093.00 | Box Spring Upholsterer"
+    },
+    {
+      "record_id": "upholstered-goods-crafter",
+      "record_path": "dataset/records/occupations/upholsterers/roles/upholstered-goods-crafter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-6093.00 | Upholstered Goods Crafter"
+    },
+    {
+      "record_id": "cabinet-builder",
+      "record_path": "dataset/records/occupations/cabinetmakers-and-bench-carpenters/roles/cabinet-builder/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-7011.00 | Cabinet Builder"
+    },
+    {
+      "record_id": "resaw-operator",
+      "record_path": "dataset/records/occupations/sawing-machine-setters-operators-and-tenders-wood/roles/resaw-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-7041.00 | Resaw Operator"
+    },
+    {
+      "record_id": "rip-saw-operator",
+      "record_path": "dataset/records/occupations/sawing-machine-setters-operators-and-tenders-wood/roles/rip-saw-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-7041.00 | Rip Saw Operator"
+    },
+    {
+      "record_id": "nuclear-control-operator",
+      "record_path": "dataset/records/occupations/nuclear-power-reactor-operators/roles/nuclear-control-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8011.00 | Nuclear Control Operator"
+    },
+    {
+      "record_id": "nuclear-reactor-operator",
+      "record_path": "dataset/records/occupations/nuclear-power-reactor-operators/roles/nuclear-reactor-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8011.00 | Nuclear Reactor Operator"
+    },
+    {
+      "record_id": "power-system-dispatcher",
+      "record_path": "dataset/records/occupations/power-distributors-and-dispatchers/roles/power-system-dispatcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8012.00 | Power System Dispatcher"
+    },
+    {
+      "record_id": "power-system-operator",
+      "record_path": "dataset/records/occupations/power-distributors-and-dispatchers/roles/power-system-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8012.00 | Power System Operator"
+    },
+    {
+      "record_id": "water-treatment-operator",
+      "record_path": "dataset/records/occupations/water-and-wastewater-treatment-plant-and-system-operators/roles/water-treatment-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8031.00 | Water Treatment Operator"
+    },
+    {
+      "record_id": "water-treatment-plant-operator",
+      "record_path": "dataset/records/occupations/water-and-wastewater-treatment-plant-and-system-operators/roles/water-treatment-plant-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8031.00 | Water Treatment Plant Operator"
+    },
+    {
+      "record_id": "ethanol-operator",
+      "record_path": "dataset/records/occupations/biofuels-processing-technicians/roles/ethanol-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-8099.01 | Ethanol Operator"
+    },
+    {
+      "record_id": "chlorination-operator",
+      "record_path": "dataset/records/occupations/chemical-equipment-operators-and-tenders/roles/chlorination-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9011.00 | Chlorination Operator"
+    },
+    {
+      "record_id": "offline-cutter",
+      "record_path": "dataset/records/occupations/cutters-and-trimmers-hand/roles/offline-cutter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9031.00 | Offline Cutter"
+    },
+    {
+      "record_id": "paper-cutter",
+      "record_path": "dataset/records/occupations/cutting-and-slicing-machine-setters-operators-and-tenders/roles/paper-cutter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9032.00 | Paper Cutter"
+    },
+    {
+      "record_id": "dry-kiln-operator",
+      "record_path": "dataset/records/occupations/furnace-kiln-oven-drier-and-kettle-operators-and-tenders/roles/dry-kiln-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9051.00 | Dry Kiln Operator"
+    },
+    {
+      "record_id": "bench-jeweler",
+      "record_path": "dataset/records/occupations/jewelers-and-precious-stone-and-metal-workers/roles/bench-jeweler/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9071.00 | Bench Jeweler"
+    },
+    {
+      "record_id": "dental-ceramist",
+      "record_path": "dataset/records/occupations/dental-laboratory-technicians/roles/dental-ceramist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9081.00 | Dental Ceramist"
+    },
+    {
+      "record_id": "dental-technician",
+      "record_path": "dataset/records/occupations/dental-laboratory-technicians/roles/dental-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9081.00 | Dental Technician (Dental Tech)"
+    },
+    {
+      "record_id": "denture-technician",
+      "record_path": "dataset/records/occupations/dental-laboratory-technicians/roles/denture-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9081.00 | Denture Technician (Denture Tech)"
+    },
+    {
+      "record_id": "prosthetic-technician",
+      "record_path": "dataset/records/occupations/medical-appliance-technicians/roles/prosthetic-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9082.00 | Prosthetic Technician (Prosthetic Tech)"
+    },
+    {
+      "record_id": "optical-lab-technician",
+      "record_path": "dataset/records/occupations/ophthalmic-laboratory-technicians/roles/optical-lab-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9083.00 | Optical Lab Technician (Optical Laboratory Technician)"
+    },
+    {
+      "record_id": "surfacing-technician",
+      "record_path": "dataset/records/occupations/ophthalmic-laboratory-technicians/roles/surfacing-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9083.00 | Surfacing Technician"
+    },
+    {
+      "record_id": "pottery-decorator",
+      "record_path": "dataset/records/occupations/painting-coating-and-decorating-workers/roles/pottery-decorator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9123.00 | Pottery Decorator"
+    },
+    {
+      "record_id": "diffusion-operator",
+      "record_path": "dataset/records/occupations/semiconductor-processing-technicians/roles/diffusion-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9141.00 | Diffusion Operator"
+    },
+    {
+      "record_id": "photo-lab-technician",
+      "record_path": "dataset/records/occupations/photographic-process-workers-and-processing-machine-operators/roles/photo-lab-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9151.00 | Photo Lab Technician (Photographic Laboratory Technician)"
+    },
+    {
+      "record_id": "photo-printer",
+      "record_path": "dataset/records/occupations/photographic-process-workers-and-processing-machine-operators/roles/photo-printer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9151.00 | Photo Printer"
+    },
+    {
+      "record_id": "glue-line-operator",
+      "record_path": "dataset/records/occupations/adhesive-bonding-machine-operators-and-tenders/roles/glue-line-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9191.00 | Glue Line Operator"
+    },
+    {
+      "record_id": "clean-in-places-operator",
+      "record_path": "dataset/records/occupations/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders/roles/clean-in-places-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9192.00 | Clean in Places Operator (CIP Operator)"
+    },
+    {
+      "record_id": "chemical-engraver",
+      "record_path": "dataset/records/occupations/etchers-and-engravers/roles/chemical-engraver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9194.00 | Chemical Engraver"
+    },
+    {
+      "record_id": "production-potter",
+      "record_path": "dataset/records/occupations/potters-manufacturing/roles/production-potter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9195.05 | Production Potter"
+    },
+    {
+      "record_id": "cup-room-technician",
+      "record_path": "dataset/records/occupations/paper-goods-machine-setters-operators-and-tenders/roles/cup-room-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9196.00 | Cup Room Technician"
+    },
+    {
+      "record_id": "tire-retreader",
+      "record_path": "dataset/records/occupations/tire-builders/roles/tire-retreader/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9197.00 | Tire Retreader"
+    },
+    {
+      "record_id": "control-room-helper",
+      "record_path": "dataset/records/occupations/helpers-production-workers/roles/control-room-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9198.00 | Control Room Helper"
+    },
+    {
+      "record_id": "press-helper",
+      "record_path": "dataset/records/occupations/helpers-production-workers/roles/press-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9198.00 | Press Helper"
+    },
+    {
+      "record_id": "welder-helper",
+      "record_path": "dataset/records/occupations/helpers-production-workers/roles/welder-helper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 51-9198.00 | Welder Helper"
+    },
+    {
+      "record_id": "line-service-supervisor",
+      "record_path": "dataset/records/occupations/aircraft-cargo-handling-supervisors/roles/line-service-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-1041.00 | Line Service Supervisor (LSS)"
+    },
+    {
+      "record_id": "ramp-supervisor",
+      "record_path": "dataset/records/occupations/aircraft-cargo-handling-supervisors/roles/ramp-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-1041.00 | Ramp Supervisor"
+    },
+    {
+      "record_id": "receiving-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-helpers-laborers-and-material-movers-hand/roles/receiving-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-1042.00 | Receiving Supervisor"
+    },
+    {
+      "record_id": "waste-reduction-coordinator",
+      "record_path": "dataset/records/occupations/recycling-coordinators/roles/waste-reduction-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-1042.01 | Waste Reduction Coordinator"
+    },
+    {
+      "record_id": "transit-service-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-passenger-attendants/roles/transit-service-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-1044.00 | Transit Service Supervisor"
+    },
+    {
+      "record_id": "airline-captain",
+      "record_path": "dataset/records/occupations/airline-pilots-copilots-and-flight-engineers/roles/airline-captain/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2011.00 | Airline Captain"
+    },
+    {
+      "record_id": "terminal-radar-approach-controller",
+      "record_path": "dataset/records/occupations/air-traffic-controllers/roles/terminal-radar-approach-controller/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2021.00 | Terminal Radar Approach Controller"
+    },
+    {
+      "record_id": "tower-atc",
+      "record_path": "dataset/records/occupations/air-traffic-controllers/roles/tower-atc/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2021.00 | Tower ATC (Tower Air Traffic Controller)"
+    },
+    {
+      "record_id": "airport-operations-agent",
+      "record_path": "dataset/records/occupations/airfield-operations-specialists/roles/airport-operations-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2022.00 | Airport Operations Agent"
+    },
+    {
+      "record_id": "airport-operations-coordinator",
+      "record_path": "dataset/records/occupations/airfield-operations-specialists/roles/airport-operations-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2022.00 | Airport Operations Coordinator"
+    },
+    {
+      "record_id": "airport-operations-specialist",
+      "record_path": "dataset/records/occupations/airfield-operations-specialists/roles/airport-operations-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2022.00 | Airport Operations Specialist"
+    },
+    {
+      "record_id": "in-flight-crew-member",
+      "record_path": "dataset/records/occupations/flight-attendants/roles/in-flight-crew-member/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2031.00 | In-Flight Crew Member"
+    },
+    {
+      "record_id": "international-flight-attendant",
+      "record_path": "dataset/records/occupations/flight-attendants/roles/international-flight-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-2031.00 | International Flight Attendant"
+    },
+    {
+      "record_id": "ems-driver",
+      "record_path": "dataset/records/occupations/ambulance-drivers-and-attendants-except-emergency-medical-technicians/roles/ems-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-3011.00 | EMS Driver (Emergency Medical Services Driver)"
+    },
+    {
+      "record_id": "line-haul-driver",
+      "record_path": "dataset/records/occupations/heavy-and-tractor-trailer-truck-drivers/roles/line-haul-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-3032.00 | Line Haul Driver"
+    },
+    {
+      "record_id": "over-the-road-driver",
+      "record_path": "dataset/records/occupations/heavy-and-tractor-trailer-truck-drivers/roles/over-the-road-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-3032.00 | Over the Road Driver (OTR Driver)"
+    },
+    {
+      "record_id": "package-car-driver",
+      "record_path": "dataset/records/occupations/light-truck-drivers/roles/package-car-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-3033.00 | Package Car Driver"
+    },
+    {
+      "record_id": "public-school-bus-driver",
+      "record_path": "dataset/records/occupations/bus-drivers-school/roles/public-school-bus-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-3051.00 | Public School Bus Driver"
+    },
+    {
+      "record_id": "sped-bus-driver",
+      "record_path": "dataset/records/occupations/bus-drivers-school/roles/sped-bus-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-3051.00 | SPED Bus Driver (Special Education Bus Driver)"
+    },
+    {
+      "record_id": "passenger-locomotive-engineer",
+      "record_path": "dataset/records/occupations/locomotive-engineers/roles/passenger-locomotive-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-4011.00 | Passenger Locomotive Engineer"
+    },
+    {
+      "record_id": "freight-conductor",
+      "record_path": "dataset/records/occupations/railroad-conductors-and-yardmasters/roles/freight-conductor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-4031.00 | Freight Conductor"
+    },
+    {
+      "record_id": "light-rail-operator",
+      "record_path": "dataset/records/occupations/subway-and-streetcar-operators/roles/light-rail-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-4041.00 | Light Rail Operator"
+    },
+    {
+      "record_id": "rapid-transit-operator",
+      "record_path": "dataset/records/occupations/subway-and-streetcar-operators/roles/rapid-transit-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-4041.00 | Rapid Transit Operator (RTO)"
+    },
+    {
+      "record_id": "deckhand-engineer",
+      "record_path": "dataset/records/occupations/sailors-and-marine-oilers/roles/deckhand-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-5011.00 | Deckhand Engineer"
+    },
+    {
+      "record_id": "boat-captain",
+      "record_path": "dataset/records/occupations/captains-mates-and-pilots-of-water-vessels/roles/boat-captain/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-5021.00 | Boat Captain"
+    },
+    {
+      "record_id": "first-mate",
+      "record_path": "dataset/records/occupations/captains-mates-and-pilots-of-water-vessels/roles/first-mate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-5021.00 | First Mate"
+    },
+    {
+      "record_id": "ferry-engineer",
+      "record_path": "dataset/records/occupations/ship-engineers/roles/ferry-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-5031.00 | Ferry Engineer"
+    },
+    {
+      "record_id": "tug-boat-engineer",
+      "record_path": "dataset/records/occupations/ship-engineers/roles/tug-boat-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-5031.00 | Tug Boat Engineer"
+    },
+    {
+      "record_id": "parking-lot-attendant",
+      "record_path": "dataset/records/occupations/parking-attendants/roles/parking-lot-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6021.00 | Parking Lot Attendant"
+    },
+    {
+      "record_id": "valet-parker",
+      "record_path": "dataset/records/occupations/parking-attendants/roles/valet-parker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6021.00 | Valet Parker"
+    },
+    {
+      "record_id": "fuel-dock-attendant",
+      "record_path": "dataset/records/occupations/automotive-and-watercraft-service-attendants/roles/fuel-dock-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6031.00 | Fuel Dock Attendant"
+    },
+    {
+      "record_id": "gas-attendant",
+      "record_path": "dataset/records/occupations/automotive-and-watercraft-service-attendants/roles/gas-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6031.00 | Gas Attendant"
+    },
+    {
+      "record_id": "service-station-attendant",
+      "record_path": "dataset/records/occupations/automotive-and-watercraft-service-attendants/roles/service-station-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6031.00 | Service Station Attendant"
+    },
+    {
+      "record_id": "aircraft-deicer",
+      "record_path": "dataset/records/occupations/aircraft-service-attendants/roles/aircraft-deicer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6032.00 | Aircraft Deicer"
+    },
+    {
+      "record_id": "aircraft-refueler",
+      "record_path": "dataset/records/occupations/aircraft-service-attendants/roles/aircraft-refueler/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6032.00 | Aircraft Refueler"
+    },
+    {
+      "record_id": "traffic-control-technician",
+      "record_path": "dataset/records/occupations/traffic-technicians/roles/traffic-control-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6041.00 | Traffic Control Technician (Traffic Control Tech)"
+    },
+    {
+      "record_id": "traffic-systems-technician",
+      "record_path": "dataset/records/occupations/traffic-technicians/roles/traffic-systems-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6041.00 | Traffic Systems Technician (Traffic Systems Tech)"
+    },
+    {
+      "record_id": "cargo-surveyor",
+      "record_path": "dataset/records/occupations/transportation-inspectors/roles/cargo-surveyor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6051.00 | Cargo Surveyor"
+    },
+    {
+      "record_id": "marine-cargo-surveyor",
+      "record_path": "dataset/records/occupations/transportation-inspectors/roles/marine-cargo-surveyor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6051.00 | Marine Cargo Surveyor"
+    },
+    {
+      "record_id": "aircraft-inspector",
+      "record_path": "dataset/records/occupations/aviation-inspectors/roles/aircraft-inspector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6051.01 | Aircraft Inspector"
+    },
+    {
+      "record_id": "aviation-safety-inspector",
+      "record_path": "dataset/records/occupations/aviation-inspectors/roles/aviation-safety-inspector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-6051.01 | Aviation Safety Inspector (ASI)"
+    },
+    {
+      "record_id": "mobile-crane-operator",
+      "record_path": "dataset/records/occupations/crane-and-tower-operators/roles/mobile-crane-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7021.00 | Mobile Crane Operator"
+    },
+    {
+      "record_id": "overhead-crane-operator",
+      "record_path": "dataset/records/occupations/crane-and-tower-operators/roles/overhead-crane-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7021.00 | Overhead Crane Operator"
+    },
+    {
+      "record_id": "winch-derrick-operator",
+      "record_path": "dataset/records/occupations/hoist-and-winch-operators/roles/winch-derrick-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7041.00 | Winch Derrick Operator"
+    },
+    {
+      "record_id": "forklift-driver",
+      "record_path": "dataset/records/occupations/industrial-truck-and-tractor-operators/roles/forklift-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7051.00 | Forklift Driver"
+    },
+    {
+      "record_id": "spotter-driver",
+      "record_path": "dataset/records/occupations/industrial-truck-and-tractor-operators/roles/spotter-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7051.00 | Spotter Driver"
+    },
+    {
+      "record_id": "car-washer",
+      "record_path": "dataset/records/occupations/cleaners-of-vehicles-and-equipment/roles/car-washer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7061.00 | Car Washer"
+    },
+    {
+      "record_id": "non-ferrous-material-handler",
+      "record_path": "dataset/records/occupations/recycling-and-reclamation-workers/roles/non-ferrous-material-handler/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7062.04 | Non-Ferrous Material Handler"
+    },
+    {
+      "record_id": "sort-line-worker",
+      "record_path": "dataset/records/occupations/recycling-and-reclamation-workers/roles/sort-line-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7062.04 | Sort Line Worker"
+    },
+    {
+      "record_id": "transfer-station-operator",
+      "record_path": "dataset/records/occupations/recycling-and-reclamation-workers/roles/transfer-station-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7062.04 | Transfer Station Operator"
+    },
+    {
+      "record_id": "selector-packer",
+      "record_path": "dataset/records/occupations/packers-and-packagers-hand/roles/selector-packer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7064.00 | Selector Packer"
+    },
+    {
+      "record_id": "well-tender",
+      "record_path": "dataset/records/occupations/wellhead-pumpers/roles/well-tender/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7073.00 | Well Tender"
+    },
+    {
+      "record_id": "sanitation-laborer",
+      "record_path": "dataset/records/occupations/refuse-and-recyclable-material-collectors/roles/sanitation-laborer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7081.00 | Sanitation Laborer"
+    },
+    {
+      "record_id": "trash-collector",
+      "record_path": "dataset/records/occupations/refuse-and-recyclable-material-collectors/roles/trash-collector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 53-7081.00 | Trash Collector"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "forest-ranger",
+      "record_path": "dataset/records/occupations/forest-and-conservation-workers/roles/forest-ranger/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: 'Forest Ranger' usually means a protection or law-enforcement ranger, not manual forest and conservation labour. O*NET has 'Fire Ranger' and 'District Ranger' under 33-2022.00 (Forest Fire Inspectors and Prevention Specialists), and 'Park Ranger' under 19-1031.03, 33-9092.00 and 33-9099.00. Row \"45-4011.00 | Forest Ranger\" (My Next Move = Y) exists once, target forest-and-conservation-workers has code 45-4011.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "installation-manager",
+      "record_path": "dataset/records/occupations/solar-energy-installation-managers/roles/installation-manager/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: 'Installation Manager' is a generic title (flooring, security, cable, IT and other installs), placed under one narrow occupation, Solar Energy Installation Managers. The row exists only under 47-1011.03, so the link rests only on that placement. Line 27 (Solar Installation Manager) is kept. Row \"47-1011.03 | Installation Manager\" (My Next Move = Y) exists once, target solar-energy-installation-managers has code 47-1011.03, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "boilermaker-mechanic",
+      "record_path": "dataset/records/occupations/boilermakers/roles/boilermaker-mechanic/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Boilermaker' plus 'Mechanic', a word that adds nothing after the person noun (the same rule this review applies to line 151, Glass Installer Technician). The proposer held 'Boilermaker' as the existing occupation boilermakers. Better as an occupation alias; line 28 (Boiler Mechanic) is kept. Row \"47-2011.00 | Boilermaker Mechanic\" (My Next Move = Y) exists once, target boilermakers has code 47-2011.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "brick-and-block-mason",
+      "record_path": "dataset/records/occupations/brickmasons-and-blockmasons/roles/brick-and-block-mason/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Brick and Block Mason' is 'Brickmasons and Blockmasons' with spacing, the singular, and the shared head written once. The occupation already has the aliases 'Brickmason' and 'Blockmason'. Better as an occupation alias. Row \"47-2021.00 | Brick and Block Mason\" (My Next Move = Y) exists once, target brickmasons-and-blockmasons has code 47-2021.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "insulation-estimator",
+      "record_path": "dataset/records/occupations/insulation-workers-floor-ceiling-and-wall/roles/insulation-estimator/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: an estimator prepares cost bids. O*NET files the other trade estimators under 13-1051.00 Cost Estimators ('Drywall Estimator', 'Flooring Estimator', 'Plumbing Estimator', 'Electrical Estimator', 'Commercial Roofing Estimator', 'Construction Estimator'), and bare 'Estimator' is under 13-1032.00, 13-1051.00 and 51-9061.00. A role of Insulation Workers, Floor, Ceiling, and Wall would show installer tasks and pay. Row \"47-2131.00 | Insulation Estimator\" (My Next Move = Y) exists once, target insulation-workers-floor-ceiling-and-wall has code 47-2131.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "mechanical-insulator",
+      "record_path": "dataset/records/occupations/insulation-workers-mechanical/roles/mechanical-insulator/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Mechanical Insulator' is 'Insulation Workers, Mechanical' in agent-noun form (Insulator = Insulation Worker), with the comma qualifier moved to the front. Better as an occupation alias. Bare 'Insulator' is also under 47-2131.00, 51-2099.00 and 51-9199.00. Row \"47-2132.00 | Mechanical Insulator\" (My Next Move = Y) exists once, target insulation-workers-mechanical has code 47-2132.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "plasterer-journeyman",
+      "record_path": "dataset/records/occupations/plasterers-and-stucco-masons/roles/plasterer-journeyman/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: dropping the listed qualifier 'Journeyman' gives 'Plasterer', which is in Job Titles.txt under 51-9199.00 (Production Workers, All Other) as well as this code, so the mapping_basis uniqueness claim fails for the variant. 'Journeyman' also implies a journeyman card that the occupation does not require everywhere. Row \"47-2161.00 | Plasterer Journeyman\" (My Next Move = Y) exists once, target plasterers-and-stucco-masons has code 47-2161.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "pv-installer",
+      "record_path": "dataset/records/occupations/solar-photovoltaic-installers/roles/pv-installer/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'PV Installer (Photovoltaic Installer)' is 'Solar Photovoltaic Installers' without 'Solar', which photovoltaic already implies (batch 30's redundant-qualifier rule). The proposer held 'Solar PV Installer (Solar Photovoltaic Installer)' as the existing occupation. Better as an occupation alias. Row \"47-2231.00 | PV Installer (Photovoltaic Installer)\" (My Next Move = Y) exists once, target solar-photovoltaic-installers has code 47-2231.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "electrician-s-helper",
+      "record_path": "dataset/records/occupations/helpers-electricians/roles/electrician-s-helper/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Electrician's Helper' is 'Helpers--Electricians' in possessive singular form. The proposer held 'Electrician Helper' as the existing occupation helpers-electricians. Better as an occupation alias. Row \"47-3013.00 | Electrician's Helper\" (My Next Move = Y) exists once, target helpers-electricians has code 47-3013.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "highway-maintainer",
+      "record_path": "dataset/records/occupations/highway-maintenance-workers/roles/highway-maintainer/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Highway Maintainer' is 'Highway Maintenance Workers' in agent-noun form (Maintainer = Maintenance Worker). The proposer held 'Highway Maintenance Worker' as the existing occupation. Better as an occupation alias. Row \"47-4051.00 | Highway Maintainer\" (My Next Move = Y) exists once, target highway-maintenance-workers has code 47-4051.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "track-maintainer",
+      "record_path": "dataset/records/occupations/rail-track-laying-and-maintenance-equipment-operators/roles/track-maintainer/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Rail Track Maintainer' ('Rail' is redundant before 'Track') is in Job Titles.txt under 49-9097.00 (Signal and Track Switch Repairers) as well as this code. Row \"47-4061.00 | Track Maintainer\" (My Next Move = Y) exists once, target rail-track-laying-and-maintenance-equipment-operators has code 47-4061.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "paver",
+      "record_path": "dataset/records/occupations/segmental-pavers/roles/paver/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading as a role of one narrow occupation: the bare word covers several trades. 'Paver Operator' is under 47-2071.00 (Paving, Surfacing, and Tamping Equipment Operators; My Next Move = Y) and this code, 'Asphalt Paver' under 47-2061.00 and 47-2071.00, 'Brick Paver' and 'Block Paver' under 47-2021.00, and 'Stone Paver' under 47-2022.00. The proposer held 'Paver Operator' as multi-code. Row \"47-4091.00 | Paver\" (My Next Move = Y) exists once, target segmental-pavers has code 47-4091.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "derrick-man",
+      "record_path": "dataset/records/occupations/derrick-operators-oil-and-gas/roles/derrick-man/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: 'Derrick Man' is the gendered form of 'Derrick Hand' (Man/Hand = worker), which is in Job Titles.txt under 47-5071.00 (Roustabouts) and 47-5081.00 (Helpers--Extraction Workers) as well as this code. The proposer held 'Derrick Hand', 'Derrickhand' and 'Derrickman'. Row \"47-5011.00 | Derrick Man\" (My Next Move = Y) exists once, target derrick-operators-oil-and-gas has code 47-5011.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "rotary-driller",
+      "record_path": "dataset/records/occupations/rotary-drill-operators-oil-and-gas/roles/rotary-driller/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Rotary Driller' is the agent-noun form of 'Rotary Drill Operator', which is the head of the occupation name and already an alias of rotary-drill-operators-oil-and-gas. Line 115 (Oil Well Driller) is kept. Row \"47-5012.00 | Rotary Driller\" (My Next Move = Y) exists once, target rotary-drill-operators-oil-and-gas has code 47-5012.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "roustabout-hand",
+      "record_path": "dataset/records/occupations/roustabouts-oil-and-gas/roles/roustabout-hand/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: 'Hand' adds nothing to 'Roustabout', and bare 'Roustabout' is in Job Titles.txt under 47-5099.00, 53-5011.00 and 53-7062.00 as well as this code. The proposer held 'Roustabout' as multi-code. Row \"47-5071.00 | Roustabout Hand\" (My Next Move = Y) exists once, target roustabouts-oil-and-gas has code 47-5071.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "driller-s-assistant",
+      "record_path": "dataset/records/occupations/helpers-extraction-workers/roles/driller-s-assistant/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Drilling Assistant' (the stem form of Driller's) is in Job Titles.txt under 47-5023.00 (Earth Drillers, Except Oil and Gas) as well as this code. Row \"47-5081.00 | Driller's Assistant\" (My Next Move = Y) exists once, target helpers-extraction-workers has code 47-5081.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "tower-technician",
+      "record_path": "dataset/records/occupations/radio-cellular-and-tower-equipment-installers-and-repairers/roles/tower-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Cell Tower Technician (Cell Tower Tech)', the usual sense of the bare title, is in Job Titles.txt under 53-7021.00 (Crane and Tower Operators) as well as this code. Row \"49-2021.00 | Tower Technician (Tower Tech)\" (My Next Move = Y) exists once, target radio-cellular-and-tower-equipment-installers-and-repairers has code 49-2021.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "critical-systems-technician",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/roles/critical-systems-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: 'Critical Systems Technician' usually names data-centre or critical-facility power and cooling work, not repair of transportation-equipment electronics. The only O*NET row is under 49-2093.00. Row \"49-2093.00 | Critical Systems Technician\" (My Next Move = Y) exists once, target electrical-and-electronics-installers-and-repairers-transportation-equipment has code 49-2093.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "electronic-bench-technician",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/roles/electronic-bench-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a generic bench-electronics title placed under one narrow occupation (transportation equipment). 'Electronic Technician' or 'Electronics Technician' is under 17-3023.00, 17-3024.00, 49-2091.00, 49-2092.00, 49-2094.00, 49-2096.00, 49-2097.00, 49-2098.00 and 51-2023.00 as well as this code. Row \"49-2093.00 | Electronic Bench Technician\" (My Next Move = Y) exists once, target electrical-and-electronics-installers-and-repairers-transportation-equipment has code 49-2093.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "auto-body-man",
+      "record_path": "dataset/records/occupations/automotive-body-and-related-repairers/roles/auto-body-man/record.json",
+      "verdict": "duplicate",
+      "reason": "Near-duplicate of line 147, Automotive Body Technician (Auto Body Tech), under the same code: Auto = Automotive, and 'Body Man' is the older gendered name for a body technician. Keep line 147. Row \"49-3021.00 | Auto Body Man\" (My Next Move = Y) exists once, target automotive-body-and-related-repairers has code 49-3021.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "body-man",
+      "record_path": "dataset/records/occupations/automotive-body-and-related-repairers/roles/body-man/record.json",
+      "verdict": "duplicate",
+      "reason": "Near-duplicate of line 149, Body Technician (Body Tech), under the same code: the older gendered form. Keep line 149. Row \"49-3021.00 | Body Man\" (My Next Move = Y) exists once, target automotive-body-and-related-repairers has code 49-3021.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "glass-installer-technician",
+      "record_path": "dataset/records/occupations/automotive-glass-installers-and-repairers/roles/glass-installer-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: 'Technician' adds nothing after the person noun 'Glass Installer', and 'Glass Installer' is under 47-2121.00 (Glaziers) and 51-9199.00 as well as this code. The proposer held 'Glass Installer' as multi-code. The title also has no automotive qualifier. Row \"49-3022.00 | Glass Installer Technician (Glass Installer Tech)\" (My Next Move = Y) exists once, target automotive-glass-installers-and-repairers has code 49-3022.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "rail-car-repairman",
+      "record_path": "dataset/records/occupations/rail-car-repairers/roles/rail-car-repairman/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: the gendered form of 'Rail Car Repairers' (Repairman = Repairer). The proposer held 'Rail Car Repairer' as the existing occupation. Line 154 (Rail Car Mechanic) is kept. Row \"49-3043.00 | Rail Car Repairman\" (My Next Move = Y) exists once, target rail-car-repairers has code 49-3043.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "bicycle-technician",
+      "record_path": "dataset/records/occupations/bicycle-repairers/roles/bicycle-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Bike Technician' (Bike = Bicycle) is in Job Titles.txt under 49-3052.00 (Motorcycle Mechanics) as well as this code. Row \"49-3091.00 | Bicycle Technician (Bicycle Tech)\" (My Next Move = Y) exists once, target bicycle-repairers has code 49-3091.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "bike-mechanic",
+      "record_path": "dataset/records/occupations/bicycle-repairers/roles/bike-mechanic/record.json",
+      "verdict": "duplicate",
+      "reason": "Near-duplicate of line 160, Bicycle Mechanic, under the same code: Bike = Bicycle. Keep line 160. Note also that 'Bike Technician' is under 49-3052.00 (Motorcycle Mechanics). Row \"49-3091.00 | Bike Mechanic\" (My Next Move = Y) exists once, target bicycle-repairers has code 49-3091.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "maintenance-millwright",
+      "record_path": "dataset/records/occupations/millwrights/roles/maintenance-millwright/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Industrial Maintenance Millwright' ('Industrial' is redundant for a millwright) is in Job Titles.txt under 49-9043.00 (Maintenance Workers, Machinery). Row \"49-9044.00 | Maintenance Millwright\" (My Next Move = Y) exists once, target millwrights has code 49-9044.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "service-man",
+      "record_path": "dataset/records/occupations/electrical-power-line-installers-and-repairers/roles/service-man/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: the gendered 'Service Man' matches 'Service Person' under 49-9091.00 and 'Service Worker' under 43-5041.00 and 51-9199.00. The title is also too generic for a link to power-line work alone. Row \"49-9051.00 | Service Man\" (My Next Move = Y) exists once, target electrical-power-line-installers-and-repairers has code 49-9051.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "camera-repairman",
+      "record_path": "dataset/records/occupations/camera-and-photographic-equipment-repairers/roles/camera-repairman/record.json",
+      "verdict": "duplicate",
+      "reason": "Near-duplicate of line 184, Camera Repair Technician, under the same code: the older gendered form (Repairman = Repairer, itself a part of the occupation name). Keep line 184. Row \"49-9061.00 | Camera Repairman\" (My Next Move = Y) exists once, target camera-and-photographic-equipment-repairers has code 49-9061.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "instrument-repair-technician",
+      "record_path": "dataset/records/occupations/musical-instrument-repairers-and-tuners/roles/instrument-repair-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: without 'Musical', the title usually means industrial or scientific instrument repair. 'Instrument Technician' is under 17-3024.01, 17-3028.00, 49-9012.00 and 49-9069.00, but this title is placed only under Musical Instrument Repairers and Tuners. Row \"49-9063.00 | Instrument Repair Technician (Instrument Repair Tech)\" (My Next Move = Y) exists once, target musical-instrument-repairers-and-tuners has code 49-9063.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "assembly-line-machine-operator",
+      "record_path": "dataset/records/occupations/team-assemblers/roles/assembly-line-machine-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: dropping the filler 'Line' gives 'Assembly Machine Operator' under 53-7063.00 (Machine Feeders and Offbearers), and dropping 'Line' and 'Machine' gives 'Assembly Operator' under 51-9199.00 as well as this code. This is the same filler rule as lines 257 and 293. Row \"51-2092.00 | Assembly Line Machine Operator\" (My Next Move = Y) exists once, target team-assemblers has code 51-2092.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "cnc-licensed-mill-operator",
+      "record_path": "dataset/records/occupations/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic/roles/cnc-licensed-mill-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: dropping the listed qualifier 'Licensed' gives 'CNC Mill Operator', which is under 51-9161.00 (Computer Numerically Controlled Tool Operators) as well as this code. 'Licensed' also implies a licence that CNC operators do not need. Row \"51-4035.00 | CNC Licensed Mill Operator (Computer Numerical Control Licensed Mill Operator)\" (My Next Move = Y) exists once, target milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic has code 51-4035.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "die-cast-die-maker",
+      "record_path": "dataset/records/occupations/patternmakers-metal-and-plastic/roles/die-cast-die-maker/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a die maker builds dies. 'Die Maker' is under 51-4111.00 and is already an alias of tool-and-die-makers, but this title is placed under Patternmakers, Metal and Plastic. Row \"51-4062.00 | Die Cast Die Maker\" (My Next Move = Y) exists once, target patternmakers-metal-and-plastic has code 51-4062.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "journeyman-patternmaker",
+      "record_path": "dataset/records/occupations/patternmakers-metal-and-plastic/roles/journeyman-patternmaker/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: dropping 'Journeyman' gives 'Patternmaker', which is under 51-6092.00, 51-7032.00 (My Next Move = Y), 51-7099.00 and 51-9199.00. 'Journeyman' also implies a journeyman card. Row \"51-4062.00 | Journeyman Patternmaker\" (My Next Move = Y) exists once, target patternmakers-metal-and-plastic has code 51-4062.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "heat-treat-operator",
+      "record_path": "dataset/records/occupations/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic/roles/heat-treat-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: the agent-noun form 'Heat Treater' is under 53-7063.00 (Machine Feeders and Offbearers) as well as this code. The proposer held 'Heat Treater' as multi-code. Row \"51-4191.00 | Heat Treat Operator\" (My Next Move = Y) exists once, target heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic has code 51-4191.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "heat-treat-technician",
+      "record_path": "dataset/records/occupations/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic/roles/heat-treat-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: the agent-noun form 'Heat Treater' is under 53-7063.00 (Machine Feeders and Offbearers) as well as this code. The proposer held 'Heat Treater' as multi-code. Line 240 has the same problem. Row \"51-4191.00 | Heat Treat Technician\" (My Next Move = Y) exists once, target heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic has code 51-4191.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "custom-clothier",
+      "record_path": "dataset/records/occupations/sewers-hand/roles/custom-clothier/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading placement, and a variant under other codes. 'Custom clothier' usually names a made-to-measure clothing consultant or tailor, not a hand sewer. Bare 'Clothier' (with 'Custom' dropped) is under 41-2031.00 (Retail Salespersons) and 51-6099.00 as well as this code, and O*NET puts 'Custom Tailor', 'Custom Sewer' and 'Custom Dressmaker' under 51-6052.00 (Tailors, Dressmakers, and Custom Sewers). Row \"51-6051.00 | Custom Clothier\" (My Next Move = Y) exists once, target sewers-hand has code 51-6051.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "tufting-operator",
+      "record_path": "dataset/records/occupations/textile-knitting-and-weaving-machine-setters-operators-and-tenders/roles/tufting-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: 'Tufting Machine Operator' ('Machine' adds nothing to 'Operator') is under 51-6099.00 and 51-9199.00 as well as this code. Row \"51-6063.00 | Tufting Operator\" (My Next Move = Y) exists once, target textile-knitting-and-weaving-machine-setters-operators-and-tenders has code 51-6063.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "wood-pattern-maker",
+      "record_path": "dataset/records/occupations/patternmakers-wood/roles/wood-pattern-maker/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Wood Pattern Maker' is 'Patternmakers, Wood' with spacing, the singular, and the qualifier moved to the front. Better as an occupation alias. Row \"51-7032.00 | Wood Pattern Maker\" (My Next Move = Y) exists once, target patternmakers-wood has code 51-7032.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "fuel-handler",
+      "record_path": "dataset/records/occupations/biomass-plant-technicians/roles/fuel-handler/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a generic title placed under one narrow occupation (Biomass Plant Technicians). 'Irradiated Fuel Handler' is under 47-4041.00, and the aircraft 'Fueler' is under 53-6031.00, 53-6032.00 and 53-6099.00. Row \"51-8013.03 | Fuel Handler\" (My Next Move = Y) exists once, target biomass-plant-technicians has code 51-8013.03, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "hydroelectric-mechanic",
+      "record_path": "dataset/records/occupations/hydroelectric-plant-technicians/roles/hydroelectric-mechanic/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Hydroelectric Machinery Mechanic' ('Machinery' adds nothing) is under 49-9041.00 (Industrial Machinery Mechanics) as well as this code. Row \"51-8013.04 | Hydroelectric Mechanic\" (My Next Move = Y) exists once, target hydroelectric-plant-technicians has code 51-8013.04, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "multiskill-operator",
+      "record_path": "dataset/records/occupations/chemical-equipment-operators-and-tenders/roles/multiskill-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a generic title placed under one narrow occupation, Chemical Equipment Operators and Tenders. The only O*NET row is under 51-9011.00. Row \"51-9011.00 | Multiskill Operator\" (My Next Move = Y) exists once, target chemical-equipment-operators-and-tenders has code 51-9011.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "preparation-operator",
+      "record_path": "dataset/records/occupations/crushing-grinding-and-polishing-machine-setters-operators-and-tenders/roles/preparation-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a generic title. Preparation-operator titles appear across codes: 'Stock Preparation Operator' and 'Restrictive Preparation Operator' under 51-9023.00, and 'Component Prep Operator' under 51-4193.00. This one is placed only under Crushing, Grinding, and Polishing Machine operators. Row \"51-9021.00 | Preparation Operator (Prep Operator)\" (My Next Move = Y) exists once, target crushing-grinding-and-polishing-machine-setters-operators-and-tenders has code 51-9021.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "kiln-fireman",
+      "record_path": "dataset/records/occupations/furnace-kiln-oven-drier-and-kettle-operators-and-tenders/roles/kiln-fireman/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: the gendered 'Kiln Fireman' is 'Kiln Firer', which is under 51-3091.00 and 51-4051.00 as well as this code. 'Kiln Burner' is also under 51-4051.00. Row \"51-9051.00 | Kiln Fireman\" (My Next Move = Y) exists once, target furnace-kiln-oven-drier-and-kettle-operators-and-tenders has code 51-9051.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "packaging-operator",
+      "record_path": "dataset/records/occupations/packaging-and-filling-machine-operators-and-tenders/roles/packaging-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Packaging Line Operator' ('Line' adds nothing) is under 53-7011.00 (Conveyor Operators and Tenders; My Next Move = Y) as well as this code. The proposer held it as multi-code. Row \"51-9111.00 | Packaging Operator\" (My Next Move = Y) exists once, target packaging-and-filling-machine-operators-and-tenders has code 51-9111.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "automotive-painter",
+      "record_path": "dataset/records/occupations/coating-painting-and-spraying-machine-setters-operators-and-tenders/roles/automotive-painter/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Auto Body Painter (Automotive Body Painter)' is under 51-9123.00 (Painting, Coating, and Decorating Workers) as well as this code. 'Body' adds little to 'automotive painter'. Row \"51-9124.00 | Automotive Painter (Auto Painter)\" (My Next Move = Y) exists once, target coating-painting-and-spraying-machine-setters-operators-and-tenders has code 51-9124.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "photo-specialist",
+      "record_path": "dataset/records/occupations/photographic-process-workers-and-processing-machine-operators/roles/photo-specialist/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Photographic Specialist' (Photo = Photographic) is under 27-4021.00 (Photographers). A job seeker may also read the title as photography rather than photo processing. Row \"51-9151.00 | Photo Specialist\" (My Next Move = Y) exists once, target photographic-process-workers-and-processing-machine-operators has code 51-9151.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "freezer-person",
+      "record_path": "dataset/records/occupations/cooling-and-freezing-equipment-operators-and-tenders/roles/freezer-person/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Freezer Worker' (Person = Worker) is under 53-7062.00 (Laborers and Freight, Stock, and Material Movers, Hand). Row \"51-9193.00 | Freezer Person\" (My Next Move = Y) exists once, target cooling-and-freezing-equipment-operators-and-tenders has code 51-9193.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "retread-technician",
+      "record_path": "dataset/records/occupations/tire-builders/roles/retread-technician/record.json",
+      "verdict": "duplicate",
+      "reason": "Near-duplicate of line 312, Tire Retreader, under the same code: an agent-noun paraphrase (Retread Technician = Retreader). Keep line 312, the clearer title. Row \"51-9197.00 | Retread Technician\" (My Next Move = Y) exists once, target tire-builders has code 51-9197.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "heavy-equipment-supervisor",
+      "record_path": "dataset/records/occupations/recycling-coordinators/roles/heavy-equipment-supervisor/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a heavy-equipment supervisor is a construction or material-moving supervisor, but the only O*NET row is under 53-1042.01 Recycling Coordinators. Row \"53-1042.01 | Heavy Equipment Supervisor\" (My Next Move = Y) exists once, target recycling-coordinators has code 53-1042.01, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "driver-salesman",
+      "record_path": "dataset/records/occupations/driver-sales-workers/roles/driver-salesman/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: the gendered form of 'Driver/Sales Workers' (Salesman = Sales Worker). Line 333 (Route Salesman) is kept with a flag. Row \"53-3031.00 | Driver Salesman\" (My Next Move = Y) exists once, target driver-sales-workers has code 53-3031.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "student-driver",
+      "record_path": "dataset/records/occupations/bus-drivers-school/roles/student-driver/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: 'Student Driver' usually means a learner driver. O*NET's placement under Bus Drivers, School may reflect programmes in which high-school students drive school buses, so a maintainer may override. Row \"53-3051.00 | Student Driver\" (My Next Move = Y) exists once, target bus-drivers-school has code 53-3051.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "cab-driver",
+      "record_path": "dataset/records/occupations/taxi-drivers/roles/cab-driver/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: Cab, Taxi and Taxicab are clipped forms of one word, so 'Cab Driver' is 'Taxi Drivers'. The proposer held 'Taxi Driver' as the existing occupation taxi-drivers. Better as an occupation alias. Row \"53-3054.00 | Cab Driver\" (My Next Move = Y) exists once, target taxi-drivers has code 53-3054.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "taxi-cab-driver",
+      "record_path": "dataset/records/occupations/taxi-drivers/roles/taxi-cab-driver/record.json",
+      "verdict": "duplicate",
+      "reason": "Occupation itself: 'Taxi Cab Driver' is 'Taxicab Driver' (in Job Titles.txt under this code) with a space, which is 'Taxi Drivers'. The proposer held 'Taxi Driver' as the existing occupation. Better as an occupation alias. Row \"53-3054.00 | Taxi Cab Driver\" (My Next Move = Y) exists once, target taxi-drivers has code 53-3054.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "railcar-switcher",
+      "record_path": "dataset/records/occupations/rail-yard-engineers-dinkey-operators-and-hostlers/roles/railcar-switcher/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: 'Railcar Switchman' (Switcher and Switchman are agent forms of one word) is under 53-4022.00 as well as this code, and bare 'Switcher' is under 51-9199.00. Row \"53-4013.00 | Railcar Switcher\" (My Next Move = Y) exists once, target rail-yard-engineers-dinkey-operators-and-hostlers has code 53-4013.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "railroad-switchman",
+      "record_path": "dataset/records/occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/roles/railroad-switchman/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Rail Switchman' (Rail = Railroad) and 'Railcar Switchman' are under 53-4013.00 (Rail Yard Engineers, Dinkey Operators, and Hostlers). Bare 'Switchman' is under 53-4013.00 (My Next Move = Y), 53-4022.00 and 49-2022.00. The title is also a gendered form. Row \"53-4022.00 | Railroad Switchman\" (My Next Move = Y) exists once, target railroad-brake-signal-and-switch-operators-and-locomotive-firers has code 53-4022.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "terminal-carman",
+      "record_path": "dataset/records/occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/roles/terminal-carman/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes, and a misleading link. Bare 'Carman' is under 47-5099.00, 53-4013.00 and 53-6051.07 (My Next Move = Y) as well as this code, and 'Rail Car Repair Carman' is under 49-3043.00. A railroad carman usually inspects and repairs cars, which is 53-6051.07 or 49-3043.00, not brake, signal and switch work. Row \"53-4022.00 | Terminal Carman\" (My Next Move = Y) exists once, target railroad-brake-signal-and-switch-operators-and-locomotive-firers has code 53-4022.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "able-seaman",
+      "record_path": "dataset/records/occupations/sailors-and-marine-oilers/roles/able-seaman/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Able Bodied Seaman (AB Seaman)', the same rating, is under 53-5021.00 (Captains, Mates, and Pilots of Water Vessels). The title is also gendered and implies the USCG able-seaman endorsement. Row \"53-5011.00 | Able Seaman\" (My Next Move = Y) exists once, target sailors-and-marine-oilers has code 53-5011.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "valet-attendant",
+      "record_path": "dataset/records/occupations/parking-attendants/roles/valet-attendant/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes: 'Attendant' adds little to 'Valet', and bare 'Valet' is under 39-6011.00 (Baggage Porters and Bellhops; My Next Move = Y) and 39-9099.00 as well as this code. This conflict is weaker than most in the batch, and a maintainer may override, since 'valet attendant' usually means parking. Row \"53-6021.00 | Valet Attendant\" (My Next Move = Y) exists once, target parking-attendants has code 53-6021.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "chipper-operator",
+      "record_path": "dataset/records/occupations/conveyor-operators-and-tenders/roles/chipper-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under other codes, and a surprising placement. 'Chipper Machine Operator' ('Machine' adds nothing) and bare 'Chipper' are under 51-7042.00 (Woodworking Machine Setters), and 'Chipper' is also under 51-9021.00 and 51-9022.00. A wood-chipper operator filed under Conveyor Operators may mislead. Row \"53-7011.00 | Chipper Operator\" (My Next Move = Y) exists once, target conveyor-operators-and-tenders has code 53-7011.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "fork-truck-driver",
+      "record_path": "dataset/records/occupations/industrial-truck-and-tractor-operators/roles/fork-truck-driver/record.json",
+      "verdict": "duplicate",
+      "reason": "Near-duplicate of line 383, Forklift Driver, under the same code: 'fork truck' and 'forklift' are two clipped forms of 'fork-lift truck'. Keep line 383, the more common form. Row \"53-7051.00 | Fork Truck Driver\" (My Next Move = Y) exists once, target industrial-truck-and-tractor-operators has code 53-7051.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "pipeline-operator",
+      "record_path": "dataset/records/occupations/pump-operators-except-wellhead-pumpers/roles/pipeline-operator/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: a generic title placed under one narrow occupation (Pump Operators, Except Wellhead Pumpers). 'Oil Pipeline Operator' and 'Pipeline Operations Technician' are under 51-8093.00, 'Coal Pipeline Operator' under 51-8099.00, 'Pipeline Systems Operator' under 53-7071.00, and 'Pipeline Technician' under 47-2152.00 and 53-7071.00. Row \"53-7072.00 | Pipeline Operator\" (My Next Move = Y) exists once, target pump-operators-except-wellhead-pumpers has code 53-7072.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "roll-off-truck-driver",
+      "record_path": "dataset/records/occupations/refuse-and-recyclable-material-collectors/roles/roll-off-truck-driver/record.json",
+      "verdict": "conflict",
+      "reason": "Variant under another code: 'Roll Off Driver' ('Truck' adds nothing) is under 53-3032.00 (Heavy and Tractor-Trailer Truck Drivers) as well as this code. Licence: the title implies a CDL (usually Class B), which the occupation requires for heavy trucks. Row \"53-7081.00 | Roll Off Truck Driver\" (My Next Move = Y) exists once, target refuse-and-recyclable-material-collectors has code 53-7081.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    },
+    {
+      "record_id": "truck-loader",
+      "record_path": "dataset/records/occupations/tank-car-truck-and-ship-loaders/roles/truck-loader/record.json",
+      "verdict": "conflict",
+      "reason": "Clearly misleading: 'Truck Loader' usually means loading freight onto trucks, which O*NET files as 'Truck Loader and Unloader' under 53-7062.00 (Laborers and Freight, Stock, and Material Movers, Hand). The target loads bulk liquids and materials into tank cars, trucks and ships. Row \"53-7121.00 | Truck Loader\" (My Next Move = Y) exists once, target tank-car-truck-and-ship-loaders has code 53-7121.00, and the id and path are new. base_commit e0cbaa4 was HEAD when the batch was written; HEAD is now 72c819c (19 later commits). Those commits add O*NET aliases to 45 batch-40 target occupations but change no code or other field in them, no alias equals a batch-40 title, and the only new roles sit under SOC 29, 31 and 33-43 targets."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "brand-inspector",
+      "record_path": "dataset/records/occupations/agricultural-inspectors/roles/brand-inspector/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: Here this is the livestock brand inspector; outside agriculture the phrase can mean brand-standards auditing. Hold for a maintainer."
+    },
+    {
+      "record_id": "artificial-insemination-technician",
+      "record_path": "dataset/records/occupations/animal-breeders/roles/artificial-insemination-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: The short form 'AI Technician' reads as artificial-intelligence work to many job seekers; keep the spelled-out display name. Hold for a maintainer."
+    },
+    {
+      "record_id": "breeder",
+      "record_path": "dataset/records/occupations/animal-breeders/roles/breeder/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: A very generic one-word title. 'Plant Breeder' is under 19-1013.00 (Soil and Plant Scientists), so the bare word is not animal-only. Hold for a maintainer."
+    },
+    {
+      "record_id": "lobster-fisherman",
+      "record_path": "dataset/records/occupations/fishing-and-hunting-workers/roles/lobster-fisherman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (gendered form; a neutral form would be better). Reviewer flag: A gendered form (style). Hold for a maintainer."
+    },
+    {
+      "record_id": "tree-farmer",
+      "record_path": "dataset/records/occupations/forest-and-conservation-workers/roles/tree-farmer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Tree Farmer' can mean a tree-farm owner or operator (management work), but O*NET files it with forest and conservation workers. Hold for a maintainer."
+    },
+    {
+      "record_id": "log-scaler",
+      "record_path": "dataset/records/occupations/log-graders-and-scalers/roles/log-scaler/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of the compound occupation name (Log Graders and Scalers). The occupation already has the alias 'Log Grader', and the proposer held 'Log Grader'. A maintainer may prefer an alias. Hold for a maintainer."
+    },
+    {
+      "record_id": "stone-derrickman",
+      "record_path": "dataset/records/occupations/stonemasons/roles/stone-derrickman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (gendered form; a neutral form would be better). Reviewer flag: A gendered form. Bare 'Derrick Hand' is multi-code (47-5011.00, 47-5071.00, 47-5081.00), but the 'Stone' qualifier keeps this title distinct; a stone derrick operator under Stonemasons may surprise. Hold for a maintainer."
+    },
+    {
+      "record_id": "floor-finisher",
+      "record_path": "dataset/records/occupations/floor-sanders-and-finishers/roles/floor-finisher/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of the compound occupation name (Floor Sanders and Finishers), which has the alias 'Floor Sander'. A maintainer may prefer an alias. Hold for a maintainer."
+    },
+    {
+      "record_id": "hardwood-floor-sander",
+      "record_path": "dataset/records/occupations/floor-sanders-and-finishers/roles/hardwood-floor-sander/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: A qualifier plus the existing alias 'Floor Sander'; kept as a specialty. Hold for a maintainer."
+    },
+    {
+      "record_id": "cement-finisher",
+      "record_path": "dataset/records/occupations/cement-masons-and-concrete-finishers/roles/cement-finisher/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: Crosses the two parts of Cement Masons and Concrete Finishers, both of which are existing aliases. Hold for a maintainer."
+    },
+    {
+      "record_id": "terrazzo-finisher",
+      "record_path": "dataset/records/occupations/terrazzo-workers-and-finishers/roles/terrazzo-finisher/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Terrazzo Workers and Finishers; the alias 'Terrazzo Worker' exists. Hold for a maintainer."
+    },
+    {
+      "record_id": "drywall-installer",
+      "record_path": "dataset/records/occupations/drywall-and-ceiling-tile-installers/roles/drywall-installer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Drywall and Ceiling Tile Installers, and a near-synonym of line 49. Hold for a maintainer."
+    },
+    {
+      "record_id": "retrofit-installer",
+      "record_path": "dataset/records/occupations/insulation-workers-floor-ceiling-and-wall/roles/retrofit-installer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Retrofit Installer' is used in many trades; here it means an insulation retrofit. Hold for a maintainer."
+    },
+    {
+      "record_id": "maintenance-painter",
+      "record_path": "dataset/records/occupations/painters-construction-and-maintenance/roles/maintenance-painter/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: The occupation head with one of its qualifiers (Painters, Construction and Maintenance). Hold for a maintainer."
+    },
+    {
+      "record_id": "bill-poster",
+      "record_path": "dataset/records/occupations/paperhangers/roles/bill-poster/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: A spacing variant of 'Billposter' (same code), which the proposer held as a generic one-word title; the two should be treated alike. Hold for a maintainer."
+    },
+    {
+      "record_id": "solar-maintenance-technician",
+      "record_path": "dataset/records/occupations/solar-thermal-installers-and-technicians/roles/solar-maintenance-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Solar Technician' is under this code and, as 'Solar Technician (Solar Tech)', under 47-2231.00 (Solar Photovoltaic Installers). Most solar maintenance today is photovoltaic, so the thermal placement may surprise. Hold for a maintainer."
+    },
+    {
+      "record_id": "iron-installer",
+      "record_path": "dataset/records/occupations/reinforcing-iron-and-rebar-workers/roles/iron-installer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Iron Erector' and 'Iron Setter' are under 47-2221.00 (Structural Iron and Steel Workers), and 'Iron Worker'/'Ironworker' are under both 47-2171.00 and 47-2221.00. 'Iron Installer' itself is only here. Hold for a maintainer."
+    },
+    {
+      "record_id": "carpenter-apprentice",
+      "record_path": "dataset/records/occupations/helpers-carpenters/roles/carpenter-apprentice/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (apprentice title under a Helpers code; SOC classes apprentices with their trade). Reviewer flag: An apprentice title placed under a Helpers code. SOC classes apprentices with their trade, but O*NET lists these titles under helpers consistently. Hold for a maintainer."
+    },
+    {
+      "record_id": "electrical-apprentice",
+      "record_path": "dataset/records/occupations/helpers-electricians/roles/electrical-apprentice/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (apprentice title under a Helpers code; SOC classes apprentices with their trade). Reviewer flag: An apprentice title placed under a Helpers code. SOC classes apprentices with their trade, but O*NET lists these titles under helpers consistently. The proposer held 'Electrician Apprentice' as a spelling variant of this line. Hold for a maintainer."
+    },
+    {
+      "record_id": "plumber-helper",
+      "record_path": "dataset/records/occupations/helpers-pipelayers-plumbers-pipefitters-and-steamfitters/roles/plumber-helper/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters. The proposer held 'Plumbing Helper' as its spelling variant. Hold for a maintainer."
+    },
+    {
+      "record_id": "plumbing-apprentice",
+      "record_path": "dataset/records/occupations/helpers-pipelayers-plumbers-pipefitters-and-steamfitters/roles/plumbing-apprentice/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (apprentice title under a Helpers code; SOC classes apprentices with their trade). Reviewer flag: An apprentice title placed under a Helpers code. SOC classes apprentices with their trade, but O*NET lists these titles under helpers consistently. Hold for a maintainer."
+    },
+    {
+      "record_id": "roofer-apprentice",
+      "record_path": "dataset/records/occupations/helpers-roofers/roles/roofer-apprentice/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (apprentice title under a Helpers code; SOC classes apprentices with their trade). Reviewer flag: An apprentice title placed under a Helpers code. SOC classes apprentices with their trade, but O*NET lists these titles under helpers consistently. The proposer held 'Roofing Apprentice' as a spelling variant of this line. Hold for a maintainer."
+    },
+    {
+      "record_id": "construction-inspector",
+      "record_path": "dataset/records/occupations/construction-and-building-inspectors/roles/construction-inspector/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Construction and Building Inspectors. Hold for a maintainer."
+    },
+    {
+      "record_id": "asbestos-worker",
+      "record_path": "dataset/records/occupations/hazardous-materials-removal-workers/roles/asbestos-worker/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Asbestos Removal Worker' is under 47-2061.00 (Construction Laborers). In older union usage, 'asbestos worker' also meant a mechanical insulator. A near-synonym of lines 100 and 101. Hold for a maintainer."
+    },
+    {
+      "record_id": "weatherization-technician",
+      "record_path": "dataset/records/occupations/weatherization-installers-and-technicians/roles/weatherization-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Weatherization Installers and Technicians. The occupation has the alias 'Weatherization Installer', which the proposer held. Hold for a maintainer."
+    },
+    {
+      "record_id": "roustabout-pusher",
+      "record_path": "dataset/records/occupations/roustabouts-oil-and-gas/roles/roustabout-pusher/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A 'pusher' is a crew or rig supervisor, but O*NET files this supervisor title under the worker occupation, not under 47-1011.00. Hold for a maintainer."
+    },
+    {
+      "record_id": "bus-mechanic",
+      "record_path": "dataset/records/occupations/bus-and-truck-mechanics-and-diesel-engine-specialists/roles/bus-mechanic/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Bus and Truck Mechanics and Diesel Engine Specialists. Hold for a maintainer."
+    },
+    {
+      "record_id": "small-engine-mechanic",
+      "record_path": "dataset/records/occupations/outdoor-power-equipment-and-other-small-engine-mechanics/roles/small-engine-mechanic/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Outdoor Power Equipment and Other Small Engine Mechanics. Hold for a maintainer."
+    },
+    {
+      "record_id": "certified-rv-technician",
+      "record_path": "dataset/records/occupations/recreational-vehicle-service-technicians/roles/certified-rv-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (credential implied that the occupation does not require). Reviewer flag: 'Certified' implies an RV technician certification that the occupation does not require. The plain form 'RV Tech (Recreational Vehicle Technician)' is also a My Next Move title under this code. The proposer held it as a variant of this line, though it is the better display form. Hold for a maintainer."
+    },
+    {
+      "record_id": "millwright-foreman",
+      "record_path": "dataset/records/occupations/millwrights/roles/millwright-foreman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A foreman title filed under the worker occupation rather than under 49-1011.00. Hold for a maintainer."
+    },
+    {
+      "record_id": "millwright-instructor",
+      "record_path": "dataset/records/occupations/millwrights/roles/millwright-instructor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: An instructor title filed under the trade; teaching a trade is usually classed with career and technical education teachers. Hold for a maintainer."
+    },
+    {
+      "record_id": "electrical-lineman",
+      "record_path": "dataset/records/occupations/electrical-power-line-installers-and-repairers/roles/electrical-lineman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (gendered form; a neutral form would be better). Reviewer flag: A gendered form. Bare 'Lineman' is under this code and five others (47-2111.00, 47-3019.00, 49-2095.00, 51-2099.00, 51-9199.00); the qualifier keeps this title distinct. A near-synonym of line 182. Hold for a maintainer."
+    },
+    {
+      "record_id": "power-lineman",
+      "record_path": "dataset/records/occupations/electrical-power-line-installers-and-repairers/roles/power-lineman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (gendered form; a neutral form would be better). Reviewer flag: A gendered form. Bare 'Lineman' is under this code and five others (47-2111.00, 47-3019.00, 49-2095.00, 51-2099.00, 51-9199.00); the qualifier keeps this title distinct. A near-synonym of line 181. Hold for a maintainer."
+    },
+    {
+      "record_id": "camera-repair-technician",
+      "record_path": "dataset/records/occupations/camera-and-photographic-equipment-repairers/roles/camera-repair-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: A part of Camera and Photographic Equipment Repairers. Line 185 (Camera Repairman) is marked duplicate of this line. Hold for a maintainer."
+    },
+    {
+      "record_id": "camera-technician",
+      "record_path": "dataset/records/occupations/camera-and-photographic-equipment-repairers/roles/camera-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Camera Technician' can mean a film or broadcast camera crew member ('Camera Operator' is under 27-4031.00); here it means camera repair. Hold for a maintainer."
+    },
+    {
+      "record_id": "facilities-technician",
+      "record_path": "dataset/records/occupations/maintenance-and-repair-workers-general/roles/facilities-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Facilities Technician' is used widely in building maintenance; the general maintenance placement fits. Hold for a maintainer."
+    },
+    {
+      "record_id": "house-hauler",
+      "record_path": "dataset/records/occupations/manufactured-building-and-mobile-home-installers/roles/house-hauler/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'House Mover' is under 47-4099.00 (Construction and Related Workers, All Other); hauling houses may surprise under mobile-home installers. Hold for a maintainer."
+    },
+    {
+      "record_id": "mechanic-helper",
+      "record_path": "dataset/records/occupations/helpers-installation-maintenance-and-repair-workers/roles/mechanic-helper/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: A generic helper title. Hold for a maintainer."
+    },
+    {
+      "record_id": "technician-s-helper",
+      "record_path": "dataset/records/occupations/helpers-installation-maintenance-and-repair-workers/roles/technician-s-helper/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: A generic helper title; bare 'Helper' is under many codes. 'Technician's Helper' itself is only here. Hold for a maintainer."
+    },
+    {
+      "record_id": "coil-finisher",
+      "record_path": "dataset/records/occupations/coil-winders-tapers-and-finishers/roles/coil-finisher/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Coil Winders, Tapers, and Finishers; the alias 'Coil Winder' exists. Hold for a maintainer."
+    },
+    {
+      "record_id": "engine-assembler",
+      "record_path": "dataset/records/occupations/engine-and-other-machine-assemblers/roles/engine-assembler/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Engine and Other Machine Assemblers. Hold for a maintainer."
+    },
+    {
+      "record_id": "boat-builder",
+      "record_path": "dataset/records/occupations/fiberglass-laminators-and-fabricators/roles/boat-builder/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A boat builder filed as a fiberglass laminator may surprise; 'Wood Boat Builder' is under 47-2031.00 (Carpenters). Hold for a maintainer."
+    },
+    {
+      "record_id": "meat-specialist",
+      "record_path": "dataset/records/occupations/butchers-and-meat-cutters/roles/meat-specialist/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Meat Specialist' can also mean a retail meat-department or sales role. Hold for a maintainer."
+    },
+    {
+      "record_id": "meat-processor",
+      "record_path": "dataset/records/occupations/slaughterers-and-meat-packers/roles/meat-processor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Meat Processor' is a broad term; O*NET places it with slaughterers and meat packers. Hold for a maintainer."
+    },
+    {
+      "record_id": "plater",
+      "record_path": "dataset/records/occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/roles/plater/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: A generic one-word title (the agent form of 'Plating'); near the occupation name. Hold for a maintainer."
+    },
+    {
+      "record_id": "shoe-repairer",
+      "record_path": "dataset/records/occupations/shoe-and-leather-workers-and-repairers/roles/shoe-repairer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Shoe and Leather Workers and Repairers. Hold for a maintainer."
+    },
+    {
+      "record_id": "pattern-designer",
+      "record_path": "dataset/records/occupations/fabric-and-apparel-patternmakers/roles/pattern-designer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Pattern Designer' can mean a print or surface-pattern designer; 'Clothing Pattern Designer' is under 51-6052.00. Hold for a maintainer."
+    },
+    {
+      "record_id": "sample-builder",
+      "record_path": "dataset/records/occupations/model-makers-wood/roles/sample-builder/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Sample Maker' is under this code and also under 51-6031.00, 51-9061.00, 51-9071.00 and 51-9199.00. 'Sample Builder' itself is only here. Hold for a maintainer."
+    },
+    {
+      "record_id": "wastewater-operator",
+      "record_path": "dataset/records/occupations/water-and-wastewater-treatment-plant-and-system-operators/roles/wastewater-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Water and Wastewater Treatment Plant and System Operators. Hold for a maintainer."
+    },
+    {
+      "record_id": "gas-controller",
+      "record_path": "dataset/records/occupations/gas-plant-operators/roles/gas-controller/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A gas controller often works in a pipeline gas-control room; here the title sits with gas plant operators. Hold for a maintainer."
+    },
+    {
+      "record_id": "sanitation-technician",
+      "record_path": "dataset/records/occupations/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders/roles/sanitation-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Sanitation Worker' is under 37-2011.00, 51-9192.00, 53-7061.00 and 53-7081.00; here the title means food-plant sanitation. Hold for a maintainer."
+    },
+    {
+      "record_id": "freezer-operator",
+      "record_path": "dataset/records/occupations/cooling-and-freezing-equipment-operators-and-tenders/roles/freezer-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: A part of Cooling and Freezing Equipment Operators. 'Freezer Worker' is under 53-7062.00; Operator/Worker is not a listed variant pair. Hold for a maintainer."
+    },
+    {
+      "record_id": "mold-mechanic",
+      "record_path": "dataset/records/occupations/molders-shapers-and-casters-except-metal-and-plastic/roles/mold-mechanic/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Mold Technician' is under this code and also under 51-4072.00 (metal and plastic) and 51-9197.00 (Tire Builders). Mould work is often in plastics, while this target excludes metal and plastic. Hold for a maintainer."
+    },
+    {
+      "record_id": "molding-line-operator",
+      "record_path": "dataset/records/occupations/molders-shapers-and-casters-except-metal-and-plastic/roles/molding-line-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Molding Machine Operator' is under 51-4072.00, 51-9041.00 and 51-9199.00. 'Molding Line Operator' itself is only here, under the occupation that excludes metal and plastic. Hold for a maintainer."
+    },
+    {
+      "record_id": "paper-machine-operator",
+      "record_path": "dataset/records/occupations/paper-goods-machine-setters-operators-and-tenders/roles/paper-machine-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: 'Paper Machine Tender' is under this code and also under 51-9012.00; 'paper machine' often means the papermaking machine. Hold for a maintainer."
+    },
+    {
+      "record_id": "solid-waste-division-supervisor",
+      "record_path": "dataset/records/occupations/recycling-coordinators/roles/solid-waste-division-supervisor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A solid-waste division supervisor may surprise under Recycling Coordinators. Hold for a maintainer."
+    },
+    {
+      "record_id": "route-salesman",
+      "record_path": "dataset/records/occupations/driver-sales-workers/roles/route-salesman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (gendered form; a neutral form would be better). Reviewer flag: A gendered form. 'Route Sales Representative' is under this code and also under 41-4012.00 (Sales Representatives, Wholesale and Manufacturing). Hold for a maintainer."
+    },
+    {
+      "record_id": "transit-bus-driver",
+      "record_path": "dataset/records/occupations/bus-drivers-transit-and-intercity/roles/transit-bus-driver/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: The head of Bus Drivers, Transit and Intercity, with its first qualifier. Hold for a maintainer."
+    },
+    {
+      "record_id": "rail-operator",
+      "record_path": "dataset/records/occupations/subway-and-streetcar-operators/roles/rail-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Rail Operator' can mean railroad work; in transit-agency postings it usually means a light-rail or subway train operator, which fits. Hold for a maintainer."
+    },
+    {
+      "record_id": "launch-operator",
+      "record_path": "dataset/records/occupations/motorboat-operators/roles/launch-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Launch Operator' can mean other work (for example space launch); here it is a motor-launch operator. Hold for a maintainer."
+    },
+    {
+      "record_id": "water-taxi-business-operator",
+      "record_path": "dataset/records/occupations/motorboat-operators/roles/water-taxi-business-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A business-owner title filed under a worker occupation. Hold for a maintainer."
+    },
+    {
+      "record_id": "port-engineer",
+      "record_path": "dataset/records/occupations/ship-engineers/roles/port-engineer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (surprising or misleading placement). Reviewer flag: A port engineer is usually a shore-side manager of vessel maintenance rather than a ship's engineer. Hold for a maintainer."
+    },
+    {
+      "record_id": "bridge-operator",
+      "record_path": "dataset/records/occupations/bridge-and-lock-tenders/roles/bridge-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (generic). Reviewer flag: 'Bridge Crane Operator' is under 53-7021.00; 'Bridge Operator' itself is only here. A near-synonym of line 361. Hold for a maintainer."
+    },
+    {
+      "record_id": "bridge-tender",
+      "record_path": "dataset/records/occupations/bridge-and-lock-tenders/roles/bridge-tender/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Bridge and Lock Tenders, and a near-synonym of line 360. Hold for a maintainer."
+    },
+    {
+      "record_id": "crane-operator",
+      "record_path": "dataset/records/occupations/crane-and-tower-operators/roles/crane-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Crane and Tower Operators. Hold for a maintainer."
+    },
+    {
+      "record_id": "hoist-operator",
+      "record_path": "dataset/records/occupations/hoist-and-winch-operators/roles/hoist-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: One part of Hoist and Winch Operators; the alias 'Winch Operator' exists. Hold for a maintainer."
+    },
+    {
+      "record_id": "compressor-station-operator",
+      "record_path": "dataset/records/occupations/gas-compressor-and-gas-pumping-station-operators/roles/compressor-station-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (component of a compound occupation name: an occupation alias candidate rather than a role (batches 34/35 treated these the same way)). Reviewer flag: A part of Gas Compressor and Gas Pumping Station Operators. Hold for a maintainer."
+    },
+    {
+      "record_id": "garbage-man",
+      "record_path": "dataset/records/occupations/refuse-and-recyclable-material-collectors/roles/garbage-man/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (gendered form; a neutral form would be better). Reviewer flag: A gendered form (style), and a near-synonym of line 396. Hold for a maintainer."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/40-role-identity-soc-45-53/held.json"
+}

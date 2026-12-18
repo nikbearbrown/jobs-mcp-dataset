@@ -1,0 +1,38 @@
+{
+  "receipt": "87k-lab-description-reworded-pass3",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "56035a245d230ab136c8872da79298264858f578",
+  "batch": "review/batches/2026-12-18/87k-lab-description-reworded-pass3",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "org-page-mit-media-lab-viral-communications-home": {
+      "url": "https://www.media.mit.edu/groups/viral-communications/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first text paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:24:33 UTC (HTTP 200; html sha256 ba1af12545f5e385…)"
+  ],
+  "review": "One batch 87j line rejected for stating an intended effect as fact, re-proposed with the reviewer's exact replacement and the same source and locator; the same reviewer refetched the page and accepted it. One new page source.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-media-lab-viral-communications",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-viral-communications/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of text under the heading \"People and intelligent machines in a creative loop\" (after image credit lines)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

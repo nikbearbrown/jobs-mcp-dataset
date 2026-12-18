@@ -1,0 +1,90 @@
+{
+  "receipt": "89b-academic-unit-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "f2d9eba29fe62f88eeed4e4bfb1922c06ee31471",
+  "batch": "review/batches/2026-12-18/89b-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-home-bc-engineering": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-tufts-immunology": {
+      "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/immunology",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-tufts-vet-idgh": {
+      "url": "https://vet.tufts.edu/infectious-disease-global-health",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-page-brandeis-psychology-home": {
+      "url": "https://www.brandeis.edu/psychology/index.html",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-hpm-home": {
+      "url": "https://hsph.harvard.edu/department/health-policy-management/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18T05:13:33-0500 (HTTP 200; html sha256 6fac68748fce853f…)",
+    "Live page fetched with curl 2026-12-18T05:13:42-0500 (HTTP 200; html sha256 67a6c2c510800788…)",
+    "Live page fetched with curl 2026-12-18T05:14:57-0500 (HTTP 200; html sha256 bb832f815df31d01…)",
+    "Live page fetched with curl 2026-12-18T05:16:09-0500 (HTTP 200; html sha256 a118d750ea050f0a…)",
+    "Live page fetched with curl 2026-12-18T05:16:17-0500 (HTTP 200; html sha256 b77479f78f3958fb…)"
+  ],
+  "review": "Five batch 89 lines rejected for wording, re-proposed with the reviewer's exact replacements and the same sources and locators; the same reviewer refetched all five (HTTP 200, tags unchanged) and accepted them. Two reused unit sources widened in this commit; three new homepage sources.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 5,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-engineering",
+      "record_path": "dataset/records/organizations/academic-units/bc-engineering/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "brandeis-psychology",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-psychology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-hpm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-hpm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "tufts-immunology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-immunology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "tufts-vet-idgh",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet-idgh/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

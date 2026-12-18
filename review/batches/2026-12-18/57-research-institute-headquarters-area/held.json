@@ -1,0 +1,146 @@
+[
+ {
+  "record_id": "bc-corcoran",
+  "reason": "bc.edu/corcorancenter redirects to …/carroll-school/sites/corcoran-center.html. Its footer block for the Center gives only \"Carney Hall 4th Floor\" (no city); the only \"Chestnut Hill, MA 02467-3809\" line belongs to the separate Carroll School of Management / Fulton Hall block. A guessed …/corcoran-center/contact.html returned 404. Not proposed: no city given for the Center itself (and Chestnut Hill would raise the batch 02 postal-city question anyway)."
+ },
+ {
+  "record_id": "bc-early-childhood-policy",
+  "reason": "The record's URL (…/sites/center-child-family-policy.html) serves \"Center for Child and Family Policy\" (page title \"Home - Center for Child and Family Policy - Boston College\"), not \"Institute of Early Childhood Policy\". Its footer block \"Center for Child and Family Policy / 140 Commonwealth Avenue / Chestnut Hill, MA 02467\" may belong to a different (or renamed) unit; identity needs checking before any location is taken."
+ },
+ {
+  "record_id": "bc-wealth-philanthropy",
+  "reason": "Homepage shows only the Boston College site-wide footer (\"140 Commonwealth Avenue / Chestnut Hill, MA 02467\"), which is the university's address, not a Center block. A guessed …/center-on-wealth-and-philanthropy/about.html returned 404; no contact link on the page."
+ },
+ {
+  "record_id": "boston-fed-neppc",
+  "reason": "The NEPPC page on bostonfed.org has a \"Contacts\" section listing only a named staff contact (no address); the only address is the Boston Fed site-wide footer (\"Boston, MA 02210-2204\"), i.e. the parent bank's. Not taken as the Center's own location."
+ },
+ {
+  "record_id": "brandeis-swartz",
+  "reason": "Both the Swartz Center page and …/swartz-center/contact.html show only the \"Benjamin and Mae Volen National Center for Complex Systems\" contact block (\"Waltham, MA 02453\"), i.e. the host Volen Center's, not a Swartz Center block."
+ },
+ {
+  "record_id": "bu-bdc",
+  "reason": "Record URL redirects to https://www.bu.edu/bdc/. Home and About pages give no address or city for the Center; a guessed /bdc/contact/ returned 404."
+ },
+ {
+  "record_id": "bu-cfd",
+  "reason": "Home page and /cfd/the-center/ give no address or city for the Center; guessed /cfd/contact/ and /cfd/about/ returned 404."
+ },
+ {
+  "record_id": "bu-ctsi",
+  "reason": "Home page and /ctsi/about/contact-us/ list named staff contacts only; no address or city for the Institute."
+ },
+ {
+  "record_id": "bu-neurophotonics",
+  "reason": "About page says the Center \"is located in the Rajen Kilachand Center for Integrated Life Sciences and Engineering\" (a building, no city); contact page is a form with no address."
+ },
+ {
+  "record_id": "burning-glass-institute",
+  "reason": "Home, /about and /contact pages give no address or city (contact page is a form)."
+ },
+ {
+  "record_id": "harvard-gse-digital-thriving",
+  "reason": "Home and /about pages give no address or city; no contact page linked."
+ },
+ {
+  "record_id": "harvard-hbs-ai-institute",
+  "reason": "Home and /about-us/ give no address; the footer's \"Map & Directions\" link goes to hbs.edu/maps (the parent school's map), which is not the Institute's own statement."
+ },
+ {
+  "record_id": "harvard-hls-iemi",
+  "reason": "endmassincarceration.org home page gives no address or city; \"Contact Us\" is an email link only."
+ },
+ {
+  "record_id": "harvard-hls-olin",
+  "reason": "Home page (a discussion-paper list) gives no address; no contact link, and a guessed /contact/ returned 404."
+ },
+ {
+  "record_id": "harvard-hms-hmni",
+  "reason": "Record URL redirects to neuro.hms.harvard.edu/life-department/centers-and-initiatives/about-hmni (page title \"About HMNI | Neurobiology\"). The only address (\"Boston, MA 02115\", Goldenson Building) is the footer of the Department of Neurobiology site, a different unit; HMNI gives no address of its own."
+ },
+ {
+  "record_id": "harvard-hms-primarycare",
+  "reason": "Record URL https://primarycare.hms.harvard.edu/ redirects to hms.harvard.edu/education-admissions/md-program/curriculum/primary-care-education (an HMS MD-program page), not a Center for Primary Care page; no Center address seen. The record's website_url may need review."
+ },
+ {
+  "record_id": "harvard-kempner",
+  "reason": "curl got a Cloudflare challenge (HTTP 403); read in the built-in browser. The contact page (https://kempnerinstitute.harvard.edu/about-us/contact/) says the Institute \"is located on the 6th floor of Harvard University’s Science and Engineering Complex (SEC) in Allston, MA\", and its address block and the site footer end \"Allston, MA 02134\". Allston is a neighborhood of the City of Boston, not a municipality, and the page does not name Boston, so under the neighborhood rule it is held. If the maintainer adopts a postal-city convention (see the batch 02 Chestnut Hill question) this page supports Allston, Massachusetts, US; under a municipality convention, Boston would need a page that names it."
+ },
+ {
+  "record_id": "harvard-salata",
+  "reason": "Home, /about/ and /contact-us/ (a form) give no address or city."
+ },
+ {
+  "record_id": "hsl-marcus",
+  "reason": "Home and /who-we-are give no address (page title \"Boston Researchers in Aging | Marcus Institute\" is not an address statement); footer \"Contact Us\" is an email link; a guessed /about returned 404."
+ },
+ {
+  "record_id": "massbudget",
+  "reason": "Only a PO Box is given: home and /contact/ show \"Massachusetts Budget and Policy Center / PO Box 961390 / Boston, MA 02196\", and the contact page says \"the MassBudget team primarily works remotely\". A mailing PO box is not a stated location; a maintainer can decide whether it suffices (it would give Boston, Massachusetts, US)."
+ },
+ {
+  "record_id": "mgh-research-institute",
+  "reason": "research.massgeneralbrigham.org home and /en/about-us give no address; the About page only says \"Our location in the Massachusetts biotech and academic medical communities\" (no city)."
+ },
+ {
+  "record_id": "mit-cbmm",
+  "reason": "Home and about.html say CBMM is \"a multi-institutional collaboration headquartered at MIT\" (no city given); no address block on the site pages read."
+ },
+ {
+  "record_id": "mit-cisr",
+  "reason": "cisr.mit.edu (and cisr.mit.edu/contact) redirect to an MIT Sloan \"about\" page whose only address is the MIT Sloan School site-wide footer (\"MIT Sloan School of Management / 100 Main Street / Cambridge, MA 02142\"), i.e. the parent school's, not a CISR block."
+ },
+ {
+  "record_id": "mit-iwer",
+  "reason": "The IWER about page on mitsloan.mit.edu shows only the MIT Sloan School site-wide footer (\"Cambridge, MA 02142\"), the parent school's address; no IWER address block."
+ },
+ {
+  "record_id": "northeastern-burnes",
+  "reason": "Home page gives no address or city; no contact page linked."
+ },
+ {
+  "record_id": "northeastern-chew",
+  "reason": "Home and /home/about-us/ give no address or city."
+ },
+ {
+  "record_id": "northeastern-chphr",
+  "reason": "Home and /contact-us/ (a form) give no address or city."
+ },
+ {
+  "record_id": "northeastern-icbh",
+  "reason": "Home and /contact-us/ (a form) give no address or city."
+ },
+ {
+  "record_id": "northeastern-ifm",
+  "reason": "Home page gives no address or city; no contact page linked."
+ },
+ {
+  "record_id": "northeastern-nanosi",
+  "reason": "Home page says \"NanoSI is located on the Boston and Oakland campuses\" and \"From Boston to Oakland…\": two sites, none marked as main."
+ },
+ {
+  "record_id": "northeastern-qmsi",
+  "reason": "Home, /contact/ (a form) and /visiting/ give no address or city."
+ },
+ {
+  "record_id": "northeastern-ssehri",
+  "reason": "/ssehri/contact-us/ gives Boston, MA 02115 addresses only inside named individual staff contact entries (director, coordinator), not an address block for the Institute itself."
+ },
+ {
+  "record_id": "tufts-cellag",
+  "reason": "/about/contact-us gives \"200 College Ave., Medford, MA 02155\" only inside one named staff member's contact entry, not an address block for the Center itself."
+ },
+ {
+  "record_id": "tufts-icdo",
+  "reason": "icdorgs.org home and /contact-us give no address (contact page lists named people with emails only)."
+ },
+ {
+  "record_id": "umass-boston-ai-institute",
+  "reason": "ai.umb.edu home shows only the UMass Boston site-wide footer (\"100 Morrissey Blvd. / Boston, MA 02125\"), the university's address; a guessed /about/ returned 404."
+ },
+ {
+  "record_id": "umass-boston-cpdd",
+  "reason": "Home page shows only the UMass Boston site-wide footer (\"Boston, MA 02125\"), the university's address; a guessed /cpdd/about/ returned 404."
+ }
+]

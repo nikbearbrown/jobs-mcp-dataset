@@ -1,0 +1,37 @@
+{
+ "org-page-mass-general-brigham-bennett-alzheimers-lab-home": {
+  "title": "Bennett Alzheimer’s Lab: Homepage",
+  "url": "https://www.bennettalzlab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-bod-lab-home": {
+  "title": "Bod Lab: Homepage",
+  "url": "https://bodlab.mgh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-cash-lab-home": {
+  "title": "Cash Lab: Homepage",
+  "url": "https://cashlab.mgh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-cuenca-lab-home": {
+  "title": "Cuenca Lab: Lab page",
+  "url": "https://research.childrenshospital.org/research-units/cuenca-lab",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-fanning-lab-home": {
+  "title": "Fanning Lab: Homepage",
+  "url": "https://fanninglab.bwh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph of main content and the heading above it) only; no other page text."
+ }
+}

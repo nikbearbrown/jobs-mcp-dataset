@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab linking Harvard Graduate School of Design faculty and students with other researchers who study healthier places in the US and worldwide.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-gsd-healthy-places-home",
+        "locator": "Homepage, opening paragraph of body text, beginning \"The Healthy Places\" (under the heading \"Healthy Places Design Lab\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://research.gsd.harvard.edu/healthy/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

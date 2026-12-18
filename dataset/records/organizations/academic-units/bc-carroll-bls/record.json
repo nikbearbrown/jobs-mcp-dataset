@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A department in which students study the role and effects of law across the functional areas of management.",
+    "evidence": [
+      {
+        "source_id": "org-home-bc-carroll-bls",
+        "locator": "homepage <meta name=\"description\">"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/business-law-and-society.html",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

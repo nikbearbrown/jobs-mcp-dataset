@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A private not-for-profit university that awards doctoral degrees. IPEDS gives its 2025 Carnegie research activity designation as Research 1: Very High Spending and Doctorate Production.",
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv UNITID 168148 (Tufts University): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.tufts.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Medford",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 168148 | CITY Medford | STABBR MA | FIPS 25 (Massachusetts)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -46,14 +56,19 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Trustees of Tufts College",
+    "evidence": [
+      {
+        "source_id": "irs-eo-bmf-ma",
+        "locator": "eo_ma.csv row EIN 042103634 | NAME TRUSTEES OF TUFTS COLLEGE; EIN from IPEDS HD2024.csv UNITID 168148 (INSTNM Tufts University), the UNITID in this record's external_ids"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-07",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "IRS Exempt Organizations Business Master File (Massachusetts extract), joined by the EIN that IPEDS HD2024 reports for the record's UNITID",
+      "method": "EIN chain UNITID -> EIN -> IRS NAME; value written in the institution's own rendering (casing, word order), confirmed by its own legal-name statement"
     }
   },
   "legal_jurisdiction": {
@@ -80,14 +95,19 @@
     }
   },
   "ownership": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "Private not-for-profit",
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 168148 | CONTROL 2 (Private not-for-profit)"
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "NCES IPEDS HD2024 (2024-25 directory, Release 1, September 2025)",
+      "method": "HD2024 CONTROL code and its dictionary value label for the record's linked UNITID; IPEDS control category, not a legal-entity or listing claim"
     }
   },
   "business_stage": {
@@ -102,14 +122,19 @@
     }
   },
   "founded_on": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "1852",
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-about",
+        "locator": "About Tufts, \"Tufts at a Glance\": \"1852 Year Tufts was established\""
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "The university's own official about or history page",
+      "method": "Founding, establishment or incorporation year as the institution itself states it; year precision (ISO 8601 YYYY); reopened by a separate reviewer"
     }
   },
   "employee_count": {
@@ -156,25 +181,37 @@
   },
   "subtype_details": {
     "institution_type": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "Private not-for-profit, 4-year or above",
+      "evidence": [
+        {
+          "source_id": "ipeds-hd2024",
+          "locator": "HD2024.csv UNITID 168148 (INSTNM Tufts University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "NCES IPEDS HD2024 (2024-25 Institutional Characteristics, Release 1, September 2025)",
+        "method": "SECTOR code for the record's own UNITID, written as its HD2024 dictionary value label verbatim (IPEDS control x level; not a Carnegie classification)"
       }
     },
     "accreditation": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": [
+        "New England Commission of Higher Education"
+      ],
+      "evidence": [
+        {
+          "source_id": "neche-institution-tufts-university",
+          "locator": "neche.org/institutions/tufts-university/: H1 'Tufts University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: November 2023 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.tufts.edu"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "New England Commission of Higher Education institution directory; cross-checked in US Department of Education DAPIP",
+        "method": "Institutional accreditor with status Member (full accreditation) on the accreditor's own directory page; programmatic accreditations and candidacy or preaccreditation are not included"
       }
     }
   },
@@ -203,28 +240,40 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q49120",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/05wvpxv85: external_ids type wikidata, all [Q49120]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",
-    "ownership": "not_researched",
+    "ownership": "populated",
     "business_stage": "not_researched",
-    "founded_on": "not_researched",
+    "founded_on": "populated",
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.institution_type": "not_researched",
-    "subtype_details.accreditation": "not_researched",
+    "subtype_details.institution_type": "populated",
+    "subtype_details.accreditation": "populated",
     "aliases": "not_researched",
     "external_ids": "populated"
   }

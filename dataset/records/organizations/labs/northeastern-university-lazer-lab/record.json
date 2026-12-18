@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies how ties between people and between organizations bear on how they function and whether they succeed or fail, individually and collectively, with recent interest in the part socio-technical systems play in both supporting and undermining democracy.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-lazer-lab-about",
+        "locator": "About page, opening paragraph (no heading above it)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.lazerlab.net/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-northeastern-university-lazer-lab",
+        "locator": "footer block headed \"Lazer Lab\" / \"Northeastern University\", followed by \"Contact Us\" and the lab's copyright line: \"Boston, MA 02115\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

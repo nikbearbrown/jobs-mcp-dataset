@@ -1,0 +1,1027 @@
+{
+  "receipt": "84-academic-unit-headquarters-area",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "bb43c90c4c4dc7a6ceb0b75d78a4b1950d800931",
+  "batch": "review/batches/2026-12-18/84-academic-unit-headquarters-area",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "org-page-brandeis-biochemistry-bs-biochem": {
+      "url": "https://www.brandeis.edu/biochemistry/prospective-majors/bs-biochem.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-brandeis-biology-home": {
+      "url": "https://www.brandeis.edu/biology/index.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-brandeis-chemistry-home": {
+      "url": "https://www.brandeis.edu/chemistry/index.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-brandeis-computer-science-home": {
+      "url": "https://www.brandeis.edu/computer-science/index.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-brandeis-mathematics-undergraduate": {
+      "url": "https://www.brandeis.edu/mathematics/undergraduate/index.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-brandeis-physics-home": {
+      "url": "https://www.brandeis.edu/physics/index.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-brandeis-psychology-home": {
+      "url": "https://www.brandeis.edu/psychology/index.html",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-anatneuro-home": {
+      "url": "https://www.bumc.bu.edu/anatneuro/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-astronomy-home": {
+      "url": "https://www.bu.edu/astronomy/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-biochemcellbio-home": {
+      "url": "https://www.bumc.bu.edu/biochemcellbio/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-camed-home": {
+      "url": "https://www.bumc.bu.edu/camed/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-cas-home": {
+      "url": "https://www.bu.edu/cas/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-dental-home": {
+      "url": "https://www.bu.edu/dental/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-eng-home": {
+      "url": "https://www.bu.edu/eng/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-gms-home": {
+      "url": "https://www.bumc.bu.edu/gms/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-pardee-home": {
+      "url": "https://www.bu.edu/pardeeschool/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-ppb-home": {
+      "url": "https://www.bumc.bu.edu/ppb/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-sph-home": {
+      "url": "https://www.bu.edu/sph/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-wheelock-home": {
+      "url": "https://www.bu.edu/wheelock/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-dana-farber-cancer-immunology-virology-home": {
+      "url": "https://www.dana-farber.org/research/departments-centers/cancer-immunology-virology",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-gse-home": {
+      "url": "https://www.gse.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-am-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/accounting-and-management",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-bgie-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/business-government-and-the-international-economy",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-em-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/entrepreneurial-management",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-finance-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/finance",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-gm-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/general-management",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-home": {
+      "url": "https://www.hbs.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-marketing-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/marketing",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-nom-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/negotiation-organization-and-markets",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-ob-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/organizational-behavior",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-strategy-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/strategy",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hbs-tom-unit-page": {
+      "url": "https://www.hbs.edu/faculty/academic-units/technology-and-operations-management",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-dbmi-home": {
+      "url": "https://dbmi.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-genetics-home": {
+      "url": "https://genetics.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-immunology-home": {
+      "url": "https://immunology.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-radcliffe-home": {
+      "url": "https://www.radcliffe.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-aeroastro-home": {
+      "url": "https://aeroastro.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-anthropology-home": {
+      "url": "https://anthropology.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-bcs-home": {
+      "url": "https://bcs.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-cee-home": {
+      "url": "https://cee.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-cmsw-home": {
+      "url": "https://cmsw.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-dmse-home": {
+      "url": "https://dmse.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-eaps-home": {
+      "url": "https://eaps.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-eecs-home": {
+      "url": "https://www.eecs.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-literature-home": {
+      "url": "https://lit.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-meche-home": {
+      "url": "https://meche.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-mta-home": {
+      "url": "https://mta.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-philosophy-home": {
+      "url": "https://philosophy.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-polisci-home": {
+      "url": "https://polisci.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-sap-home": {
+      "url": "https://sap.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-school-of-science-home": {
+      "url": "https://science.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-shass-home": {
+      "url": "https://shass.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-sloan-home": {
+      "url": "https://mitsloan.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-sts-home": {
+      "url": "https://sts-program.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-applied-psych-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/applied-psychology/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-pt-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-public-health-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/public-health-and-health-sciences/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-anthropology-home": {
+      "url": "https://as.tufts.edu/anthropology",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-as-home": {
+      "url": "https://as.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-biology-home": {
+      "url": "https://as.tufts.edu/biology",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-chemistry-home": {
+      "url": "https://chem.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-commhealth-home": {
+      "url": "https://as.tufts.edu/commhealth",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-dental-home": {
+      "url": "https://dental.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-economics-home": {
+      "url": "https://as.tufts.edu/economics",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-ecs-home": {
+      "url": "https://as.tufts.edu/ecs/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-epcshd-home": {
+      "url": "https://as.tufts.edu/epcshd/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-friedman-home": {
+      "url": "https://nutrition.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-gsbs-home": {
+      "url": "https://gsbs.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-math-home": {
+      "url": "https://math.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-polisci-home": {
+      "url": "https://as.tufts.edu/politicalscience",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-psychology-home": {
+      "url": "https://as.tufts.edu/psychology",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-sociology-home": {
+      "url": "https://as.tufts.edu/sociology",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-tisch-home": {
+      "url": "https://tischcollege.tufts.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-umass-boston-computer-science-home": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/computer-science/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18T05:13:38-0500 (HTTP 200); html sha256 prefix 57490d16ed03",
+    "Live page fetched 2026-12-18T05:13:38-0500 (HTTP 200); html sha256 prefix 6d4e817ff03a",
+    "Live page fetched 2026-12-18T05:13:39-0500 (HTTP 200); html sha256 prefix c5183f493b3f",
+    "Live page fetched 2026-12-18T05:13:40-0500 (HTTP 200); html sha256 prefix 15a583df21f4",
+    "Live page fetched 2026-12-18T05:13:41-0500 (HTTP 200); html sha256 prefix 08891a003eb5",
+    "Live page fetched 2026-12-18T05:13:41-0500 (HTTP 200); html sha256 prefix 6c5cffc2f145",
+    "Live page fetched 2026-12-18T05:13:42-0500 (HTTP 200); html sha256 prefix 67a6c2c51080",
+    "Live page fetched 2026-12-18T05:13:43-0500 (HTTP 200); html sha256 prefix ffbc1e6ba8f9",
+    "Live page fetched 2026-12-18T05:13:44-0500 (HTTP 200); html sha256 prefix 63efe3c5d95c",
+    "Live page fetched 2026-12-18T05:13:45-0500 (HTTP 200); html sha256 prefix 40a0cbd5b02f",
+    "Live page fetched 2026-12-18T05:13:46-0500 (HTTP 200); html sha256 prefix c784b9dda7fc",
+    "Live page fetched 2026-12-18T05:13:48-0500 (HTTP 200); html sha256 prefix fa0c77ea50b7",
+    "Live page fetched 2026-12-18T05:13:51-0500 (HTTP 200); html sha256 prefix 9d3056ca204c",
+    "Live page fetched 2026-12-18T05:13:53-0500 (HTTP 200); html sha256 prefix 6506408f1a1e",
+    "Live page fetched 2026-12-18T05:13:54-0500 (HTTP 200); html sha256 prefix 28a7a053b0e8",
+    "Live page fetched 2026-12-18T05:13:58-0500 (HTTP 200); html sha256 prefix 8815deb06880",
+    "Live page fetched 2026-12-18T05:14:00-0500 (HTTP 200); html sha256 prefix 451e2c4f792d",
+    "Live page fetched 2026-12-18T05:14:18-0500 (HTTP 200); html sha256 prefix 1b8623915e9e",
+    "Live page fetched 2026-12-18T05:14:21-0500 (HTTP 200); html sha256 prefix b08e34c76134; record website_url https://www.bu.edu/sed/ redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:27-0500 (HTTP 200); html sha256 prefix f7f0f8fe9fc7",
+    "Live page fetched 2026-12-18T05:14:31-0500 (HTTP 200); html sha256 prefix 25dfe6680b10",
+    "Live page fetched 2026-12-18T05:14:32-0500 (HTTP 200); html sha256 prefix a4b5826d962c; record website_url https://www.hbs.edu/faculty/units/am/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:33-0500 (HTTP 200); html sha256 prefix 45816eaef1d3; record website_url https://www.hbs.edu/faculty/units/bgie/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:34-0500 (HTTP 200); html sha256 prefix 4a8a8fa63ad0; record website_url https://www.hbs.edu/faculty/units/em/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:36-0500 (HTTP 200); html sha256 prefix 4636514c8063; record website_url https://www.hbs.edu/faculty/units/finance/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:37-0500 (HTTP 200); html sha256 prefix c666712076f3; record website_url https://www.hbs.edu/faculty/units/gm/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:38-0500 (HTTP 200); html sha256 prefix 8962333620f7; record website_url https://www.hbs.edu/faculty/units/marketing/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:39-0500 (HTTP 200); html sha256 prefix f4057810e6cc; record website_url https://www.hbs.edu/faculty/units/nom/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:40-0500 (HTTP 200); html sha256 prefix 56652238e289; record website_url https://www.hbs.edu/faculty/units/ob/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:42-0500 (HTTP 200); html sha256 prefix 089b2d5b9936; record website_url https://www.hbs.edu/faculty/units/strategy/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:43-0500 (HTTP 200); html sha256 prefix 04acae3b4b83; record website_url https://www.hbs.edu/faculty/units/tom/Pages/default.aspx redirects to this URL on the same site",
+    "Live page fetched 2026-12-18T05:14:44-0500 (HTTP 200); html sha256 prefix 1e8b4fadc5ab",
+    "Live page fetched 2026-12-18T05:14:47-0500 (HTTP 200); html sha256 prefix 189748cf3ff3",
+    "Live page fetched 2026-12-18T05:14:48-0500 (HTTP 200); html sha256 prefix d50ea20244e0",
+    "Live page fetched 2026-12-18T05:14:50-0500 (HTTP 200); html sha256 prefix 0eb093601de7",
+    "Live page fetched 2026-12-18T05:15:01-0500 (HTTP 200); html sha256 prefix 8ea3d9a15fec",
+    "Live page fetched 2026-12-18T05:15:09-0500 (HTTP 200); html sha256 prefix aa32f999f749",
+    "Live page fetched 2026-12-18T05:15:10-0500 (HTTP 200); html sha256 prefix c37f206978ad",
+    "Live page fetched 2026-12-18T05:15:11-0500 (HTTP 200); html sha256 prefix 92fb7b27c31c",
+    "Live page fetched 2026-12-18T05:15:13-0500 (HTTP 200); html sha256 prefix 01ca57c4a03f",
+    "Live page fetched 2026-12-18T05:15:14-0500 (HTTP 200); html sha256 prefix c1e94c230336",
+    "Live page fetched 2026-12-18T05:15:15-0500 (HTTP 200); html sha256 prefix f5cecb3c049d",
+    "Live page fetched 2026-12-18T05:15:17-0500 (HTTP 200); html sha256 prefix 311c0ea2ae56",
+    "Live page fetched 2026-12-18T05:15:19-0500 (HTTP 200); html sha256 prefix 552d01d56392",
+    "Live page fetched 2026-12-18T05:15:23-0500 (HTTP 200); html sha256 prefix dd1868bc46bf",
+    "Live page fetched 2026-12-18T05:15:24-0500 (HTTP 200); html sha256 prefix 8838b8bc7cf1",
+    "Live page fetched 2026-12-18T05:15:25-0500 (HTTP 200); html sha256 prefix e01376607c93",
+    "Live page fetched 2026-12-18T05:15:26-0500 (HTTP 200); html sha256 prefix 66ab5101ecaa",
+    "Live page fetched 2026-12-18T05:15:28-0500 (HTTP 200); html sha256 prefix 084f60ccae1f",
+    "Live page fetched 2026-12-18T05:15:28-0500 (HTTP 200); html sha256 prefix ffef73f65ee1",
+    "Live page fetched 2026-12-18T05:15:30-0500 (HTTP 200); html sha256 prefix 22f533aa884b",
+    "Live page fetched 2026-12-18T05:15:30-0500 (HTTP 200); html sha256 prefix 702dc7c1082b",
+    "Live page fetched 2026-12-18T05:15:34-0500 (HTTP 200); html sha256 prefix accfa63b0748",
+    "Live page fetched 2026-12-18T05:15:35-0500 (HTTP 200); html sha256 prefix 36960f38c8c1",
+    "Live page fetched 2026-12-18T05:15:36-0500 (HTTP 200); html sha256 prefix 343f7b145e11",
+    "Live page fetched 2026-12-18T05:15:52-0500 (HTTP 200); html sha256 prefix e3ba0fa75045",
+    "Live page fetched 2026-12-18T05:15:54-0500 (HTTP 200); html sha256 prefix b8b658249a89",
+    "Live page fetched 2026-12-18T05:15:56-0500 (HTTP 200); html sha256 prefix 766887e2ff72",
+    "Live page fetched 2026-12-18T05:15:57-0500 (HTTP 200); html sha256 prefix 2adc3fd61a68",
+    "Live page fetched 2026-12-18T05:15:58-0500 (HTTP 200); html sha256 prefix add2d18e756c",
+    "Live page fetched 2026-12-18T05:16:01-0500 (HTTP 200); html sha256 prefix 0bb53fb2a52c",
+    "Live page fetched 2026-12-18T05:16:01-0500 (HTTP 200); html sha256 prefix 5d6f701354f6",
+    "Live page fetched 2026-12-18T05:16:03-0500 (HTTP 200); html sha256 prefix 9a023fb46c34",
+    "Live page fetched 2026-12-18T05:16:05-0500 (HTTP 200); html sha256 prefix 2dfb0e2f7795",
+    "Live page fetched 2026-12-18T05:16:06-0500 (HTTP 200); html sha256 prefix d374d4b5d70a",
+    "Live page fetched 2026-12-18T05:16:07-0500 (HTTP 200); html sha256 prefix 3059289c5ef7",
+    "Live page fetched 2026-12-18T05:16:08-0500 (HTTP 200); html sha256 prefix 9d9d5f9067b5",
+    "Live page fetched 2026-12-18T05:16:09-0500 (HTTP 200); html sha256 prefix aa79b3ac0c96",
+    "Live page fetched 2026-12-18T05:16:10-0500 (HTTP 200); html sha256 prefix 207c2448ae91",
+    "Live page fetched 2026-12-18T05:16:14-0500 (HTTP 200); html sha256 prefix 8ceb3c490af0",
+    "Live page fetched 2026-12-18T05:16:15-0500 (HTTP 200); html sha256 prefix 0836508253d5",
+    "Live page fetched 2026-12-18T05:16:15-0500 (HTTP 200); html sha256 prefix f4e3c2c5c5b5",
+    "Live page fetched 2026-12-18T05:16:16-0500 (HTTP 200); html sha256 prefix 6b1ea033bc7a",
+    "Live page fetched 2026-12-18T05:16:21-0500 (HTTP 200); html sha256 prefix 2fc33cc25be6"
+  ],
+  "review": "Headquarters city for academic units (schools, colleges, departments) from an address block on the unit's own page that names the unit (70) or is the unit's own contact block on its own site (4); every address the page gives for the unit is in one municipality. Batch 58's conventions apply: municipality not postal place, Boston neighbourhoods take Boston, full state name, only city and state quoted. A separate proposer agent fetched all 202 units and proposed 74; an independent reviewer refetched all 74 (HTTP 200, no bot check) and accepted all 74, with 39 locator overrides so that locators quote only the city line. 128 held before review: shared parent footers or unnamed contact blocks (78, not attempted), two cities (18), Chestnut Hill (14), no city (11), North Grafton (3), HTTP 403 (4).",
+  "counts": {
+    "proposed": 74,
+    "accepted_and_applied": 74,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "brandeis-biochemistry",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-biochemistry/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block headed by the Department of Biochemistry: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "brandeis-biology",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-biology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body and site footer, contact blocks headed by the Department of Biology: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "brandeis-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-chemistry/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block headed by the Department of Chemistry: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "brandeis-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-computer-science/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block headed by the Michtom School of Computer Science: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "brandeis-mathematics",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-mathematics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block headed by the Department of Mathematics: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "brandeis-physics",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-physics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block headed by the Martin A. Fisher School of Physics: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "brandeis-psychology",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-psychology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body and site footer, contact blocks headed by the Department of Psychology: city line \"Waltham, MA\""
+    },
+    {
+      "record_id": "bu-anatneuro",
+      "record_path": "dataset/records/organizations/academic-units/bu-anatneuro/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the school and the Department of Anatomy & Neurobiology: city line \"Boston, Massachusetts\""
+    },
+    {
+      "record_id": "bu-astronomy",
+      "record_path": "dataset/records/organizations/academic-units/bu-astronomy/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming Boston University Arts & Sciences, Department of Astronomy: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-biochemcellbio",
+      "record_path": "dataset/records/organizations/academic-units/bu-biochemcellbio/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the school and the Department of Biochemistry & Cell Biology: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-camed",
+      "record_path": "dataset/records/organizations/academic-units/bu-camed/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, school address block with the school's name below it: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-cas",
+      "record_path": "dataset/records/organizations/academic-units/bu-cas/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming Boston University Arts & Sciences: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-dental",
+      "record_path": "dataset/records/organizations/academic-units/bu-dental/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Henry M. Goldman School of Dental Medicine: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-eng",
+      "record_path": "dataset/records/organizations/academic-units/bu-eng/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the College of Engineering: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-gms",
+      "record_path": "dataset/records/organizations/academic-units/bu-gms/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the school and Graduate Medical Sciences: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-pardee",
+      "record_path": "dataset/records/organizations/academic-units/bu-pardee/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block for the Pardee School near the foot of the page: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-ppb",
+      "record_path": "dataset/records/organizations/academic-units/bu-ppb/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the school and Pharmacology, Physiology & Biophysics: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-sph",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the School of Public Health: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-wheelock",
+      "record_path": "dataset/records/organizations/academic-units/bu-wheelock/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Wheelock College of Education & Human Development: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-immunology-virology",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-cancer-immunology-virology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, department contact block (mailing address): city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-gse",
+      "record_path": "dataset/records/organizations/academic-units/harvard-gse/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address line under the school's own logo link: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-am",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-am/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Accounting & Management Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-bgie",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-bgie/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Business, Government & the International Economy Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-em",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-em/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Entrepreneurial Management Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-finance",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-finance/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Finance Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-gm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-gm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the General Management Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-marketing",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-marketing/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Marketing Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-nom",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-nom/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Negotiation, Organizations & Markets Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-ob",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-ob/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Organizational Behavior Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-strategy",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-strategy/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Strategy Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-tom",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs-tom/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Technology & Operations Management Unit, Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hbs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming Harvard Business School: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hms-dbmi",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-dbmi/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Biomedical Informatics: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hms-genetics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-genetics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Genetics: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hms-immunology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-immunology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Immunology: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-radcliffe",
+      "record_path": "dataset/records/organizations/academic-units/harvard-radcliffe/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Radcliffe Institute for Advanced Study, Harvard University: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-aeroastro",
+      "record_path": "dataset/records/organizations/academic-units/mit-aeroastro/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Aeronautics and Astronautics: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-anthropology",
+      "record_path": "dataset/records/organizations/academic-units/mit-anthropology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming MIT Anthropology: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-bcs",
+      "record_path": "dataset/records/organizations/academic-units/mit-bcs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the MIT Department of Brain and Cognitive Sciences: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-cee",
+      "record_path": "dataset/records/organizations/academic-units/mit-cee/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Civil and Environmental Engineering: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-cmsw",
+      "record_path": "dataset/records/organizations/academic-units/mit-cmsw/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block for the unit's headquarters: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-dmse",
+      "record_path": "dataset/records/organizations/academic-units/mit-dmse/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Materials Science and Engineering: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-eaps",
+      "record_path": "dataset/records/organizations/academic-units/mit-eaps/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Earth, Atmospheric + Planetary Sciences: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-eecs",
+      "record_path": "dataset/records/organizations/academic-units/mit-eecs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the MIT Electrical Engineering & Computer Science Department: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-literature",
+      "record_path": "dataset/records/organizations/academic-units/mit-literature/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Literature Section: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-meche",
+      "record_path": "dataset/records/organizations/academic-units/mit-meche/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Department of Mechanical Engineering: city line \"Cambridge, Massachusetts\""
+    },
+    {
+      "record_id": "mit-mta",
+      "record_path": "dataset/records/organizations/academic-units/mit-mta/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, section administration block giving the section headquarters: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-philosophy",
+      "record_path": "dataset/records/organizations/academic-units/mit-philosophy/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Linguistics and Philosophy: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-polisci",
+      "record_path": "dataset/records/organizations/academic-units/mit-polisci/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming MIT Political Science: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-sap",
+      "record_path": "dataset/records/organizations/academic-units/mit-sap/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the School of Architecture and Planning: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-school-of-science",
+      "record_path": "dataset/records/organizations/academic-units/mit-school-of-science/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body and foot, contact blocks naming the MIT School of Science: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-shass",
+      "record_path": "dataset/records/organizations/academic-units/mit-shass/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the MIT School of Humanities, Arts, and Social Sciences: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-sloan",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, location block naming the MIT Sloan School of Management: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-sts",
+      "record_path": "dataset/records/organizations/academic-units/mit-sts/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the STS Program: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "northeastern-applied-psych",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-applied-psych/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, departmental contact block naming the Department of Applied Psychology: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-pt",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-pt/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Department of Physical Therapy, Movement and Rehabilitation Sciences: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-public-health",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-public-health/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Department of Public Health and Health Sciences: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "tufts-anthropology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-anthropology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Anthropology, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-as",
+      "record_path": "dataset/records/organizations/academic-units/tufts-as/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Tufts University School of Arts and Sciences: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-biology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-biology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block for the Department of Biology listing two locations: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/tufts-chemistry/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Chemistry, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-commhealth",
+      "record_path": "dataset/records/organizations/academic-units/tufts-commhealth/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Community Health, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-dental",
+      "record_path": "dataset/records/organizations/academic-units/tufts-dental/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Tufts University School of Dental Medicine: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "tufts-economics",
+      "record_path": "dataset/records/organizations/academic-units/tufts-economics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Economics, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-ecs",
+      "record_path": "dataset/records/organizations/academic-units/tufts-ecs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Earth and Climate Sciences, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-epcshd",
+      "record_path": "dataset/records/organizations/academic-units/tufts-epcshd/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Eliot-Pearson Department of Child Study and Human Development, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-friedman",
+      "record_path": "dataset/records/organizations/academic-units/tufts-friedman/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block naming the Friedman School of Nutrition Science and Policy: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "tufts-gsbs",
+      "record_path": "dataset/records/organizations/academic-units/tufts-gsbs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Graduate School of Biomedical Sciences, Tufts University: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "tufts-math",
+      "record_path": "dataset/records/organizations/academic-units/tufts-math/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Mathematics, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-polisci",
+      "record_path": "dataset/records/organizations/academic-units/tufts-polisci/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Political Science, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-psychology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-psychology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Psychology, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-sociology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-sociology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Sociology, Tufts University: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "tufts-tisch",
+      "record_path": "dataset/records/organizations/academic-units/tufts-tisch/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming Tisch College: city line \"Medford, MA\""
+    },
+    {
+      "record_id": "umass-boston-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-computer-science/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block naming the Department of Computer Science, University of Massachusetts Boston: city line \"Boston, MA\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "brandeis-biology": "page body and site footer, contact blocks headed by the Department of Biology: city line \"Waltham, MA\"",
+    "brandeis-psychology": "page body and site footer, contact blocks headed by the Department of Psychology: city line \"Waltham, MA\"",
+    "bu-anatneuro": "site footer, contact block naming the school and the Department of Anatomy & Neurobiology: city line \"Boston, Massachusetts\"",
+    "bu-camed": "site footer, school address block with the school's name below it: city line \"Boston, MA\"",
+    "bu-pardee": "page body, contact block for the Pardee School near the foot of the page: city line \"Boston, MA\"",
+    "dana-farber-cancer-immunology-virology": "page body, department contact block (mailing address): city line \"Boston, MA\"",
+    "harvard-hbs-am": "page body, contact block naming the Accounting & Management Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-bgie": "page body, contact block naming the Business, Government & the International Economy Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-em": "page body, contact block naming the Entrepreneurial Management Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-finance": "page body, contact block naming the Finance Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-gm": "page body, contact block naming the General Management Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-marketing": "page body, contact block naming the Marketing Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-nom": "page body, contact block naming the Negotiation, Organizations & Markets Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-ob": "page body, contact block naming the Organizational Behavior Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-strategy": "page body, contact block naming the Strategy Unit, Harvard Business School: city line \"Boston, MA\"",
+    "harvard-hbs-tom": "page body, contact block naming the Technology & Operations Management Unit, Harvard Business School: city line \"Boston, MA\"",
+    "mit-cmsw": "site footer, contact block for the unit's headquarters: city line \"Cambridge, MA\"",
+    "mit-mta": "site footer, section administration block giving the section headquarters: city line \"Cambridge, MA\"",
+    "mit-philosophy": "site footer, contact block naming the Department of Linguistics and Philosophy: city line \"Cambridge, MA\"",
+    "mit-school-of-science": "page body and foot, contact blocks naming the MIT School of Science: city line \"Cambridge, MA\"",
+    "mit-sloan": "site footer, location block naming the MIT Sloan School of Management: city line \"Cambridge, MA\"",
+    "northeastern-applied-psych": "page body, departmental contact block naming the Department of Applied Psychology: city line \"Boston, MA\"",
+    "northeastern-public-health": "page body, contact block naming the Department of Public Health and Health Sciences: city line \"Boston, MA\"",
+    "tufts-anthropology": "site footer, contact block naming the Department of Anthropology, Tufts University: city line \"Medford, MA\"",
+    "tufts-as": "site footer, contact block naming the Tufts University School of Arts and Sciences: city line \"Medford, MA\"",
+    "tufts-biology": "site footer, contact block for the Department of Biology listing two locations: city line \"Medford, MA\"",
+    "tufts-chemistry": "site footer, contact block naming the Department of Chemistry, Tufts University: city line \"Medford, MA\"",
+    "tufts-commhealth": "site footer, contact block naming the Department of Community Health, Tufts University: city line \"Medford, MA\"",
+    "tufts-economics": "site footer, contact block naming the Department of Economics, Tufts University: city line \"Medford, MA\"",
+    "tufts-ecs": "site footer, contact block naming the Department of Earth and Climate Sciences, Tufts University: city line \"Medford, MA\"",
+    "tufts-epcshd": "site footer, contact block naming the Eliot-Pearson Department of Child Study and Human Development, Tufts University: city line \"Medford, MA\"",
+    "tufts-friedman": "site footer, address block naming the Friedman School of Nutrition Science and Policy: city line \"Boston, MA\"",
+    "tufts-gsbs": "site footer, contact block naming the Graduate School of Biomedical Sciences, Tufts University: city line \"Boston, MA\"",
+    "tufts-math": "site footer, contact block naming the Department of Mathematics, Tufts University: city line \"Medford, MA\"",
+    "tufts-polisci": "site footer, contact block naming the Department of Political Science, Tufts University: city line \"Medford, MA\"",
+    "tufts-psychology": "site footer, contact block naming the Department of Psychology, Tufts University: city line \"Medford, MA\"",
+    "tufts-sociology": "site footer, contact block naming the Department of Sociology, Tufts University: city line \"Medford, MA\"",
+    "tufts-tisch": "site footer, contact block naming Tisch College: city line \"Medford, MA\"",
+    "umass-boston-computer-science": "page body, contact block naming the Department of Computer Science, University of Massachusetts Boston: city line \"Boston, MA\""
+  },
+  "held_before_review": "review/batches/2026-12-18/84-academic-unit-headquarters-area/held.json"
+}

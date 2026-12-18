@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies the DNA damage response, with a focus on replication-coupled repair and ubiquitin-dependent signaling, with the aim of learning how disrupting this response affects cancer progression and could be used against tumors with particular DNA repair defects.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-elia-lab-home",
+        "locator": "Homepage, opening paragraph (no heading above it)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://elia-lab.org/",
@@ -156,12 +161,17 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "massachusetts-general-hospital",
+      "evidence": [
+        {
+          "source_id": "org-page-mass-general-brigham-elia-lab-home",
+          "locator": "Homepage, paragraph stating the laboratory is part of the Center for Cancer Research and: \"Department of Radiation Oncology at Massachusetts General Hospital\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -182,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
@@ -198,7 +208,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

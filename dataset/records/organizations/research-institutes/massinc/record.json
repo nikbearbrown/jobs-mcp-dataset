@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Massachusetts organization offering nonpartisan research, reporting and polling through the MassINC Policy Center, CommonWealth Beacon news outlet and MassINC Polling Group.",
+    "evidence": [
+      {
+        "source_id": "org-page-massinc-about",
+        "locator": "About Us page: the paragraph beginning \"We believe public\" (its list of three divisions) and the paragraph under \"Our Mission\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://massinc.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-massinc-location",
+        "locator": "homepage footer address line ending \"Boston, MA 02108\" (below MassINC Policy Center / Polling Group / CommonWealth Beacon links)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -214,9 +224,9 @@
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

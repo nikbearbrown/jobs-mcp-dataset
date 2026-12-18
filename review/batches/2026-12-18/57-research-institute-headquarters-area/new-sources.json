@@ -1,0 +1,737 @@
+{
+  "org-page-allen-institute-for-ai-location": {
+    "title": "Allen Institute for AI (Ai2): contact page (location)",
+    "url": "https://allenai.org/contact",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-boisi-location": {
+    "title": "Boisi Center for Religion and American Public Life: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/centers/boisi-center.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-center-on-aging-work-location": {
+    "title": "Center on Aging and Work: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/schools/ssw/sites/center-on-aging-and-work.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-chrij-location": {
+    "title": "Center for Human Rights and International Justice: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/centers/chrij.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-clough-location": {
+    "title": "Clough Center for the Study of Constitutional Democracy: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/centers/clough.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-isr-location": {
+    "title": "Institute for Scientific Research: contact page (location)",
+    "url": "https://www.bc.edu/content/bc-web/research/sites/institute-for-scientific-research/about/contact.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-rappaport-location": {
+    "title": "Rappaport Center for Law and Public Policy: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/schools/law/centers/rappaport-center.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-schiller-location": {
+    "title": "Schiller Institute for Integrated Science and Society: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/centers/schiller-institute.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bc-weston-observatory-location": {
+    "title": "Weston Observatory: homepage (location)",
+    "url": "https://www.bc.edu/content/bc-web/schools/morrissey/sites/weston-observatory.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-boston-global-forum-location": {
+    "title": "Boston Global Forum: contact page (location)",
+    "url": "https://bostonglobalforum.org/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-boston-municipal-research-bureau-location": {
+    "title": "Boston Municipal Research Bureau: contact page (location)",
+    "url": "https://www.bmrb.org/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-brandeis-crown-location": {
+    "title": "Crown Center for Middle East Studies: homepage (location)",
+    "url": "https://www.brandeis.edu/crown/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-brandeis-gordon-center-location": {
+    "title": "Gordon Center for American Public Policy: homepage (location)",
+    "url": "https://www.brandeis.edu/politics/gordon-center/index.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-brandeis-mrsec-location": {
+    "title": "Materials Research Science and Engineering Center: homepage (location)",
+    "url": "https://www.brandeis.edu/mrsec/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-brandeis-rosenstiel-location": {
+    "title": "Rosenstiel Basic Medical Sciences Research Center: homepage (location)",
+    "url": "https://www.brandeis.edu/rosenstiel/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-brandeis-volen-location": {
+    "title": "Volen National Center for Complex Systems: homepage (location)",
+    "url": "https://www.brandeis.edu/volen/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-ceid-location": {
+    "title": "Center on Emerging Infectious Diseases: homepage (location)",
+    "url": "https://www.bu.edu/ceid/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-cise-location": {
+    "title": "Center for Information and Systems Engineering: homepage (location)",
+    "url": "https://www.bu.edu/cise/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-crem-location": {
+    "title": "Center for Regenerative Medicine: homepage (location)",
+    "url": "https://crem.bu.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-gdp-location": {
+    "title": "Global Development Policy Center: homepage (location)",
+    "url": "https://www.bu.edu/gdp/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-igs-location": {
+    "title": "Institute for Global Sustainability: homepage (location)",
+    "url": "https://www.bu.edu/igs/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-mechanobiology-location": {
+    "title": "Center for Multiscale and Translational Mechanobiology: homepage (location)",
+    "url": "https://www.bu.edu/mechanobiology/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-bu-photonics-location": {
+    "title": "Photonics Center: contact page (location)",
+    "url": "https://www.bu.edu/photonics/about/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-forsyth-location": {
+    "title": "ADA Forsyth Institute: contact page (location)",
+    "url": "https://forsyth.org/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-cmsa-location": {
+    "title": "Center of Mathematical Sciences and Applications (Harvard FAS): homepage (location)",
+    "url": "https://cmsa.fas.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-gsd-cgbc-location": {
+    "title": "Harvard Center for Green Buildings and Cities: homepage (location)",
+    "url": "https://harvardcgbc.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-gse-developing-child-location": {
+    "title": "Center on the Developing Child (Harvard HGSE): contact page (location)",
+    "url": "https://developingchild.harvard.edu/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-hbs-bigs-location": {
+    "title": "Institute for Business in Global Society (Harvard HBS): Center page (location)",
+    "url": "https://www.hbs.edu/bigs",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-hls-clje-location": {
+    "title": "Center for Labor and a Just Economy (Harvard HLS): contact page (location)",
+    "url": "https://clje.law.harvard.edu/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-hls-clp-location": {
+    "title": "Center on the Legal Profession (Harvard HLS): homepage (location)",
+    "url": "https://clp.law.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-hls-iglp-location": {
+    "title": "Institute for Global Law and Policy (Harvard HLS): contact page (location)",
+    "url": "https://iglp.law.harvard.edu/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-hls-petrie-flom-location": {
+    "title": "Petrie-Flom Center for Health Law Policy, Biotechnology, and Bioethics (Harvard HLS): homepage (location)",
+    "url": "https://petrieflom.law.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-hms-bioethics-location": {
+    "title": "Center for Bioethics (Harvard HMS): homepage (location)",
+    "url": "https://bioethics.hms.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-iop-location": {
+    "title": "Institute of Politics: contact page (location)",
+    "url": "https://iop.harvard.edu/contact",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-jchs-location": {
+    "title": "Joint Center for Housing Studies: about page (location)",
+    "url": "https://www.jchs.harvard.edu/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-harvard-mrsec-location": {
+    "title": "Materials Research Science and Engineering Center (Harvard FAS/SEAS): contact page (location)",
+    "url": "https://www.mrsec.harvard.edu/pages/contactUs.php",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-ash-location": {
+    "title": "Ash Center for Democratic Governance and Innovation: contact page (location)",
+    "url": "https://ash.harvard.edu/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-belfer-location": {
+    "title": "Belfer Center for Science and International Affairs: homepage (location)",
+    "url": "https://www.belfercenter.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-bloomberg-cities-location": {
+    "title": "Bloomberg Center for Cities: contact page (location)",
+    "url": "https://www.cities.harvard.edu/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-carr-ryan-location": {
+    "title": "Carr-Ryan Center for Human Rights: Center page (location)",
+    "url": "https://www.hks.harvard.edu/centers/carr-ryan",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-cid-location": {
+    "title": "Center for International Development: Center page (location)",
+    "url": "https://www.hks.harvard.edu/centers/cid",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-cpl-location": {
+    "title": "Center for Public Leadership: Center page (location)",
+    "url": "https://www.hks.harvard.edu/centers/cpl",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-mrcbg-location": {
+    "title": "Mossavar-Rahmani Center for Business and Government: Center page (location)",
+    "url": "https://www.hks.harvard.edu/centers/mrcbg",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-taubman-location": {
+    "title": "Taubman Center for State and Local Government: Center page (location)",
+    "url": "https://www.hks.harvard.edu/centers/taubman",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-hks-wiener-location": {
+    "title": "Malcolm Wiener Center for Social Policy: Center page (location)",
+    "url": "https://www.hks.harvard.edu/centers/wiener",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-lincoln-institute-location": {
+    "title": "Lincoln Institute of Land Policy: homepage (location)",
+    "url": "https://www.lincolninst.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mass-taxpayers-foundation-location": {
+    "title": "Massachusetts Taxpayers Foundation: homepage (location)",
+    "url": "https://www.masstaxpayers.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-massinc-location": {
+    "title": "MassINC: homepage (location)",
+    "url": "https://massinc.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mgh-cgm-location": {
+    "title": "Center for Genomic Medicine: location page (location)",
+    "url": "https://cgm.massgeneral.org/about/our-location/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mgh-csb-location": {
+    "title": "Center for Systems Biology: contact page (location)",
+    "url": "https://csb.mgh.harvard.edu/information/contact_us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mgh-wellman-location": {
+    "title": "Wellman Center for Photomedicine: contact page (location)",
+    "url": "https://wellman.massgeneral.org/contact-us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-cci-location": {
+    "title": "MIT Center for Collective Intelligence (CCI): homepage (location)",
+    "url": "https://cci.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-ccse-location": {
+    "title": "Center for Computational Science and Engineering (CCSE): homepage (location)",
+    "url": "https://cse.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-cctr-location": {
+    "title": "Center for Clinical and Translational Research: homepage (location)",
+    "url": "https://cctr.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-ceepr-location": {
+    "title": "Center for Energy and Environmental Policy Research (CEEPR): homepage (location)",
+    "url": "https://ceepr.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-cehs-location": {
+    "title": "Center for Environmental Health Sciences (CEHS): homepage (location)",
+    "url": "https://cehs.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-cis-location": {
+    "title": "MIT Center for International Studies: homepage (location)",
+    "url": "https://cis.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-cre-location": {
+    "title": "MIT Center for Real Estate: contact page (location)",
+    "url": "https://cre.mit.edu/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-cs3-location": {
+    "title": "Center for Sustainability Science and Strategy (CS3): homepage (location)",
+    "url": "https://cs3.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-dcm-location": {
+    "title": "Division of Comparative Medicine (DCM): homepage (location)",
+    "url": "https://comp-med.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-deshpande-location": {
+    "title": "Deshpande Center for Technological Innovation: homepage (location)",
+    "url": "https://deshpande.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-edgerton-location": {
+    "title": "Edgerton Center: homepage (location)",
+    "url": "https://edgerton.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-haystack-location": {
+    "title": "Haystack Observatory: homepage (location)",
+    "url": "https://www.haystack.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-imes-location": {
+    "title": "Institute for Medical Engineering and Science (IMES): homepage (location)",
+    "url": "https://imes.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-ipc-location": {
+    "title": "MIT Industrial Performance Center: homepage (location)",
+    "url": "https://ipc.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-kuo-sharper-location": {
+    "title": "MIT Kuo Sharper Center for Prosperity and Entrepreneurship: homepage (location)",
+    "url": "https://kuosharper.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-lcau-location": {
+    "title": "Norman B. Leventhal Center for Advanced Urbanism: homepage (location)",
+    "url": "https://lcau.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-mcgovern-location": {
+    "title": "McGovern Institute for Brain Research: homepage (location)",
+    "url": "https://mcgovern.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-orc-location": {
+    "title": "Operations Research Center (ORC): homepage (location)",
+    "url": "https://orc.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-picower-location": {
+    "title": "Picower Institute for Learning and Memory: homepage (location)",
+    "url": "https://picower.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-scsb-location": {
+    "title": "Simons Center for the Social Brain: homepage (location)",
+    "url": "https://scsb.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-sloan-climate-policy-location": {
+    "title": "MIT Climate Policy Center: Center page (location)",
+    "url": "https://mitsloan.mit.edu/centers-initiatives/climate-policy-center/welcome",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-sloan-gcfp-location": {
+    "title": "MIT Golub Center for Finance and Policy: about page (location)",
+    "url": "https://mitsloan.mit.edu/centers-initiatives/mit-gcfp/about-us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-sloan-leadership-location": {
+    "title": "MIT Leadership Center: Center page on mitsloan.mit.edu (location)",
+    "url": "https://mitsloan.mit.edu/centers-initiatives/mit-leadership-center/our-impact-mit-leadership-center",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-ssrc-location": {
+    "title": "Sociotechnical Systems Research Center (SSRC): homepage (location)",
+    "url": "https://ssrc.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-stone-center-location": {
+    "title": "Stone Center on Inequality and Shaping the Future of Work: homepage (location)",
+    "url": "https://shapingwork.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-mit-trust-center-location": {
+    "title": "Martin Trust Center for MIT Entrepreneurship: homepage (location)",
+    "url": "https://entrepreneurship.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-nber-location": {
+    "title": "National Bureau of Economic Research: homepage (location)",
+    "url": "https://www.nber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-northeastern-barnett-location": {
+    "title": "Barnett Institute of Chemical and Biological Analysis: homepage (location)",
+    "url": "https://cos.northeastern.edu/barnett/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-northeastern-cyber-location": {
+    "title": "Cybersecurity and Privacy Institute: homepage (location)",
+    "url": "https://cyber.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-northeastern-dukakis-location": {
+    "title": "Dukakis Center for Urban and Regional Policy: homepage (location)",
+    "url": "https://cssh.northeastern.edu/dukakiscenter/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-northeastern-insi-location": {
+    "title": "Institute for Intelligent Networked Systems: homepage (location)",
+    "url": "https://insi.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-northeastern-kostas-location": {
+    "title": "George J. Kostas Research Institute for Homeland Security: homepage (location)",
+    "url": "https://kostas.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-northeastern-roux-location": {
+    "title": "Roux Institute: homepage (location)",
+    "url": "https://roux.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-pioneer-institute-location": {
+    "title": "Pioneer Institute: homepage (location)",
+    "url": "https://pioneerinstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-cierp-location": {
+    "title": "Center for International Environment and Resource Policy: homepage (location)",
+    "url": "https://sites.tufts.edu/cierp/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-cilg-location": {
+    "title": "Center for International Law and Governance: homepage (location)",
+    "url": "https://sites.tufts.edu/cilg/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-conservation-medicine-location": {
+    "title": "Center for Conservation Medicine: homepage (location)",
+    "url": "https://vet.tufts.edu/center-conservation-medicine",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-cspa-location": {
+    "title": "Center for State Policy Analysis: homepage (location)",
+    "url": "https://cspa.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-css-location": {
+    "title": "Center for Strategic Studies: homepage (location)",
+    "url": "https://sites.tufts.edu/css/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-epsilon-location": {
+    "title": "Epsilon Materials Institute: homepage (location)",
+    "url": "https://epsilon.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-feinstein-location": {
+    "title": "Feinstein International Center: contact page (location)",
+    "url": "https://fic.tufts.edu/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-fletcher-location": {
+    "title": "Fletcher School research centers: homepage (location)",
+    "url": "https://fletcher.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-gdae-location": {
+    "title": "Global Development and Environment Institute: contact page (location)",
+    "url": "https://sites.tufts.edu/gdae/contact-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-hitachi-location": {
+    "title": "Hitachi Center for Technology and International Affairs: homepage (location)",
+    "url": "https://sites.tufts.edu/hitachi/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-hnrca-location": {
+    "title": "USDA Human Nutrition Research Center on Aging: homepage (location)",
+    "url": "https://hnrca.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-ibgc-location": {
+    "title": "Institute for Business in the Global Context: homepage (location)",
+    "url": "https://sites.tufts.edu/ibgc/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-leir-location": {
+    "title": "Henry J. Leir Institute for Migration and Human Security: homepage (location)",
+    "url": "https://sites.tufts.edu/ihs/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-tufts-wpf-location": {
+    "title": "World Peace Foundation: homepage (location)",
+    "url": "https://worldpeacefoundation.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-cpct-location": {
+    "title": "Center for Personalized Cancer Therapy: homepage (location)",
+    "url": "https://www.umb.edu/cpct/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-csr-location": {
+    "title": "Center for Survey Research: homepage (location)",
+    "url": "https://www.umb.edu/csr/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-gaston-location": {
+    "title": "Mauricio Gaston Institute for Latino Community Development & Public Policy: homepage (location)",
+    "url": "https://www.umb.edu/gaston-institute/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-gerontology-location": {
+    "title": "Gerontology Institute: contact page (location)",
+    "url": "https://www.umb.edu/gerontologyinstitute/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-green-chemistry-location": {
+    "title": "Center for Green Chemistry: about page (location)",
+    "url": "https://www.umb.edu/greenchemistry/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  },
+  "org-page-wyss-location": {
+    "title": "Wyss Institute for Biologically Inspired Engineering: homepage (location)",
+    "url": "https://wyss.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state only; no street address, phone or other page text."
+  }
+}

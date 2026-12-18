@@ -1,0 +1,26 @@
+[
+ {
+  "record_id": "boston-college",
+  "reason": "IALIAS is blank in HD2024"
+ },
+ {
+  "record_id": "brandeis-university",
+  "reason": "IALIAS is blank in HD2024"
+ },
+ {
+  "record_id": "harvard-university",
+  "reason": "IALIAS is blank in HD2024"
+ },
+ {
+  "record_id": "northeastern-university",
+  "reason": "IALIAS is blank in HD2024"
+ },
+ {
+  "record_id": "tufts-university",
+  "reason": "IALIAS is blank in HD2024"
+ },
+ {
+  "record_id": "umass-boston",
+  "reason": "IALIAS is blank in HD2024"
+ }
+]

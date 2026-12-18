@@ -1,0 +1,35 @@
+{
+  "receipt": "09-license-official-url",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d19d7e80072402741e3608b278d3a279ef557a90",
+  "batch": "review/batches/2026-12-18/09-license-official-url",
+  "family": "license",
+  "field": "facts.official_url",
+  "sources": {
+    "ma-pe-license": {
+      "url": "https://www.mass.gov/how-to/apply-for-a-professional-engineer-or-professional-land-surveyor-license",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Separate reviewer agent reopened each issuer or regulator page on 2026-12-18 (curl for AWS and Microsoft; built-in browser, read only, for PMI and mass.gov) and confirmed value, unit, identity and field status. Details: review/batches/2026-12-18/credentials-review-notes.md. 1 accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "massachusetts-professional-engineer",
+      "record_path": "dataset/records/licenses/massachusetts-professional-engineer/record.json",
+      "fields": [
+        "facts.official_url"
+      ],
+      "locator": "Page heading 'Apply for a professional engineer or professional land surveyor license'; offered-by line names the Board of Registration of PE and Land Surveyors."
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

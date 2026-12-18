@@ -1,0 +1,38 @@
+{
+  "receipt": "70c-company-website-arista-browser",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a6b58c36d1871fdb4b31747756d4047a444a806",
+  "batch": "review/batches/2026-12-18/70c-company-website-arista-browser",
+  "family": "company",
+  "field": "website_url",
+  "sources": {
+    "org-site-sec-1596532": {
+      "url": "https://www.arista.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Homepage read once in the built-in browser on 2026-12-18 at 09:44 UTC (landed on https://www.arista.com/en/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json"
+  ],
+  "review": "Re-cite of batch 70's Arista line (held because the homepage answered curl with HTTP 406 and an empty body, a plain refusal). The homepage was read once in the built-in browser with no interaction; its footer names Arista Networks, Inc. The batch 70 reviewer read it again in its own tab, confirmed the footer, the https root of the final host, and the Wikidata join (Q2861324 is the only item with the record's CIK; same result hash), and accepted it.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "sec-1596532",
+      "record_path": "dataset/records/organizations/companies/sec-1596532/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"© 2026 Arista Networks, Inc. All rights reserved.\"; reached from Wikidata Q2861324, whose SEC CIK (P5531) 0001596532 matches this record and whose official website (P856) is https://www.arista.com/"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

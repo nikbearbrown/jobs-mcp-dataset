@@ -1,0 +1,45 @@
+{
+  "receipt": "76-course-new-record-mit-6-100a",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5a1852696813cd666f5828c1cb442cd7eddd2a72",
+  "batch": "review/batches/2026-12-18/76-course-new-record-mit-6-100a",
+  "family": "course",
+  "field": "display_name",
+  "sources": {
+    "mit-subject-six": {
+      "url": "https://catalog.mit.edu/subjects/6/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Live catalog page fetched 2026-12-18 about 04:35 EST (HTTP 200; html sha256 c50bee9db780b663…); the page does not state its catalog edition"
+  ],
+  "review": "New course record for MIT 6.100A, the single prerequisite of mit-6-1903, from the Course 6 catalog entry: name, paraphrased description, course code, credits (2-0-4 units, 6 in all, the same summing convention as the other six MIT course records), catalog URL and offered_by mit. Reviewer confirmed the ID is unused, the sum and the description, and accepted it. new_record mode leaves as_of and verification null on facts.catalog_url.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-6-100a",
+      "record_path": "dataset/records/courses/mit-6-100a/record.json",
+      "fields": [
+        "display_name",
+        "description",
+        "facts.course_code",
+        "facts.credits",
+        "facts.catalog_url",
+        "relations"
+      ],
+      "locator": "Entry \"6.100A Introduction to Computer Science Programming in Python\": \"Prereq: None\", \"U (Fall)\", \"2-0-4 units\", and its description paragraph"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mit-6-100a": "Entry \"6.100A Introduction to Computer Science Programming in Python\": title, \"2-0-4 units\" (6 units in all) and its description paragraph"
+  },
+  "held_before_review": null
+}

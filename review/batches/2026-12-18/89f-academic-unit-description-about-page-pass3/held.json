@@ -1,0 +1,98 @@
+[
+  {
+    "record_id": "harvard-seas-applied-physics",
+    "reason": "The homepage links only to the parent school's About page (https://seas.harvard.edu/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "harvard-seas-bioengineering",
+    "reason": "The homepage links only to the parent school's About page (https://seas.harvard.edu/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "harvard-seas-cs",
+    "reason": "The homepage links only to the parent school's About page (https://seas.harvard.edu/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "harvard-seas-ece",
+    "reason": "The homepage links only to the parent school's About page (https://seas.harvard.edu/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "harvard-seas-ese",
+    "reason": "The homepage links only to the parent school's About page (https://seas.harvard.edu/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "harvard-seas-msme",
+    "reason": "The homepage links only to the parent school's About page (https://seas.harvard.edu/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-biology",
+    "reason": "The homepage links only to the parent school's About page (https://cos.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-chemistry",
+    "reason": "The homepage links only to the parent school's About page (https://cos.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-coe",
+    "reason": "Promotion: the About page's descriptive paragraphs are built on rankings and leadership claims (top-ranked co-op, R1, one of the top engineering schools)."
+  },
+  {
+    "record_id": "northeastern-dmsb",
+    "reason": "No same-site About, Overview or Mission link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "northeastern-khoury",
+    "reason": "No same-site About, Overview or Mission link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "northeastern-mes",
+    "reason": "The homepage links only to the parent school's About page (https://cos.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-pharm-sci",
+    "reason": "The homepage links only to the parent school's About page (https://bouve.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-physics",
+    "reason": "The homepage links only to the parent school's About page (https://cos.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-policyschool",
+    "reason": "Promotion: the About page opens with a welcome line, then a mission sentence and a recognition-for-excellence claim; little plain description is left."
+  },
+  {
+    "record_id": "northeastern-psychology",
+    "reason": "The homepage links only to the parent school's About page (https://cos.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "northeastern-pt",
+    "reason": "The homepage links only to the parent school's About page (https://bouve.northeastern.edu/about/), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-bme",
+    "reason": "The homepage links only to the parent school's About page (https://engineering.tufts.edu/about), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-cbe",
+    "reason": "The homepage links only to the parent school's About page (https://engineering.tufts.edu/about), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-cee",
+    "reason": "The homepage links only to the parent school's About page (https://engineering.tufts.edu/about), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-ece",
+    "reason": "The homepage links only to the parent school's About page (https://engineering.tufts.edu/about), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-me",
+    "reason": "The homepage links only to the parent school's About page (https://engineering.tufts.edu/about), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-phcm",
+    "reason": "The homepage links only to the parent school's About page (https://medicine.tufts.edu/about/school-medicine/about-school-medicine), not to a unit About page."
+  },
+  {
+    "record_id": "tufts-vet-cp",
+    "reason": "No same-site About, Overview or Mission link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  }
+]

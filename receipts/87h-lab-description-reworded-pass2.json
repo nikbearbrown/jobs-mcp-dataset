@@ -1,0 +1,64 @@
+{
+  "receipt": "87h-lab-description-reworded-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d6a4f34e345fa5bc81f28833c9e5c25970461fa7",
+  "batch": "review/batches/2026-12-18/87h-lab-description-reworded-pass2",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "org-page-dana-farber-cancer-institute-andrew-aguirre-lab-about": {
+      "url": "https://labs.dana-farber.org/aguirrelab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-manguso-lab-about": {
+      "url": "https://www.mangusolab.org/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-napadow-lab-about": {
+      "url": "https://napadowlab.mgh.harvard.edu/research-areas/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 802f5a06ff16f829…)",
+    "Live page fetched with curl 2026-12-18 11:08:16 UTC (HTTP 200; html sha256 4291ff159196e7bc…)",
+    "Live page fetched with curl 2026-12-18 11:08:17 UTC (HTTP 200; html sha256 d621c0629a251a01…)"
+  ],
+  "review": "Three batch 87e lines rejected (a 5-word copied run, an efficacy claim the page does not make, a split host the record has not decided), re-proposed with the reviewer's exact replacements and the same sources and locators; the same reviewer refetched all three (HTTP 200, no challenge) and accepted them. Three new page sources.",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 3,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "dana-farber-cancer-institute-andrew-aguirre-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-aguirre-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research at the Aguirre Lab\")"
+    },
+    {
+      "record_id": "mass-general-brigham-napadow-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-napadow-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page (research-areas), opening paragraph (under the heading \"Our Research Areas\")"
+    },
+    {
+      "record_id": "mass-general-brigham-manguso-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-manguso-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (no heading above it)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

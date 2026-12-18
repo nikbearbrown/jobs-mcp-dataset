@@ -1,0 +1,46 @@
+{
+  "receipt": "66-university-aliases-ipeds",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5c1927f4f9c0e4d121a00d32136784bfbd71c274",
+  "batch": "review/batches/2026-12-18/66-university-aliases-ipeds",
+  "family": "university",
+  "field": "aliases",
+  "sources": {
+    "ipeds-hd2024": {
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "reuse": "Public U.S. government institutional directory (HD2024.csv and its HD2024_Dict.zip data dictionary). Used: UNITID, reviewed name and website; IALIAS (institution name alias), split into separate aliases only where each piece is a whole name, each alias checked by hand; CITY, STABBR and FIPS state for headquarters area; CONTROL and SECTOR codes with their published dictionary value labels. Not used: street address, ZIP, telephone, chief administrator name or title, or any other individual contact information. EIN used only as a join key to the IRS exempt-organization file."
+    }
+  },
+  "source_releases": [
+    "IPEDS 2024-25 Institutional Characteristics, HD2024 (zip sha256 d98425c1…8345)"
+  ],
+  "review": "Independent reviewer re-downloaded HD2024.zip (hash matches) and confirmed IALIAS exactly ('BU|Boston U'; 'MIT, M.I.T.') for each record's own UNITID, and blank IALIAS for the six holds. Kinds: common_name for acronyms and spoken short names, search_variant for punctuation-only variants (reviewer's suggested precedent). Aliases are not unique keys: 'BU' is also in Baker University's IALIAS. ipeds-hd2024 reuse line now names IALIAS.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "HD2024.csv UNITID 164988 (INSTNM Boston University): IALIAS \"BU|Boston U\""
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "HD2024.csv UNITID 166683 (INSTNM Massachusetts Institute of Technology): IALIAS \"MIT, M.I.T.\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/66-university-aliases-ipeds/held.json"
+}

@@ -1,0 +1,38 @@
+{
+  "receipt": "65-government-agency-level-bls",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5c1927f4f9c0e4d121a00d32136784bfbd71c274",
+  "batch": "review/batches/2026-12-18/65-government-agency-level-bls",
+  "family": "government_agency",
+  "field": "subtype_details.government_level",
+  "sources": {
+    "bls-contact-page": {
+      "url": "https://www.bls.gov/bls/contact.htm",
+      "reuse": "Agency name, parent department and government level only; no addresses, phone numbers or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page read 2026-12-18 in the built-in browser (rendered DOM; curl gets HTTP 403)"
+  ],
+  "review": "Independent reviewer read the page in its own browser tab (no challenge page) and confirmed the banner sequence 'An official website of the United States government' / 'United States Department of Labor' / 'U.S. BUREAU OF LABOR STATISTICS'; field empty at 5c1927f; source not registered. Headquarters held: the footer's Washington, DC postal address geocodes (Census geocoder) to Suitland CDP, Prince George's County, Maryland, so postal and physical location differ in state.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "us-bureau-of-labor-statistics",
+      "record_path": "dataset/records/organizations/government-agencies/us-bureau-of-labor-statistics/record.json",
+      "fields": [
+        "subtype_details.government_level"
+      ],
+      "locator": "site banner: \"An official website of the United States government\" and \"United States Department of Labor\" above \"U.S. BUREAU OF LABOR STATISTICS\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/65-government-agency-level-bls/held.json"
+}

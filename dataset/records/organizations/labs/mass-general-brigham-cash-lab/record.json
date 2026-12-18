@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A group that studies how the brain works in health and disease, with the goal of developing ways to diagnose and treat neuropsychiatric disorders.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-cash-lab-home",
+        "locator": "Homepage, first paragraph of body text, beginning \"The focus of\" (under the heading \"About Us\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://cashlab.mgh.harvard.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-cash-lab",
+        "locator": "\"Contact\" page \"Lab Address\" block, city line \"Boston, MA 02114\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

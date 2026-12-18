@@ -1,0 +1,106 @@
+{
+  "receipt": "87c-lab-description-not-attempted",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "3d75f6db1c17f0475d59c75668e538f5f59e2d37",
+  "batch": "review/batches/2026-12-18/87c-lab-description-not-attempted",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-harvard-university-shair-research-lab": {
+      "url": "https://sites.harvard.edu/shair-lab",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page og:description tag) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-h-2": {
+      "url": "https://liulab.bio/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-site-mass-general-brigham-the-clinical-neuroscience-laboratory-of": {
+      "url": "https://www.cnl-sd.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-home-harvard-gsd-maps": {
+      "url": "https://research.gsd.harvard.edu/maps/",
+      "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+    },
+    "org-home-mass-general-brigham-abudayyeh-lab": {
+      "url": "https://www.abugootlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-the-amit-choudhary-lab": {
+      "url": "https://choudharylab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:50:19 UTC (HTTP 200; html sha256 3410ca18377680bf…)",
+    "Live page fetched with curl 2026-12-18 10:50:20 UTC (HTTP 200; html sha256 408c22b72de8d287…)",
+    "Live page fetched with curl 2026-12-18 10:50:21 UTC (HTTP 200; html sha256 3c359001cc84fa38…)",
+    "Live page fetched with curl 2026-12-18 10:50:21 UTC (HTTP 200; html sha256 96f4231e2b3d8944…)",
+    "Live page fetched with curl 2026-12-18 10:50:22 UTC (HTTP 200; html sha256 06e79742bae20b48…)",
+    "Live page fetched with curl 2026-12-18 10:50:23 UTC (HTTP 200; html sha256 49daeabf716bd964…)"
+  ],
+  "review": "Six lab descriptions whose homepage tags batch 87 found usable but did not attempt, by batch 87's method and its reviewer's rules. A separate proposer wrote them; the coordinator chose the host-free value for the Choudhary lab (its tag names the Broad Institute while the record id has an MGB prefix; host question queued). The batch 87 reviewer refetched all six (HTTP 200, no bot check) and accepted all six, with two locators noting a cut-off tag. Three reused lab sources widened in this commit; three new homepage sources.",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-gsd-maps",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-maps/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "og:description (property=\"og:description\"), first sentence only (the tag is cut off)"
+    },
+    {
+      "record_id": "harvard-university-shair-research-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-shair-research-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "og:description (property=\"og:description\"), first sentence only (the tag runs on into page text and is cut off)"
+    },
+    {
+      "record_id": "mass-general-brigham-abudayyeh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-abudayyeh-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "mass-general-brigham-the-amit-choudhary-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-amit-choudhary-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-university-shair-research-lab": "og:description (property=\"og:description\"), first sentence only (the tag runs on into page text and is cut off)",
+    "harvard-gsd-maps": "og:description (property=\"og:description\"), first sentence only (the tag is cut off)"
+  },
+  "held_before_review": null
+}

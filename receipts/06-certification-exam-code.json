@@ -1,0 +1,35 @@
+{
+  "receipt": "06-certification-exam-code",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d19d7e80072402741e3608b278d3a279ef557a90",
+  "batch": "review/batches/2026-12-18/06-certification-exam-code",
+  "family": "certification",
+  "field": "facts.exam_code",
+  "sources": {
+    "lex-verified-microsoft-certified-azure-solutions-architect-expert": {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    }
+  },
+  "source_releases": [
+    "Official page, updated_at 2026-11-05, as displayed on 2026-12-18"
+  ],
+  "review": "Separate reviewer agent reopened each issuer or regulator page on 2026-12-18 (curl for AWS and Microsoft; built-in browser, read only, for PMI and mass.gov) and confirmed value, unit, identity and field status. Details: review/batches/2026-12-18/credentials-review-notes.md. 1 accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "microsoft-certified-azure-solutions-architect-expert",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-solutions-architect-expert/record.json",
+      "fields": [
+        "facts.exam_code"
+      ],
+      "locator": "Sidebar 'Required exams: AZ-305'; 'Certification exams' section: AZ-305: Designing Microsoft Azure Infrastructure Solutions."
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

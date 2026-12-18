@@ -172,8 +172,33 @@
     }
   },
   "relations": [],
-  "aliases": [],
-  "external_ids": [],
+  "aliases": [
+    {
+      "name": "Shoe Repairer",
+      "kind": "alternate_title",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Sample of Reported Titles.txt: 51-6041.00 | Shoe Repairer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "51-6041.00",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 51-6041.00 | Shoe and Leather Workers and Repairers"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -188,7 +213,7 @@
     "facts.qualification_requirements": "not_researched",
     "facts.ratings_ref": "populated",
     "relations": "unknown",
-    "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "aliases": "populated",
+    "external_ids": "populated"
   }
 }

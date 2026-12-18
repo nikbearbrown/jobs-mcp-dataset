@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An academic group at MIT Sloan studying technology questions, such as generative AI and how work is changing, through economics, computer science, sociology and psychology.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sloan-it-about",
+        "locator": "About Us page, opening paragraph of body text, beginning \"The MIT Sloan\" (under the heading \"About the Information Technology Group\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -1,0 +1,1415 @@
+{
+  "receipt": "57-research-institute-headquarters-area",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "871f073fdc949bec9353cfb701659e3048825d76",
+  "batch": "review/batches/2026-12-18/57-research-institute-headquarters-area",
+  "family": "research_institute",
+  "field": "headquarters_area",
+  "sources": {
+    "org-home-broad": {
+      "url": "https://www.broadinstitute.org/",
+      "reuse": "Name, organization type, link, and main location city and state only; no street address, phone or other page text."
+    },
+    "org-home-whitehead": {
+      "url": "https://wi.mit.edu/",
+      "reuse": "Name, organization type, link, and main location city and state only; no street address, phone or other page text."
+    },
+    "org-id-check-mit-isn": {
+      "url": "https://isn.mit.edu/",
+      "reuse": "Official organization or campus name, website, and main location city and state only; no street address, phone or other page text."
+    },
+    "org-id-check-tufts-circle": {
+      "url": "https://circle.tufts.edu/",
+      "reuse": "Official organization or campus name, website, and main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-allen-institute-for-ai-location": {
+      "url": "https://allenai.org/contact",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bc-isr-location": {
+      "url": "https://www.bc.edu/content/bc-web/research/sites/institute-for-scientific-research/about/contact.html",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bc-rappaport-location": {
+      "url": "https://www.bc.edu/content/bc-web/schools/law/centers/rappaport-center.html",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bc-weston-observatory-location": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/sites/weston-observatory.html",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-boston-global-forum-location": {
+      "url": "https://bostonglobalforum.org/contact/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-boston-municipal-research-bureau-location": {
+      "url": "https://www.bmrb.org/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-brandeis-crown-location": {
+      "url": "https://www.brandeis.edu/crown/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-brandeis-gordon-center-location": {
+      "url": "https://www.brandeis.edu/politics/gordon-center/index.html",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-brandeis-mrsec-location": {
+      "url": "https://www.brandeis.edu/mrsec/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-brandeis-rosenstiel-location": {
+      "url": "https://www.brandeis.edu/rosenstiel/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-brandeis-volen-location": {
+      "url": "https://www.brandeis.edu/volen/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-ceid-location": {
+      "url": "https://www.bu.edu/ceid/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-cise-location": {
+      "url": "https://www.bu.edu/cise/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-crem-location": {
+      "url": "https://crem.bu.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-gdp-location": {
+      "url": "https://www.bu.edu/gdp/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-igs-location": {
+      "url": "https://www.bu.edu/igs/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-mechanobiology-location": {
+      "url": "https://www.bu.edu/mechanobiology/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-bu-photonics-location": {
+      "url": "https://www.bu.edu/photonics/about/contact/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-forsyth-location": {
+      "url": "https://forsyth.org/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-gsd-cgbc-location": {
+      "url": "https://harvardcgbc.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-gse-developing-child-location": {
+      "url": "https://developingchild.harvard.edu/contact/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-hbs-bigs-location": {
+      "url": "https://www.hbs.edu/bigs",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-hls-clje-location": {
+      "url": "https://clje.law.harvard.edu/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-hls-clp-location": {
+      "url": "https://clp.law.harvard.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-hls-iglp-location": {
+      "url": "https://iglp.law.harvard.edu/contact/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-hls-petrie-flom-location": {
+      "url": "https://petrieflom.law.harvard.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-hms-bioethics-location": {
+      "url": "https://bioethics.hms.harvard.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-iop-location": {
+      "url": "https://iop.harvard.edu/contact",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-harvard-mrsec-location": {
+      "url": "https://www.mrsec.harvard.edu/pages/contactUs.php",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-ash-location": {
+      "url": "https://ash.harvard.edu/contact/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-belfer-location": {
+      "url": "https://www.belfercenter.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-bloomberg-cities-location": {
+      "url": "https://www.cities.harvard.edu/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-carr-ryan-location": {
+      "url": "https://www.hks.harvard.edu/centers/carr-ryan",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-cid-location": {
+      "url": "https://www.hks.harvard.edu/centers/cid",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-mrcbg-location": {
+      "url": "https://www.hks.harvard.edu/centers/mrcbg",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-hks-taubman-location": {
+      "url": "https://www.hks.harvard.edu/centers/taubman",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-lincoln-institute-location": {
+      "url": "https://www.lincolninst.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mass-taxpayers-foundation-location": {
+      "url": "https://www.masstaxpayers.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-massinc-location": {
+      "url": "https://massinc.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mgh-cgm-location": {
+      "url": "https://cgm.massgeneral.org/about/our-location/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mgh-csb-location": {
+      "url": "https://csb.mgh.harvard.edu/information/contact_us",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mgh-wellman-location": {
+      "url": "https://wellman.massgeneral.org/contact-us",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-ccse-location": {
+      "url": "https://cse.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-cctr-location": {
+      "url": "https://cctr.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-ceepr-location": {
+      "url": "https://ceepr.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-cehs-location": {
+      "url": "https://cehs.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-cis-location": {
+      "url": "https://cis.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-cre-location": {
+      "url": "https://cre.mit.edu/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-cs3-location": {
+      "url": "https://cs3.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-dcm-location": {
+      "url": "https://comp-med.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-deshpande-location": {
+      "url": "https://deshpande.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-edgerton-location": {
+      "url": "https://edgerton.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-haystack-location": {
+      "url": "https://www.haystack.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-imes-location": {
+      "url": "https://imes.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-ipc-location": {
+      "url": "https://ipc.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-kuo-sharper-location": {
+      "url": "https://kuosharper.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-lcau-location": {
+      "url": "https://lcau.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-mcgovern-location": {
+      "url": "https://mcgovern.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-orc-location": {
+      "url": "https://orc.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-picower-location": {
+      "url": "https://picower.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-scsb-location": {
+      "url": "https://scsb.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-sloan-climate-policy-location": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/climate-policy-center/welcome",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-sloan-gcfp-location": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/mit-gcfp/about-us",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-sloan-leadership-location": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/mit-leadership-center/our-impact-mit-leadership-center",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-ssrc-location": {
+      "url": "https://ssrc.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-stone-center-location": {
+      "url": "https://shapingwork.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-mit-trust-center-location": {
+      "url": "https://entrepreneurship.mit.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-nber-location": {
+      "url": "https://www.nber.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-barnett-location": {
+      "url": "https://cos.northeastern.edu/barnett/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-cyber-location": {
+      "url": "https://cyber.northeastern.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-dukakis-location": {
+      "url": "https://cssh.northeastern.edu/dukakiscenter/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-insi-location": {
+      "url": "https://insi.northeastern.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-kostas-location": {
+      "url": "https://kostas.northeastern.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-roux-location": {
+      "url": "https://roux.northeastern.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-pioneer-institute-location": {
+      "url": "https://pioneerinstitute.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-cierp-location": {
+      "url": "https://sites.tufts.edu/cierp/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-cspa-location": {
+      "url": "https://cspa.tufts.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-epsilon-location": {
+      "url": "https://epsilon.tufts.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-feinstein-location": {
+      "url": "https://fic.tufts.edu/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-gdae-location": {
+      "url": "https://sites.tufts.edu/gdae/contact-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-hnrca-location": {
+      "url": "https://hnrca.tufts.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-ibgc-location": {
+      "url": "https://sites.tufts.edu/ibgc/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-leir-location": {
+      "url": "https://sites.tufts.edu/ihs/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-tufts-wpf-location": {
+      "url": "https://worldpeacefoundation.org/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-cgs-location": {
+      "url": "https://www.umb.edu/cgs/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-cpct-location": {
+      "url": "https://www.umb.edu/cpct/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-cpm-location": {
+      "url": "https://www.umb.edu/cpm/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-csp-location": {
+      "url": "https://www.umb.edu/csp/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-csr-location": {
+      "url": "https://www.umb.edu/csr/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-cwppp-location": {
+      "url": "https://www.umb.edu/cwppp/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-gaston-location": {
+      "url": "https://www.umb.edu/gaston-institute/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-gerontology-location": {
+      "url": "https://www.umb.edu/gerontologyinstitute/contact/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-green-chemistry-location": {
+      "url": "https://www.umb.edu/greenchemistry/about-us/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    },
+    "org-page-wyss-location": {
+      "url": "https://wyss.harvard.edu/",
+      "reuse": "Main location city and state only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 007391c8684e1a41…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 0426c7de0a711faa…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 067aac6c557b2fe0…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 075862b23a4a813f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 07a5813f663cb837…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 09b7b1c4c7d65816…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 0e868f66fdb7ba31…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 0fd82444b9f279df…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1360124a49e10ffe…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 149f8767621d36c3…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 16eb21fa3eeb13a3…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 196c6f6cd1da7e31…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1a0d38f649e7b252…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1c807d3d192d6d92…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1ed6326937970695…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1f9152d550aa84ea…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1fda060e6d21e373…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 209d47c699c15a5a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 20f4eaa92926d784…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 218a9c625d4581a1…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 2318f2c035ed1b4a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 292390a0b3f6cd2a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 2949d62faa66d37f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 2e235a7eaed049f6…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 315b1f497a7072dc…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 335c74b094dbc4a1…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 354beb7457b5911b…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 366e9ba8fdd0c512…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 3678880654d4f4b7…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 3afaac87a33e9a23…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 3bb9f800c944e37e…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 3e4d60c0d27a6eae…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 3fa0e1126324fb01…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 4049559c6a0e2af7…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 4478fbc0d36cfc4e…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 473ff22de5afb328…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 47f9ee9b713e7ceb…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 485efbf7012ecb33…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 499a4f601705432c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 4b6c759d8b23ef29…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 506af87dd9d98928…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 544a85a10c3af879…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 5b67c5fc99113356…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 5f58ff4c1c551648…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 5fa946e87b9e3dc1…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 62e26ba0d1d5e1f7…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 643df4988f165ecf…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 65d8081d64e791ee…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 691061eab679f458…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 69fd78f5cd27ca59…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 6a4a6ed8d6510979…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 6b2be951343e7332…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 6b5b7d19eaa8b2b1…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 7223a7019e9cb144…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 751a845421e5eb3f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 75668726d331374c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 77428913866f274e…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 7c6298328503fa23…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 7d02c939b99849a7…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 7ed39ed39f791a1b…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 8410feb67a1a367d…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 857f33243bdd418e…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 874fc3113b210d05…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 877755d405819de0…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 8bc7df6f2891bdab…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 8c1833f372289968…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 8c478f3987dde5d5…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 8e78a37452a80625…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 99434077b5de078b…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 9b0ed3fac11d0777…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 9c82f7865975f95c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 9fc509e7a7aceac6…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 9fd9f05fe31f53b2…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 a1c099b6bf617786…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 a585c3300d4fd424…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 aa4249b8663fcc09…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b240fedc97c77d5d…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b27b6687032422dc…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b3477c8ce0768d9b…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b8191371abb9a635…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 bc46725b828bb675…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 be5a62fdd3311f0c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c0137aba59e38e07…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c234e105a4c77584…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c3949d36d4edae31…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c4ccee1af49bb4ba…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c54a002fcfb15d42…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c5ae46fbf8fba7b9…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c65f667c658cf019…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c87261b8cec15244…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c938eae4f5ba799f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 ca339a6fb9485a95…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 cebecff565e31581…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 d4ed281bdd842be5…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 d5dbcf44149b2949…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 d97dbf1e3547d9aa…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 d9a936cf4c82fc31…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 da1c955ba9fcdeb6…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 db5f0ee81cdfca88…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 dfbddfec7a156780…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 e30b91ef531cbf85…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 e516b3f8e77128cb…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 e999a98d37cc28c8…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 e9e858ef451eafec…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f15613378b82cc6c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f24c7ee4cf0586b4…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f4866afbf6bf08e6…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f5797226fb85787c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f72ec065baece0e1…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 fd868a1776d22536…)",
+    "read in the built-in browser, rendered DOM, 2026-12-18 (curl got HTTP 403: \"403 Forbidden\" error page)",
+    "read in the built-in browser, rendered DOM, 2026-12-18 (curl got HTTP 403: \"Access Denied\" edge page)",
+    "read in the built-in browser, rendered DOM, 2026-12-18 (curl got HTTP 403: Cloudflare \"Just a moment...\" challenge page)",
+    "read in the built-in browser, rendered DOM, 2026-12-18 (curl got HTTP 403: Cloudflare challenge page)"
+  ],
+  "review": "Research institute headquarters city from each institute's own pages (footer or contact blocks naming the institute). An independent reviewer fetched all 114 pages with curl (110 HTTP 200); for two plain 403 error pages (broad, nber) it read the page in its own browser tab. 100 accepted. Held by reviewer (14): five Chestnut Hill lines and North Grafton (postal places, not municipalities); harvard-cmsa and harvard-jchs (Cloudflare bot checks, not loaded); five lines citing only the host school's shared footer (hks-cpl, hks-wiener, tufts-cilg, tufts-css, tufts-hitachi); tufts-fletcher (group record vs the School's footer). Held by applier: mit-cci (page looks compromised), ragon (applied as 57b). Reuse lines widened on six reused home-page sources to main location city and state; the four umb.edu sources were already registered by batch 62. mit-ccse locator corrected to the page's ampersand.",
+  "counts": {
+    "proposed": 114,
+    "accepted_and_applied": 98,
+    "held_by_reviewer": 14,
+    "held_by_applier": 2
+  },
+  "applied": [
+    {
+      "record_id": "allen-institute-for-ai",
+      "record_path": "dataset/records/organizations/research-institutes/allen-institute-for-ai/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page: \"Address:\" line ending \"Seattle, WA 98105\""
+    },
+    {
+      "record_id": "bc-isr",
+      "record_path": "dataset/records/organizations/research-institutes/bc-isr/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Official Address\" block for \"Boston College / Institute for Scientific Research\": \"Newton, MA 02459\""
+    },
+    {
+      "record_id": "bc-rappaport",
+      "record_path": "dataset/records/organizations/research-institutes/bc-rappaport/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer contact block headed \"The Rappaport Center for Law and Public Policy\": address line ending \"Newton, MA 02459\""
+    },
+    {
+      "record_id": "bc-weston-observatory",
+      "record_path": "dataset/records/organizations/research-institutes/bc-weston-observatory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer contact block headed \"Weston Observatory / Boston College\": \"Weston, MA 02493-1340\""
+    },
+    {
+      "record_id": "boston-global-forum",
+      "record_path": "dataset/records/organizations/research-institutes/boston-global-forum/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page: \"Boston Global Forum’s Executive is in Boston\" and \"BEACON HILL, BOSTON, MA 02108\""
+    },
+    {
+      "record_id": "boston-municipal-research-bureau",
+      "record_path": "dataset/records/organizations/research-institutes/boston-municipal-research-bureau/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page, \"Mail\" address block ending \"Boston, MA 02108\""
+    },
+    {
+      "record_id": "brandeis-crown",
+      "record_path": "dataset/records/organizations/research-institutes/brandeis-crown/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Crown Center for Middle East Studies\": \"Waltham, MA 02453\""
+    },
+    {
+      "record_id": "brandeis-gordon-center",
+      "record_path": "dataset/records/organizations/research-institutes/brandeis-gordon-center/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Gordon Center for American Public Policy\": \"Waltham, MA 02453\""
+    },
+    {
+      "record_id": "brandeis-mrsec",
+      "record_path": "dataset/records/organizations/research-institutes/brandeis-mrsec/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Materials Research Science and Engineering Center\": \"Waltham, MA 02453\""
+    },
+    {
+      "record_id": "brandeis-rosenstiel",
+      "record_path": "dataset/records/organizations/research-institutes/brandeis-rosenstiel/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Rosenstiel Basic Medical Sciences Research Center\": \"Waltham, MA 02453-2728\""
+    },
+    {
+      "record_id": "brandeis-volen",
+      "record_path": "dataset/records/organizations/research-institutes/brandeis-volen/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Benjamin and Mae Volen National Center for Complex Systems\": \"Waltham, MA 02453\""
+    },
+    {
+      "record_id": "broad",
+      "record_path": "dataset/records/organizations/research-institutes/broad/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer \"Address\" block: \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "bu-ceid",
+      "record_path": "dataset/records/organizations/research-institutes/bu-ceid/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Boston University Center on Emerging Infectious Diseases\" followed by an address line ending \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "bu-cise",
+      "record_path": "dataset/records/organizations/research-institutes/bu-cise/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"Boston University Center for Information & Systems Engineering\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "bu-crem",
+      "record_path": "dataset/records/organizations/research-institutes/bu-crem/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage block \"Location The Center for Regenerative Medicine\": city line \"Boston\" followed by \"MA 02118\""
+    },
+    {
+      "record_id": "bu-gdp",
+      "record_path": "dataset/records/organizations/research-institutes/bu-gdp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Boston University Global Development Policy Center\" followed by an address line ending \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "bu-igs",
+      "record_path": "dataset/records/organizations/research-institutes/bu-igs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer \"Visit us\" block headed \"Boston University Institute for Global Sustainability\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "bu-mechanobiology",
+      "record_path": "dataset/records/organizations/research-institutes/bu-mechanobiology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Boston University Center for Multiscale & Translational Mechanobiology\" followed by an address line ending \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "bu-photonics",
+      "record_path": "dataset/records/organizations/research-institutes/bu-photonics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Visit\" block: \"The Boston University Photonics Center\" followed by an address line containing \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "forsyth",
+      "record_path": "dataset/records/organizations/research-institutes/forsyth/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Office Location\" block for \"The ADA Forsyth Institute\": \"Somerville, MA 02143\""
+    },
+    {
+      "record_id": "harvard-gsd-cgbc",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gsd-cgbc/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"© 2026 Center for Green Buildings and Cities. All rights reserved.\" followed by an address ending \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-gse-developing-child",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gse-developing-child/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Directions\": \"The administrative offices of the Center on the Developing Child are located at … in Cambridge, MA\""
+    },
+    {
+      "record_id": "harvard-hbs-bigs",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hbs-bigs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page footer block \"Institute for Business in Global Society / Harvard Business School\": \"Boston, MA 02163\""
+    },
+    {
+      "record_id": "harvard-hls-clje",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-clje/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Offices:\" block: \"Cambridge, MA 02138\" (a separate \"Mailing Address\" block for the Center gives the same city)"
+    },
+    {
+      "record_id": "harvard-hls-clp",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-clp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"Center on the Legal Profession / Harvard Law School\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-hls-iglp",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-iglp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer \"Location:\" block (Harvard Law School): \"Cambridge, MA USA 02138\"; footer \"© 2026 Harvard Law School Institute for Global Law and Policy\""
+    },
+    {
+      "record_id": "harvard-hls-petrie-flom",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-petrie-flom/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer \"Contact Us\" block headed \"The Petrie-Flom Center\": address line ending \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-hms-bioethics",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hms-bioethics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address block on the Center for Bioethics site: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "harvard-iop",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-iop/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing Address\" block for \"The Institute of Politics / Harvard University\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-mrsec",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-mrsec/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block \"MRSEC Administrative Office / School of Engineering and Applied Sciences / Harvard University\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "hks-ash",
+      "record_path": "dataset/records/organizations/research-institutes/hks-ash/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Physical Address\" block for \"Ash Center for Democratic Governance and Innovation / Harvard Kennedy School\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "hks-belfer",
+      "record_path": "dataset/records/organizations/research-institutes/hks-belfer/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address: \"Cambridge, MA 02138\" (street on the line above), above the site's About / Contact Us links"
+    },
+    {
+      "record_id": "hks-bloomberg-cities",
+      "record_path": "dataset/records/organizations/research-institutes/hks-bloomberg-cities/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page: \"The Bloomberg Center for Cities at Harvard University is located in Cambridge, Massachusetts, USA\""
+    },
+    {
+      "record_id": "hks-carr-ryan",
+      "record_path": "dataset/records/organizations/research-institutes/hks-carr-ryan/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Center page footer, below \"Get the Carr-Ryan Center's latest updates…\": address ending \"Cambridge, MA 02138\" with the Center's own email"
+    },
+    {
+      "record_id": "hks-cid",
+      "record_path": "dataset/records/organizations/research-institutes/hks-cid/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Center page footer block headed \"Center for International Development / Harvard University\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "hks-mrcbg",
+      "record_path": "dataset/records/organizations/research-institutes/hks-mrcbg/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Center page footer block headed \"Mossavar-Rahmani Center for Business & Government / Harvard Kennedy School\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "hks-taubman",
+      "record_path": "dataset/records/organizations/research-institutes/hks-taubman/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Center page footer block headed \"Taubman Center for State and Local Government / Harvard Kennedy School of Government\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "lincoln-institute",
+      "record_path": "dataset/records/organizations/research-institutes/lincoln-institute/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Lincoln Institute of Land Policy © 2026\" followed by an address ending \"Cambridge, MA 02138-3400 USA\""
+    },
+    {
+      "record_id": "mass-taxpayers-foundation",
+      "record_path": "dataset/records/organizations/research-institutes/mass-taxpayers-foundation/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer contact line (under \"Contact MTF\"): address containing \"Boston, MA 02108\""
+    },
+    {
+      "record_id": "massinc",
+      "record_path": "dataset/records/organizations/research-institutes/massinc/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address line ending \"Boston, MA 02108\" (below MassINC Policy Center / Polling Group / CommonWealth Beacon links)"
+    },
+    {
+      "record_id": "mgh-cgm",
+      "record_path": "dataset/records/organizations/research-institutes/mgh-cgm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Our Location\" page block \"Center for Genomic Medicine / Massachusetts General Hospital\": address ending \"Boston, MA 02114, US\""
+    },
+    {
+      "record_id": "mgh-csb",
+      "record_path": "dataset/records/organizations/research-institutes/mgh-csb/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Center for Systems Biology / Massachusetts General Hospital\": \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mgh-wellman",
+      "record_path": "dataset/records/organizations/research-institutes/mgh-wellman/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Contact Us\" block \"Massachusetts General Hospital / Wellman Center for Photomedicine\": address line ending \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mit-ccse",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ccse/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address on the Center's own site: \"Cambridge, MA 02139\"; footer \"© 2026 MIT Center for Computational Science & Engineering\""
+    },
+    {
+      "record_id": "mit-cctr",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cctr/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"MIT Center for Clinical and Translational Research\": \"Cambridge, MA 02139-4307\""
+    },
+    {
+      "record_id": "mit-ceepr",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ceepr/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact\" block headed \"MIT Center for Energy and Environmental Policy Research\": \"Cambridge, MA 02139-4307\""
+    },
+    {
+      "record_id": "mit-cehs",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cehs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"CENTER FOR ENVIRONMENTAL HEALTH SCIENCES / Massachusetts Institute of Technology\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-cis",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cis/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address block (with the Center's own email) on the Center's own site: \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-cre",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cre/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Physical Location\" block \"MIT Center for Real Estate\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-cs3",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cs3/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Information\" block: \"MIT Center for Sustainability Science and Strategy / Massachusetts Institute of Technology • Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-dcm",
+      "record_path": "dataset/records/organizations/research-institutes/mit-dcm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Massachusetts Institute of Technology / … / Cambridge, MA 02139-4307 / MIT Division of Comparative Medicine\""
+    },
+    {
+      "record_id": "mit-deshpande",
+      "record_path": "dataset/records/organizations/research-institutes/mit-deshpande/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address block on the Center's own site: \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-edgerton",
+      "record_path": "dataset/records/organizations/research-institutes/mit-edgerton/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer line \"MIT Edgerton Center / … / Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-haystack",
+      "record_path": "dataset/records/organizations/research-institutes/mit-haystack/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"MIT Haystack Observatory\": \"Westford, MA 01886\""
+    },
+    {
+      "record_id": "mit-imes",
+      "record_path": "dataset/records/organizations/research-institutes/mit-imes/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"MIT Institute for Medical Engineering & Science\": \"Cambridge, MA 02139-4307\""
+    },
+    {
+      "record_id": "mit-ipc",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ipc/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"MIT Industrial Performance Center / Massachusetts Institute of Technology\": \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-isn",
+      "record_path": "dataset/records/organizations/research-institutes/mit-isn/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Institute for Soldier Nanotechnologies, Massachusetts Institute of Technology\" followed by an address line ending \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-kuo-sharper",
+      "record_path": "dataset/records/organizations/research-institutes/mit-kuo-sharper/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Visit\" block (\"Massachusetts Institute of Technology\", with the Center's own building and floor): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-lcau",
+      "record_path": "dataset/records/organizations/research-institutes/mit-lcau/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address block (\"MIT … School of Architecture + Planning\", with the Center's own room) on the Center's own site: \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-mcgovern",
+      "record_path": "dataset/records/organizations/research-institutes/mit-mcgovern/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"McGovern Institute\" (with its MIT building and room): \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-orc",
+      "record_path": "dataset/records/organizations/research-institutes/mit-orc/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address on the Center's own site: \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-picower",
+      "record_path": "dataset/records/organizations/research-institutes/mit-picower/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"THE PICOWER INSTITUTE / Massachusetts Institute of Technology\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-scsb",
+      "record_path": "dataset/records/organizations/research-institutes/mit-scsb/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us:\" block headed \"Simons Center for the Social Brain\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-sloan-climate-policy",
+      "record_path": "dataset/records/organizations/research-institutes/mit-sloan-climate-policy/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Center page \"Contact Us\" line (with the Center's own email): \"Cambridge , MA 02142\""
+    },
+    {
+      "record_id": "mit-sloan-gcfp",
+      "record_path": "dataset/records/organizations/research-institutes/mit-sloan-gcfp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "About Us page contact line for \"MIT Golub Center for Finance and Policy\" (with the Center's own email): \"… , Cambridge , MA\""
+    },
+    {
+      "record_id": "mit-sloan-leadership",
+      "record_path": "dataset/records/organizations/research-institutes/mit-sloan-leadership/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" block headed \"MIT Leadership Center\": \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-ssrc",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ssrc/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address block (with the Center's own email): \"Cambridge, MA 02139-4307\""
+    },
+    {
+      "record_id": "mit-stone-center",
+      "record_path": "dataset/records/organizations/research-institutes/mit-stone-center/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact\" block (\"Massachusetts Institute of Technology\", with the Center's own building and room): \"Cambridge, MA, 02142\""
+    },
+    {
+      "record_id": "mit-trust-center",
+      "record_path": "dataset/records/organizations/research-institutes/mit-trust-center/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"Martin Trust Center for MIT Entrepreneurship\": \"Cambridge MA 02142\""
+    },
+    {
+      "record_id": "nber",
+      "record_path": "dataset/records/organizations/research-institutes/nber/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block \"National Bureau of Economic Research / Contact Us\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "northeastern-barnett",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-barnett/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Office Address:\" block \"Northeastern University / Barnett Institute of Chemical and Biological Analysis\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-cyber",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-cyber/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer contact block (with the Institute's own email): \"Khoury College of Computer Sciences / [street] / Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-dukakis",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-dukakis/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact\" block headed \"Dukakis Center for Urban and Regional Policy / Northeastern University\": \"Boston, Massachusetts 02115-5000\""
+    },
+    {
+      "record_id": "northeastern-insi",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-insi/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Connect with the Institute\" block headed \"Institute for Intelligent Networked Systems / Northeastern University\": \"Boston, MA 02120\""
+    },
+    {
+      "record_id": "northeastern-kostas",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-kostas/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: \"Kostas Research Institute | [street] | Burlington, MA 01803\""
+    },
+    {
+      "record_id": "northeastern-roux",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-roux/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage address block: \"Portland, ME 04101\"; page title \"Roux Institute | Graduate Innovation Hub in Portland, Maine\""
+    },
+    {
+      "record_id": "pioneer-institute",
+      "record_path": "dataset/records/organizations/research-institutes/pioneer-institute/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer address block (with the Institute's email): \"Boston, MA 02110\""
+    },
+    {
+      "record_id": "tufts-cierp",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-cierp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block (with the Center's own email): \"Medford, MA 02155 USA\""
+    },
+    {
+      "record_id": "tufts-circle",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-circle/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact\" block headed \"CIRCLE / Jonathan M. Tisch College of Civic Life / Tufts University\": \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-cspa",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-cspa/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact\" block headed \"Center for State Policy Analysis\": \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-epsilon",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-epsilon/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Tufts Epsilon Materials Institute\": address line ending \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-feinstein",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-feinstein/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"ADDRESS\" block \"Feinstein International Center / Friedman School of Nutrition Science & Policy / Tufts University\": \"Boston, MA 02111\""
+    },
+    {
+      "record_id": "tufts-gdae",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-gdae/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page: \"Address:\" line ending \"Somerville, MA 02144\""
+    },
+    {
+      "record_id": "tufts-hnrca",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-hnrca/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact Us\" block headed \"Human Nutrition Research Center on Aging\": \"Boston, MA 02111\""
+    },
+    {
+      "record_id": "tufts-ibgc",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-ibgc/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Get in Touch / Contact:\" block (with the Institute's own email): \"Medford, MA 02155 USA\""
+    },
+    {
+      "record_id": "tufts-leir",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-leir/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage \"Contact:\" block: \"Medford, MA 02155 USA\""
+    },
+    {
+      "record_id": "tufts-wpf",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-wpf/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"World Peace Foundation\": \"Somerville, MA 02144\""
+    },
+    {
+      "record_id": "umass-boston-cgs",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cgs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page block headed \"Center for Governance and Sustainability / University of Massachusetts Boston\": \"Boston, MA 02125 USA\""
+    },
+    {
+      "record_id": "umass-boston-cpct",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cpct/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page block headed \"Center for Personalized Cancer Therapy\": \"Boston, MA 02125-3393 USA\""
+    },
+    {
+      "record_id": "umass-boston-cpm",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cpm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page block headed \"Edward J. Collins, Jr. Center for Public Management\": \"Boston, MA 02125-3393\""
+    },
+    {
+      "record_id": "umass-boston-csp",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-csp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed \"Center for Social Policy / University of Massachusetts Boston\": \"Boston, MA 02125-3393\""
+    },
+    {
+      "record_id": "umass-boston-csr",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-csr/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed \"Center for Survey Research / University of Massachusetts Boston\": \"Boston, MA 02125\""
+    },
+    {
+      "record_id": "umass-boston-cwppp",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cwppp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page block headed \"Center for Women in Politics & Public Policy / McCormack Graduate School of Policy and Global Studies / UMass Boston\": \"Boston, MA 02125-3393\""
+    },
+    {
+      "record_id": "umass-boston-gaston",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-gaston/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page block headed \"The Mauricio Gastón Institute for Latino Community Development and Public Policy / University of Massachusetts Boston\": \"Boston, MA 02125-3393\""
+    },
+    {
+      "record_id": "umass-boston-gerontology",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-gerontology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Gerontology Institute / University of Massachusetts Boston\": \"Boston, MA 02125 USA\""
+    },
+    {
+      "record_id": "umass-boston-green-chemistry",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-green-chemistry/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "About Us page block headed \"Center for Green Chemistry\": \"Boston, MA 02125 USA\""
+    },
+    {
+      "record_id": "whitehead",
+      "record_path": "dataset/records/organizations/research-institutes/whitehead/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer: address ending \"Cambridge, MA 02142\" directly above \"© 2026 Whitehead Institute\""
+    },
+    {
+      "record_id": "wyss",
+      "record_path": "dataset/records/organizations/research-institutes/wyss/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "homepage footer block headed \"Wyss Institute\": \"Boston, MA 02215\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "bc-boisi",
+      "record_path": "dataset/records/organizations/research-institutes/bc-boisi/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:07:51 UTC (sha256 c4ccee1af49bb4ba…). 'Chestnut Hill' is a postal place name, not a municipality. Batch 02 held boston-college on this question, and the batch 55 convention says a postal place that is not a municipality needs more evidence. The page text itself checks out (the Center-headed footer block gives Chestnut Hill, MA 02467). Re-propose with the municipality once a source or a maintainer decision supports it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "bc-center-on-aging-work",
+      "record_path": "dataset/records/organizations/research-institutes/bc-center-on-aging-work/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:07:52 UTC (sha256 6a4a6ed8d6510979…). 'Chestnut Hill' is a postal place name, not a municipality. Batch 02 held boston-college on this question, and the batch 55 convention says a postal place that is not a municipality needs more evidence. The page text itself checks out (the Center-headed footer block gives Chestnut Hill, MA 02467). Re-propose with the municipality once a source or a maintainer decision supports it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "bc-chrij",
+      "record_path": "dataset/records/organizations/research-institutes/bc-chrij/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:07:53 UTC (sha256 47f9ee9b713e7ceb…). 'Chestnut Hill' is a postal place name, not a municipality. Batch 02 held boston-college on this question, and the batch 55 convention says a postal place that is not a municipality needs more evidence. The page text itself checks out (the Center-headed footer block gives Chestnut Hill, MA 02467). Re-propose with the municipality once a source or a maintainer decision supports it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "bc-clough",
+      "record_path": "dataset/records/organizations/research-institutes/bc-clough/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:07:54 UTC (sha256 7d02c939b99849a7…). 'Chestnut Hill' is a postal place name, not a municipality. Batch 02 held boston-college on this question, and the batch 55 convention says a postal place that is not a municipality needs more evidence. The page text itself checks out (the Center-headed footer block gives Chestnut Hill, MA 02467). Re-propose with the municipality once a source or a maintainer decision supports it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "bc-schiller",
+      "record_path": "dataset/records/organizations/research-institutes/bc-schiller/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:07:58 UTC (sha256 1f9152d550aa84ea…). 'Chestnut Hill' is a postal place name, not a municipality. Batch 02 held boston-college on this question, and the batch 55 convention says a postal place that is not a municipality needs more evidence. The page text itself checks out (the Institute-headed footer block gives Chestnut Hill, MA 02467). Re-propose with the municipality once a source or a maintainer decision supports it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "harvard-cmsa",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-cmsa/record.json",
+      "verdict": "needs_evidence",
+      "reason": "Not checked. curl got a Cloudflare 'Just a moment...' challenge page (HTTP 403). Under this review's rules a bot-check page is never loaded in the browser, so the quoted footer text could not be confirmed. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "harvard-jchs",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-jchs/record.json",
+      "verdict": "needs_evidence",
+      "reason": "Not checked. curl got a Cloudflare 'Attention Required!' page with a CAPTCHA (HTTP 403). Under this review's rules a bot-check page is never loaded in the browser, so the quoted text could not be confirmed. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "hks-cpl",
+      "record_path": "dataset/records/organizations/research-institutes/hks-cpl/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:08:53 UTC (sha256 1d00c5ea915d9b8c…). The quoted text is on the page, but the block is not the Center's own. It reads 'Harvard Kennedy School' followed by the school's address, with nothing specific to CPL (no Center name, email, room or phone). Its address lines are the same as the hks.harvard.edu homepage footer (fetched 07:12 UTC). Compare carr-ryan, cid, mrcbg and taubman, whose blocks carry the Center's name or email. A CPL contact page with its own block would settle it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "hks-wiener",
+      "record_path": "dataset/records/organizations/research-institutes/hks-wiener/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:08:57 UTC (sha256 05c23fcb6fc6288a…). The quoted text is on the page, but the address block has no Center name, email, room or phone. Its two lines are the same as the hks.harvard.edu homepage footer address (fetched 07:12 UTC). The newsletter line above it is the Center's, but it is not part of the address. This is the same case as hks-cpl. A Center contact page would settle it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "tufts-cilg",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-cilg/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:09:56 UTC (sha256 d073efbd3b36ab2c…). The quoted text is on the page, but the 'Contact:' block is the shared Fletcher-centre site footer: The Fletcher School's address and the School's main phone (the number in the fletcher.tufts.edu footer), under 'Quick Links: The Fletcher School / Tufts University', with nothing specific to CILG. The same block appears unchanged on tufts-css and tufts-hitachi. Compare tufts-cierp, tufts-ibgc and tufts-leir, whose blocks carry their own email or phone. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "tufts-conservation-medicine",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-conservation-medicine/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:10:00 UTC (sha256 a585c3300d4fd424…). 'North Grafton' is a postal place name, not a municipality. Batch 02 held boston-college on this question, and the batch 55 convention says a postal place that is not a municipality needs more evidence. The page text itself checks out (the Center-headed Contact Us block gives North Grafton, MA 01536; the municipality is the Town of Grafton). Re-propose with the municipality once a source or a maintainer decision supports it. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "tufts-css",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-css/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:10:02 UTC (sha256 c3b45125e3cea510…). The quoted text is on the page, but the 'Contact:' block is the shared Fletcher-centre site footer: the School's address and main phone with nothing specific to the Center. It is the same block as on tufts-cilg and tufts-hitachi. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "tufts-fletcher",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-fletcher/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:10:07 UTC (sha256 5fa946e87b9e3dc1…). Identity question. The record's display_name is 'Fletcher School research centers', a group, but the cited block is The Fletcher School's own homepage footer, so it gives the School's address, not a location for the group. The group does not share one city: the World Peace Foundation, affiliated with the School, gives Somerville (line 103). A maintainer should decide whether this record is the School (then Medford is supported) or should be split or renamed. headquarters_area is still null and not_researched at HEAD f68dddc."
+    },
+    {
+      "record_id": "tufts-hitachi",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-hitachi/record.json",
+      "verdict": "needs_evidence",
+      "reason": "curl 200 at 07:10:09 UTC (sha256 f59c643e355d9422…). The quoted text is on the page, but the 'Contact:' block is the shared Fletcher-centre site footer: the School's address and main phone with nothing specific to the Center. It is the same block as on tufts-cilg and tufts-css. headquarters_area is still null and not_researched at HEAD f68dddc."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "mit-cci",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cci/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer accepted with a warning: the page carries a hidden injected spam link right after the contact block, so the site looks compromised. Held by the applier until a second source confirms the location."
+    },
+    {
+      "record_id": "ragon",
+      "record_path": "dataset/records/organizations/research-institutes/ragon/record.json",
+      "verdict": "accepted",
+      "reason": "Its URL https://ragoninstitute.org/ is registered twice (org-home-ragon and org-id-check-ragon); applied separately as batch 57b with source org-home-ragon."
+    }
+  ],
+  "locator_overrides": {
+    "mit-ccse": "homepage footer address on the Center's own site: \"Cambridge, MA 02139\"; footer \"© 2026 MIT Center for Computational Science & Engineering\""
+  },
+  "held_before_review": "review/batches/2026-12-18/57-research-institute-headquarters-area/held.json"
+}

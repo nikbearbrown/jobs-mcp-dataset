@@ -10,13 +10,14 @@
       "populated": 52
     },
     "facts.measurement_note": {
-      "not_researched": 52
+      "populated": 52
     },
     "facts.evidence_examples": {
-      "not_researched": 52
+      "populated": 52
     },
     "facts.task_contexts": {
-      "not_researched": 52
+      "populated": 50,
+      "not_researched": 2
     },
     "facts.learning_routes": {
       "not_researched": 52
@@ -48,7 +49,7 @@
       "not_researched": 1
     },
     "facts.catalog_version": {
-      "not_researched": 1
+      "populated": 1
     },
     "facts.admissions_prerequisites": {
       "not_researched": 1
@@ -60,7 +61,7 @@
       "not_researched": 1
     },
     "facts.catalog_url": {
-      "not_researched": 1
+      "populated": 1
     },
     "relations": {
       "populated": 1
@@ -74,88 +75,94 @@
   },
   "certification": {
     "display_name": {
-      "populated": 3
+      "populated": 4
     },
     "description": {
-      "populated": 3
+      "populated": 3,
+      "not_researched": 1
     },
     "facts.issuer_name": {
-      "populated": 3
+      "populated": 4
     },
     "facts.exam_code": {
-      "populated": 1,
-      "not_researched": 2
+      "populated": 3,
+      "not_researched": 1
     },
     "facts.issuer_organization_id": {
-      "not_researched": 3
+      "populated": 4
     },
     "facts.renewal": {
-      "not_researched": 3
+      "populated": 3,
+      "not_researched": 1
     },
     "facts.eligibility": {
-      "not_researched": 3
+      "not_researched": 3,
+      "populated": 1
     },
     "facts.cost": {
-      "not_researched": 3
+      "populated": 2,
+      "not_researched": 2
     },
     "facts.scope": {
-      "not_researched": 3
+      "populated": 2,
+      "not_researched": 2
     },
     "facts.official_url": {
-      "not_researched": 1,
-      "populated": 2
+      "populated": 4
     },
     "relations": {
       "unknown": 1,
-      "not_researched": 2
-    },
-    "aliases": {
       "not_researched": 3
     },
+    "aliases": {
+      "not_researched": 4
+    },
     "external_ids": {
-      "not_researched": 1,
+      "not_researched": 2,
       "populated": 2
     }
   },
   "course": {
     "display_name": {
-      "populated": 1
+      "populated": 7
     },
     "description": {
-      "populated": 1
+      "populated": 7
     },
     "facts.course_code": {
-      "populated": 1
+      "populated": 7
     },
     "facts.credits": {
-      "populated": 1
+      "populated": 7
     },
     "facts.catalog_version": {
-      "not_researched": 1
+      "not_researched": 7
     },
     "facts.syllabus_url": {
-      "not_researched": 1
+      "not_researched": 7
     },
     "facts.catalog_url": {
-      "not_researched": 1
+      "populated": 7
     },
     "facts.prerequisites": {
-      "not_researched": 1
+      "not_researched": 5,
+      "populated": 2
     },
     "facts.capability_claims": {
-      "not_researched": 1
+      "not_researched": 7
     },
     "facts.delivery_mode": {
-      "not_researched": 1
+      "not_researched": 7
     },
     "relations": {
-      "populated": 1
+      "populated": 7
     },
     "aliases": {
-      "not_researched": 1
+      "not_researched": 6,
+      "populated": 1
     },
     "external_ids": {
-      "not_researched": 1
+      "not_researched": 7
     }
   },
   "degree-program": {
@@ -172,7 +179,7 @@
       "not_researched": 1
     },
     "facts.cip_code": {
-      "not_researched": 1
+      "populated": 1
     },
     "facts.delivery_mode": {
       "not_researched": 1
@@ -199,7 +206,7 @@
       "not_researched": 1
     },
     "facts.catalog_url": {
-      "not_researched": 1
+      "populated": 1
     },
     "relations": {
       "populated": 1
@@ -332,7 +339,8 @@
       "not_researched": 35
     },
     "facts.evidence_examples": {
-      "not_researched": 35
+      "populated": 33,
+      "not_researched": 2
     },
     "relations": {
       "unknown": 33,
@@ -359,10 +367,10 @@
       "populated": 1
     },
     "facts.regulator_organization_id": {
-      "not_researched": 1
+      "populated": 1
     },
     "facts.renewal": {
-      "not_researched": 1
+      "populated": 1
     },
     "facts.eligibility": {
       "not_researched": 1
@@ -374,7 +382,7 @@
       "not_researched": 1
     },
     "facts.official_url": {
-      "not_researched": 1
+      "populated": 1
     },
     "relations": {
       "unknown": 1
@@ -410,14 +418,14 @@
       "not_researched": 1016
     },
     "facts.typical_entry_education": {
-      "not_researched": 258,
-      "populated": 407,
-      "unknown": 351
+      "populated": 902,
+      "not_researched": 51,
+      "unknown": 63
     },
     "facts.typical_experience": {
-      "unknown": 805,
-      "populated": 96,
-      "not_researched": 115
+      "populated": 828,
+      "unknown": 164,
+      "not_researched": 24
     },
     "facts.capability_requirements": {
       "not_researched": 1016
@@ -433,52 +441,55 @@
       "unknown": 1016
     },
     "aliases": {
-      "not_researched": 1016
+      "not_researched": 834,
+      "populated": 182
     },
     "external_ids": {
-      "not_researched": 1016
+      "populated": 1016
     }
   },
   "role": {
     "display_name": {
-      "populated": 2
+      "populated": 1162
     },
     "description": {
+      "not_researched": 1160,
       "unknown": 1,
       "populated": 1
     },
     "facts.mapping_basis": {
-      "populated": 2
+      "populated": 1162
     },
     "facts.example_tasks": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "facts.deliverables": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "facts.tools": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "facts.work_settings": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "facts.capability_requirements": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "facts.qualification_requirements": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "facts.adjacent_titles": {
-      "not_researched": 2
+      "not_researched": 1162
     },
     "relations": {
-      "populated": 2
+      "populated": 1162
     },
     "aliases": {
-      "not_researched": 2
+      "not_researched": 1161,
+      "populated": 1
     },
     "external_ids": {
-      "not_researched": 2
+      "not_researched": 1162
     }
   },
   "academic-unit": {
@@ -486,13 +497,15 @@
       "populated": 202
     },
     "description": {
-      "not_researched": 202
+      "not_researched": 122,
+      "populated": 80
     },
     "website_url": {
       "populated": 202
     },
     "headquarters_area": {
-      "not_researched": 202
+      "not_researched": 98,
+      "populated": 104
     },
     "office_areas": {
       "not_researched": 202
@@ -550,139 +563,142 @@
   },
   "company": {
     "display_name": {
-      "populated": 191
+      "populated": 192
     },
     "description": {
-      "not_researched": 145,
-      "populated": 46
+      "populated": 151,
+      "not_researched": 41
     },
     "website_url": {
-      "populated": 146,
-      "not_researched": 45
+      "populated": 181,
+      "not_researched": 11
     },
     "headquarters_area": {
-      "not_researched": 191
+      "not_researched": 147,
+      "populated": 45
     },
     "office_areas": {
-      "not_researched": 190,
+      "not_researched": 191,
       "populated": 1
     },
     "focus_areas": {
-      "not_researched": 190,
+      "not_researched": 191,
       "populated": 1
     },
     "recruiting_routes": {
-      "populated": 81,
+      "populated": 82,
       "unknown": 21,
       "not_researched": 89
     },
     "legal_name": {
-      "not_researched": 167,
-      "populated": 24
+      "not_researched": 139,
+      "populated": 53
     },
     "legal_jurisdiction": {
-      "not_researched": 191
+      "not_researched": 176,
+      "populated": 16
     },
     "locations": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "industry": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "ownership": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "business_stage": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "founded_on": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "employee_count": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "sponsorship_policy": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "legal_employer_ids": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "subtype_details.ticker": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "subtype_details.exchange": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "aliases": {
-      "not_researched": 191
+      "not_researched": 192
     },
     "external_ids": {
-      "not_researched": 121,
+      "not_researched": 122,
       "populated": 70
     }
   },
   "government-agency": {
     "display_name": {
-      "populated": 1
+      "populated": 2
     },
     "description": {
-      "populated": 1
+      "populated": 2
     },
     "website_url": {
-      "populated": 1
+      "populated": 2
     },
     "headquarters_area": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "office_areas": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "focus_areas": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "recruiting_routes": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "legal_name": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "legal_jurisdiction": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "locations": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "industry": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "ownership": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "business_stage": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "founded_on": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "employee_count": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "sponsorship_policy": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "legal_employer_ids": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "subtype_details.government_level": {
-      "not_researched": 1
+      "populated": 2
     },
     "subtype_details.statutory_mandate": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "aliases": {
-      "not_researched": 1
+      "not_researched": 2
     },
     "external_ids": {
+      "not_researched": 1,
       "populated": 1
     }
   },
@@ -691,13 +707,13 @@
       "populated": 9
     },
     "description": {
-      "not_researched": 9
+      "populated": 9
     },
     "website_url": {
       "populated": 9
     },
     "headquarters_area": {
-      "not_researched": 9
+      "populated": 9
     },
     "office_areas": {
       "not_researched": 9
@@ -706,11 +722,11 @@
       "not_researched": 9
     },
     "recruiting_routes": {
-      "not_researched": 8,
-      "populated": 1
+      "populated": 9
     },
     "legal_name": {
-      "not_researched": 9
+      "not_researched": 5,
+      "populated": 4
     },
     "legal_jurisdiction": {
       "not_researched": 9
@@ -728,7 +744,8 @@
       "not_researched": 9
     },
     "founded_on": {
-      "not_researched": 9
+      "not_researched": 6,
+      "populated": 3
     },
     "employee_count": {
       "not_researched": 9
@@ -754,14 +771,15 @@
       "populated": 511
     },
     "description": {
-      "not_researched": 510,
-      "populated": 1
+      "not_researched": 254,
+      "populated": 257
     },
     "website_url": {
       "populated": 511
     },
     "headquarters_area": {
-      "not_researched": 511
+      "populated": 311,
+      "not_researched": 200
     },
     "office_areas": {
       "not_researched": 511
@@ -804,8 +822,8 @@
       "not_researched": 511
     },
     "subtype_details.host_organization_id": {
-      "populated": 335,
-      "not_researched": 176
+      "populated": 421,
+      "not_researched": 90
     },
     "subtype_details.research_areas": {
       "not_researched": 511
@@ -820,70 +838,75 @@
   },
   "nonprofit": {
     "display_name": {
-      "populated": 2
+      "populated": 3
     },
     "description": {
-      "populated": 2
+      "populated": 2,
+      "not_researched": 1
     },
     "website_url": {
-      "populated": 2
+      "populated": 3
     },
     "headquarters_area": {
-      "not_researched": 1,
+      "not_researched": 2,
       "populated": 1
     },
     "office_areas": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "focus_areas": {
-      "not_researched": 1,
+      "not_researched": 2,
       "populated": 1
     },
     "recruiting_routes": {
-      "populated": 2
+      "populated": 2,
+      "not_researched": 1
     },
     "legal_name": {
-      "not_researched": 2
+      "populated": 2,
+      "not_researched": 1
     },
     "legal_jurisdiction": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "locations": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "industry": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "ownership": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "business_stage": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "founded_on": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "employee_count": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "sponsorship_policy": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "legal_employer_ids": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "subtype_details.registration_id": {
-      "not_researched": 2
+      "not_researched": 2,
+      "populated": 1
     },
     "subtype_details.tax_classification": {
-      "not_researched": 2
+      "not_researched": 2,
+      "populated": 1
     },
     "aliases": {
-      "not_researched": 2
+      "not_researched": 3
     },
     "external_ids": {
       "populated": 1,
-      "not_researched": 1
+      "not_researched": 2
     }
   },
   "nonprofit-extension": {
@@ -908,14 +931,15 @@
       "populated": 150
     },
     "description": {
-      "populated": 1,
-      "not_researched": 149
+      "populated": 95,
+      "not_researched": 55
     },
     "website_url": {
       "populated": 150
     },
     "headquarters_area": {
-      "not_researched": 150
+      "populated": 100,
+      "not_researched": 50
     },
     "office_areas": {
       "populated": 1,
@@ -959,8 +983,8 @@
       "not_researched": 150
     },
     "subtype_details.host_organization_id": {
-      "not_researched": 24,
-      "populated": 126
+      "not_researched": 15,
+      "populated": 135
     },
     "subtype_details.research_areas": {
       "not_researched": 150
@@ -978,14 +1002,14 @@
       "populated": 8
     },
     "description": {
-      "not_researched": 6,
-      "populated": 2
+      "populated": 8
     },
     "website_url": {
       "populated": 8
     },
     "headquarters_area": {
-      "not_researched": 8
+      "not_researched": 1,
+      "populated": 7
     },
     "office_areas": {
       "not_researched": 7,
@@ -995,10 +1019,12 @@
       "not_researched": 8
     },
     "recruiting_routes": {
-      "not_researched": 8
+      "populated": 7,
+      "not_researched": 1
     },
     "legal_name": {
-      "not_researched": 8
+      "populated": 7,
+      "not_researched": 1
     },
     "legal_jurisdiction": {
       "not_researched": 8
@@ -1010,13 +1036,14 @@
       "not_researched": 8
     },
     "ownership": {
-      "not_researched": 8
+      "populated": 8
     },
     "business_stage": {
       "not_researched": 8
     },
     "founded_on": {
-      "not_researched": 8
+      "populated": 6,
+      "not_researched": 2
     },
     "employee_count": {
       "not_researched": 8
@@ -1028,13 +1055,14 @@
       "not_researched": 8
     },
     "subtype_details.institution_type": {
-      "not_researched": 8
+      "populated": 8
     },
     "subtype_details.accreditation": {
-      "not_researched": 8
+      "populated": 8
     },
     "aliases": {
-      "not_researched": 8
+      "not_researched": 6,
+      "populated": 2
     },
     "external_ids": {
       "populated": 8
@@ -1065,7 +1093,8 @@
       "not_researched": 41
     },
     "facts.evidence_examples": {
-      "not_researched": 41
+      "populated": 35,
+      "not_researched": 6
     },
     "facts.agentic_assistance": {
       "not_researched": 41
@@ -1092,7 +1121,8 @@
       "populated": 19
     },
     "facts.vendor_id": {
-      "not_researched": 19
+      "not_researched": 17,
+      "populated": 2
     },
     "facts.lifecycle_status": {
       "not_researched": 19

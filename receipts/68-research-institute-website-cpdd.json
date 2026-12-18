@@ -1,0 +1,40 @@
+{
+  "receipt": "68-research-institute-website-cpdd",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "8d63ba23e220347d1bb9e2ca5b8b445d254e792b",
+  "batch": "review/batches/2026-12-18/68-research-institute-website-cpdd",
+  "family": "research_institute",
+  "field": "website_url",
+  "sources": {
+    "org-page-umass-boston-cpdd-home": {
+      "url": "https://www.umb.edu/cpdd/",
+      "reuse": "Host-organization statement (page title and footer) and the center's site-move notice with its link to the new website only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200)"
+  ],
+  "review": "Correction of an outdated value. The center's page on umb.edu (the previous website_url) says 'We have moved!' and links to https://sites.google.com/umb.edu/cpdd/home, a Google Sites page on the university's own Workspace domain that names the center and the McCormack School and posts its 2025-26 annual report. A different reviewer refetched both pages (HTTP 200) and confirmed the notice, the link, the identity and the previous value at HEAD. Previous value: https://www.umb.edu/cpdd/ (from the research-jobs targets.csv start_url). Reuse line of org-page-umass-boston-cpdd-home widened to the move notice.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "umass-boston-cpdd",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cpdd/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "center home page on umb.edu, under the heading \"Building Human Security\": \"We have moved! You can find the new CPDD website here: Center for Peace, Democracy & Development\", the link going to https://sites.google.com/umb.edu/cpdd/home"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "umass-boston-cpdd": "center home page on umb.edu, under the heading \"Building Human Security\": \"We have moved! You can find the new CPDD website here: Center for Peace, Democracy & Development\", the link going to https://sites.google.com/umb.edu/cpdd/home"
+  },
+  "held_before_review": null
+}

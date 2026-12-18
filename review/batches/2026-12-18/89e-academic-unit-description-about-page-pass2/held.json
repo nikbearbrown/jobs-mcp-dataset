@@ -1,0 +1,122 @@
+[
+ {
+  "record_id": "bc-biology",
+  "reason": "Held: the About page's opening is generic (education in a research setting) and promotional."
+ },
+ {
+  "record_id": "bc-chemistry",
+  "reason": "Held: the About page's opening is promotional wording addressed to students."
+ },
+ {
+  "record_id": "bc-computer-science",
+  "reason": "Held: the About page opens with a welcome and a generic commitment."
+ },
+ {
+  "record_id": "bc-psychology-neuroscience",
+  "reason": "Held: the About page opens with the curriculum's philosophy, not what the department studies."
+ },
+ {
+  "record_id": "bc-sociology",
+  "reason": "Held: the About page's opening is too vague (research on serious world problems)."
+ },
+ {
+  "record_id": "bu-bme",
+  "reason": "Held: the Mission Statement page has no paragraph text found in its HTML."
+ },
+ {
+  "record_id": "bu-ece",
+  "reason": "Held: the department page links only to the College of Engineering's About page (the parent)."
+ },
+ {
+  "record_id": "bu-eng",
+  "reason": "Held: the About page's opening is promotional framing."
+ },
+ {
+  "record_id": "bu-me",
+  "reason": "Held: the department page links only to the College of Engineering's About page (the parent)."
+ },
+ {
+  "record_id": "bu-mse",
+  "reason": "Held: the department page links only to the College of Engineering's About page (the parent)."
+ },
+ {
+  "record_id": "bu-questrom",
+  "reason": "Held: the About page's opening is mission and promotional wording."
+ },
+ {
+  "record_id": "bu-questrom-is",
+  "reason": "Held: the department page links only to Questrom School of Business's About page (the parent)."
+ },
+ {
+  "record_id": "bu-questrom-mo",
+  "reason": "Held: the department page links only to Questrom School of Business's About page (the parent)."
+ },
+ {
+  "record_id": "bu-questrom-mppl",
+  "reason": "Held: the department page links only to Questrom School of Business's About page (the parent)."
+ },
+ {
+  "record_id": "bu-questrom-otm",
+  "reason": "Held: the department page links only to Questrom School of Business's About page (the parent)."
+ },
+ {
+  "record_id": "bu-questrom-si",
+  "reason": "Held: the department page links only to Questrom School of Business's About page (the parent)."
+ },
+ {
+  "record_id": "bu-se",
+  "reason": "Held: the department page links only to the College of Engineering's About page (the parent)."
+ },
+ {
+  "record_id": "bu-sph",
+  "reason": "Held: the About page's first full paragraph is a diversity statement."
+ },
+ {
+  "record_id": "bu-sph-envhealth",
+  "reason": "Held: the department page links only to the School of Public Health's About page (the parent)."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "Held: the department page links only to the School of Public Health's About page (the parent)."
+ },
+ {
+  "record_id": "dana-farber-cancer-biology",
+  "reason": "Held: the page links only to Dana-Farber's institutional About or Mission pages (the parent), or a giving page."
+ },
+ {
+  "record_id": "dana-farber-cancer-immunology-virology",
+  "reason": "Held: the page links only to Dana-Farber's institutional About or Mission pages (the parent), or a giving page."
+ },
+ {
+  "record_id": "dana-farber-data-science",
+  "reason": "Held: the page links only to Dana-Farber's institutional About or Mission pages (the parent), or a giving page."
+ },
+ {
+  "record_id": "harvard-eps",
+  "reason": "Held: the About page's opening is promotional and generic."
+ },
+ {
+  "record_id": "harvard-government",
+  "reason": "Held: the homepage's About link returned HTTP 404."
+ },
+ {
+  "record_id": "harvard-hbs",
+  "reason": "Held: the About page opens with the founding year and promotional claims."
+ },
+ {
+  "record_id": "harvard-hbs-marketing",
+  "reason": "Held: the unit page links only to Harvard Business School's About page (the parent)."
+ },
+ {
+  "record_id": "harvard-hsph-environmental-health",
+  "reason": "Held: the About page's opening is a promotional line."
+ },
+ {
+  "record_id": "harvard-hsph-molecular-metabolism",
+  "reason": "Held: the page links only to the school's Mission and Vision page (the parent)."
+ },
+ {
+  "record_id": "harvard-seas-applied-math",
+  "reason": "Held: the page links only to SEAS's About Us page (the parent)."
+ }
+]

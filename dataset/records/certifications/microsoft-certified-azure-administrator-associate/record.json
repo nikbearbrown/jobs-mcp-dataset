@@ -1,0 +1,135 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "certification",
+  "entity_id": "microsoft-certified-azure-administrator-associate",
+  "visibility": "public",
+  "display_name": {
+    "value": "Microsoft Certified: Azure Administrator Associate",
+    "evidence": [
+      {
+        "source_id": "ms-cert-azure-administrator-associate",
+        "locator": "page title \"Microsoft Certified: Azure Administrator Associate - Certifications | Microsoft Learn\"; heading \"Microsoft Certified: Azure Administrator Associate\"; the page's \"Schedule exam\" link (Pearson VUE) for exam AZ-104 (examUid exam.AZ-104); resource links \"Exam AZ-104 study guide\" and \"Exam AZ-104 prep videos\"; Microsoft's exam URL https://learn.microsoft.com/en-us/credentials/certifications/exams/az-104/ redirects (301) to this page; footer \"© Microsoft 2026\""
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "issuer_name": {
+      "value": "Microsoft",
+      "evidence": [
+        {
+          "source_id": "ms-cert-azure-administrator-associate",
+          "locator": "page title \"Microsoft Certified: Azure Administrator Associate - Certifications | Microsoft Learn\"; heading \"Microsoft Certified: Azure Administrator Associate\"; the page's \"Schedule exam\" link (Pearson VUE) for exam AZ-104 (examUid exam.AZ-104); resource links \"Exam AZ-104 study guide\" and \"Exam AZ-104 prep videos\"; Microsoft's exam URL https://learn.microsoft.com/en-us/credentials/certifications/exams/az-104/ redirects (301) to this page; footer \"© Microsoft 2026\""
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "exam_code": {
+      "value": "AZ-104",
+      "evidence": [
+        {
+          "source_id": "ms-cert-azure-administrator-associate",
+          "locator": "page title \"Microsoft Certified: Azure Administrator Associate - Certifications | Microsoft Learn\"; heading \"Microsoft Certified: Azure Administrator Associate\"; the page's \"Schedule exam\" link (Pearson VUE) for exam AZ-104 (examUid exam.AZ-104); resource links \"Exam AZ-104 study guide\" and \"Exam AZ-104 prep videos\"; Microsoft's exam URL https://learn.microsoft.com/en-us/credentials/certifications/exams/az-104/ redirects (301) to this page; footer \"© Microsoft 2026\""
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "issuer_organization_id": {
+      "value": "sec-789019",
+      "evidence": [
+        {
+          "source_id": "org-site-microsoft-learn-credentials",
+          "locator": "Heading \"Microsoft Credentials\"; footer \"© Microsoft 2026\", with footer links to microsoft.com (Trademarks)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
+      "verification": {
+        "as_of": "2026-12-18",
+        "authority": "Issuer's own credentials page",
+        "method": "Issuer named on its certification program page"
+      }
+    },
+    "renewal": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "scope": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "official_url": {
+      "value": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "evidence": [
+        {
+          "source_id": "ms-cert-azure-administrator-associate",
+          "locator": "page title \"Microsoft Certified: Azure Administrator Associate - Certifications | Microsoft Learn\"; heading \"Microsoft Certified: Azure Administrator Associate\"; the page's \"Schedule exam\" link (Pearson VUE) for exam AZ-104 (examUid exam.AZ-104); resource links \"Exam AZ-104 study guide\" and \"Exam AZ-104 prep videos\"; Microsoft's exam URL https://learn.microsoft.com/en-us/credentials/certifications/exams/az-104/ redirects (301) to this page; footer \"© Microsoft 2026\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "not_researched",
+    "facts.issuer_name": "populated",
+    "facts.exam_code": "populated",
+    "facts.issuer_organization_id": "populated",
+    "facts.renewal": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.scope": "not_researched",
+    "facts.official_url": "populated",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

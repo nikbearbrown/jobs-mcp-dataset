@@ -1,0 +1,76 @@
+{
+  "receipt": "42-healthcare-board-routes",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "e0cbaa4899d708b10531bc5eaf46700c24e1f2b6",
+  "batch": "review/batches/2026-12-18/42-healthcare-board-routes",
+  "family": "healthcare_organization",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-careers-beth-israel-deaconess-medical-center": {
+      "url": "https://bidmc.org/careers",
+      "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+    },
+    "org-careers-boston-childrens-hospital": {
+      "url": "https://jobs.bostonchildrens.org/",
+      "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+    },
+    "org-careers-hebrew-seniorlife": {
+      "url": "https://www.hebrewseniorlife.org/about-us/careers-hebrew-seniorlife",
+      "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+    },
+    "org-route-mass-general-brigham-1": {
+      "url": "https://www.massgeneralbrigham.org/en/about/careers",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer loaded every board (curl and built-in browser, 2026-12-18 ~06:20-06:35 UTC), confirmed each is linked from the organization's careers page and is its own (or, for BIDMC, its parent system's) board; no duplicates. 4 of 4 accepted. Hebrew SeniorLife locator replaced with the reviewer's (board answered curl with HTTP 200, so the proposer's 429 remark was wrong for that host).",
+  "counts": {
+    "proposed": 4,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/beth-israel-deaconess-medical-center/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Links \"Search Careers & Apply\" to https://jobs.bilh.org/locations/beth-israel-deaconess-medical-center/ and \"Search Careers\" to https://jobs.bilh.org/bidmc (301 to the same page); HTTP 200 on 2026-12-18, page title \"Beth Israel Deaconess Medical Center - Careers at Beth Israel Lahey Health\"; careers page names Beth Israel Lahey Health as BIDMC's health system"
+    },
+    {
+      "record_id": "boston-childrens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/boston-childrens-hospital/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "\"Log In\" links to https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=368&siteid=5205 and job links with the same partnerid and siteid; board HTTP 200 on 2026-12-18, title \"Search Jobs at | Boston Childrens Hospital\""
+    },
+    {
+      "record_id": "mass-general-brigham",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-general-brigham/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Link to https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal; board renders in a browser on 2026-12-18 with \"Mass General Brigham\" text (scripted fetch HTTP 429)"
+    },
+    {
+      "record_id": "hebrew-seniorlife",
+      "record_path": "dataset/records/organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Links \"View Open Positions\" and \"Find Jobs and Apply Today\" to https://hebrewseniorlife.wd501.myworkdayjobs.com/HebrewSeniorLifeCareers; board HTTP 200 on 2026-12-18 with og:title \"Hebrew SeniorLife\" and \"Welcome to Hebrew SeniorLife Careers!\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "hebrew-seniorlife": "Links \"View Open Positions\" and \"Find Jobs and Apply Today\" to https://hebrewseniorlife.wd501.myworkdayjobs.com/HebrewSeniorLifeCareers; board HTTP 200 on 2026-12-18 with og:title \"Hebrew SeniorLife\" and \"Welcome to Hebrew SeniorLife Careers!\""
+  },
+  "held_before_review": "review/batches/2026-12-18/42-healthcare-board-routes/held.json"
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "record_id": "hks-cid",
+  "reason": "Held: the About page's opening is a slogan."
+ },
+ {
+  "record_id": "hks-wiener",
+  "reason": "Held: the About page's opening is promotional mission wording."
+ },
+ {
+  "record_id": "massinc",
+  "reason": "Held: the About page opens with a belief statement and a list of divisions; left for a later pass."
+ },
+ {
+  "record_id": "mgh-cgm",
+  "reason": "Held: the homepage opens with one research paradigm, not the center as a whole."
+ },
+ {
+  "record_id": "mgh-research-institute",
+  "reason": "Held: the About page's opening is promotion with size and budget figures."
+ },
+ {
+  "record_id": "mit-iwer",
+  "reason": "Held: the About page opens with a question, not a description; left for a later pass."
+ },
+ {
+  "record_id": "mit-kuo-sharper",
+  "reason": "Held: the 'Who We Are' page's opening is a slogan-like fragment."
+ },
+ {
+  "record_id": "mit-sloan-leadership",
+  "reason": "Held for a later pass: the usable sentence follows a slogan line and mixes in promotional wording."
+ },
+ {
+  "record_id": "northeastern-dukakis",
+  "reason": "Held: the About page opens with a vision statement."
+ },
+ {
+  "record_id": "northeastern-ssehri",
+  "reason": "Held: the About page's opening names sponsors and then a list; left for a later pass."
+ },
+ {
+  "record_id": "pioneer-institute",
+  "reason": "Held: the About page has no paragraph text found in its HTML."
+ },
+ {
+  "record_id": "tufts-cierp",
+  "reason": "Held: the Mission page's opening is a slogan."
+ },
+ {
+  "record_id": "tufts-cilg",
+  "reason": "Held: the homepage's About link is the homepage itself, which opens with news items."
+ },
+ {
+  "record_id": "tufts-conservation-medicine",
+  "reason": "Held: the homepage opens by describing the field, not the center."
+ },
+ {
+  "record_id": "tufts-ibgc",
+  "reason": "Held: the homepage opening is a general statement, not a description of the center."
+ },
+ {
+  "record_id": "umass-boston-cgs",
+  "reason": "Held: the homepage opening is aspirational wording ('agent of change')."
+ },
+ {
+  "record_id": "umass-boston-cpdd",
+  "reason": "Held: the About page returned HTTP 403; not retried."
+ },
+ {
+  "record_id": "umass-boston-csp",
+  "reason": "Held: the homepage opening is promotional ('unique strength', 'high-impact')."
+ },
+ {
+  "record_id": "umass-boston-gerontology",
+  "reason": "Held: the homepage opening is promotional with a years claim."
+ }
+]

@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company in industrial construction technology that pairs computer vision with industrial robots to carry out routine tasks.",
+    "evidence": [
+      {
+        "source_id": "startup-site-nexterity",
+        "locator": "page meta description (name=\"description\"), first sentence"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.nexterity.tech/",
@@ -190,7 +195,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

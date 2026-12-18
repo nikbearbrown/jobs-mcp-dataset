@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-site-mass-general-brigham-surgical-imaging-and-mechatroni",
+        "locator": "header address block headed \"Surgical Imaging and Mechatronics Lab\", address line ending \"Boston, MA 02115\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -156,14 +161,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "brigham-and-womens-hospital",
+      "evidence": [
+        {
+          "source_id": "lab-site-mass-general-brigham-surgical-imaging-and-mechatroni",
+          "locator": "page text: \"The Surgical Imaging and Mechatronics (SIM) Lab at Brigham and Women's Hospital and Harvard Medical School develops technology\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Lab's own official website",
+        "method": "Location statement, lab-authored affiliation sentence or masthead on the lab's own site"
       }
     },
     "research_areas": {
@@ -184,7 +194,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
@@ -198,7 +208,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

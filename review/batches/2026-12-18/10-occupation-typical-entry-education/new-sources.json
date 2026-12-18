@@ -1,0 +1,9 @@
+{
+  "bls-ep-table-5-4": {
+    "title": "BLS Employment Projections Table 5.4: Education and training assignments by detailed occupation, 2025",
+    "url": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "U.S. Bureau of Labor Statistics publication, public domain (https://www.bls.gov/opub/copyright-information.htm); category labels restated with citation. Page last modified September 1, 2026."
+  }
+}

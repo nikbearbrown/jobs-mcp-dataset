@@ -1,0 +1,2458 @@
+[
+ {
+  "code": "11-1011.03",
+  "title": "Chief Sustainability Officer (CSO)",
+  "my_next_move": "Y",
+  "occupation_id": "chief-sustainability-officers",
+  "slug": "chief-sustainability-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1011.03, 11-3013.01, 33-3012.00, 33-3051.00, 33-9032.00"
+ },
+ {
+  "code": "11-1021.00",
+  "title": "General Manager (GM)",
+  "my_next_move": "Y",
+  "occupation_id": "general-and-operations-managers",
+  "slug": "general-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "11-1021.00",
+  "title": "Operations Director",
+  "my_next_move": "Y",
+  "occupation_id": "general-and-operations-managers",
+  "slug": "operations-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-3071.00, 27-2012.05"
+ },
+ {
+  "code": "11-1021.00",
+  "title": "Operations Manager",
+  "my_next_move": "Y",
+  "occupation_id": "general-and-operations-managers",
+  "slug": "operations-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 27-2012.05"
+ },
+ {
+  "code": "11-1021.00",
+  "title": "Store Manager",
+  "my_next_move": "Y",
+  "occupation_id": "general-and-operations-managers",
+  "slug": "store-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 41-1011.00"
+ },
+ {
+  "code": "11-2021.00",
+  "title": "BD Director (Business Development Director)",
+  "my_next_move": "Y",
+  "occupation_id": "marketing-managers",
+  "slug": "bd-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2021.00, 11-2022.00, 11-2032.00, 11-9199.10"
+ },
+ {
+  "code": "11-2021.00",
+  "title": "Product Manager",
+  "my_next_move": "Y",
+  "occupation_id": "marketing-managers",
+  "slug": "product-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2021.00, 27-1021.00"
+ },
+ {
+  "code": "11-2022.00",
+  "title": "Sales Manager",
+  "my_next_move": "Y",
+  "occupation_id": "sales-managers",
+  "slug": "sales-manager",
+  "reason": "same name as an existing occupation or role: sales-managers"
+ },
+ {
+  "code": "11-2032.00",
+  "title": "Communications Manager",
+  "my_next_move": "Y",
+  "occupation_id": "public-relations-managers",
+  "slug": "communications-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2032.00, 11-9199.00"
+ },
+ {
+  "code": "11-2033.00",
+  "title": "Development Director",
+  "my_next_move": "Y",
+  "occupation_id": "fundraising-managers",
+  "slug": "development-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2033.00, 11-3131.00, 11-9199.10, 25-9031.00"
+ },
+ {
+  "code": "11-2033.00",
+  "title": "Fundraising Manager",
+  "my_next_move": "Y",
+  "occupation_id": "fundraising-managers",
+  "slug": "fundraising-manager",
+  "reason": "same name as an existing occupation or role: fundraising-managers"
+ },
+ {
+  "code": "11-3012.00",
+  "title": "Administrative Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "administrative-services-managers",
+  "slug": "administrative-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3012.00, 43-1011.00, 43-6011.00, 43-6014.00"
+ },
+ {
+  "code": "11-3012.00",
+  "title": "Administrative Officer",
+  "my_next_move": "Y",
+  "occupation_id": "administrative-services-managers",
+  "slug": "administrative-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3012.00, 43-1011.00, 43-6011.00"
+ },
+ {
+  "code": "11-3013.00",
+  "title": "Facilities Maintenance Manager",
+  "my_next_move": "Y",
+  "occupation_id": "facilities-managers",
+  "slug": "facilities-maintenance-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.00, 49-1011.00"
+ },
+ {
+  "code": "11-3013.00",
+  "title": "Facilities Manager",
+  "my_next_move": "Y",
+  "occupation_id": "facilities-managers",
+  "slug": "facilities-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.00, 43-1011.00, 45-1011.00"
+ },
+ {
+  "code": "11-3013.00",
+  "title": "Facilities Operations Manager (Facilities Ops Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "facilities-managers",
+  "slug": "facilities-operations-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.00, 11-9013.00"
+ },
+ {
+  "code": "11-3013.01",
+  "title": "Security Director",
+  "my_next_move": "Y",
+  "occupation_id": "security-managers",
+  "slug": "security-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 33-1091.00, 33-1099.00"
+ },
+ {
+  "code": "11-3013.01",
+  "title": "Security Manager",
+  "my_next_move": "Y",
+  "occupation_id": "security-managers",
+  "slug": "security-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 33-1091.00, 33-1099.00"
+ },
+ {
+  "code": "11-3021.00",
+  "title": "Information Technology Manager (IT Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "computer-and-information-systems-managers",
+  "slug": "information-technology-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3021.00, 15-1299.09"
+ },
+ {
+  "code": "11-3031.00",
+  "title": "Branch Manager",
+  "my_next_move": "Y",
+  "occupation_id": "financial-managers",
+  "slug": "branch-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.00, 41-1011.00"
+ },
+ {
+  "code": "11-3031.01",
+  "title": "Comptroller",
+  "my_next_move": "Y",
+  "occupation_id": "treasurers-and-controllers",
+  "slug": "comptroller",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.00, 11-3031.01"
+ },
+ {
+  "code": "11-3031.01",
+  "title": "Controller",
+  "my_next_move": "Y",
+  "occupation_id": "treasurers-and-controllers",
+  "slug": "controller",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.01, 43-4041.00"
+ },
+ {
+  "code": "11-3031.03",
+  "title": "Portfolio Manager",
+  "my_next_move": "Y",
+  "occupation_id": "investment-fund-managers",
+  "slug": "portfolio-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.03, 13-2051.00, 13-2052.00, 13-2072.00, 13-2099.01"
+ },
+ {
+  "code": "11-3051.00",
+  "title": "Manufacturing Manager",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-production-managers",
+  "slug": "manufacturing-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.03"
+ },
+ {
+  "code": "11-3051.00",
+  "title": "Plant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-production-managers",
+  "slug": "plant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.02, 11-3051.03, 11-3051.04, 11-3051.06, 11-9013.00"
+ },
+ {
+  "code": "11-3051.00",
+  "title": "Production Manager",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-production-managers",
+  "slug": "production-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.03, 11-3051.06, 27-2012.00, 27-2012.05, 51-1011.00"
+ },
+ {
+  "code": "11-3051.01",
+  "title": "Quality Assurance Director (QA Director)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-systems-managers",
+  "slug": "quality-assurance-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.01, 11-9199.00"
+ },
+ {
+  "code": "11-3051.01",
+  "title": "Quality Assurance Manager (QA Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-systems-managers",
+  "slug": "quality-assurance-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.01, 51-1011.00"
+ },
+ {
+  "code": "11-3051.01",
+  "title": "Quality Control Manager (QC Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-systems-managers",
+  "slug": "quality-control-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.01, 51-1011.00"
+ },
+ {
+  "code": "11-3051.01",
+  "title": "Quality Manager",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-systems-managers",
+  "slug": "quality-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.01"
+ },
+ {
+  "code": "11-3051.02",
+  "title": "Plant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "geothermal-production-managers",
+  "slug": "plant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.02, 11-3051.03, 11-3051.04, 11-3051.06, 11-9013.00"
+ },
+ {
+  "code": "11-3051.02",
+  "title": "Plant Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "geothermal-production-managers",
+  "slug": "plant-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.02, 51-1011.00"
+ },
+ {
+  "code": "11-3051.03",
+  "title": "Biofuels Production Manager",
+  "my_next_move": "Y",
+  "occupation_id": "biofuels-production-managers",
+  "slug": "biofuels-production-manager",
+  "reason": "same name as an existing occupation or role: biofuels-production-managers"
+ },
+ {
+  "code": "11-3051.03",
+  "title": "Plant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "biofuels-production-managers",
+  "slug": "plant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.02, 11-3051.03, 11-3051.04, 11-3051.06, 11-9013.00"
+ },
+ {
+  "code": "11-3051.03",
+  "title": "Production Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "biofuels-production-managers",
+  "slug": "production-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.03, 43-5061.00"
+ },
+ {
+  "code": "11-3051.03",
+  "title": "Production Manager",
+  "my_next_move": "Y",
+  "occupation_id": "biofuels-production-managers",
+  "slug": "production-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.03, 11-3051.06, 27-2012.00, 27-2012.05, 51-1011.00"
+ },
+ {
+  "code": "11-3051.04",
+  "title": "Maintenance Manager",
+  "my_next_move": "Y",
+  "occupation_id": "biomass-power-plant-managers",
+  "slug": "maintenance-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.00, 11-3051.04, 49-1011.00"
+ },
+ {
+  "code": "11-3051.04",
+  "title": "Maintenance Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "biomass-power-plant-managers",
+  "slug": "maintenance-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.04, 37-1011.00, 47-1011.00, 49-1011.00"
+ },
+ {
+  "code": "11-3051.04",
+  "title": "Operations Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "biomass-power-plant-managers",
+  "slug": "operations-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-3051.04"
+ },
+ {
+  "code": "11-3051.04",
+  "title": "Plant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "biomass-power-plant-managers",
+  "slug": "plant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.02, 11-3051.03, 11-3051.04, 11-3051.06, 11-9013.00"
+ },
+ {
+  "code": "11-3051.06",
+  "title": "Plant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "hydroelectric-production-managers",
+  "slug": "plant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.02, 11-3051.03, 11-3051.04, 11-3051.06, 11-9013.00"
+ },
+ {
+  "code": "11-3061.00",
+  "title": "Materials Manager",
+  "my_next_move": "Y",
+  "occupation_id": "purchasing-managers",
+  "slug": "materials-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3061.00, 11-3071.04, 53-1042.01"
+ },
+ {
+  "code": "11-3061.00",
+  "title": "Purchasing Manager",
+  "my_next_move": "Y",
+  "occupation_id": "purchasing-managers",
+  "slug": "purchasing-manager",
+  "reason": "same name as an existing occupation or role: purchasing-managers"
+ },
+ {
+  "code": "11-3071.00",
+  "title": "Fleet Manager",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-storage-and-distribution-managers",
+  "slug": "fleet-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3071.00, 53-1043.00"
+ },
+ {
+  "code": "11-3071.00",
+  "title": "Supply Chain Logistics Manager",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-storage-and-distribution-managers",
+  "slug": "supply-chain-logistics-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3071.00, 11-3071.04"
+ },
+ {
+  "code": "11-3071.04",
+  "title": "Supply Chain Manager",
+  "my_next_move": "Y",
+  "occupation_id": "supply-chain-managers",
+  "slug": "supply-chain-manager",
+  "reason": "same name as an existing occupation or role: supply-chain-managers"
+ },
+ {
+  "code": "11-3111.00",
+  "title": "Compensation and Benefits Manager",
+  "my_next_move": "Y",
+  "occupation_id": "compensation-and-benefits-managers",
+  "slug": "compensation-and-benefits-manager",
+  "reason": "same name as an existing occupation or role: compensation-and-benefits-managers"
+ },
+ {
+  "code": "11-3121.00",
+  "title": "HR Manager (Human Resources Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-managers",
+  "slug": "hr-manager",
+  "reason": "same name as an existing occupation or role: human-resources-managers"
+ },
+ {
+  "code": "11-3131.00",
+  "title": "Training Manager",
+  "my_next_move": "Y",
+  "occupation_id": "training-and-development-managers",
+  "slug": "training-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-3131.00"
+ },
+ {
+  "code": "11-9013.00",
+  "title": "Farm Manager",
+  "my_next_move": "Y",
+  "occupation_id": "farmers-ranchers-and-other-agricultural-managers",
+  "slug": "farm-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9013.00, 53-1043.00"
+ },
+ {
+  "code": "11-9021.00",
+  "title": "Construction Foreman",
+  "my_next_move": "Y",
+  "occupation_id": "construction-managers",
+  "slug": "construction-foreman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9021.00, 47-1011.00"
+ },
+ {
+  "code": "11-9021.00",
+  "title": "Construction Manager",
+  "my_next_move": "Y",
+  "occupation_id": "construction-managers",
+  "slug": "construction-manager",
+  "reason": "same name as an existing occupation or role: construction-managers"
+ },
+ {
+  "code": "11-9021.00",
+  "title": "General Superintendent",
+  "my_next_move": "Y",
+  "occupation_id": "construction-managers",
+  "slug": "general-superintendent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-9021.00, 11-9032.00, 47-1011.00"
+ },
+ {
+  "code": "11-9031.00",
+  "title": "Childcare Director",
+  "my_next_move": "Y",
+  "occupation_id": "education-and-childcare-administrators-preschool-and-daycare",
+  "slug": "childcare-director",
+  "reason": "spelling variant of another title in this batch: Child Care Director"
+ },
+ {
+  "code": "11-9031.00",
+  "title": "Education Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "education-and-childcare-administrators-preschool-and-daycare",
+  "slug": "education-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9031.00, 21-1012.00, 21-1091.00, 25-9031.00"
+ },
+ {
+  "code": "11-9031.00",
+  "title": "Education Director",
+  "my_next_move": "Y",
+  "occupation_id": "education-and-childcare-administrators-preschool-and-daycare",
+  "slug": "education-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9031.00, 11-9033.00, 11-9039.00"
+ },
+ {
+  "code": "11-9032.00",
+  "title": "Superintendent",
+  "my_next_move": "Y",
+  "occupation_id": "education-administrators-kindergarten-through-secondary",
+  "slug": "superintendent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-9021.00, 11-9032.00, 47-1011.00"
+ },
+ {
+  "code": "11-9033.00",
+  "title": "Registrar",
+  "my_next_move": "Y",
+  "occupation_id": "education-administrators-postsecondary",
+  "slug": "registrar",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9033.00, 11-9199.00, 25-4011.00, 43-4031.00, 43-4171.00, 43-4199.00"
+ },
+ {
+  "code": "11-9041.00",
+  "title": "Engineering Director",
+  "my_next_move": "Y",
+  "occupation_id": "architectural-and-engineering-managers",
+  "slug": "engineering-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9041.00, 17-2199.00"
+ },
+ {
+  "code": "11-9041.00",
+  "title": "Project Manager",
+  "my_next_move": "Y",
+  "occupation_id": "architectural-and-engineering-managers",
+  "slug": "project-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9041.00, 11-9199.00, 15-1299.09"
+ },
+ {
+  "code": "11-9041.01",
+  "title": "Laboratory Manager (Lab Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "biofuels-biodiesel-technology-and-product-development-managers",
+  "slug": "laboratory-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9041.01, 11-9111.00, 11-9121.00, 11-9199.00"
+ },
+ {
+  "code": "11-9051.00",
+  "title": "Food Service Director",
+  "my_next_move": "Y",
+  "occupation_id": "food-service-managers",
+  "slug": "food-service-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "11-9051.00",
+  "title": "Food Service Manager",
+  "my_next_move": "Y",
+  "occupation_id": "food-service-managers",
+  "slug": "food-service-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "11-9051.00",
+  "title": "Restaurant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "food-service-managers",
+  "slug": "restaurant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "11-9071.00",
+  "title": "Casino Manager",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-managers",
+  "slug": "casino-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9071.00, 39-1013.00"
+ },
+ {
+  "code": "11-9071.00",
+  "title": "Casino Shift Manager",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-managers",
+  "slug": "casino-shift-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9071.00, 39-1013.00"
+ },
+ {
+  "code": "11-9071.00",
+  "title": "Slot Manager",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-managers",
+  "slug": "slot-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9071.00, 39-1013.00"
+ },
+ {
+  "code": "11-9071.00",
+  "title": "Table Games Manager",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-managers",
+  "slug": "table-games-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9071.00, 39-1013.00"
+ },
+ {
+  "code": "11-9072.00",
+  "title": "Camp Director",
+  "my_next_move": "Y",
+  "occupation_id": "entertainment-and-recreation-managers-except-gambling",
+  "slug": "camp-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9072.00, 11-9081.00, 11-9199.00, 39-9032.00"
+ },
+ {
+  "code": "11-9072.00",
+  "title": "Events Manager",
+  "my_next_move": "Y",
+  "occupation_id": "entertainment-and-recreation-managers-except-gambling",
+  "slug": "events-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9072.00, 13-1121.00"
+ },
+ {
+  "code": "11-9072.00",
+  "title": "Recreation Director",
+  "my_next_move": "Y",
+  "occupation_id": "entertainment-and-recreation-managers-except-gambling",
+  "slug": "recreation-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9072.00, 39-9032.00"
+ },
+ {
+  "code": "11-9081.00",
+  "title": "Front Office Manager",
+  "my_next_move": "Y",
+  "occupation_id": "lodging-managers",
+  "slug": "front-office-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9081.00, 43-1011.00"
+ },
+ {
+  "code": "11-9111.00",
+  "title": "Health Information Manager (HIM Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-and-health-services-managers",
+  "slug": "health-information-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9111.00, 11-9199.00"
+ },
+ {
+  "code": "11-9121.00",
+  "title": "Environmental Program Manager",
+  "my_next_move": "Y",
+  "occupation_id": "natural-sciences-managers",
+  "slug": "environmental-program-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9121.00, 11-9199.02, 11-9199.11"
+ },
+ {
+  "code": "11-9121.00",
+  "title": "Natural Sciences Manager",
+  "my_next_move": "Y",
+  "occupation_id": "natural-sciences-managers",
+  "slug": "natural-sciences-manager",
+  "reason": "same name as an existing occupation or role: natural-sciences-managers"
+ },
+ {
+  "code": "11-9121.00",
+  "title": "Research and Development Director (R and D Director)",
+  "my_next_move": "Y",
+  "occupation_id": "natural-sciences-managers",
+  "slug": "research-and-development-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9121.00, 11-9199.00"
+ },
+ {
+  "code": "11-9121.01",
+  "title": "Clinical Research Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-research-coordinators",
+  "slug": "clinical-research-coordinator",
+  "reason": "same name as an existing occupation or role: clinical-research-coordinators"
+ },
+ {
+  "code": "11-9121.01",
+  "title": "Clinical Trial Manager",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-research-coordinators",
+  "slug": "clinical-trial-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9121.00, 11-9121.01"
+ },
+ {
+  "code": "11-9121.01",
+  "title": "Research Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-research-coordinators",
+  "slug": "research-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9121.00, 11-9121.01, 19-3022.00, 19-3041.00"
+ },
+ {
+  "code": "11-9131.00",
+  "title": "Distribution Operation Supervisor (SDO)",
+  "my_next_move": "Y",
+  "occupation_id": "postmasters-and-mail-superintendents",
+  "slug": "distribution-operation-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9131.00, 53-1043.00, 55-1019.00"
+ },
+ {
+  "code": "11-9141.00",
+  "title": "Community Manager",
+  "my_next_move": "Y",
+  "occupation_id": "property-real-estate-and-community-association-managers",
+  "slug": "community-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2032.00, 11-2033.00, 11-9141.00"
+ },
+ {
+  "code": "11-9141.00",
+  "title": "Resident Manager",
+  "my_next_move": "Y",
+  "occupation_id": "property-real-estate-and-community-association-managers",
+  "slug": "resident-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9081.00, 11-9141.00"
+ },
+ {
+  "code": "11-9161.00",
+  "title": "Emergency Management Director",
+  "my_next_move": "Y",
+  "occupation_id": "emergency-management-directors",
+  "slug": "emergency-management-director",
+  "reason": "same name as an existing occupation or role: emergency-management-directors"
+ },
+ {
+  "code": "11-9171.00",
+  "title": "Funeral Director",
+  "my_next_move": "Y",
+  "occupation_id": "funeral-home-managers",
+  "slug": "funeral-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9171.00, 39-4021.00, 39-4031.00"
+ },
+ {
+  "code": "11-9171.00",
+  "title": "Funeral Home Manager",
+  "my_next_move": "Y",
+  "occupation_id": "funeral-home-managers",
+  "slug": "funeral-home-manager",
+  "reason": "same name as an existing occupation or role: funeral-home-managers"
+ },
+ {
+  "code": "11-9171.00",
+  "title": "Location Manager",
+  "my_next_move": "Y",
+  "occupation_id": "funeral-home-managers",
+  "slug": "location-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9013.00, 11-9171.00, 13-1199.00"
+ },
+ {
+  "code": "11-9179.01",
+  "title": "Fitness and Wellness Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "fitness-and-wellness-coordinators",
+  "slug": "fitness-and-wellness-coordinator",
+  "reason": "same name as an existing occupation or role: fitness-and-wellness-coordinators"
+ },
+ {
+  "code": "11-9199.01",
+  "title": "Compliance Director",
+  "my_next_move": "Y",
+  "occupation_id": "regulatory-affairs-managers",
+  "slug": "compliance-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.01, 11-9199.02"
+ },
+ {
+  "code": "11-9199.01",
+  "title": "RA Manager (Regulatory Affairs Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "regulatory-affairs-managers",
+  "slug": "ra-manager",
+  "reason": "same name as an existing occupation or role: regulatory-affairs-managers"
+ },
+ {
+  "code": "11-9199.02",
+  "title": "Compliance Director",
+  "my_next_move": "Y",
+  "occupation_id": "compliance-managers",
+  "slug": "compliance-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.01, 11-9199.02"
+ },
+ {
+  "code": "11-9199.02",
+  "title": "Compliance Manager",
+  "my_next_move": "Y",
+  "occupation_id": "compliance-managers",
+  "slug": "compliance-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.02, 47-4011.00"
+ },
+ {
+  "code": "11-9199.02",
+  "title": "Environmental Program Manager",
+  "my_next_move": "Y",
+  "occupation_id": "compliance-managers",
+  "slug": "environmental-program-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9121.00, 11-9199.02, 11-9199.11"
+ },
+ {
+  "code": "11-9199.08",
+  "title": "Asset Protection Manager",
+  "my_next_move": "Y",
+  "occupation_id": "loss-prevention-managers",
+  "slug": "asset-protection-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.08, 33-9099.02"
+ },
+ {
+  "code": "11-9199.08",
+  "title": "Loss Prevention Manager",
+  "my_next_move": "Y",
+  "occupation_id": "loss-prevention-managers",
+  "slug": "loss-prevention-manager",
+  "reason": "same name as an existing occupation or role: loss-prevention-managers"
+ },
+ {
+  "code": "11-9199.09",
+  "title": "Site Manager",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-operations-managers",
+  "slug": "site-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9021.00, 11-9199.09"
+ },
+ {
+  "code": "11-9199.10",
+  "title": "Business Development Director",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-development-managers",
+  "slug": "business-development-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2021.00, 11-2022.00, 11-2032.00, 11-9199.10"
+ },
+ {
+  "code": "11-9199.10",
+  "title": "Business Development Manager",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-development-managers",
+  "slug": "business-development-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2021.00, 11-2022.00, 11-9199.10"
+ },
+ {
+  "code": "11-9199.10",
+  "title": "Development Director",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-development-managers",
+  "slug": "development-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2033.00, 11-3131.00, 11-9199.10, 25-9031.00"
+ },
+ {
+  "code": "11-9199.10",
+  "title": "Development Manager",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-development-managers",
+  "slug": "development-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3021.00, 11-9199.10, 13-1151.00"
+ },
+ {
+  "code": "11-9199.11",
+  "title": "Environmental Program Manager",
+  "my_next_move": "Y",
+  "occupation_id": "brownfield-redevelopment-specialists-and-site-managers",
+  "slug": "environmental-program-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9121.00, 11-9199.02, 11-9199.11"
+ },
+ {
+  "code": "13-1011.00",
+  "title": "Booking Agent",
+  "my_next_move": "Y",
+  "occupation_id": "agents-and-business-managers-of-artists-performers-and-athletes",
+  "slug": "booking-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1011.00, 41-3041.00, 43-4181.00"
+ },
+ {
+  "code": "13-1011.00",
+  "title": "Talent Agent",
+  "my_next_move": "Y",
+  "occupation_id": "agents-and-business-managers-of-artists-performers-and-athletes",
+  "slug": "talent-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1011.00, 27-2012.04"
+ },
+ {
+  "code": "13-1021.00",
+  "title": "Buyer",
+  "my_next_move": "Y",
+  "occupation_id": "buyers-and-purchasing-agents-farm-products",
+  "slug": "buyer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1022.00, 13-1023.00, 41-3031.00, 43-3061.00"
+ },
+ {
+  "code": "13-1021.00",
+  "title": "Purchasing Agent",
+  "my_next_move": "Y",
+  "occupation_id": "buyers-and-purchasing-agents-farm-products",
+  "slug": "purchasing-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1023.00"
+ },
+ {
+  "code": "13-1022.00",
+  "title": "Buyer",
+  "my_next_move": "Y",
+  "occupation_id": "wholesale-and-retail-buyers-except-farm-products",
+  "slug": "buyer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1022.00, 13-1023.00, 41-3031.00, 43-3061.00"
+ },
+ {
+  "code": "13-1023.00",
+  "title": "Buyer",
+  "my_next_move": "Y",
+  "occupation_id": "purchasing-agents-except-wholesale-retail-and-farm-products",
+  "slug": "buyer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1022.00, 13-1023.00, 41-3031.00, 43-3061.00"
+ },
+ {
+  "code": "13-1023.00",
+  "title": "Procurement Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "purchasing-agents-except-wholesale-retail-and-farm-products",
+  "slug": "procurement-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1023.00, 13-1081.02, 43-3061.00"
+ },
+ {
+  "code": "13-1023.00",
+  "title": "Purchasing Agent",
+  "my_next_move": "Y",
+  "occupation_id": "purchasing-agents-except-wholesale-retail-and-farm-products",
+  "slug": "purchasing-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1023.00"
+ },
+ {
+  "code": "13-1031.00",
+  "title": "Claims Adjuster",
+  "my_next_move": "Y",
+  "occupation_id": "claims-adjusters-examiners-and-investigators",
+  "slug": "claims-adjuster",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "13-1031.00",
+  "title": "Claims Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "claims-adjusters-examiners-and-investigators",
+  "slug": "claims-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1031.00, 43-9041.00"
+ },
+ {
+  "code": "13-1031.00",
+  "title": "Claims Representative",
+  "my_next_move": "Y",
+  "occupation_id": "claims-adjusters-examiners-and-investigators",
+  "slug": "claims-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1031.00, 43-9041.00"
+ },
+ {
+  "code": "13-1032.00",
+  "title": "Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "insurance-appraisers-auto-damage",
+  "slug": "appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1032.00, 13-2022.00, 13-2023.00, 41-9099.00, 51-9071.00"
+ },
+ {
+  "code": "13-1041.00",
+  "title": "Motor Vehicle Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "compliance-officers",
+  "slug": "motor-vehicle-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.00, 43-4031.00"
+ },
+ {
+  "code": "13-1041.01",
+  "title": "Enforcement Officer",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-compliance-inspectors",
+  "slug": "enforcement-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.01, 33-3041.00, 33-3051.00"
+ },
+ {
+  "code": "13-1041.01",
+  "title": "Environmental Protection Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-compliance-inspectors",
+  "slug": "environmental-protection-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.01, 19-2041.00, 19-2041.03"
+ },
+ {
+  "code": "13-1041.03",
+  "title": "Equal Employment Opportunity Officer (EEO Officer)",
+  "my_next_move": "Y",
+  "occupation_id": "equal-opportunity-representatives-and-officers",
+  "slug": "equal-employment-opportunity-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.00, 13-1041.03"
+ },
+ {
+  "code": "13-1041.04",
+  "title": "Housing Inspector",
+  "my_next_move": "Y",
+  "occupation_id": "government-property-inspectors-and-investigators",
+  "slug": "housing-inspector",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.04, 47-4011.00"
+ },
+ {
+  "code": "13-1041.04",
+  "title": "Quality Assurance Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "government-property-inspectors-and-investigators",
+  "slug": "quality-assurance-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.04, 13-1041.07, 15-1253.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "13-1041.06",
+  "title": "Coroner",
+  "my_next_move": "Y",
+  "occupation_id": "coroners",
+  "slug": "coroner",
+  "reason": "same name as an existing occupation or role: coroners"
+ },
+ {
+  "code": "13-1041.06",
+  "title": "Medical Examiner",
+  "my_next_move": "Y",
+  "occupation_id": "coroners",
+  "slug": "medical-examiner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.06, 29-1229.00, 29-1299.00"
+ },
+ {
+  "code": "13-1041.08",
+  "title": "Broker",
+  "my_next_move": "Y",
+  "occupation_id": "customs-brokers",
+  "slug": "broker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.08, 41-3031.00, 41-9021.00"
+ },
+ {
+  "code": "13-1041.08",
+  "title": "CCS (Certified Customs Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "customs-brokers",
+  "slug": "ccs",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.08, 29-2011.01, 33-3051.04"
+ },
+ {
+  "code": "13-1041.08",
+  "title": "LCB (Licensed Customs Broker)",
+  "my_next_move": "Y",
+  "occupation_id": "customs-brokers",
+  "slug": "lcb",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.08, 13-1199.00"
+ },
+ {
+  "code": "13-1051.00",
+  "title": "Cost Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "cost-estimators",
+  "slug": "cost-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1051.00, 13-2031.00"
+ },
+ {
+  "code": "13-1051.00",
+  "title": "Cost Estimator",
+  "my_next_move": "Y",
+  "occupation_id": "cost-estimators",
+  "slug": "cost-estimator",
+  "reason": "same name as an existing occupation or role: cost-estimators"
+ },
+ {
+  "code": "13-1051.00",
+  "title": "Estimator",
+  "my_next_move": "Y",
+  "occupation_id": "cost-estimators",
+  "slug": "estimator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1032.00, 13-1051.00, 51-9061.00"
+ },
+ {
+  "code": "13-1071.00",
+  "title": "HR Coordinator (Human Resources Coordinator)",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-specialists",
+  "slug": "hr-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3121.00, 13-1071.00, 43-3051.00"
+ },
+ {
+  "code": "13-1071.00",
+  "title": "Human Resources Specialist (HR Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-specialists",
+  "slug": "human-resources-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1071.00, 13-1075.00, 43-3051.00"
+ },
+ {
+  "code": "13-1075.00",
+  "title": "Business Agent",
+  "my_next_move": "Y",
+  "occupation_id": "labor-relations-specialists",
+  "slug": "business-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1011.00, 13-1075.00, 13-1199.00"
+ },
+ {
+  "code": "13-1075.00",
+  "title": "Business Representative",
+  "my_next_move": "Y",
+  "occupation_id": "labor-relations-specialists",
+  "slug": "business-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1075.00, 21-1019.00, 21-1099.00"
+ },
+ {
+  "code": "13-1075.00",
+  "title": "Labor Relations Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "labor-relations-specialists",
+  "slug": "labor-relations-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1075.00, 13-1199.00"
+ },
+ {
+  "code": "13-1081.00",
+  "title": "Logistician",
+  "my_next_move": "Y",
+  "occupation_id": "logisticians",
+  "slug": "logistician",
+  "reason": "same name as an existing occupation or role: logisticians"
+ },
+ {
+  "code": "13-1081.00",
+  "title": "Production Planner",
+  "my_next_move": "Y",
+  "occupation_id": "logisticians",
+  "slug": "production-planner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.00, 43-5061.00, 51-9199.00"
+ },
+ {
+  "code": "13-1081.00",
+  "title": "Supply Management Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "logisticians",
+  "slug": "supply-management-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.00, 13-1081.02"
+ },
+ {
+  "code": "13-1081.01",
+  "title": "Logistics Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "logistics-engineers",
+  "slug": "logistics-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 17-2112.00"
+ },
+ {
+  "code": "13-1081.01",
+  "title": "Reliability Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "logistics-engineers",
+  "slug": "reliability-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1299.08, 17-2112.02, 17-2141.00, 17-2199.00"
+ },
+ {
+  "code": "13-1081.01",
+  "title": "Systems Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "logistics-engineers",
+  "slug": "systems-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.00, 15-1244.00, 15-1252.00, 15-1299.05, 15-1299.08, 17-2072.01, 17-2112.00, 17-2112.02, 17-2141.00, 17-2161.00, 17-2199.05, 17-2199.06"
+ },
+ {
+  "code": "13-1081.02",
+  "title": "Logistics Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "logistics-analysts",
+  "slug": "logistics-analyst",
+  "reason": "same name as an existing occupation or role: logistics-analysts"
+ },
+ {
+  "code": "13-1081.02",
+  "title": "Transportation Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "logistics-analysts",
+  "slug": "transportation-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.02, 17-2051.01, 19-3099.01, 53-6041.00"
+ },
+ {
+  "code": "13-1111.00",
+  "title": "Business Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "management-analysts",
+  "slug": "business-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1111.00, 15-2031.00, 15-2051.01"
+ },
+ {
+  "code": "13-1111.00",
+  "title": "Business Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "management-analysts",
+  "slug": "business-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1111.00, 13-1199.04, 15-1299.00, 15-2051.01"
+ },
+ {
+  "code": "13-1111.00",
+  "title": "Management Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "management-analysts",
+  "slug": "management-analyst",
+  "reason": "same name as an existing occupation or role: management-analysts"
+ },
+ {
+  "code": "13-1111.00",
+  "title": "Management Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "management-analysts",
+  "slug": "management-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1111.00, 19-3032.00"
+ },
+ {
+  "code": "13-1121.00",
+  "title": "Convention Services Manager (CSM)",
+  "my_next_move": "Y",
+  "occupation_id": "meeting-convention-and-event-planners",
+  "slug": "convention-services-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1121.00, 39-1013.00"
+ },
+ {
+  "code": "13-1121.00",
+  "title": "Events Manager",
+  "my_next_move": "Y",
+  "occupation_id": "meeting-convention-and-event-planners",
+  "slug": "events-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9072.00, 13-1121.00"
+ },
+ {
+  "code": "13-1151.00",
+  "title": "Training Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "training-and-development-specialists",
+  "slug": "training-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1151.00, 19-3032.00"
+ },
+ {
+  "code": "13-1199.05",
+  "title": "Sustainability Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "sustainability-specialists",
+  "slug": "sustainability-specialist",
+  "reason": "same name as an existing occupation or role: sustainability-specialists"
+ },
+ {
+  "code": "13-1199.07",
+  "title": "Security Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "security-management-specialists",
+  "slug": "security-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.07, 13-2051.00, 13-2054.00, 15-1212.00, 15-1299.05, 15-1299.06, 33-3021.06, 33-9021.00"
+ },
+ {
+  "code": "13-1199.07",
+  "title": "Security Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "security-management-specialists",
+  "slug": "security-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.07, 13-2051.00, 13-2052.00, 13-2054.00, 15-1212.00, 15-1299.00, 15-1299.04, 33-9021.00"
+ },
+ {
+  "code": "13-1199.07",
+  "title": "Security Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "security-management-specialists",
+  "slug": "security-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 13-1199.07, 15-1212.00, 33-9032.00, 33-9099.02"
+ },
+ {
+  "code": "13-2011.00",
+  "title": "CPA (Certified Public Accountant)",
+  "my_next_move": "Y",
+  "occupation_id": "accountants-and-auditors",
+  "slug": "cpa",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2011.00, 13-2082.00"
+ },
+ {
+  "code": "13-2011.00",
+  "title": "Internal Auditor",
+  "my_next_move": "Y",
+  "occupation_id": "accountants-and-auditors",
+  "slug": "internal-auditor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2011.00, 13-2061.00"
+ },
+ {
+  "code": "13-2022.00",
+  "title": "Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "appraisers-of-personal-and-business-property",
+  "slug": "appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1032.00, 13-2022.00, 13-2023.00, 41-9099.00, 51-9071.00"
+ },
+ {
+  "code": "13-2022.00",
+  "title": "Art Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "appraisers-of-personal-and-business-property",
+  "slug": "art-appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2022.00, 27-1019.00"
+ },
+ {
+  "code": "13-2022.00",
+  "title": "Jewelry Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "appraisers-of-personal-and-business-property",
+  "slug": "jewelry-appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2022.00, 51-9071.00"
+ },
+ {
+  "code": "13-2022.00",
+  "title": "Personal Property Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "appraisers-of-personal-and-business-property",
+  "slug": "personal-property-appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2022.00, 13-2023.00"
+ },
+ {
+  "code": "13-2023.00",
+  "title": "Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "appraisers-and-assessors-of-real-estate",
+  "slug": "appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1032.00, 13-2022.00, 13-2023.00, 41-9099.00, 51-9071.00"
+ },
+ {
+  "code": "13-2023.00",
+  "title": "Commercial Appraiser",
+  "my_next_move": "Y",
+  "occupation_id": "appraisers-and-assessors-of-real-estate",
+  "slug": "commercial-appraiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2022.00, 13-2023.00"
+ },
+ {
+  "code": "13-2031.00",
+  "title": "Budget Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "budget-analysts",
+  "slug": "budget-analyst",
+  "reason": "same name as an existing occupation or role: budget-analysts"
+ },
+ {
+  "code": "13-2041.00",
+  "title": "Credit Administrator",
+  "my_next_move": "Y",
+  "occupation_id": "credit-analysts",
+  "slug": "credit-administrator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2041.00, 43-4041.00"
+ },
+ {
+  "code": "13-2041.00",
+  "title": "Credit Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "credit-analysts",
+  "slug": "credit-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2041.00, 43-4041.00"
+ },
+ {
+  "code": "13-2041.00",
+  "title": "Credit Officer",
+  "my_next_move": "Y",
+  "occupation_id": "credit-analysts",
+  "slug": "credit-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2041.00, 43-4041.00"
+ },
+ {
+  "code": "13-2041.00",
+  "title": "Credit Representative",
+  "my_next_move": "Y",
+  "occupation_id": "credit-analysts",
+  "slug": "credit-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2041.00, 13-2071.00, 43-4041.00"
+ },
+ {
+  "code": "13-2051.00",
+  "title": "Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "financial-and-investment-analysts",
+  "slug": "analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1051.00, 13-2051.00, 13-2054.00, 13-2099.01, 15-2051.02, 33-3021.06, 55-1019.00"
+ },
+ {
+  "code": "13-2051.00",
+  "title": "Financial Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "financial-and-investment-analysts",
+  "slug": "financial-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2051.00, 13-2099.01, 15-2041.00"
+ },
+ {
+  "code": "13-2051.00",
+  "title": "Securities Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "financial-and-investment-analysts",
+  "slug": "securities-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.07, 13-2051.00, 13-2054.00, 15-1212.00, 15-1299.05, 15-1299.06, 33-3021.06, 33-9021.00"
+ },
+ {
+  "code": "13-2052.00",
+  "title": "Financial Advisor",
+  "my_next_move": "Y",
+  "occupation_id": "personal-financial-advisors",
+  "slug": "financial-advisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2052.00, 41-3031.00"
+ },
+ {
+  "code": "13-2052.00",
+  "title": "Financial Planner",
+  "my_next_move": "Y",
+  "occupation_id": "personal-financial-advisors",
+  "slug": "financial-planner",
+  "reason": "spelling variant of another title in this batch: Certified Financial Planner (CFP)"
+ },
+ {
+  "code": "13-2052.00",
+  "title": "Portfolio Manager",
+  "my_next_move": "Y",
+  "occupation_id": "personal-financial-advisors",
+  "slug": "portfolio-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.03, 13-2051.00, 13-2052.00, 13-2072.00, 13-2099.01"
+ },
+ {
+  "code": "13-2053.00",
+  "title": "Underwriter",
+  "my_next_move": "Y",
+  "occupation_id": "insurance-underwriters",
+  "slug": "underwriter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2053.00, 13-2072.00"
+ },
+ {
+  "code": "13-2054.00",
+  "title": "Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "financial-risk-specialists",
+  "slug": "analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1051.00, 13-2051.00, 13-2054.00, 13-2099.01, 15-2051.02, 33-3021.06, 55-1019.00"
+ },
+ {
+  "code": "13-2054.00",
+  "title": "Risk Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "financial-risk-specialists",
+  "slug": "risk-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2054.00, 15-2031.00, 19-5011.00"
+ },
+ {
+  "code": "13-2054.00",
+  "title": "Securities Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "financial-risk-specialists",
+  "slug": "securities-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.07, 13-2051.00, 13-2054.00, 15-1212.00, 15-1299.05, 15-1299.06, 33-3021.06, 33-9021.00"
+ },
+ {
+  "code": "13-2071.00",
+  "title": "Certified Credit Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "credit-counselors",
+  "slug": "certified-credit-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2052.00, 13-2071.00"
+ },
+ {
+  "code": "13-2071.00",
+  "title": "Housing Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "credit-counselors",
+  "slug": "housing-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2071.00, 21-1019.00, 43-4061.00"
+ },
+ {
+  "code": "13-2072.00",
+  "title": "Financial Aid Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "loan-officers",
+  "slug": "financial-aid-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2071.00, 13-2072.00"
+ },
+ {
+  "code": "13-2072.00",
+  "title": "Loan Officer",
+  "my_next_move": "Y",
+  "occupation_id": "loan-officers",
+  "slug": "loan-officer",
+  "reason": "same name as an existing occupation or role: loan-officers"
+ },
+ {
+  "code": "13-2082.00",
+  "title": "CPA (Certified Public Accountant)",
+  "my_next_move": "Y",
+  "occupation_id": "tax-preparers",
+  "slug": "cpa",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2011.00, 13-2082.00"
+ },
+ {
+  "code": "13-2082.00",
+  "title": "Tax Preparer",
+  "my_next_move": "Y",
+  "occupation_id": "tax-preparers",
+  "slug": "tax-preparer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2081.00, 13-2082.00"
+ },
+ {
+  "code": "13-2099.01",
+  "title": "Portfolio Manager",
+  "my_next_move": "Y",
+  "occupation_id": "financial-quantitative-analysts",
+  "slug": "portfolio-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.03, 13-2051.00, 13-2052.00, 13-2072.00, 13-2099.01"
+ },
+ {
+  "code": "13-2099.04",
+  "title": "Certified Fraud Examiner (CFE)",
+  "my_next_move": "Y",
+  "occupation_id": "fraud-examiners-investigators-and-analysts",
+  "slug": "certified-fraud-examiner",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "13-2099.04",
+  "title": "Financial Crimes Investigator",
+  "my_next_move": "Y",
+  "occupation_id": "fraud-examiners-investigators-and-analysts",
+  "slug": "financial-crimes-investigator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2061.00, 13-2099.04, 33-3021.00"
+ },
+ {
+  "code": "13-2099.04",
+  "title": "Special Investigations Unit Investigator (SIU Investigator)",
+  "my_next_move": "Y",
+  "occupation_id": "fraud-examiners-investigators-and-analysts",
+  "slug": "special-investigations-unit-investigator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2099.04, 33-3021.00"
+ },
+ {
+  "code": "19-1011.00",
+  "title": "Animal Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "animal-scientists",
+  "slug": "animal-scientist",
+  "reason": "same name as an existing occupation or role: animal-scientists"
+ },
+ {
+  "code": "19-1011.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "animal-scientists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-1013.00",
+  "title": "Agronomist",
+  "my_next_move": "Y",
+  "occupation_id": "soil-and-plant-scientists",
+  "slug": "agronomist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-4012.01"
+ },
+ {
+  "code": "19-1013.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "soil-and-plant-scientists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-1013.00",
+  "title": "Research Soil Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "soil-and-plant-scientists",
+  "slug": "research-soil-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-1031.00"
+ },
+ {
+  "code": "19-1013.00",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "soil-and-plant-scientists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-1021.00",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "biochemists-and-biophysicists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-1022.00",
+  "title": "Bacteriologist",
+  "my_next_move": "Y",
+  "occupation_id": "microbiologists",
+  "slug": "bacteriologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1011.00, 19-1022.00"
+ },
+ {
+  "code": "19-1022.00",
+  "title": "Clinical Laboratory Scientist (Clinical Lab Scientist)",
+  "my_next_move": "Y",
+  "occupation_id": "microbiologists",
+  "slug": "clinical-laboratory-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1021.00, 19-1022.00, 19-1029.04, 19-1041.00, 19-1042.00, 29-2011.00"
+ },
+ {
+  "code": "19-1022.00",
+  "title": "Microbiologist",
+  "my_next_move": "Y",
+  "occupation_id": "microbiologists",
+  "slug": "microbiologist",
+  "reason": "same name as an existing occupation or role: microbiologists"
+ },
+ {
+  "code": "19-1023.00",
+  "title": "Fisheries Biologist",
+  "my_next_move": "Y",
+  "occupation_id": "zoologists-and-wildlife-biologists",
+  "slug": "fisheries-biologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1023.00, 19-1029.04"
+ },
+ {
+  "code": "19-1029.01",
+  "title": "Research Associate",
+  "my_next_move": "Y",
+  "occupation_id": "bioinformatics-scientists",
+  "slug": "research-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-3022.00, 19-3041.00, 19-3093.00, 19-4021.00, 19-4043.00, 19-4061.00, 19-4099.03, 43-9111.00"
+ },
+ {
+  "code": "19-1029.01",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "bioinformatics-scientists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-1029.02",
+  "title": "Molecular Biologist",
+  "my_next_move": "Y",
+  "occupation_id": "molecular-and-cellular-biologists",
+  "slug": "molecular-biologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1021.00, 19-1029.02"
+ },
+ {
+  "code": "19-1029.02",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "molecular-and-cellular-biologists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-1029.03",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "geneticists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-1029.03",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "geneticists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-1029.04",
+  "title": "Biologist",
+  "my_next_move": "Y",
+  "occupation_id": "biologists",
+  "slug": "biologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1029.00, 19-1029.02, 19-1029.04"
+ },
+ {
+  "code": "19-1029.04",
+  "title": "Botanist",
+  "my_next_move": "Y",
+  "occupation_id": "biologists",
+  "slug": "botanist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-1029.00, 19-1029.04"
+ },
+ {
+  "code": "19-1029.04",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "biologists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-1031.00",
+  "title": "Conservationist",
+  "my_next_move": "Y",
+  "occupation_id": "conservation-scientists",
+  "slug": "conservationist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.00, 19-1031.02"
+ },
+ {
+  "code": "19-1031.00",
+  "title": "Research Soil Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "conservation-scientists",
+  "slug": "research-soil-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-1031.00"
+ },
+ {
+  "code": "19-1031.02",
+  "title": "Conservationist",
+  "my_next_move": "Y",
+  "occupation_id": "range-managers",
+  "slug": "conservationist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.00, 19-1031.02"
+ },
+ {
+  "code": "19-1031.02",
+  "title": "Natural Resource Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "range-managers",
+  "slug": "natural-resource-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.00, 19-1031.02, 19-2041.00, 19-3011.01, 19-3092.00, 45-4011.00"
+ },
+ {
+  "code": "19-1031.03",
+  "title": "Park Guide",
+  "my_next_move": "Y",
+  "occupation_id": "park-naturalists",
+  "slug": "park-guide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.03, 39-7011.00"
+ },
+ {
+  "code": "19-1031.03",
+  "title": "Park Ranger",
+  "my_next_move": "Y",
+  "occupation_id": "park-naturalists",
+  "slug": "park-ranger",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.03, 33-9092.00, 33-9099.00"
+ },
+ {
+  "code": "19-1041.00",
+  "title": "Epidemiologist",
+  "my_next_move": "Y",
+  "occupation_id": "epidemiologists",
+  "slug": "epidemiologist",
+  "reason": "same name as an existing occupation or role: epidemiologists"
+ },
+ {
+  "code": "19-1042.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-scientists-except-epidemiologists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-1042.00",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-scientists-except-epidemiologists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-2011.00",
+  "title": "Astronomer",
+  "my_next_move": "Y",
+  "occupation_id": "astronomers",
+  "slug": "astronomer",
+  "reason": "same name as an existing occupation or role: astronomers"
+ },
+ {
+  "code": "19-2011.00",
+  "title": "Astrophysicist",
+  "my_next_move": "Y",
+  "occupation_id": "astronomers",
+  "slug": "astrophysicist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-2011.00, 19-2012.00"
+ },
+ {
+  "code": "19-2012.00",
+  "title": "Astrophysicist",
+  "my_next_move": "Y",
+  "occupation_id": "physicists",
+  "slug": "astrophysicist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-2011.00, 19-2012.00"
+ },
+ {
+  "code": "19-2012.00",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "physicists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-2021.00",
+  "title": "General Forecaster",
+  "my_next_move": "Y",
+  "occupation_id": "atmospheric-and-space-scientists",
+  "slug": "general-forecaster",
+  "reason": "spelling variant of another title in this batch: Forecaster"
+ },
+ {
+  "code": "19-2031.00",
+  "title": "Chemist",
+  "my_next_move": "Y",
+  "occupation_id": "chemists",
+  "slug": "chemist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1021.00, 19-2031.00"
+ },
+ {
+  "code": "19-2031.00",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "chemists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-2032.00",
+  "title": "Materials Research Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "materials-scientists",
+  "slug": "materials-research-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2131.00, 19-2032.00"
+ },
+ {
+  "code": "19-2032.00",
+  "title": "Materials Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "materials-scientists",
+  "slug": "materials-scientist",
+  "reason": "same name as an existing occupation or role: materials-scientists"
+ },
+ {
+  "code": "19-2032.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "materials-scientists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-2032.00",
+  "title": "Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "materials-scientists",
+  "slug": "scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2041.00, 19-1011.00, 19-1012.00, 19-1013.00, 19-1021.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2012.00, 19-2031.00, 19-2032.00, 19-2099.01, 19-3092.00"
+ },
+ {
+  "code": "19-2041.00",
+  "title": "Environmental Protection Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-scientists-and-specialists-including-health",
+  "slug": "environmental-protection-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.01, 19-2041.00, 19-2041.03"
+ },
+ {
+  "code": "19-2041.00",
+  "title": "Environmental Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-scientists-and-specialists-including-health",
+  "slug": "environmental-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2081.00, 19-2041.00"
+ },
+ {
+  "code": "19-2041.00",
+  "title": "Environmental Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-scientists-and-specialists-including-health",
+  "slug": "environmental-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.00, 19-2041.00"
+ },
+ {
+  "code": "19-2041.01",
+  "title": "Policy Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "climate-change-policy-analysts",
+  "slug": "policy-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-2041.01, 19-3041.00, 19-3094.00, 43-9041.00"
+ },
+ {
+  "code": "19-2041.02",
+  "title": "Restoration Ecologist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-restoration-planners",
+  "slug": "restoration-ecologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1031.00, 19-2041.02"
+ },
+ {
+  "code": "19-2041.03",
+  "title": "Environmental Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-ecologists",
+  "slug": "environmental-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2081.00, 19-1031.00, 19-2041.00, 19-2041.03"
+ },
+ {
+  "code": "19-2041.03",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-ecologists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-2042.00",
+  "title": "Geologist",
+  "my_next_move": "Y",
+  "occupation_id": "geoscientists-except-hydrologists-and-geographers",
+  "slug": "geologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-2042.00, 19-4043.00"
+ },
+ {
+  "code": "19-2099.01",
+  "title": "Image Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "remote-sensing-scientists-and-technologists",
+  "slug": "image-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-2099.01, 19-4099.03"
+ },
+ {
+  "code": "19-3011.00",
+  "title": "Economist",
+  "my_next_move": "Y",
+  "occupation_id": "economists",
+  "slug": "economist",
+  "reason": "same name as an existing occupation or role: economists"
+ },
+ {
+  "code": "19-3011.01",
+  "title": "Environmental Economist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-economists",
+  "slug": "environmental-economist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3011.00, 19-3011.01"
+ },
+ {
+  "code": "19-3011.01",
+  "title": "Research Economist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-economists",
+  "slug": "research-economist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3011.00, 19-3011.01"
+ },
+ {
+  "code": "19-3022.00",
+  "title": "Research Associate",
+  "my_next_move": "Y",
+  "occupation_id": "survey-researchers",
+  "slug": "research-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-3022.00, 19-3041.00, 19-3093.00, 19-4021.00, 19-4043.00, 19-4061.00, 19-4099.03, 43-9111.00"
+ },
+ {
+  "code": "19-3022.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "survey-researchers",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-3022.00",
+  "title": "Survey Researcher",
+  "my_next_move": "Y",
+  "occupation_id": "survey-researchers",
+  "slug": "survey-researcher",
+  "reason": "same name as an existing occupation or role: survey-researchers"
+ },
+ {
+  "code": "19-3032.00",
+  "title": "I-O Psychologist (Industrial-Organizational Psychologist)",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-organizational-psychologists",
+  "slug": "i-o-psychologist",
+  "reason": "same name as an existing occupation or role: industrial-organizational-psychologists"
+ },
+ {
+  "code": "19-3032.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-organizational-psychologists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "19-3033.00",
+  "title": "Counseling Psychologist",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-and-counseling-psychologists",
+  "slug": "counseling-psychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 19-3034.00"
+ },
+ {
+  "code": "19-3033.00",
+  "title": "Psychologist",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-and-counseling-psychologists",
+  "slug": "psychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3032.00, 19-3033.00, 19-3039.02, 19-3039.03"
+ },
+ {
+  "code": "19-3033.00",
+  "title": "Psychotherapist",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-and-counseling-psychologists",
+  "slug": "psychotherapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 19-3039.00, 19-3099.00"
+ },
+ {
+  "code": "19-3034.00",
+  "title": "School Psychometrist",
+  "my_next_move": "Y",
+  "occupation_id": "school-psychologists",
+  "slug": "school-psychometrist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 19-3034.00"
+ },
+ {
+  "code": "19-3039.02",
+  "title": "Neuropsychologist",
+  "my_next_move": "Y",
+  "occupation_id": "neuropsychologists",
+  "slug": "neuropsychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3039.00, 19-3039.02"
+ },
+ {
+  "code": "19-3039.02",
+  "title": "Pediatric Neuropsychologist",
+  "my_next_move": "Y",
+  "occupation_id": "neuropsychologists",
+  "slug": "pediatric-neuropsychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3039.02, 19-3039.03"
+ },
+ {
+  "code": "19-3039.02",
+  "title": "Staff Psychologist",
+  "my_next_move": "Y",
+  "occupation_id": "neuropsychologists",
+  "slug": "staff-psychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3032.00, 19-3033.00, 19-3039.02, 19-3039.03"
+ },
+ {
+  "code": "19-3039.03",
+  "title": "Clinical Neuropsychologist",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-neuropsychologists",
+  "slug": "clinical-neuropsychologist",
+  "reason": "same name as an existing occupation or role: clinical-neuropsychologists"
+ },
+ {
+  "code": "19-3039.03",
+  "title": "Pediatric Neuropsychologist",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-neuropsychologists",
+  "slug": "pediatric-neuropsychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3039.02, 19-3039.03"
+ },
+ {
+  "code": "19-3039.03",
+  "title": "Staff Psychologist",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-neuropsychologists",
+  "slug": "staff-psychologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3032.00, 19-3033.00, 19-3039.02, 19-3039.03"
+ },
+ {
+  "code": "19-3041.00",
+  "title": "Demographer",
+  "my_next_move": "Y",
+  "occupation_id": "sociologists",
+  "slug": "demographer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2041.00, 19-3041.00, 19-3099.00"
+ },
+ {
+  "code": "19-3041.00",
+  "title": "Social Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "sociologists",
+  "slug": "social-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3039.00, 19-3041.00, 19-3099.00"
+ },
+ {
+  "code": "19-3041.00",
+  "title": "Sociologist",
+  "my_next_move": "Y",
+  "occupation_id": "sociologists",
+  "slug": "sociologist",
+  "reason": "same name as an existing occupation or role: sociologists"
+ },
+ {
+  "code": "19-3051.00",
+  "title": "Planner",
+  "my_next_move": "Y",
+  "occupation_id": "urban-and-regional-planners",
+  "slug": "planner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.00, 13-1121.00, 17-1011.00, 17-1012.00, 19-3051.00, 19-3099.01"
+ },
+ {
+  "code": "19-3051.00",
+  "title": "Planning Technician",
+  "my_next_move": "Y",
+  "occupation_id": "urban-and-regional-planners",
+  "slug": "planning-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3051.00, 43-5061.00"
+ },
+ {
+  "code": "19-3091.00",
+  "title": "Researcher",
+  "my_next_move": "Y",
+  "occupation_id": "anthropologists-and-archeologists",
+  "slug": "researcher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2021.00, 15-2031.00, 19-1029.02, 19-1042.00, 19-2041.03, 19-3022.00, 19-3091.00, 19-3093.00"
+ },
+ {
+  "code": "19-3092.00",
+  "title": "Geographer",
+  "my_next_move": "Y",
+  "occupation_id": "geographers",
+  "slug": "geographer",
+  "reason": "same name as an existing occupation or role: geographers"
+ },
+ {
+  "code": "19-3092.00",
+  "title": "GIS Coordinator (Geographic Information Systems Coordinator)",
+  "my_next_move": "Y",
+  "occupation_id": "geographers",
+  "slug": "gis-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1299.02, 19-3092.00"
+ },
+ {
+  "code": "19-3092.00",
+  "title": "GIS Geographer (Geographic Information Systems Geographer)",
+  "my_next_move": "Y",
+  "occupation_id": "geographers",
+  "slug": "gis-geographer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1299.02, 19-3092.00"
+ },
+ {
+  "code": "19-3093.00",
+  "title": "Collections Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "historians",
+  "slug": "collections-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2081.00, 19-3093.00, 43-3011.00"
+ },
+ {
+  "code": "19-3093.00",
+  "title": "Historian",
+  "my_next_move": "Y",
+  "occupation_id": "historians",
+  "slug": "historian",
+  "reason": "same name as an existing occupation or role: historians"
+ },
+ {
+  "code": "19-3093.00",
+  "title": "Historical Interpreter",
+  "my_next_move": "Y",
+  "occupation_id": "historians",
+  "slug": "historical-interpreter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3093.00, 39-7011.00"
+ },
+ {
+  "code": "19-3093.00",
+  "title": "Researcher",
+  "my_next_move": "Y",
+  "occupation_id": "historians",
+  "slug": "researcher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2021.00, 15-2031.00, 19-1029.02, 19-1042.00, 19-2041.03, 19-3022.00, 19-3091.00, 19-3093.00"
+ },
+ {
+  "code": "19-3099.01",
+  "title": "Planner",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-planners",
+  "slug": "planner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.00, 13-1121.00, 17-1011.00, 17-1012.00, 19-3051.00, 19-3099.01"
+ },
+ {
+  "code": "19-3099.01",
+  "title": "Transportation Planner",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-planners",
+  "slug": "transportation-planner",
+  "reason": "same name as an existing occupation or role: transportation-planners"
+ },
+ {
+  "code": "19-4012.00",
+  "title": "Agricultural Technician (Agricultural Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-technicians",
+  "slug": "agricultural-technician",
+  "reason": "same name as an existing occupation or role: agricultural-technicians"
+ },
+ {
+  "code": "19-4012.00",
+  "title": "Seed Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-technicians",
+  "slug": "seed-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4012.00, 19-4013.00"
+ },
+ {
+  "code": "19-4012.01",
+  "title": "Agronomist",
+  "my_next_move": "Y",
+  "occupation_id": "precision-agriculture-technicians",
+  "slug": "agronomist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-4012.01"
+ },
+ {
+  "code": "19-4012.01",
+  "title": "Precision Agronomist",
+  "my_next_move": "Y",
+  "occupation_id": "precision-agriculture-technicians",
+  "slug": "precision-agronomist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-4012.01"
+ },
+ {
+  "code": "19-4013.00",
+  "title": "Laboratory Technician (Lab Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "food-science-technicians",
+  "slug": "laboratory-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.01, 17-3027.01, 17-3029.00, 19-4012.00, 19-4013.00, 19-4031.00, 19-4042.00, 19-4043.00, 19-4099.00, 19-4099.01, 29-2011.00, 29-2012.00, 29-2031.00, 45-2041.00, 51-9081.00, 51-9082.00, 51-9083.00, 51-9151.00"
+ },
+ {
+  "code": "19-4013.00",
+  "title": "QC Tech (Quality Control Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "food-science-technicians",
+  "slug": "qc-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4013.00, 19-4031.00, 19-4043.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "19-4013.00",
+  "title": "Quality Assurance Analyst (QA Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "food-science-technicians",
+  "slug": "quality-assurance-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1253.00, 19-4013.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "19-4021.00",
+  "title": "Biological Science Technician (Biological Science Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "biological-technicians",
+  "slug": "biological-science-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 19-4021.00"
+ },
+ {
+  "code": "19-4021.00",
+  "title": "Research Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "biological-technicians",
+  "slug": "research-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 17-3029.00, 19-4021.00, 19-4061.00, 19-4099.00, 25-9044.00, 43-9111.00"
+ },
+ {
+  "code": "19-4021.00",
+  "title": "Research Associate",
+  "my_next_move": "Y",
+  "occupation_id": "biological-technicians",
+  "slug": "research-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-3022.00, 19-3041.00, 19-3093.00, 19-4021.00, 19-4043.00, 19-4061.00, 19-4099.03, 43-9111.00"
+ },
+ {
+  "code": "19-4031.00",
+  "title": "Chemical Technician",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-technicians",
+  "slug": "chemical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4031.00, 51-9011.00"
+ },
+ {
+  "code": "19-4031.00",
+  "title": "Laboratory Analyst (Lab Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-technicians",
+  "slug": "laboratory-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4031.00, 19-4099.01"
+ },
+ {
+  "code": "19-4031.00",
+  "title": "Laboratory Technician (Lab Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-technicians",
+  "slug": "laboratory-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.01, 17-3027.01, 17-3029.00, 19-4012.00, 19-4013.00, 19-4031.00, 19-4042.00, 19-4043.00, 19-4099.00, 19-4099.01, 29-2011.00, 29-2012.00, 29-2031.00, 45-2041.00, 51-9081.00, 51-9082.00, 51-9083.00, 51-9151.00"
+ },
+ {
+  "code": "19-4031.00",
+  "title": "Quality Control Technician (QC Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-technicians",
+  "slug": "quality-control-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4013.00, 19-4031.00, 19-4043.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "19-4042.00",
+  "title": "Environmental Technician (Environmental Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-science-and-protection-technicians-including-health",
+  "slug": "environmental-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3025.00, 19-4021.00, 19-4042.00"
+ },
+ {
+  "code": "19-4042.00",
+  "title": "Sanitarian",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-science-and-protection-technicians-including-health",
+  "slug": "sanitarian",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4042.00, 19-5011.00"
+ },
+ {
+  "code": "19-4043.00",
+  "title": "Geological Technician",
+  "my_next_move": "Y",
+  "occupation_id": "geological-technicians-except-hydrologic-technicians",
+  "slug": "geological-technician",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "19-4051.00",
+  "title": "Licensed Nuclear Operator",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-technicians",
+  "slug": "licensed-nuclear-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4051.00, 51-8011.00"
+ },
+ {
+  "code": "19-4051.00",
+  "title": "Operations Technician",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-technicians",
+  "slug": "operations-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.00, 19-4051.00, 27-4011.00, 27-4012.00, 27-4031.00, 49-9099.01, 51-8013.03, 53-7072.00"
+ },
+ {
+  "code": "19-4051.02",
+  "title": "Radiation Protection Specialist (RP Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-monitoring-technicians",
+  "slug": "radiation-protection-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4051.02, 19-5011.00"
+ },
+ {
+  "code": "19-4051.02",
+  "title": "Radiation Protection Technician (RPT)",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-monitoring-technicians",
+  "slug": "radiation-protection-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4051.00, 19-4051.02, 29-1123.00, 31-9097.00"
+ },
+ {
+  "code": "19-4051.02",
+  "title": "Radiochemical Technician",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-monitoring-technicians",
+  "slug": "radiochemical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4051.00, 19-4051.02"
+ },
+ {
+  "code": "19-4061.00",
+  "title": "Graduate Research Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "social-science-research-assistants",
+  "slug": "graduate-research-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4061.00, 25-9044.00"
+ },
+ {
+  "code": "19-4061.00",
+  "title": "Research Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "social-science-research-assistants",
+  "slug": "research-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 17-3029.00, 19-4021.00, 19-4061.00, 19-4099.00, 25-9044.00, 43-9111.00"
+ },
+ {
+  "code": "19-4061.00",
+  "title": "Research Associate",
+  "my_next_move": "Y",
+  "occupation_id": "social-science-research-assistants",
+  "slug": "research-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-3022.00, 19-3041.00, 19-3093.00, 19-4021.00, 19-4043.00, 19-4061.00, 19-4099.03, 43-9111.00"
+ },
+ {
+  "code": "19-4071.00",
+  "title": "Forestry Aide",
+  "my_next_move": "Y",
+  "occupation_id": "forest-and-conservation-technicians",
+  "slug": "forestry-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4071.00, 45-4011.00"
+ },
+ {
+  "code": "19-4092.00",
+  "title": "Crime Scene Technician (Crime Scene Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "forensic-science-technicians",
+  "slug": "crime-scene-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.02"
+ },
+ {
+  "code": "19-4092.00",
+  "title": "Criminalist",
+  "my_next_move": "Y",
+  "occupation_id": "forensic-science-technicians",
+  "slug": "criminalist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.00, 33-3021.02"
+ },
+ {
+  "code": "19-4092.00",
+  "title": "CSI (Crime Scene Investigator)",
+  "my_next_move": "Y",
+  "occupation_id": "forensic-science-technicians",
+  "slug": "csi",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.00, 33-3021.02, 45-2011.00"
+ },
+ {
+  "code": "19-4092.00",
+  "title": "Forensic Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "forensic-science-technicians",
+  "slug": "forensic-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1099.00, 19-4092.00, 33-3021.02"
+ },
+ {
+  "code": "19-4099.01",
+  "title": "Lab Technician (Lab Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-analysts",
+  "slug": "lab-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.01, 17-3027.01, 19-4012.00, 19-4013.00, 19-4031.00, 19-4042.00, 19-4099.01, 29-2011.00, 29-2012.00, 29-2031.00, 51-9081.00, 51-9082.00, 51-9083.00, 51-9151.00"
+ },
+ {
+  "code": "19-4099.01",
+  "title": "QA Auditor (Quality Assurance Auditor)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-analysts",
+  "slug": "qa-auditor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "19-4099.01",
+  "title": "QA Tech (Quality Assurance Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-analysts",
+  "slug": "qa-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.00, 19-4013.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "19-4099.01",
+  "title": "Quality Control Technician (QC Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "quality-control-analysts",
+  "slug": "quality-control-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4013.00, 19-4031.00, 19-4043.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "19-4099.03",
+  "title": "Research Associate",
+  "my_next_move": "Y",
+  "occupation_id": "remote-sensing-technicians",
+  "slug": "research-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 19-1022.00, 19-1029.01, 19-1029.02, 19-3022.00, 19-3041.00, 19-3093.00, 19-4021.00, 19-4043.00, 19-4061.00, 19-4099.03, 43-9111.00"
+ },
+ {
+  "code": "19-5011.00",
+  "title": "Industrial Hygiene Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-specialists",
+  "slug": "industrial-hygiene-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-5011.00, 19-5012.00"
+ },
+ {
+  "code": "19-5011.00",
+  "title": "Industrial Hygienist",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-specialists",
+  "slug": "industrial-hygienist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 19-5011.00, 19-5012.00"
+ },
+ {
+  "code": "19-5011.00",
+  "title": "Safety Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-specialists",
+  "slug": "safety-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 19-5011.00"
+ },
+ {
+  "code": "19-5011.00",
+  "title": "Safety Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-specialists",
+  "slug": "safety-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-5011.00, 19-5012.00"
+ },
+ {
+  "code": "19-5012.00",
+  "title": "Certified Industrial Hygienist (CIH)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-technicians",
+  "slug": "certified-industrial-hygienist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 19-5011.00, 19-5012.00"
+ },
+ {
+  "code": "19-5012.00",
+  "title": "Industrial Hygienist",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-technicians",
+  "slug": "industrial-hygienist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 19-5011.00, 19-5012.00"
+ },
+ {
+  "code": "19-5012.00",
+  "title": "Safety Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-health-and-safety-technicians",
+  "slug": "safety-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-5011.00, 19-5012.00"
+ }
+]

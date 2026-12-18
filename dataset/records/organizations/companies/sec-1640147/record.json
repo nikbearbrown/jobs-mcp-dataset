@@ -57,14 +57,19 @@
     }
   },
   "legal_jurisdiction": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Delaware",
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2026q1-d",
+        "locator": "ISSUERS.tsv, accession 0001640147-26-000001; CIK 0001640147; JURISDICTIONOFINC DELAWARE; FORMDSUBMISSION.tsv FILING_DATE 17-FEB-2026"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-02-17",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "SEC Form D data sets, ISSUERS.tsv JURISDICTIONOFINC (issuer-reported)",
+      "method": "Latest issuer row for the CIK already linked in external_ids, across 2018q1-2026q3; every row for the CIK agrees; filings older than mid-2024 held"
     }
   },
   "locations": [],
@@ -202,7 +207,7 @@
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
     "legal_name": "not_researched",
-    "legal_jurisdiction": "not_researched",
+    "legal_jurisdiction": "populated",
     "locations": "not_researched",
     "industry": "not_researched",
     "ownership": "not_researched",

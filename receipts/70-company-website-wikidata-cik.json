@@ -1,0 +1,343 @@
+{
+  "receipt": "70-company-website-wikidata-cik",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5da8f1374be119c8d12104d6c9f9f477bdf542d2",
+  "batch": "review/batches/2026-12-18/70-company-website-wikidata-cik",
+  "family": "company",
+  "field": "website_url",
+  "sources": {
+    "org-site-sec-1045810": {
+      "url": "https://www.nvidia.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1048477": {
+      "url": "https://www.biomarin.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1056696": {
+      "url": "https://www.manh.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1108524": {
+      "url": "https://www.salesforce.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1321655": {
+      "url": "https://www.palantir.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1327567": {
+      "url": "https://www.paloaltonetworks.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1393052": {
+      "url": "https://www.veeva.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1404655": {
+      "url": "https://www.hubspot.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1441816": {
+      "url": "https://www.mongodb.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1477333": {
+      "url": "https://www.cloudflare.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1477449": {
+      "url": "https://www.teladochealth.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1517413": {
+      "url": "https://www.fastly.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1535527": {
+      "url": "https://www.crowdstrike.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1561550": {
+      "url": "https://www.datadoghq.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1713683": {
+      "url": "https://www.zscaler.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1730168": {
+      "url": "https://www.broadcom.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-1734722": {
+      "url": "https://www.uipath.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-2488": {
+      "url": "https://www.amd.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-51143": {
+      "url": "https://www.ibm.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-804328": {
+      "url": "https://www.qualcomm.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-877212": {
+      "url": "https://www.zebra.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-883241": {
+      "url": "https://www.synopsys.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    },
+    "org-site-sec-97210": {
+      "url": "https://www.teradyne.com/",
+      "reuse": "Homepage URL and the company name shown in its footer or structured data only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.amd.com/en.html); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.arista.com/en/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.biomarin.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.broadcom.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.cloudflare.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.crowdstrike.com/en-us/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.datadoghq.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.fastly.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.hubspot.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.ibm.com/us-en); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.intuitive.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.manh.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.mongodb.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.nvidia.com/en-us/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.palantir.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.paloaltonetworks.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.qualcomm.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.salesforce.com/?bc=OTH); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.synopsys.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.teladochealth.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.teradyne.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.uipath.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.veeva.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.zebra.com/us/en.html); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)",
+    "Homepage fetched 2026-12-18 (HTTP 200, final URL https://www.zscaler.com/); Wikidata Query Service result fetched 2026-12-18 09:20 UTC (result sha256 0c04b2ddb29dc9d5…; query in wikidata-query.rq)"
+  ],
+  "review": "Website of SEC-registrant companies: the Wikidata item that carries the record's own CIK (P5531) gives the official website (P856); the homepage was then fetched and its footer or structured data names the company. An independent reviewer re-ran the query (same result hash), refetched each homepage, and accepted 23 of 25. Held: Intuitive (the 'HTTP 200' was an Incapsula block page) and Arista (406 to curl). Palantir, CrowdStrike and Broadcom locators replaced with the company naming the reviewer found on each page (footer data, schema.org, title). Values are the https site root on the final host; Teladoc's listed site redirects to teladochealth.com, whose footer names Teladoc Health, Inc. The Wikidata join is in each locator; the same QIDs were added to these records by batch 72. 19 records held before review (refused fetch, ambiguous or missing Wikidata item); see held.json.",
+  "counts": {
+    "proposed": 25,
+    "accepted_and_applied": 23,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "sec-2488",
+      "record_path": "dataset/records/organizations/companies/sec-2488/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2026 Advanced Micro Devices, Inc.\"; reached from Wikidata Q128896, whose SEC CIK (P5531) 0000002488 matches this record and whose official website (P856) is https://www.amd.com/"
+    },
+    {
+      "record_id": "sec-51143",
+      "record_path": "dataset/records/organizations/companies/sec-51143/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage schema.org Organization data: \"legalName\": \"International Business Machines Corporation\"; reached from Wikidata Q37156, whose SEC CIK (P5531) 0000051143 matches this record and whose official website (P856) is https://www.ibm.com/"
+    },
+    {
+      "record_id": "sec-97210",
+      "record_path": "dataset/records/organizations/companies/sec-97210/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© Teradyne Inc. 1994-2026. All rights reserved.\"; reached from Wikidata Q2404292, whose SEC CIK (P5531) 0000097210 matches this record and whose official website (P856) is https://www.teradyne.com/"
+    },
+    {
+      "record_id": "sec-804328",
+      "record_path": "dataset/records/organizations/companies/sec-804328/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage schema.org data: \"name\": \"Qualcomm\" (no legal-name footer in the static HTML); reached from Wikidata Q544847, whose SEC CIK (P5531) 0000804328 matches this record and whose official website (P856) is https://www.qualcomm.com/"
+    },
+    {
+      "record_id": "sec-877212",
+      "record_path": "dataset/records/organizations/companies/sec-877212/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"©2026 Zebra Technologies Corp. and/or its affiliates.\"; reached from Wikidata Q2443609, whose SEC CIK (P5531) 0000877212 matches this record and whose official website (P856) is https://www.zebra.com/"
+    },
+    {
+      "record_id": "sec-883241",
+      "record_path": "dataset/records/organizations/companies/sec-883241/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"©2026 Synopsys, Inc. All Rights Reserved\"; reached from Wikidata Q2303478, whose SEC CIK (P5531) 0000883241 matches this record and whose official website (P856) is https://www.synopsys.com/"
+    },
+    {
+      "record_id": "sec-1045810",
+      "record_path": "dataset/records/organizations/companies/sec-1045810/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"Copyright © 2026 NVIDIA Corporation\"; reached from Wikidata Q182477, whose SEC CIK (P5531) 0001045810 matches this record and whose official website (P856) is https://www.nvidia.com/"
+    },
+    {
+      "record_id": "sec-1048477",
+      "record_path": "dataset/records/organizations/companies/sec-1048477/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2026 BioMarin. All rights reserved.\"; reached from Wikidata Q4914632, whose SEC CIK (P5531) 0001048477 matches this record and whose official website (P856) is http://www.biomarin.com"
+    },
+    {
+      "record_id": "sec-1056696",
+      "record_path": "dataset/records/organizations/companies/sec-1056696/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2026 Manhattan Associates\"; reached from Wikidata Q3285819, whose SEC CIK (P5531) 0001056696 matches this record and whose official website (P856) is https://www.manh.com"
+    },
+    {
+      "record_id": "sec-1108524",
+      "record_path": "dataset/records/organizations/companies/sec-1108524/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage schema.org data: \"name\":\"Salesforce\" (no legal-name footer in the static HTML); reached from Wikidata Q941127, whose SEC CIK (P5531) 0001108524 matches this record and whose official website (P856) is https://www.salesforce.com"
+    },
+    {
+      "record_id": "sec-1321655",
+      "record_path": "dataset/records/organizations/companies/sec-1321655/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage embedded footer data (footerFootnote, drawn by script; not in the static HTML text): \"© 2025 Palantir Technologies Inc. All rights reserved.\"; reached from Wikidata Q2047336, whose SEC CIK (P5531) 0001321655 matches this record and whose official website (P856) is https://www.palantir.com/"
+    },
+    {
+      "record_id": "sec-1327567",
+      "record_path": "dataset/records/organizations/companies/sec-1327567/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"Copyright © 2026 Palo Alto Networks. All Rights Reserved\"; reached from Wikidata Q7128508, whose SEC CIK (P5531) 0001327567 matches this record and whose official website (P856) is https://www.paloaltonetworks.com"
+    },
+    {
+      "record_id": "sec-1393052",
+      "record_path": "dataset/records/organizations/companies/sec-1393052/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© Copyright 2026 Veeva Systems\" … \"Veeva Systems Inc.\" [street omitted]; reached from Wikidata Q24204493, whose SEC CIK (P5531) 0001393052 matches this record and whose official website (P856) is https://www.veeva.com/"
+    },
+    {
+      "record_id": "sec-1404655",
+      "record_path": "dataset/records/organizations/companies/sec-1404655/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"Copyright © 2026 HubSpot, Inc.\"; reached from Wikidata Q5926631, whose SEC CIK (P5531) 0001404655 matches this record and whose official website (P856) is http://www.hubspot.com"
+    },
+    {
+      "record_id": "sec-1441816",
+      "record_path": "dataset/records/organizations/companies/sec-1441816/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2026 MongoDB, Inc.\"; reached from Wikidata Q4546965, whose SEC CIK (P5531) 0001441816 matches this record and whose official website (P856) is https://www.mongodb.com/"
+    },
+    {
+      "record_id": "sec-1477333",
+      "record_path": "dataset/records/organizations/companies/sec-1477333/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2026 Cloudflare, Inc.\"; reached from Wikidata Q4778915, whose SEC CIK (P5531) 0001477333 matches this record and whose official website (P856) is https://www.cloudflare.com/"
+    },
+    {
+      "record_id": "sec-1477449",
+      "record_path": "dataset/records/organizations/companies/sec-1477449/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© Teladoc Health, Inc.\"; reached from Wikidata Q20715093, whose SEC CIK (P5531) 0001477449 matches this record and whose official website (P856) is http://www.teladoc.com/"
+    },
+    {
+      "record_id": "sec-1517413",
+      "record_path": "dataset/records/organizations/companies/sec-1517413/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© Fastly 2026\"; reached from Wikidata Q34045622, whose SEC CIK (P5531) 0001517413 matches this record and whose official website (P856) is https://www.fastly.com"
+    },
+    {
+      "record_id": "sec-1535527",
+      "record_path": "dataset/records/organizations/companies/sec-1535527/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage schema.org Organization data (@id https://www.crowdstrike.com/#org): name \"CrowdStrike\", url https://www.crowdstrike.com; reached from Wikidata Q24890758, whose SEC CIK (P5531) 0001535527 matches this record and whose official website (P856) is https://www.crowdstrike.com/"
+    },
+    {
+      "record_id": "sec-1561550",
+      "record_path": "dataset/records/organizations/companies/sec-1561550/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© Datadog 2026\"; reached from Wikidata Q16248637, whose SEC CIK (P5531) 0001561550 matches this record and whose official website (P856) is https://www.datadoghq.com/"
+    },
+    {
+      "record_id": "sec-1713683",
+      "record_path": "dataset/records/organizations/companies/sec-1713683/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2026 Zscaler, Inc. All rights reserved.\"; reached from Wikidata Q8074786, whose SEC CIK (P5531) 0001713683 matches this record and whose official website (P856) is https://www.zscaler.com/"
+    },
+    {
+      "record_id": "sec-1730168",
+      "record_path": "dataset/records/organizations/companies/sec-1730168/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage title and og:title: \"Broadcom Inc. | Connecting Everything\"; reached from Wikidata Q790060, whose SEC CIK (P5531) 0001730168 matches this record and whose official website (P856) is https://www.broadcom.com/"
+    },
+    {
+      "record_id": "sec-1734722",
+      "record_path": "dataset/records/organizations/companies/sec-1734722/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer: \"© 2005-2026 UiPath. All rights reserved.\"; reached from Wikidata Q55080120, whose SEC CIK (P5531) 0001734722 matches this record and whose official website (P856) is https://www.uipath.com/"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "sec-1035267",
+      "record_path": "dataset/records/organizations/companies/sec-1035267/record.json",
+      "verdict": "needs_evidence",
+      "reason": "Not checked. The proposal says the homepage \"loads (HTTP 200)\", but at 09:25:09 UTC curl got HTTP 200 with an 846-byte Incapsula block page (\"Request unsuccessful. Incapsula incident ID …\"), not the homepage; the P856 form https://www.intuitive.com gave the same page. The proposer's 200 was most likely the same block page. I did not try to get past it. Wikidata side is fine: Q2743863 (Intuitive Surgical) is the only item with CIK 0001035267 and lists https://www.intuitive.com (normal rank, sole site). website_url is null and not_researched at HEAD 6bc2bdc; the record is unchanged since base 5da8f13. Neither the URL, its host nor org-site-sec-1035267 is in sources.json."
+    },
+    {
+      "record_id": "sec-1596532",
+      "record_path": "dataset/records/organizations/companies/sec-1596532/record.json",
+      "verdict": "needs_evidence",
+      "reason": "Not checked. https://www.arista.com/ answers 301 to /en/, and /en/ answers HTTP 406 with an empty body to curl (three tries 09:26:17-09:26:38 UTC, with and without Accept headers). I did not use a browser to get past it. Wikidata side is fine: Q2861324 (Arista Networks) is the only item with CIK 0001596532 and lists https://www.arista.com/ (normal rank, sole site). website_url is null and not_researched at HEAD 6bc2bdc; the record is unchanged since base 5da8f13. Neither the URL, its host nor org-site-sec-1596532 is in sources.json."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "sec-1321655": "homepage embedded footer data (footerFootnote, drawn by script; not in the static HTML text): \"© 2025 Palantir Technologies Inc. All rights reserved.\"; reached from Wikidata Q2047336, whose SEC CIK (P5531) 0001321655 matches this record and whose official website (P856) is https://www.palantir.com/",
+    "sec-1535527": "homepage schema.org Organization data (@id https://www.crowdstrike.com/#org): name \"CrowdStrike\", url https://www.crowdstrike.com; reached from Wikidata Q24890758, whose SEC CIK (P5531) 0001535527 matches this record and whose official website (P856) is https://www.crowdstrike.com/",
+    "sec-1730168": "homepage title and og:title: \"Broadcom Inc. | Connecting Everything\"; reached from Wikidata Q790060, whose SEC CIK (P5531) 0001730168 matches this record and whose official website (P856) is https://www.broadcom.com/"
+  },
+  "held_before_review": "review/batches/2026-12-18/70-company-website-wikidata-cik/held.json"
+}

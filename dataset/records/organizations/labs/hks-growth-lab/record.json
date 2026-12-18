@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group at Harvard Kennedy School that studies development policy and economic growth, works with policymakers on policy actions, and shares its findings through publications, tools and teaching.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-hks-growth-lab",
+        "locator": "homepage <meta name=\"description\"> (on the landing page https://growthlab.hks.harvard.edu/, reached by redirect from the cited URL)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://growthlab.cid.harvard.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-hks-growth-lab",
+        "locator": "footer of the lab's own site, address line \"Cambridge, MA 02138\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

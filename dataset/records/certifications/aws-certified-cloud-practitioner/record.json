@@ -45,67 +45,92 @@
       "review_status": "source_checked"
     },
     "issuer_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "amazon-web-services",
+      "evidence": [
+        {
+          "source_id": "org-site-aws-certification",
+          "locator": "Breadcrumb \"AWS > Certification\" (issuer credentials page)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuer's own credentials page",
+        "method": "Issuer named on its certification program page"
       }
     },
     "renewal": {
       "value": {
-        "value": null,
-        "unit": null
+        "value": 3,
+        "unit": "years"
       },
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "evidence": [
+        {
+          "source_id": "aws-ccp-page",
+          "locator": "FAQ \"How long is this certification valid for?\": valid for 3 years"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuing organization's official certification page (see evidence)",
+        "method": "Validity or maintenance cycle stated on the issuer page; reopened by a separate reviewer"
       }
     },
     "eligibility": [],
     "cost": {
       "value": {
-        "amount": null,
-        "currency": null,
-        "basis": null,
-        "as_of": null
+        "amount": 100,
+        "currency": "USD",
+        "basis": "Exam fee",
+        "as_of": "2026-12-18"
       },
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "evidence": [
+        {
+          "source_id": "aws-ccp-page",
+          "locator": "Exam overview: Cost 100 USD"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuing organization's official certification page (see evidence)",
+        "method": "Price shown on the issuer page on the as_of date; reopened by a separate reviewer"
       }
     },
     "scope": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "Cloud Concepts; Security and Compliance; Cloud Technology and Services; Billing, Pricing, and Support",
+      "evidence": [
+        {
+          "source_id": "aws-cloud-exam",
+          "locator": "exam guide Introduction: \"The exam has the following content domains and weightings:\" Content Domain 1: Cloud Concepts (24% of scored content); Content Domain 2: Security and Compliance (30%); Content Domain 3: Cloud Technology and Services (34%); Content Domain 4: Billing, Pricing, and Support (12%); exam guide version 1.3 (2026-10-29, per its Revisions page)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuer's official exam guide or study guide (see evidence)",
+        "method": "Top-level exam domain or skill-area names for the record's exam_code, verbatim and in the issuer's order; weightings left out; reopened by a separate reviewer"
       }
     },
     "official_url": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "evidence": [
+        {
+          "source_id": "aws-ccp-page",
+          "locator": "Page title and exam overview for AWS Certified Cloud Practitioner"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Amazon Web Services",
+        "method": "Issuer-hosted page for this exact credential; canonical link checked by a separate reviewer"
       }
     }
   },
@@ -117,12 +142,12 @@
     "description": "populated",
     "facts.issuer_name": "populated",
     "facts.exam_code": "populated",
-    "facts.issuer_organization_id": "not_researched",
-    "facts.renewal": "not_researched",
+    "facts.issuer_organization_id": "populated",
+    "facts.renewal": "populated",
     "facts.eligibility": "not_researched",
-    "facts.cost": "not_researched",
-    "facts.scope": "not_researched",
-    "facts.official_url": "not_researched",
+    "facts.cost": "populated",
+    "facts.scope": "populated",
+    "facts.official_url": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

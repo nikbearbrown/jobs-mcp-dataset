@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies how cells sense and interpret mechanical forces, using C. elegans as a living model.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-cram-laboratory-home",
+        "locator": "Homepage, opening paragraph (under the heading on cell migration and mechanotransduction in the C. elegans reproductive system)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://cramlab.sites.northeastern.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

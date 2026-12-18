@@ -169,8 +169,33 @@
     }
   },
   "relations": [],
-  "aliases": [],
-  "external_ids": [],
+  "aliases": [
+    {
+      "name": "Agricultural Science Teacher",
+      "kind": "alternate_title",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 25-1041.00 | Agricultural Science Teacher"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "25-1041.00",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 25-1041.00 | Agricultural Sciences Teachers, Postsecondary"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -185,7 +210,7 @@
     "facts.qualification_requirements": "not_researched",
     "facts.ratings_ref": "populated",
     "relations": "unknown",
-    "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "aliases": "populated",
+    "external_ids": "populated"
   }
 }

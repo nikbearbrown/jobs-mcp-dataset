@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An NIH-funded research institute that studies how oral health connects to overall well-being.",
+    "evidence": [
+      {
+        "source_id": "org-page-forsyth-about",
+        "locator": "About page, opening paragraph"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://forsyth.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Somerville",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-forsyth-location",
+        "locator": "contact page \"Office Location\" block for \"The ADA Forsyth Institute\": \"Somerville, MA 02143\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -214,9 +224,9 @@
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that aims to lessen cancer's toll on public health by turning genomics research into improved screening and prevention that catch cancers early.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-ryan-collins-genomics-lab-about",
+        "locator": "Research page, second paragraph of body text, beginning \"The ultimate goal\" (under the heading \"Research Topics\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/collins-genomics/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-dana-farber-cancer-institute-ryan-collins-genomics-l",
+        "locator": "\"Contact Us\" block headed \"The Collins Genomics Lab\", city line \"Boston, MA 02115\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

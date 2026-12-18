@@ -1,0 +1,26 @@
+[
+ {
+  "record_id": "brigham-and-womens-hospital",
+  "reason": "Its history page says three hospitals merged in 1980; the predecessors are older. A question for the founding-date convention (predecessors)."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center",
+  "reason": "Its timeline says the two hospitals merged to form BIDMC in 1996; the earlier years are an opening (1896) and a dedication (1916), not foundings. Needs a ruling on whether a merger year is a founding year (reason corrected after review)."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute",
+  "reason": "Its history page treats the 1947 Children's Cancer Research Foundation as the same organization under an earlier name, and gives 1983 for incorporating the Institute under its present name. Needs a ruling on renamed organizations (1947 or 1983) (reason corrected after review)."
+ },
+ {
+  "record_id": "joslin-diabetes-center",
+  "reason": "Its history page says the founder first developed his interest in diabetes care in 1893; its milestones give 1898 (entered practice), 1955 (a foundation formed) and later renamings. No year is called the founding (reason corrected after review)."
+ },
+ {
+  "record_id": "boston-childrens-hospital",
+  "reason": "No founding year found on its about page."
+ },
+ {
+  "record_id": "mass-general-brigham",
+  "reason": "No founding year found on its about page."
+ }
+]

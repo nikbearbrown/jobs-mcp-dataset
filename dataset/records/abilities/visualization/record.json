@@ -39,36 +39,64 @@
       "review_status": "source_checked"
     },
     "measurement_note": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "In O*NET 31.0, Visualization has an Importance rating (scale 1 to 5) and a Level rating (scale 0 to 7) for each of 910 occupations. These are analyst ratings (Domain Source: Analyst), each from 8 raters. O*NET's example activities for this ability are at Level 2, 4 and 6.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Abilities.txt: Element ID 1.A.1.f.2, Scale ID IM and LV rows (910 O*NET-SOC codes each), Domain Source \"Analyst\", N 8; LV rows with Not Relevant \"Y\": 0; Scales Reference.txt: IM Importance 1–5, LV Level 0–7; Level Scale Anchors.txt: 1.A.1.f.2 anchors at 2, 4, 6"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "O*NET 31.0 database (USDOL/ETA), CC BY 4.0",
+        "method": "Counts and labels computed from Abilities.txt, Scales Reference.txt and Level Scale Anchors.txt of the pinned O*NET 31.0 text release; wording limited to what the files state; reopened by a separate reviewer"
       }
     },
     "evidence_examples": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Level 2 of 7: Imagine how to place paper in a printer so that the letterhead comes out on top",
+        "Level 4 of 7: Follow a diagram to assemble a metal storage cabinet",
+        "Level 6 of 7: Anticipate future moves in a chess game"
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Level Scale Anchors.txt: 1.A.1.f.2 | LV anchors 2, 4, 6"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
     },
     "task_contexts": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identifying Objects, Actions, and Events",
+        "Inspecting Equipment, Structures, or Materials",
+        "Estimating the Quantifiable Characteristics of Products, Events, or Information",
+        "Thinking Creatively",
+        "Operating Vehicles, Mechanized Devices, or Equipment",
+        "Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+        "Repairing and Maintaining Mechanical Equipment",
+        "Repairing and Maintaining Electronic Equipment"
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Abilities to Work Activities.txt: Abilities Element ID 1.A.1.f.2 (Visualization), 8 rows, Work Activities Element IDs 4.A.1.b.1 to 4.A.3.b.5"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "O*NET 31.0 database (National Center for O*NET Development), Abilities to Work Activities linkage file",
+        "method": "Generalized work activities that O*NET's analyst panel links to the ability, listed by element name in Content Model order; not occupation-specific, not ratings, not exhaustive; Work Context links excluded"
       }
     },
     "learning_routes": {
@@ -103,9 +131,9 @@
     "display_name": "populated",
     "description": "populated",
     "facts.descriptor": "populated",
-    "facts.measurement_note": "not_researched",
-    "facts.evidence_examples": "not_researched",
-    "facts.task_contexts": "not_researched",
+    "facts.measurement_note": "populated",
+    "facts.evidence_examples": "populated",
+    "facts.task_contexts": "populated",
     "facts.learning_routes": "not_researched",
     "relations": "unknown",
     "aliases": "not_researched",

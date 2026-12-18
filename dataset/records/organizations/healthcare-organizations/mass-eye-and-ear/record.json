@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Boston hospital for eye, ear, nose and throat care and a member of Mass General Brigham.",
+    "evidence": [
+      {
+        "source_id": "org-home-mass-eye-and-ear",
+        "locator": "page meta description (name=\"description\" / og:description)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.masseyeandear.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mass-eye-and-ear-location",
+        "locator": "location page \"Mass Eye and Ear\" (Location Type: Hospital), address ending \"Boston, MA 02114\"; linked as \"Visit the hospital\" from the hospital's about page, to which masseyeandear.org redirects"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -44,7 +54,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.massgeneralbrigham.org/en/about/careers",
+      "scope": "Mass General Brigham system careers page, linked as Careers from this hospital's page on the system site. Covers system-wide openings; coverage of this hospital not established. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-home-mass-eye-and-ear",
+          "locator": "Link \"Careers\" to https://www.massgeneralbrigham.org/en/about/careers (HTTP 200 on 2026-12-18)"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -102,14 +131,19 @@
     }
   },
   "founded_on": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "1824",
+    "evidence": [
+      {
+        "source_id": "org-home-mass-eye-and-ear",
+        "locator": "Mass Eye and Ear page on the Mass General Brigham site (where masseyeandear.org redirects): \"Mass Eye and Ear, founded in 1824, is an international center for treatment and research…\""
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "The organization's own website, or its health system's page about it",
+      "method": "Founding or establishment year as the organization states it, at year precision; where no year is called the founding, the charter or incorporation year (legal creation) is used over an opening date; reopened by a separate reviewer"
     }
   },
   "employee_count": {
@@ -185,23 +219,35 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q6784269",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/04g3dn724: external_ids type wikidata, all [Q6784269]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",
     "ownership": "not_researched",
     "business_stage": "not_researched",
-    "founded_on": "not_researched",
+    "founded_on": "populated",
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",

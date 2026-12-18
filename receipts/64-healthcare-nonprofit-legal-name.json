@@ -1,0 +1,77 @@
+{
+  "receipt": "64-healthcare-nonprofit-legal-name",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5c1927f4f9c0e4d121a00d32136784bfbd71c274",
+  "batch": "review/batches/2026-12-18/64-healthcare-nonprofit-legal-name",
+  "family": "healthcare_organization",
+  "field": "legal_name",
+  "sources": {
+    "org-page-boston-childrens-hospital-privacy-notice": {
+      "url": "https://www.childrenshospital.org/legal/notice-privacy-practices",
+      "reuse": "Legal entity name only; no address, contacts, charges or other page text."
+    },
+    "org-page-dana-farber-cancer-institute-advisors": {
+      "url": "https://www.dana-farber.org/how-you-can-help/ways-to-give/tax-efficient-gifts/advisors-resources",
+      "reuse": "Legal entity name only; no address, contacts, charges or other page text."
+    },
+    "org-page-hebrew-seniorlife-bequests": {
+      "url": "https://www.hebrewseniorlife.org/giving/bequests-and-life-income-gifts",
+      "reuse": "Legal entity name only; no address, contacts, charges or other page text."
+    },
+    "org-page-mass-general-brigham-terms-of-use": {
+      "url": "https://www.massgeneralbrigham.org/en/notices/terms-of-use",
+      "reuse": "Legal entity name only; no address, contacts, charges or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200) at 07:09:37 UTC; saved page sha256 6a64ccd82d95a909…",
+    "Live page fetched 2026-12-18 (HTTP 200) at 07:11:01 UTC; saved page sha256 c58a30725d3e5021…",
+    "Live page fetched 2026-12-18 (HTTP 200) at 07:11:39 UTC; saved page sha256 b948977c1d713ded…",
+    "Live page fetched 2026-12-18 (HTTP 200) at 07:12:16 UTC; saved page sha256 b97d673cce0095f2…"
+  ],
+  "review": "Independent reviewer refetched every page and the IRS EO BMF Massachusetts file (Last-Modified 2026-12-07, sha256 0770e340…d135; EIN and NAME columns only) and accepted all four. Boston Children's: 'Our full name is, The Children's Hospital Corporation' (EIN 04-2774441 from its own charge files; IRS CHILDRENS HOSPITAL CORPORATION). Dana-Farber: own 'Legal organization name' line with EIN 04-2263040 (IRS NAME lacks 'Inc'; the institute's own wording wins). Hebrew SeniorLife: own bequest wording with EIN 90-0183119; the record is the parent, not Hebrew Rehabilitation Center. Mass General Brigham: 'Incorporated' on the main site's formal texts and in the IRS row for EIN 04-3230035; the gift-planning microsite's 'Inc.' is not used. Six held before review: MGH, BWH and Mass Eye and Ear (IRS rows for their EINs carry the parent's name), BIDMC and Joslin (no own legal-name statement), MassRobotics (no legal name or EIN on its site). Four supporting pages in new-sources.json are not cited and not registered.",
+  "counts": {
+    "proposed": 4,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-childrens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/boston-childrens-hospital/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "Notice of Privacy Practices: \"Our full name is, The Children’s Hospital Corporation; we do business as, Boston Children’s Hospital\"; eo_ma.csv EIN 042774441 | NAME CHILDRENS HOSPITAL CORPORATION"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute",
+      "record_path": "dataset/records/organizations/healthcare-organizations/dana-farber-cancer-institute/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "Resources for advisors: \"Legal organization name: Dana-Farber Cancer Institute, Inc.\" / \"Federal tax ID number: 04-2263040\"; eo_ma.csv EIN 042263040 | NAME DANA-FARBER CANCER INSTITUTE"
+    },
+    {
+      "record_id": "hebrew-seniorlife",
+      "record_path": "dataset/records/organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "Bequests page, sample bequest: \"to Hebrew SeniorLife, Inc., a qualified 501(c)(3) charitable organization\" … \"HSL’s Federal Tax ID: 90-0183119\"; eo_ma.csv EIN 900183119 | NAME HEBREW SENIORLIFE INC"
+    },
+    {
+      "record_id": "mass-general-brigham",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-general-brigham/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "Terms of use (Last Updated: June 29, 2020): \"We, Mass General Brigham Incorporated (“Mass General Brigham”) and our affiliates\"; \"Mass General Brigham Incorporated (formerly Partners HealthCare System, Inc.)\"; eo_ma.csv EIN 043230035 | NAME MASS GENERAL BRIGHAM INCORPORATED"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/64-healthcare-nonprofit-legal-name/held.json"
+}

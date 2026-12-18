@@ -1,0 +1,62 @@
+{
+  "receipt": "41-university-board-routes",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "e0cbaa4899d708b10531bc5eaf46700c24e1f2b6",
+  "batch": "review/batches/2026-12-18/41-university-board-routes",
+  "family": "university",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-careers-boston-university": {
+      "url": "https://www.bu.edu/hr/careers/",
+      "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+    },
+    "org-careers-northeastern-university": {
+      "url": "https://hr.northeastern.edu/careers/job-listings/",
+      "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+    },
+    "org-careers-umass-boston": {
+      "url": "https://hr.umb.edu/job-seekers/",
+      "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer loaded every board (curl and built-in browser, 2026-12-18 ~06:20-06:35 UTC), confirmed each is linked from the organization's careers page and is its own (or, for BIDMC, its parent system's) board; no duplicates. 3 of 3 accepted.",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 3,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Links \"Open Positions\" and \"External Staff Applicants\" to https://jobs.silkroad.com/BU/External and \"Faculty Applicants\" to https://jobs.silkroad.com/BU/Faculty; both boards HTTP 200 on 2026-12-18, page title \"Boston University - Boston University Talent Recruitment Services\""
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Link \"External Applicants\" to https://northeastern.wd1.myworkdayjobs.com/careers; board renders in a browser on 2026-12-18 with title \"Search for Jobs\" and logo \"Northeastern University\" (scripted fetch HTTP 429)"
+    },
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Link \"Search Jobs\" to https://employmentopportunities.umb.edu/boston/en-us/listing/ (HTTP 200 on 2026-12-18; page title \"Page Up - UMass Boston\"; host is a CNAME to careersite.pageuppeople.com)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/41-university-board-routes/held.json"
+}

@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Lexington",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-mit-lincoln-lab",
+        "locator": "footer address line of the lab's own site ending \"Lexington, MA 02421-6426\", above \"Lincoln Laboratory, Massachusetts Institute of Technology\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -215,13 +220,25 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3138607",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/022z6jk58: external_ids type wikidata, all [Q3138607]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

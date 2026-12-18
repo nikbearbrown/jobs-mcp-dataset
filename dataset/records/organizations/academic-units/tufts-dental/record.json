@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A dental school whose students and residents gain clinical experience treating patients in its teaching clinics and in externships at hospitals and dental clinics nationwide.",
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-dental-about",
+        "locator": "About page, third paragraph of body text, beginning \"At TUSDM, learning\" (under the heading \"Excellence in Education\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://dental.tufts.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-dental-home",
+        "locator": "site footer: address block naming the Tufts University School of Dental Medicine; city line \"… Boston, MA\" (street, room, ZIP, phone and email omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -211,9 +221,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

@@ -1,0 +1,58 @@
+{
+  "org-page-harvard-gsd-cgbc-about": {
+    "title": "Harvard Center for Green Buildings and Cities: About",
+    "url": "https://harvardcgbc.org/about/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host-organization statement only; no other page text."
+  },
+  "org-page-harvard-hbs-ai-institute-about": {
+    "title": "Harvard Business School AI Institute: About Us",
+    "url": "https://aiinstitute.hbs.edu/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host-organization statement only; no other page text."
+  },
+  "org-page-hks-belfer-about": {
+    "title": "Belfer Center: About Us",
+    "url": "https://www.belfercenter.org/about-us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host-organization statement only; no other page text."
+  },
+  "org-page-umass-boston-cgs-location": {
+    "title": "UMass Boston: Center for Governance & Sustainability (center home page)",
+    "url": "https://www.umb.edu/cgs/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-cpdd-home": {
+    "title": "UMass Boston: Center for Peace, Democracy & Development (center home page)",
+    "url": "https://www.umb.edu/cpdd/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host-organization statement only; no other page text."
+  },
+  "org-page-umass-boston-cpm-location": {
+    "title": "UMass Boston: Edward J. Collins, Jr. Center for Public Management (center home page)",
+    "url": "https://www.umb.edu/cpm/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-csp-location": {
+    "title": "UMass Boston: Center for Social Policy (center home page)",
+    "url": "https://www.umb.edu/csp/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+  },
+  "org-page-umass-boston-cwppp-location": {
+    "title": "UMass Boston: Center for Women in Politics & Public Policy (center home page)",
+    "url": "https://www.umb.edu/cwppp/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+  }
+}

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies whether and how mind-body exercise helps people with complex chronic illnesses, and develops lifestyle interventions.",
+    "evidence": [
+      {
+        "source_id": "org-page-beth-israel-deaconess-medical-center-yeh-mind-body-lab-about",
+        "locator": "Research page, opening paragraph (under the heading \"Areas of Interest\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://research.bidmc.org/gloria-yeh",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Brookline",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-beth-israel-deaconess-medical-center-yeh-mind-body-l",
+        "locator": "footer address block headed \"Yeh Mind-Body Lab\": \"Brookline, MA 02446\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

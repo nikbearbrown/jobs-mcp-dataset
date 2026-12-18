@@ -1,0 +1,1066 @@
+{
+  "receipt": "34-role-identity-soc-33-35-37-39",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "bbf4dcac29c73ad8f5f71c36201035699aba3827",
+  "batch": "review/batches/2026-12-18/34-role-identity-soc-33-35-37-39",
+  "family": "role",
+  "field": "relations",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 text database (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer re-copied O*NET 31.0 (sha256 matches) and confirmed every cited row (My Next Move = Y), the target code, no same-title row under any other code, and no id collisions. Not applied: reviewer conflicts and duplicates (other-code variants, meaning conflicts, exact parts of compound occupation names, gendered or rank-word forms) and applier holds for flagged lines whose title is generic, gendered, mixed in meaning, or placed at a misleading level. Checked against occupation aliases from batches 44/44b: no proposed name equals an alias of its occupation.",
+  "counts": {
+    "proposed": 121,
+    "accepted_and_applied": 77,
+    "held_by_reviewer": 21,
+    "held_by_applier": 23
+  },
+  "applied": [
+    {
+      "record_id": "correctional-officer-captain",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-correctional-officers/roles/correctional-officer-captain/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1011.00 | Correctional Officer Captain"
+    },
+    {
+      "record_id": "correctional-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-correctional-officers/roles/correctional-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1011.00 | Correctional Supervisor"
+    },
+    {
+      "record_id": "patrol-sergeant",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-police-and-detectives/roles/patrol-sergeant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1012.00 | Patrol Sergeant"
+    },
+    {
+      "record_id": "police-sergeant",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-police-and-detectives/roles/police-sergeant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1012.00 | Police Sergeant"
+    },
+    {
+      "record_id": "engine-boss",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-firefighting-and-prevention-workers/roles/engine-boss/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1021.00 | Engine Boss"
+    },
+    {
+      "record_id": "fire-battalion-chief",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-firefighting-and-prevention-workers/roles/fire-battalion-chief/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1021.00 | Fire Battalion Chief"
+    },
+    {
+      "record_id": "fire-captain",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-firefighting-and-prevention-workers/roles/fire-captain/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-1021.00 | Fire Captain"
+    },
+    {
+      "record_id": "fire-equipment-operator",
+      "record_path": "dataset/records/occupations/firefighters/roles/fire-equipment-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-2011.00 | Fire Equipment Operator"
+    },
+    {
+      "record_id": "arson-investigator",
+      "record_path": "dataset/records/occupations/fire-inspectors-and-investigators/roles/arson-investigator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-2021.00 | Arson Investigator"
+    },
+    {
+      "record_id": "fire-prevention-inspector",
+      "record_path": "dataset/records/occupations/fire-inspectors-and-investigators/roles/fire-prevention-inspector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-2021.00 | Fire Prevention Inspector"
+    },
+    {
+      "record_id": "court-bailiff",
+      "record_path": "dataset/records/occupations/bailiffs/roles/court-bailiff/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3011.00 | Court Bailiff"
+    },
+    {
+      "record_id": "court-officer",
+      "record_path": "dataset/records/occupations/bailiffs/roles/court-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3011.00 | Court Officer"
+    },
+    {
+      "record_id": "police-detective",
+      "record_path": "dataset/records/occupations/detectives-and-criminal-investigators/roles/police-detective/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3021.00 | Police Detective"
+    },
+    {
+      "record_id": "crime-intelligence-analyst",
+      "record_path": "dataset/records/occupations/intelligence-analysts/roles/crime-intelligence-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3021.06 | Crime Intelligence Analyst (Criminal Intelligence Analyst)"
+    },
+    {
+      "record_id": "state-wildlife-officer",
+      "record_path": "dataset/records/occupations/fish-and-game-wardens/roles/state-wildlife-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3031.00 | State Wildlife Officer"
+    },
+    {
+      "record_id": "wildlife-conservation-officer",
+      "record_path": "dataset/records/occupations/fish-and-game-wardens/roles/wildlife-conservation-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3031.00 | Wildlife Conservation Officer"
+    },
+    {
+      "record_id": "parking-control-officer",
+      "record_path": "dataset/records/occupations/parking-enforcement-workers/roles/parking-control-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3041.00 | Parking Control Officer"
+    },
+    {
+      "record_id": "parking-enforcement-officer",
+      "record_path": "dataset/records/occupations/parking-enforcement-workers/roles/parking-enforcement-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3041.00 | Parking Enforcement Officer (PEO)"
+    },
+    {
+      "record_id": "state-trooper",
+      "record_path": "dataset/records/occupations/police-and-sheriff-s-patrol-officers/roles/state-trooper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3051.00 | State Trooper"
+    },
+    {
+      "record_id": "railroad-police-officer",
+      "record_path": "dataset/records/occupations/transit-and-railroad-police/roles/railroad-police-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3052.00 | Railroad Police Officer"
+    },
+    {
+      "record_id": "transit-police-officer",
+      "record_path": "dataset/records/occupations/transit-and-railroad-police/roles/transit-police-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-3052.00 | Transit Police Officer"
+    },
+    {
+      "record_id": "animal-enforcement-officer",
+      "record_path": "dataset/records/occupations/animal-control-workers/roles/animal-enforcement-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-9011.00 | Animal Enforcement Officer"
+    },
+    {
+      "record_id": "animal-park-code-enforcement-officer",
+      "record_path": "dataset/records/occupations/animal-control-workers/roles/animal-park-code-enforcement-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-9011.00 | Animal Park Code Enforcement Officer"
+    },
+    {
+      "record_id": "animal-services-officer",
+      "record_path": "dataset/records/occupations/animal-control-workers/roles/animal-services-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-9011.00 | Animal Services Officer"
+    },
+    {
+      "record_id": "surveillance-observer",
+      "record_path": "dataset/records/occupations/gambling-surveillance-officers-and-gambling-investigators/roles/surveillance-observer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-9031.00 | Surveillance Observer"
+    },
+    {
+      "record_id": "adult-crossing-guard",
+      "record_path": "dataset/records/occupations/crossing-guards-and-flaggers/roles/adult-crossing-guard/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-9091.00 | Adult Crossing Guard"
+    },
+    {
+      "record_id": "ocean-lifeguard",
+      "record_path": "dataset/records/occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/roles/ocean-lifeguard/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 33-9092.00 | Ocean Lifeguard"
+    },
+    {
+      "record_id": "dietary-cook",
+      "record_path": "dataset/records/occupations/cooks-institution-and-cafeteria/roles/dietary-cook/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 35-2012.00 | Dietary Cook"
+    },
+    {
+      "record_id": "banquet-cook",
+      "record_path": "dataset/records/occupations/cooks-restaurant/roles/banquet-cook/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 35-2014.00 | Banquet Cook"
+    },
+    {
+      "record_id": "banquet-bartender",
+      "record_path": "dataset/records/occupations/bartenders/roles/banquet-bartender/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 35-3011.00 | Banquet Bartender"
+    },
+    {
+      "record_id": "bar-captain",
+      "record_path": "dataset/records/occupations/bartenders/roles/bar-captain/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 35-3011.00 | Bar Captain"
+    },
+    {
+      "record_id": "catering-barista",
+      "record_path": "dataset/records/occupations/baristas/roles/catering-barista/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 35-3023.01 | Catering Barista"
+    },
+    {
+      "record_id": "tray-server",
+      "record_path": "dataset/records/occupations/food-servers-nonrestaurant/roles/tray-server/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 35-3041.00 | Tray Server"
+    },
+    {
+      "record_id": "executive-housekeeper",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-housekeeping-and-janitorial-workers/roles/executive-housekeeper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-1011.00 | Executive Housekeeper"
+    },
+    {
+      "record_id": "golf-course-superintendent",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/roles/golf-course-superintendent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-1012.00 | Golf Course Superintendent"
+    },
+    {
+      "record_id": "grounds-manager",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/roles/grounds-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-1012.00 | Grounds Manager"
+    },
+    {
+      "record_id": "grounds-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/roles/grounds-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-1012.00 | Grounds Supervisor"
+    },
+    {
+      "record_id": "landscape-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/roles/landscape-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-1012.00 | Landscape Supervisor"
+    },
+    {
+      "record_id": "custodial-worker",
+      "record_path": "dataset/records/occupations/janitors-and-cleaners-except-maids-and-housekeeping-cleaners/roles/custodial-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-2011.00 | Custodial Worker"
+    },
+    {
+      "record_id": "housekeeper",
+      "record_path": "dataset/records/occupations/maids-and-housekeeping-cleaners/roles/housekeeper/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-2012.00 | Housekeeper"
+    },
+    {
+      "record_id": "pest-control-applicator",
+      "record_path": "dataset/records/occupations/pest-control-workers/roles/pest-control-applicator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-2021.00 | Pest Control Applicator"
+    },
+    {
+      "record_id": "termite-technician",
+      "record_path": "dataset/records/occupations/pest-control-workers/roles/termite-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 37-2021.00 | Termite Technician (Termite Tech)"
+    },
+    {
+      "record_id": "slot-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-gambling-services-workers/roles/slot-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-1013.00 | Slot Supervisor"
+    },
+    {
+      "record_id": "table-games-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-gambling-services-workers/roles/table-games-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-1013.00 | Table Games Supervisor"
+    },
+    {
+      "record_id": "direct-care-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-personal-service-workers/roles/direct-care-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-1022.00 | Direct Care Supervisor"
+    },
+    {
+      "record_id": "resident-care-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-personal-service-workers/roles/resident-care-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-1022.00 | Resident Care Supervisor"
+    },
+    {
+      "record_id": "dog-trainer",
+      "record_path": "dataset/records/occupations/animal-trainers/roles/dog-trainer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-2011.00 | Dog Trainer"
+    },
+    {
+      "record_id": "horse-trainer",
+      "record_path": "dataset/records/occupations/animal-trainers/roles/horse-trainer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-2011.00 | Horse Trainer"
+    },
+    {
+      "record_id": "kennel-technician",
+      "record_path": "dataset/records/occupations/animal-caretakers/roles/kennel-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-2021.00 | Kennel Technician (Kennel Tech)"
+    },
+    {
+      "record_id": "blackjack-dealer",
+      "record_path": "dataset/records/occupations/gambling-dealers/roles/blackjack-dealer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3011.00 | Blackjack Dealer"
+    },
+    {
+      "record_id": "casino-dealer",
+      "record_path": "dataset/records/occupations/gambling-dealers/roles/casino-dealer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3011.00 | Casino Dealer"
+    },
+    {
+      "record_id": "table-games-dealer",
+      "record_path": "dataset/records/occupations/gambling-dealers/roles/table-games-dealer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3011.00 | Table Games Dealer"
+    },
+    {
+      "record_id": "twenty-one-dealer",
+      "record_path": "dataset/records/occupations/gambling-dealers/roles/twenty-one-dealer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3011.00 | Twenty-One Dealer"
+    },
+    {
+      "record_id": "keno-runner",
+      "record_path": "dataset/records/occupations/gambling-and-sports-book-writers-and-runners/roles/keno-runner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3012.00 | Keno Runner"
+    },
+    {
+      "record_id": "movie-projectionist",
+      "record_path": "dataset/records/occupations/motion-picture-projectionists/roles/movie-projectionist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3021.00 | Movie Projectionist"
+    },
+    {
+      "record_id": "projectionist",
+      "record_path": "dataset/records/occupations/motion-picture-projectionists/roles/projectionist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3021.00 | Projectionist"
+    },
+    {
+      "record_id": "golf-course-ranger",
+      "record_path": "dataset/records/occupations/amusement-and-recreation-attendants/roles/golf-course-ranger/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3091.00 | Golf Course Ranger"
+    },
+    {
+      "record_id": "ski-lift-operator",
+      "record_path": "dataset/records/occupations/amusement-and-recreation-attendants/roles/ski-lift-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3091.00 | Ski Lift Operator"
+    },
+    {
+      "record_id": "wardrobe-assistant",
+      "record_path": "dataset/records/occupations/costume-attendants/roles/wardrobe-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3092.00 | Wardrobe Assistant"
+    },
+    {
+      "record_id": "spa-attendant",
+      "record_path": "dataset/records/occupations/locker-room-coatroom-and-dressing-room-attendants/roles/spa-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-3093.00 | Spa Attendant"
+    },
+    {
+      "record_id": "funeral-assistant",
+      "record_path": "dataset/records/occupations/funeral-attendants/roles/funeral-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-4021.00 | Funeral Assistant"
+    },
+    {
+      "record_id": "funeral-home-assistant",
+      "record_path": "dataset/records/occupations/funeral-attendants/roles/funeral-home-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-4021.00 | Funeral Home Assistant"
+    },
+    {
+      "record_id": "barber-stylist",
+      "record_path": "dataset/records/occupations/barbers/roles/barber-stylist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5011.00 | Barber Stylist"
+    },
+    {
+      "record_id": "hair-and-makeup-designer",
+      "record_path": "dataset/records/occupations/makeup-artists-theatrical-and-performance/roles/hair-and-makeup-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5091.00 | Hair and Makeup Designer"
+    },
+    {
+      "record_id": "special-effects-makeup-artist",
+      "record_path": "dataset/records/occupations/makeup-artists-theatrical-and-performance/roles/special-effects-makeup-artist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5091.00 | Special Effects Makeup Artist (Special Effects MUA)"
+    },
+    {
+      "record_id": "tv-and-film-makeup-artist",
+      "record_path": "dataset/records/occupations/makeup-artists-theatrical-and-performance/roles/tv-and-film-makeup-artist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5091.00 | TV and Film Makeup Artist (Television and Film Makeup Artist)"
+    },
+    {
+      "record_id": "nail-technician",
+      "record_path": "dataset/records/occupations/manicurists-and-pedicurists/roles/nail-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5092.00 | Nail Technician (Nail Tech)"
+    },
+    {
+      "record_id": "shampoo-assistant",
+      "record_path": "dataset/records/occupations/shampooers/roles/shampoo-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5093.00 | Shampoo Assistant"
+    },
+    {
+      "record_id": "shampoo-technician",
+      "record_path": "dataset/records/occupations/shampooers/roles/shampoo-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5093.00 | Shampoo Technician"
+    },
+    {
+      "record_id": "medical-esthetician",
+      "record_path": "dataset/records/occupations/skincare-specialists/roles/medical-esthetician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-5094.00 | Medical Esthetician"
+    },
+    {
+      "record_id": "hotel-concierge",
+      "record_path": "dataset/records/occupations/concierges/roles/hotel-concierge/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-6012.00 | Hotel Concierge"
+    },
+    {
+      "record_id": "museum-guide",
+      "record_path": "dataset/records/occupations/tour-guides-and-escorts/roles/museum-guide/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-7011.00 | Museum Guide"
+    },
+    {
+      "record_id": "childcare-provider",
+      "record_path": "dataset/records/occupations/childcare-workers/roles/childcare-provider/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-9011.00 | Childcare Provider"
+    },
+    {
+      "record_id": "aerobics-instructor",
+      "record_path": "dataset/records/occupations/exercise-trainers-and-group-fitness-instructors/roles/aerobics-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-9031.00 | Aerobics Instructor"
+    },
+    {
+      "record_id": "activity-aide",
+      "record_path": "dataset/records/occupations/recreation-workers/roles/activity-aide/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-9032.00 | Activity Aide"
+    },
+    {
+      "record_id": "residence-hall-director",
+      "record_path": "dataset/records/occupations/residential-advisors/roles/residence-hall-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-9041.00 | Residence Hall Director"
+    },
+    {
+      "record_id": "resident-director",
+      "record_path": "dataset/records/occupations/residential-advisors/roles/resident-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 39-9041.00 | Resident Director"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "fire-investigator",
+      "record_path": "dataset/records/occupations/fire-inspectors-and-investigators/roles/fire-investigator/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 33-2021.00, but \"Fire Investigator\" is one part of the compound occupation name \"Fire Inspectors and Investigators\", so it is the occupation itself (alias candidate). The proposer held the other part, \"Fire Inspector\", on the same ground."
+    },
+    {
+      "record_id": "fire-management-officer",
+      "record_path": "dataset/records/occupations/forest-fire-inspectors-and-prevention-specialists/roles/fire-management-officer/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 33-2022.00, but \"Forest Fire Management Officer\" is in Job Titles.txt under 33-1021.00 (First-Line Supervisors of Firefighting and Prevention Workers). \"Forest\" only restates the target's own scope (forest fire), so the same job has two parents and the no-other-code claim fails. \"Fire Management Specialist\" is also under 33-2011.00."
+    },
+    {
+      "record_id": "parking-enforcer",
+      "record_path": "dataset/records/occupations/parking-enforcement-workers/roles/parking-enforcer/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 33-3041.00, but \"Parking Enforcer\" is the agent-noun form of line 26 \"Parking Enforcement Officer\" (and of the occupation name Parking Enforcement Workers), same code. Keep parking-enforcement-officer."
+    },
+    {
+      "record_id": "customs-officer",
+      "record_path": "dataset/records/occupations/customs-and-border-protection-officers/roles/customs-officer/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 33-3051.04, but \"Customs Officer\" is one part of the compound occupation name \"Customs and Border Protection Officers\" (Officers applies to both parts), so it is the occupation itself. Alias candidate. The synonyms \"Customs Agent\" (13-2081.00, 13-1041.08) and \"Customs Inspector\" (13-2081.00) also appear elsewhere (not listed variants)."
+    },
+    {
+      "record_id": "us-customs-and-border-protection-officer",
+      "record_path": "dataset/records/occupations/customs-and-border-protection-officers/roles/us-customs-and-border-protection-officer/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 33-3051.04, but it is the occupation's own name (Customs and Border Protection Officers) with the jurisdiction qualifier \"US\", which works like the listed State/County. Alias candidate, not a separate role."
+    },
+    {
+      "record_id": "private-investigator",
+      "record_path": "dataset/records/occupations/private-detectives-and-investigators/roles/private-investigator/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 33-9021.00, but \"Private Investigator\" is one part of the compound occupation name \"Private Detectives and Investigators\" (Private applies to both nouns), so it is the occupation itself. Alias candidate."
+    },
+    {
+      "record_id": "ski-patroller",
+      "record_path": "dataset/records/occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/roles/ski-patroller/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 33-9092.00, but the stem form \"Ski Patrol\" is in Job Titles.txt under 33-9099.00 (Protective Service Workers, All Other). \"Ski Patrol\" is also one part of the target's own compound name, so this would be an alias at best."
+    },
+    {
+      "record_id": "executive-chef",
+      "record_path": "dataset/records/occupations/chefs-and-head-cooks/roles/executive-chef/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 35-1011.00, but \"Executive\" is a level qualifier (like Chief or Head) on \"Chef\", which is one part of the compound occupation name \"Chefs and Head Cooks\"; an executive chef is the head chef/head cook. Alias candidate. A maintainer may still prefer it as a role because it names the top kitchen rank."
+    },
+    {
+      "record_id": "cafeteria-cook",
+      "record_path": "dataset/records/occupations/cooks-institution-and-cafeteria/roles/cafeteria-cook/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 35-2012.00, but \"Cafeteria Cook\" is one part of the occupation name \"Cooks, Institution and Cafeteria\". Alias candidate."
+    },
+    {
+      "record_id": "personal-private-chef",
+      "record_path": "dataset/records/occupations/cooks-private-household/roles/personal-private-chef/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 35-2013.00, but \"Personal\" and \"Private\" repeat each other: \"Personal Chef\" and \"Private Chef\" are in Job Titles.txt under 35-1011.00 (Chefs and Head Cooks) as well as 35-2013.00, and \"Certified Personal Chef (CPC)\" is under 35-2013.00. The same job has two parents."
+    },
+    {
+      "record_id": "room-server",
+      "record_path": "dataset/records/occupations/food-servers-nonrestaurant/roles/room-server/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 35-3041.00, but \"Room Server\" is the clipped form of \"Room Service Server\", which is in Job Titles.txt and Sample of Reported Titles.txt under 35-3031.00 (Waiters and Waitresses) as well as 35-3041.00. The same hotel room-service job has two parents."
+    },
+    {
+      "record_id": "bus-boy",
+      "record_path": "dataset/records/occupations/dining-room-and-cafeteria-attendants-and-bartender-helpers/roles/bus-boy/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 35-9011.00, but it is a gendered form: \"Bus Person\" is also under 35-9021.00 (Dishwashers), and \"Busser\" is under 35-3031.00 and 35-9021.00 as well as 35-9011.00. Gendered variants under other codes."
+    },
+    {
+      "record_id": "pest-technician",
+      "record_path": "dataset/records/occupations/pest-control-workers/roles/pest-technician/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 37-2021.00, but \"Pest Technician (Pest Tech)\" is the clipped form of \"Pest Control Technician (Pest Control Tech)\", which is in Job Titles.txt under 37-3012.00 as well as 37-2021.00 (the proposer held it as multi-code). The no-other-code claim fails for the same job."
+    },
+    {
+      "record_id": "pesticide-applicator",
+      "record_path": "dataset/records/occupations/pesticide-handlers-sprayers-and-applicators-vegetation/roles/pesticide-applicator/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 37-3012.00, but \"Pesticide Applicator\" is one part of the occupation name \"Pesticide Handlers, Sprayers, and Applicators, Vegetation\" (\"Pesticide\" applies to all three nouns); \"Licensed/Certified Pesticide Applicator\" are in the same code. Alias candidate. The bare title also covers structural pest-control applicators (37-2021.00)."
+    },
+    {
+      "record_id": "clinical-care-coordinator",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-personal-service-workers/roles/clinical-care-coordinator/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row \"39-1022.00 | Clinical Care Coordinator\" (My Next Move = Y) exists and target first-line-supervisors-of-personal-service-workers has code 39-1022.00. Meaning, plus a near variant elsewhere. Clinical care coordination is a healthcare role (often a nurse care manager). \"Clinical Coordinator\" (the same title without \"Care\") is in Job Titles.txt under 11-9121.01 (Clinical Research Coordinators) as well as 39-1022.00, and O*NET lists \"Care Coordinator\", \"Health Care Coordinator\" and \"Patient Care Coordinator\" under 11-9111.00 (Medical and Health Services Managers), with \"Patient Care Coordinator\" also under 29-2099.08. A single link to personal service supervisors would mislead (as the brief anticipated)."
+    },
+    {
+      "record_id": "floor-runner",
+      "record_path": "dataset/records/occupations/gambling-and-sports-book-writers-and-runners/roles/floor-runner/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 39-3012.00, but \"Casino Floor Runner\" is in Job Titles.txt under 39-1013.00 (First-Line Supervisors of Gambling Services Workers) as well as 39-3012.00. In this occupation a floor runner is a casino floor runner, so \"Casino\" adds nothing and the same job has two parents. Outside casinos the bare title is also generic."
+    },
+    {
+      "record_id": "ladies-locker-room-attendant",
+      "record_path": "dataset/records/occupations/locker-room-coatroom-and-dressing-room-attendants/roles/ladies-locker-room-attendant/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 39-3093.00, but it is line 94 \"Locker Room Attendant\" with the gendered qualifier \"Ladies\", which names which locker room, not a different job; and that title is itself the occupation's own part. Not a separate role."
+    },
+    {
+      "record_id": "locker-room-attendant",
+      "record_path": "dataset/records/occupations/locker-room-coatroom-and-dressing-room-attendants/roles/locker-room-attendant/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 39-3093.00, but \"Locker Room Attendant\" is one part of the occupation name \"Locker Room, Coatroom, and Dressing Room Attendants\". Alias candidate."
+    },
+    {
+      "record_id": "trade-embalmer",
+      "record_path": "dataset/records/occupations/embalmers/roles/trade-embalmer/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 39-4011.00, but \"Trade\" is an employment-status qualifier (embalming for funeral homes on contract), like Licensed or Official. Without it the title is \"Embalmer\", the occupation itself, which is also in Job Titles.txt under 39-4031.00 (Morticians, Undertakers, and Funeral Arrangers)."
+    },
+    {
+      "record_id": "chef-concierge",
+      "record_path": "dataset/records/occupations/concierges/roles/chef-concierge/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 39-6012.00, but \"Chef\" here is the rank word for head concierge (like Chief). Without it the title is \"Concierge\", the occupation itself (held by the proposer). Alias or level candidate, not a separate role."
+    },
+    {
+      "record_id": "household-manager",
+      "record_path": "dataset/records/occupations/nannies/roles/household-manager/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 39-9011.01, but \"Private Residence Household Manager\" is in Job Titles.txt under 37-1011.00 (First-Line Supervisors of Housekeeping and Janitorial Workers). A household manager works in a private residence by definition, so the qualifier adds nothing and the same job has two parents. Household management is also broader than nanny work."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "fire-chief",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-firefighting-and-prevention-workers/roles/fire-chief/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): department-head title placed with first-line supervisors; in large departments a fire chief is an executive. Hold for a maintainer."
+    },
+    {
+      "record_id": "fire-engineer",
+      "record_path": "dataset/records/occupations/firefighters/roles/fire-engineer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): mixed meaning: the same words commonly mean a fire protection engineer (17-2111.02). Hold for a maintainer."
+    },
+    {
+      "record_id": "fire-prevention-technician",
+      "record_path": "dataset/records/occupations/forest-fire-inspectors-and-prevention-specialists/roles/fire-prevention-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): the title does not say forest, but the target is forest-fire work; municipal fire prevention is another code. Hold for a maintainer."
+    },
+    {
+      "record_id": "forest-officer",
+      "record_path": "dataset/records/occupations/forest-fire-inspectors-and-prevention-specialists/roles/forest-officer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic; may suggest a law-enforcement post. Hold for a maintainer."
+    },
+    {
+      "record_id": "forest-patrolman",
+      "record_path": "dataset/records/occupations/forest-fire-inspectors-and-prevention-specialists/roles/forest-patrolman/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): gendered form; a neutral form would be better. Hold for a maintainer."
+    },
+    {
+      "record_id": "court-security-officer",
+      "record_path": "dataset/records/occupations/bailiffs/roles/court-security-officer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): partial placement; court security is often staffed by sheriffs (33-3051.00). Hold for a maintainer."
+    },
+    {
+      "record_id": "safety-and-security-officer",
+      "record_path": "dataset/records/occupations/security-guards/roles/safety-and-security-officer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): partial placement; Safety Officer and Security Officer belong to other occupations. Hold for a maintainer."
+    },
+    {
+      "record_id": "bus-paraeducator",
+      "record_path": "dataset/records/occupations/school-bus-monitors/roles/bus-paraeducator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): \"Paraeducator\" names teaching-assistant work (25-9042/25-9043); may suggest a qualification the bus-monitor job does not need. Hold for a maintainer."
+    },
+    {
+      "record_id": "buffet-hostess",
+      "record_path": "dataset/records/occupations/hosts-and-hostesses-restaurant-lounge-and-coffee-shop/roles/buffet-hostess/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): gendered form; a neutral form would be better. Hold for a maintainer."
+    },
+    {
+      "record_id": "environmental-services-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-housekeeping-and-janitorial-workers/roles/environmental-services-supervisor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): \"Environmental Services\" also names environmental-science work; the hospital-housekeeping meaning is not evident from the words. Hold for a maintainer."
+    },
+    {
+      "record_id": "hair-salon-manager",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services/roles/hair-salon-manager/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): surprising placement under entertainment and recreation supervisors (39-1014.00); a role link would mislead even though O*NET files it there. Hold for a maintainer."
+    },
+    {
+      "record_id": "salon-manager",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services/roles/salon-manager/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): surprising placement under entertainment and recreation supervisors (39-1014.00); a role link would mislead even though O*NET files it there. Hold for a maintainer."
+    },
+    {
+      "record_id": "guide-dog-mobility-instructor",
+      "record_path": "dataset/records/occupations/animal-trainers/roles/guide-dog-mobility-instructor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): implies a guide-dog school certification the occupation does not require. Hold for a maintainer."
+    },
+    {
+      "record_id": "casino-attendant",
+      "record_path": "dataset/records/occupations/gambling-and-sports-book-writers-and-runners/roles/casino-attendant/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic; could be slot, cage or floor staff. Hold for a maintainer."
+    },
+    {
+      "record_id": "booth-operator",
+      "record_path": "dataset/records/occupations/motion-picture-projectionists/roles/booth-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): generic; projection-booth jargon, and toll or photo booth jobs are other occupations. Hold for a maintainer."
+    },
+    {
+      "record_id": "technical-projection-guide",
+      "record_path": "dataset/records/occupations/motion-picture-projectionists/roles/technical-projection-guide/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): unusual title; the words do not say projectionist. Hold for a maintainer."
+    },
+    {
+      "record_id": "wardrobe-supervisor",
+      "record_path": "dataset/records/occupations/costume-attendants/roles/wardrobe-supervisor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): supervisor title placed under the worker occupation. Hold for a maintainer."
+    },
+    {
+      "record_id": "barber-shop-operator",
+      "record_path": "dataset/records/occupations/barbers/roles/barber-shop-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): may mean the shop owner rather than a working barber. Hold for a maintainer."
+    },
+    {
+      "record_id": "stylist-assistant",
+      "record_path": "dataset/records/occupations/shampooers/roles/stylist-assistant/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): generic: \"Stylist\" spans fashion, interior and hair work. Hold for a maintainer."
+    },
+    {
+      "record_id": "tour-manager",
+      "record_path": "dataset/records/occupations/travel-guides/roles/tour-manager/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): mixed meaning: in music and entertainment a tour manager runs an artist's tour. Hold for a maintainer."
+    },
+    {
+      "record_id": "family-assistant",
+      "record_path": "dataset/records/occupations/nannies/roles/family-assistant/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): generic; \"Family Service Assistant\" is a social-service job (21-1093.00). Hold for a maintainer."
+    },
+    {
+      "record_id": "activities-director",
+      "record_path": "dataset/records/occupations/recreation-workers/roles/activities-director/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): director title under Recreation Workers; in care homes it can be a manager job, and the proposer held the same-code \"Activity Director\". Hold for a maintainer."
+    },
+    {
+      "record_id": "residence-life-director",
+      "record_path": "dataset/records/occupations/residential-advisors/roles/residence-life-director/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): at colleges the residence-life director runs a department and is often an education administrator. Hold for a maintainer."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/34-role-identity-soc-33-35-37-39/held.json"
+}

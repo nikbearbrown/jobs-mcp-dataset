@@ -1,0 +1,23 @@
+{
+ "org-home-bc-engineering": {
+  "title": "Department of Engineering: unit website homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-tufts-immunology": {
+  "title": "Department of Immunology: unit website homepage",
+  "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/immunology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-tufts-vet-idgh": {
+  "title": "Department of Infectious Disease & Global Health: unit website homepage",
+  "url": "https://vet.tufts.edu/infectious-disease-global-health",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ }
+}

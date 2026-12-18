@@ -1,0 +1,38 @@
+{
+  "receipt": "87p-lab-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "00202144d0eaad93f6f453cc9c7528864ec855cc",
+  "batch": "review/batches/2026-12-18/87p-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-dana-farber-cancer-institute-kathleen-burns-lab": {
+      "url": "https://labs.dana-farber.org/burnslab",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage opening paragraph of body text) only; no street address, room, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 9cbced8b98830f74…)"
+  ],
+  "review": "Re-proposal of one lab description rejected in batch 87l for stating a possible effect as fact, using that reviewer's exact replacement with the same source and locator. A different reviewer refetched the page (HTTP 200 after same-host redirects, no challenge) and accepted it. One reused source widened in this commit.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "dana-farber-cancer-institute-kathleen-burns-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kathleen-burns-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Much of our\" (under the heading \"Burns Lab for Research on Repetitive DNAs and Transposable Elements\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

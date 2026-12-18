@@ -1,0 +1,230 @@
+{
+  "receipt": "86d-company-description-about-page",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "16d4fe5349e54ea20f100ed1853c7f165fd836ca",
+  "batch": "review/batches/2026-12-18/86d-company-description-about-page",
+  "family": "company",
+  "field": "description",
+  "sources": {
+    "org-page-axoft-about": {
+      "url": "https://axoft.us/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+    },
+    "org-page-commonwealth-fusion-systems-about": {
+      "url": "https://www.cfs.energy/company/our-mission/",
+      "reuse": "Name, link and a short paraphrased self-description (Our Mission page second and third paragraphs) only; no other page text."
+    },
+    "org-page-cor-platform-about": {
+      "url": "https://www.corp-ldig.com/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-dynocardia-about": {
+      "url": "https://www.dynocardia.care/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-finwave-about": {
+      "url": "https://finwavesemi.com/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page second paragraph) only; no other page text."
+    },
+    "startup-site-addis-energy": {
+      "url": "https://addisenergy.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage second paragraph of body text) only; no other source prose."
+    },
+    "startup-site-aeroshield": {
+      "url": "https://aeroshield.tech/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage second paragraph of body text) only; no other source prose."
+    },
+    "startup-site-algorized": {
+      "url": "https://www.algorized.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage first two paragraphs of body text) only; no other source prose."
+    },
+    "startup-site-bloomer-tech": {
+      "url": "https://www.bloomertech.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage first two paragraphs of body text, including the investigational-device notice) only; no other source prose."
+    },
+    "startup-site-boost-robotics": {
+      "url": "https://www.boostrobotics.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage opening paragraph of body text) only; no other source prose."
+    },
+    "startup-site-cellarray": {
+      "url": "https://www.cellarraytech.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage opening paragraph of body text) only; no other source prose."
+    },
+    "startup-site-cellino": {
+      "url": "https://cellinobio.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage first three paragraphs of body text) only; no other source prose."
+    },
+    "startup-site-cerulion": {
+      "url": "https://cerulion.com",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage opening paragraph of body text) only; no other source prose."
+    },
+    "startup-site-cobionix": {
+      "url": "https://www.cobionix.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage opening paragraph of body text) only; no other source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 1ee6c0941f1a6ce4…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 40eca7457ad66bd4…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 4680b2185263c85a…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 4f6f2d727f5c85fb…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 5038606ce2d2ff64…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 7f644e97697d26e1…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 89d8fef26c2b4935…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 8b5468241d9e5faf…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 8c1d869bfc38d768…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 d46c1e94e38c416b…)",
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 e6097bf08e135808…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 2438f2aa38092f0e…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 43d294097d74b5b1…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 4f87ccf4c507a8e7…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 6e727710a3cd2acf…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 c2ba7c43f5e0c3bb…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 e8bd7305ec07b733…)"
+  ],
+  "review": "Company descriptions from each startup's own About page or a describing homepage paragraph, for batch 86/86b holds never tried beyond meta tags. One plain sentence of what the company makes or does; no promotion, names, years, funding or customer counts; claimed effects kept as claims or aims; regulatory status only as the page states it. A separate proposer agent proposed 17 of 25; an independent reviewer refetched all 17 (HTTP 200, no challenge page; captcha matches were form or site settings) and accepted 15; two were rejected for stating claims or intended uses as fact and are re-proposed with the reviewer's text as 86f. One accepted line is held by the applier because the cited page carries a hidden spam link. Nine reused homepage sources widened in this commit; five new About-page sources.",
+  "counts": {
+    "proposed": 17,
+    "accepted_and_applied": 14,
+    "held_by_reviewer": 2,
+    "held_by_applier": 1
+  },
+  "applied": [
+    {
+      "record_id": "addis-energy",
+      "record_path": "dataset/records/organizations/companies/addis-energy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Targeting iron-rich resources\""
+    },
+    {
+      "record_id": "aeroshield",
+      "record_path": "dataset/records/organizations/companies/aeroshield/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Originally developed by\" (under the heading \"A clear breakthrough in aerogel technology\")"
+    },
+    {
+      "record_id": "axoft",
+      "record_path": "dataset/records/organizations/companies/axoft/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, third paragraph of body text, beginning \"By combining expertise\" (under the heading \"Unlocking the natural language of the brain to treat neurological disorders.\")"
+    },
+    {
+      "record_id": "boost-robotics",
+      "record_path": "dataset/records/organizations/companies/boost-robotics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Boost Robotics builds\" (under the heading \"Physical agents for digital infrastructure\")"
+    },
+    {
+      "record_id": "cerulion",
+      "record_path": "dataset/records/organizations/companies/cerulion/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Your customer wants\" (under the heading \"Your app. Their next robot.\")"
+    },
+    {
+      "record_id": "cobionix",
+      "record_path": "dataset/records/organizations/companies/cobionix/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Aimed at addressing\" (under the heading \"Revolutionizing Healthcare\")"
+    },
+    {
+      "record_id": "cor-platform",
+      "record_path": "dataset/records/organizations/companies/cor-platform/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"This Computer Supported\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "commonwealth-fusion-systems",
+      "record_path": "dataset/records/organizations/companies/commonwealth-fusion-systems/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Our Mission page (the homepage's About us link), second and third paragraphs of body text, the first beginning \"It’s urgent. The\" (under the heading \"Mission\")"
+    },
+    {
+      "record_id": "finwave",
+      "record_path": "dataset/records/organizations/companies/finwave/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, second paragraph of body text, beginning \"Finwave Semiconductor is\" (under the heading \"Our Story\")"
+    },
+    {
+      "record_id": "cellarray",
+      "record_path": "dataset/records/organizations/companies/cellarray/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"We sell CometChips®\" (under the heading \"Hundreds of Arrayed Comets in Each 96 Well\")"
+    },
+    {
+      "record_id": "cellino",
+      "record_path": "dataset/records/organizations/companies/cellino/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first to third paragraphs of body text, the first beginning \"Early clinical studies\" (under the heading \"Our work\")"
+    },
+    {
+      "record_id": "dynocardia",
+      "record_path": "dataset/records/organizations/companies/dynocardia/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"After rigorous bench\" (under the heading \"In 2015, with the support of MIT and Tufts, the Dynocardia founding team began its search for a fundamentally new approach to continuously and automatically measure BP.\")"
+    },
+    {
+      "record_id": "bloomer-tech",
+      "record_path": "dataset/records/organizations/companies/bloomer-tech/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first and second paragraphs of body text, the first beginning \"Precision cardiovascular care\" (under the heading \"Generating digital biomarkers for women's health\")"
+    },
+    {
+      "record_id": "algorized",
+      "record_path": "dataset/records/organizations/companies/algorized/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first and second paragraphs of body text, the first beginning \"We build a\" (under the heading \"Human sensing for an autonomous world\")"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "adden-energy",
+      "record_path": "dataset/records/organizations/companies/adden-energy/record.json",
+      "verdict": "rejected",
+      "reason": "p3 under \"Dynamic stability\" says the Dynamic Stability phenomenon has enabled self-healing solid-state separators. The value turns that into a fact about the product (\"separators that heal themselves\"), and batch 86 rejected capability claims stated as fact. Exact replacement (18 words): \"A battery company developing solid-state separators it describes as self-healing, based on an effect it calls dynamic stability.\" Longest run 3. p1's \"world's first\" claim is correctly left out. Note: the URL also matches startup-route-adden-energy-1 (see notes)."
+    },
+    {
+      "record_id": "airanaculus",
+      "record_path": "dataset/records/organizations/companies/airanaculus/record.json",
+      "verdict": "rejected",
+      "reason": "p1 under \"About AiRANACULUS\" supports algorithms, reference architectures and products for intelligent RF and networking, \"for applications ranging from Space to Smart Cities\". But the value's \"used in settings from smart cities to space\" turns intended applications into deployment. \"Forefront\" and \"world's leading experts\" are correctly dropped. Exact replacement (21 words): \"A company providing algorithms, reference designs and products for intelligent radio-frequency and networking systems, for applications from smart cities to space.\" Longest run 2."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "gelsight",
+      "record_path": "dataset/records/organizations/companies/gelsight/record.json",
+      "verdict": "accepted",
+      "reason": "Held by the applier: the 86d reviewer found a hidden, off-screen link to a casino site placed right after the cited homepage paragraph, which looks like spam planted on a compromised page. The cited paragraph itself is ordinary product text and was accepted; re-read the page once it is clean before using it as evidence."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/86d-company-description-about-page/held.json"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "role",
+  "entity_id": "hardware-engineer",
+  "visibility": "public",
+  "display_name": {
+    "value": "Hardware Engineer",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Sample of Reported Titles.txt: 17-2061.00 | Hardware Engineer"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "mapping_basis": {
+      "value": "O*NET 31.0 lists this reported title under 17-2061.00 and under no other occupation in its Job Titles or Sample of Reported Titles tables. The placement is a documented example, not a universal assignment.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Sample of Reported Titles.txt: 17-2061.00 | Hardware Engineer"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "example_tasks": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "adjacent_titles": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [
+    {
+      "predicate": "role_of",
+      "target_id": "computer-hardware-engineers",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Sample of Reported Titles.txt: 17-2061.00 | Hardware Engineer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "not_researched",
+    "facts.mapping_basis": "populated",
+    "facts.example_tasks": "not_researched",
+    "facts.deliverables": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.adjacent_titles": "not_researched",
+    "relations": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

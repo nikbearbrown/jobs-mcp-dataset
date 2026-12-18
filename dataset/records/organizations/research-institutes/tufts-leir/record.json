@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An institute whose mission is to help practitioners and policymakers find more sustainable and fairer ways of responding to migration and the forces behind it, using a human security approach.",
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-leir-about",
+        "locator": "Mission page (linked as \"Mission\"; its URL ends /about/), opening paragraph (no heading above it)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://sites.tufts.edu/ihs/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Medford",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-leir-location",
+        "locator": "homepage \"Contact:\" block: \"Medford, MA 02155 USA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

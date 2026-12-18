@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Boston College center for geophysical research and science teaching, part of its Department of Earth and Environmental Sciences.",
+    "evidence": [
+      {
+        "source_id": "org-page-bc-weston-observatory-about",
+        "locator": "About page, opening paragraph of body text, beginning \"Weston Observatory is\" (under the heading \"About\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bc.edu/content/bc-web/schools/mcas/sites/weston-observatory.html",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Weston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-bc-weston-observatory-location",
+        "locator": "homepage footer contact block headed \"Weston Observatory / Boston College\": \"Weston, MA 02493-1340\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

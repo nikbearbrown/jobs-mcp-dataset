@@ -1,0 +1,70 @@
+{
+  "receipt": "32-course-catalog-url-mit",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "0e88b6dc38a84b418cd99a50af0d040f915f2f20",
+  "batch": "review/batches/2026-12-18/32-course-catalog-url-mit",
+  "family": "course",
+  "field": "facts.catalog_url",
+  "sources": {
+    "mit-subject-six": {
+      "url": "https://catalog.mit.edu/subjects/6/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Official catalog page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer refetched subjects/6 (HTTP 200, sha256 c50bee9d…), found one entry per subject matching number, title and units, and dry-ran the batch. Locator punctuation aligned with mit-6-1020 before applying.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 5,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-6-1010",
+      "record_path": "dataset/records/courses/mit-6-1010/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.mit.edu/subjects/6/ (200, sha256 c50bee9d...40cb0b), courseblock 6.1010 Fundamentals of Programming, 2-4-6 units"
+    },
+    {
+      "record_id": "mit-6-1200",
+      "record_path": "dataset/records/courses/mit-6-1200/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.mit.edu/subjects/6/, courseblock 6.1200[J] Mathematics for Computer Science, Same subject as 18.062[J], 5-0-7 units"
+    },
+    {
+      "record_id": "mit-6-1210",
+      "record_path": "dataset/records/courses/mit-6-1210/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.mit.edu/subjects/6/, courseblock 6.1210 Introduction to Algorithms, 5-0-7 units"
+    },
+    {
+      "record_id": "mit-6-1903",
+      "record_path": "dataset/records/courses/mit-6-1903/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.mit.edu/subjects/6/, courseblock 6.1903 Introduction to Low-level Programming in C and Assembly, 2-2-2 units"
+    },
+    {
+      "record_id": "mit-6-1910",
+      "record_path": "dataset/records/courses/mit-6-1910/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.mit.edu/subjects/6/, courseblock 6.1910 Computation Structures, 4-0-8 units"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

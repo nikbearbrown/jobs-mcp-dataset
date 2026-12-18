@@ -191,6 +191,18 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3884",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q3884 (English label \"Amazon\") has SEC CIK (P5531) \"0001018724\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {

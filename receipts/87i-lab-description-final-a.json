@@ -1,0 +1,469 @@
+{
+  "receipt": "87i-lab-description-final-a",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1105c35a1b163b5b5c8810ac561d49dbff913bb8",
+  "batch": "review/batches/2026-12-18/87i-lab-description-final-a",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-dana-farber-cancer-institute-nika-danial-lab": {
+      "url": "https://www.daniallab-dana-farber.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-franklin-lab": {
+      "url": "https://www.ruthfranklinlab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-site-harvard-blair-economics-lab-be-lab": {
+      "url": "https://www.pqblair.net/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage paragraph named in the locator); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-hls-a2j": {
+      "url": "https://a2jlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage paragraph named in the locator); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-the-people-lab": {
+      "url": "https://www.peoplelab.hks.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage paragraph named in the locator); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "org-page-dana-farber-cancer-institute-kira-bona-lab-home": {
+      "url": "https://labs.dana-farber.org/bonalab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-lachelle-d-weeks-lab-home": {
+      "url": "https://labs.dana-farber.org/weekslab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-lindsay-frazier-lab-home": {
+      "url": "https://labs.dana-farber.org/frazierlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-matthew-davids-lab-about": {
+      "url": "https://labs.dana-farber.org/davidslab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-matthew-meyerson-lab-home": {
+      "url": "https://labs.dana-farber.org/meyersonlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-matthew-oser-lab-home": {
+      "url": "https://labs.dana-farber.org/oserlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-megan-insco-lab-home": {
+      "url": "https://labs.dana-farber.org/inscolab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-mohammad-rashidian-lab-home": {
+      "url": "https://labs.dana-farber.org/rashidianlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-pamela-silver-lab-home": {
+      "url": "https://www.silverlabhms.org/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-pietro-genovese-lab-home": {
+      "url": "https://labs.dana-farber.org/genoveselab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-riaz-gillani-lab-about": {
+      "url": "https://labs.dana-farber.org/gillanilab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-rinath-jeselsohn-lab-home": {
+      "url": "https://labs.dana-farber.org/jeselsohnlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-rizwan-haq-lab-home": {
+      "url": "https://labs.dana-farber.org/haqlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-rosalind-segal-lab-home": {
+      "url": "https://labs.dana-farber.org/segallab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-ruben-carrasco-lab-home": {
+      "url": "https://labs.dana-farber.org/carrascolab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-ryan-collins-genomics-lab-about": {
+      "url": "https://labs.dana-farber.org/collins-genomics/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-sara-buhrlage-lab-home": {
+      "url": "https://labs.dana-farber.org/buhrlagelab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-srivatsan-raghavan-lab-home": {
+      "url": "https://labs.dana-farber.org/raghavanlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-stephanie-dougan-lab-home": {
+      "url": "https://labs.dana-farber.org/douganlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-sylvan-baca-lab-home": {
+      "url": "https://labs.dana-farber.org/bacalab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-toni-k-choueiri-lab-home": {
+      "url": "https://labs.dana-farber.org/choueirilab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-wayne-a-marasco-lab-home": {
+      "url": "https://labs.dana-farber.org/marascolab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-william-freed-pastor-lab-home": {
+      "url": "https://labs.dana-farber.org/freedpastorlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-william-kaelin-lab-home": {
+      "url": "https://labs.dana-farber.org/kaelinlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-wolpin-nowak-lab-home": {
+      "url": "https://labs.dana-farber.org/wolpin-nowaklab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-yana-pikman-lab-home": {
+      "url": "https://labs.dana-farber.org/pikmanlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-gsd-healthy-places-home": {
+      "url": "https://research.gsd.harvard.edu/healthy/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-hls-ylab-home": {
+      "url": "https://ylab.law.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-harvard-university-thompson-lab-home": {
+      "url": "https://harvardforest.fas.harvard.edu/about/people/thompson-lab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 1dc3d4e5d0419ee6…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 1ed55c52c24152d4…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 21effdb4527bc054…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 24d1232be1802d58…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 354414ac5c919f5d…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 36e3e49a3dd5bafe…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 379c0e76bbfb274f…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 4793b828751611dd…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 4b3d186f3b02d0f5…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 4e3f01ac68afdd5a…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 5292d5637b86ff8e…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 5852fb426c0f6f97…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 5f032619cd87913c…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 6e336fbba32e18e3…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 839ff43fa36a786b…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 c1fd9afbfd474c3f…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 c26df1b9d2dbc395…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 c2f955e609c3bef4…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 c75380ba0c7cae51…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 cb25366eff0641b2…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 e1ba281e353d086c…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 eeeedd436ac17ee6…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 f11aa13a659e0c2a…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 f7ee98476915979e…)",
+    "Live page fetched with curl 2026-12-18 11:24:37 UTC (HTTP 200; html sha256 fd86ae205d3c346e…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 16594dbffd2f86cb…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 3d9239226a70083e…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 60e8007f610c850c…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 6abe31999ef677cd…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 79186f889edcccb0…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 ba590034c6c418e6…)",
+    "Live page fetched with curl 2026-12-18 11:24:38 UTC (HTTP 200; html sha256 bec3b95c591ce398…)",
+    "Live page fetched with curl 2026-12-18 11:24:39 UTC (HTTP 200; html sha256 609badf6c87f6a3f…)",
+    "Live page fetched with curl 2026-12-18 11:24:39 UTC (HTTP 200; html sha256 ae8962468d93cf54…)"
+  ],
+  "review": "Final slice of the 87d method: one-sentence paraphrases of each lab's own homepage or Research page paragraph; each locator names the page, the paragraph's position, its first words and the nearest heading. Facts only; no people's names, years or promotion; aims kept as aims. A separate proposer agent read 36 labs and proposed 34, listing every shared run of five or more words; an independent reviewer refetched all 34 (HTTP 200, no challenge) and accepted all 34, with one locator completed. Five reused lab sources widened in this commit; 29 new page sources. 2 held before review.",
+  "counts": {
+    "proposed": 34,
+    "accepted_and_applied": 34,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "dana-farber-cancer-institute-kira-bona-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kira-bona-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Bona Lab\" (under the heading \"Welcome to the Bona Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-lachelle-d-weeks-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-lachelle-d-weeks-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"We are a\" (under the heading \"Welcome to the Weeks Lab!\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-lindsay-frazier-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-lindsay-frazier-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The Frazier Lab\" (under the heading \"Frazier Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-matthew-davids-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-matthew-davids-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph of body text, beginning \"Our laboratory utilizes\" (under the heading \"Research at the Davids Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-matthew-meyerson-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-matthew-meyerson-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text, beginning \"Our research uses\" (under the heading \"Welcome to the Meyerson Lab!\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-matthew-oser-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-matthew-oser-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Laboratory Overview: The\" (under the heading \"Welcome to the Oser Lab!\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-megan-insco-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-megan-insco-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"RNA biology is\" (under the heading \"Welcome to the Insco Lab!\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-mohammad-rashidian-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-mohammad-rashidian-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Located at Dana-Farber\" (under the heading \"Protein Engineering for Cancer immunotherapy, Cell Therapy, Imaging, and Chemical Biology\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-nika-danial-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-nika-danial-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our lab investigates\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-pamela-silver-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-pamela-silver-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Silver Lab\" (under the heading \"We are hiring for a post-doc position!\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-pietro-genovese-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-pietro-genovese-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text, beginning \"We exploit a\" (under the heading \"Welcome to the Genovese Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-riaz-gillani-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-riaz-gillani-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph of body text, beginning \"Core focus: Understanding\" (under the heading \"Gillani Lab Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rinath-jeselsohn-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rinath-jeselsohn-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our team is\" (under the heading \"Welcome to the Jeselsohn Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rizwan-haq-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rizwan-haq-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The overarching aim\" (under the heading \"Our Mission\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rosalind-segal-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rosalind-segal-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our research focuses\" (under the heading \"Cancer Biology and Pediatric Oncology\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ruben-carrasco-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ruben-carrasco-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The Carrasco Lab, which\" (under the heading \"Welcome to the Carrasco Lab!\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ryan-collins-genomics-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ryan-collins-genomics-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, second paragraph of body text, beginning \"The ultimate goal\" (under the heading \"Research Topics\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-sara-buhrlage-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-sara-buhrlage-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our mission is\" (under the heading \"Buhrlage Lab for Cancer Chemical Biology\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-srivatsan-raghavan-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-srivatsan-raghavan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Raghavan Lab\" (under the heading \"Targeting Cellular Plasticity in Gastrointestinal Cancers\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-stephanie-dougan-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-stephanie-dougan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Located at Dana-Farber\" (under the heading \"Welcome to the Dougan Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-sylvan-baca-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-sylvan-baca-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Our lab develops\" (under the heading \"Welcome to the Baca Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-toni-k-choueiri-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-toni-k-choueiri-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Achieving better outcomes\" (under the heading \"Our Mission\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-wayne-a-marasco-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-wayne-a-marasco-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The Marasco Laboratory\" (under the heading \"Making Major Scientific Advances in the Treatment of Emerging Infectious Diseases and Cancer\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-freed-pastor-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-freed-pastor-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"We are a\" (under the heading \"Welcome to the Freed-Pastor Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-yana-pikman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-yana-pikman-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Leukemia is the\" (under the heading \"Welcome to the Pikman Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-kaelin-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-kaelin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our lab is\" (under the heading \"Welcome to the Kaelin Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-wolpin-nowak-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-wolpin-nowak-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our research group\" (under the heading \"Welcome to the Wolpin-Nowak Lab\")"
+    },
+    {
+      "record_id": "harvard-blair-economics-lab-be-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-blair-economics-lab-be-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Blair Economics\" (under the heading \"ABOUT\")"
+    },
+    {
+      "record_id": "harvard-franklin-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-franklin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Cells of the\" (under the heading \"The immune system beyond host defense\")"
+    },
+    {
+      "record_id": "harvard-gsd-healthy-places",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-healthy-places/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Healthy Places\" (under the heading \"Healthy Places Design Lab\")"
+    },
+    {
+      "record_id": "harvard-hls-a2j",
+      "record_path": "dataset/records/organizations/labs/harvard-hls-a2j/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Using empirical research\""
+    },
+    {
+      "record_id": "harvard-hls-ylab",
+      "record_path": "dataset/records/organizations/labs/harvard-hls-ylab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Y-Lab advocates for\" (under the heading \"What do You(th) Need?\")"
+    },
+    {
+      "record_id": "harvard-the-people-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-the-people-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The People Lab\""
+    },
+    {
+      "record_id": "harvard-university-thompson-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-thompson-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"We study long-term\" (under the heading \"Thompson Lab\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "dana-farber-cancer-institute-ruben-carrasco-lab": "Homepage, second paragraph of body text, beginning \"The Carrasco Lab, which\" (under the heading \"Welcome to the Carrasco Lab!\")"
+  },
+  "held_before_review": "review/batches/2026-12-18/87i-lab-description-final-a/held.json"
+}

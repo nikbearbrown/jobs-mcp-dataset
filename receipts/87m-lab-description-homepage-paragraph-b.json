@@ -1,0 +1,222 @@
+{
+  "receipt": "87m-lab-description-homepage-paragraph-b",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "94ab948735b666aa88097e1f89f2745cc4ec1c6a",
+  "batch": "review/batches/2026-12-18/87m-lab-description-homepage-paragraph-b",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-mass-general-brigham-brastianos-lab": {
+      "url": "https://brastianoslab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first full paragraph) only; no street address, room, phone or other page text."
+    },
+    "lab-site-mass-general-brigham-dettmer-lab": {
+      "url": "https://dettmerlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage first paragraph of main content and its list of aims); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-edlow-lab": {
+      "url": "https://edlowlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage first paragraph); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-eichler-lab": {
+      "url": "https://www.eichlerlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage first paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-hero-lab": {
+      "url": "https://herolab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage mission paragraph); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-hyun-sik-yang-lab": {
+      "url": "https://yanglab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage first full paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-jia-lab": {
+      "url": "https://jialab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage body paragraph beginning \"Our laboratory integrates\"); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-laboratory-for-neuroimaging-of-coma-and": {
+      "url": "https://www.comarecoverylab.org/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage first paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-li-lab": {
+      "url": "https://jonathanlilab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage first paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-mempel-lab": {
+      "url": "https://mempellab.mgh.harvard.edu/index.php",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage first paragraph of main content); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-page-mass-general-brigham-bennett-alzheimers-lab-home": {
+      "url": "https://www.bennettalzlab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-bod-lab-home": {
+      "url": "https://bodlab.mgh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-cash-lab-home": {
+      "url": "https://cashlab.mgh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-cuenca-lab-home": {
+      "url": "https://research.childrenshospital.org/research-units/cuenca-lab",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-fanning-lab-home": {
+      "url": "https://fanninglab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph of main content and the heading above it) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:48:07 UTC (HTTP 200; html sha256 483e2040c948c06e…)",
+    "Live page fetched with curl 2026-12-18 11:48:07 UTC (HTTP 200; html sha256 6a2f5dcea49def4c…)",
+    "Live page fetched with curl 2026-12-18 11:48:07 UTC (HTTP 200; html sha256 b074afd405143063…)",
+    "Live page fetched with curl 2026-12-18 11:48:11 UTC (HTTP 200; html sha256 2add73c17fc8e676…)",
+    "Live page fetched with curl 2026-12-18 11:48:13 UTC (HTTP 200 after 1 redirect from the record's website_url; html sha256 a786ed05372e3bd1…)",
+    "Live page fetched with curl 2026-12-18 11:48:16 UTC (HTTP 200; html sha256 6404ffd01e502486…)",
+    "Live page fetched with curl 2026-12-18 11:48:18 UTC (HTTP 200; html sha256 06ddd3f94a69fc0d…)",
+    "Live page fetched with curl 2026-12-18 11:48:18 UTC (HTTP 200; html sha256 15b801dbca40ddaf…)",
+    "Live page fetched with curl 2026-12-18 11:48:18 UTC (HTTP 200; html sha256 7e54631600f50532…)",
+    "Live page fetched with curl 2026-12-18 11:48:21 UTC (HTTP 200; html sha256 79c1c74b6e39785d…)",
+    "Live page fetched with curl 2026-12-18 11:48:23 UTC (HTTP 200; html sha256 30cf7a482bbd5c0d…)",
+    "Live page fetched with curl 2026-12-18 11:48:27 UTC (HTTP 200; html sha256 a103d9f08462801f…)",
+    "Live page fetched with curl 2026-12-18 11:48:29 UTC (HTTP 200; html sha256 a8c258fe7d63cbbf…)",
+    "Live page fetched with curl 2026-12-18 11:48:29 UTC (HTTP 200; html sha256 cb01fedb7e59e5d8…)",
+    "Live page fetched with curl 2026-12-18 11:48:35 UTC (HTTP 200; html sha256 ea9afbe5b333ba2f…)"
+  ],
+  "review": "Second half of the homepage-paragraph pass for labs with unusable tags and no same-site About link: one plain sentence from the describing paragraph in each lab homepage's body. Facts only; no promotion, names or years; aims kept as aims; hosts named only where the cited paragraph names one and it matches the record. A separate proposer agent proposed 15 of 18; an independent reviewer refetched all 15 (HTTP 200, no bot check) and accepted all 15, tightening one locator and one new source's reuse line. Ten reused lab sources widened in this commit (the reviewer named the paragraph for one); five new homepage sources.",
+  "counts": {
+    "proposed": 15,
+    "accepted_and_applied": 15,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bennett-alzheimers-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"Our lab studies\" (under the h4 heading beginning \"Our goal is\")"
+    },
+    {
+      "record_id": "mass-general-brigham-bod-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bod-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The Bod laboratory\" (under the heading \"Welcome to the Bod Lab\")"
+    },
+    {
+      "record_id": "mass-general-brigham-brastianos-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-brastianos-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph of body text (after a copyright line and a line of affiliations), beginning \"The Brastianos Laboratory\" (under the heading \"Decoding the molecular drivers of brain tumors.\")"
+    },
+    {
+      "record_id": "mass-general-brigham-cash-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-cash-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The focus of\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "mass-general-brigham-cuenca-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-cuenca-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Lab page, first paragraph of body text, beginning \"Since the first\" (under the heading \"Overview\"); the value follows its last sentence, on the lab's goal"
+    },
+    {
+      "record_id": "mass-general-brigham-dettmer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-dettmer-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of main content (in a text block, not a <p> element), beginning \"We explore new\", and the list of aims after it"
+    },
+    {
+      "record_id": "mass-general-brigham-edlow-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-edlow-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"We use preclinical\" (under the heading \"Welcome to the Edlow Lab\")"
+    },
+    {
+      "record_id": "mass-general-brigham-eichler-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-eichler-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"We study monogenetic\" (under the heading \"The EICHLER Lab\")"
+    },
+    {
+      "record_id": "mass-general-brigham-fanning-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-fanning-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of main content (in a text block, not a <p> element), beginning \"The Fanning lab\" (under the heading \"WE INVESTIGATE LIPID HOMEOSTASIS UNDERLYING NEURODEGENERATIVE DISEASE\")"
+    },
+    {
+      "record_id": "mass-general-brigham-hero-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hero-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of main content, beginning \"Our mission is\" (under the label \"MISSION\")"
+    },
+    {
+      "record_id": "mass-general-brigham-hyun-sik-yang-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hyun-sik-yang-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph, beginning \"We are a\" (below the line \"Translational Neurogenomics & Alzheimer Biomarkers Laboratory\")"
+    },
+    {
+      "record_id": "mass-general-brigham-jia-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-jia-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text (the only one), beginning \"Our laboratory integrates\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"Our team at\" (under the heading \"Investigating Traumatic Brain Injury\")"
+    },
+    {
+      "record_id": "mass-general-brigham-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-li-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The Li laboratory\" (under the heading \"Li Laboratory\")"
+    },
+    {
+      "record_id": "mass-general-brigham-mempel-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mempel-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of main content (in a text block, not a <p> element), beginning \"Welcome to the\" (under the heading \"Cell Migration and Cell-Cell Communication in the Immune System\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mass-general-brigham-mempel-lab": "Homepage, first paragraph of main content (in a text block, not a <p> element), beginning \"Welcome to the Mempel Lab.\" (under the heading \"Cell Migration and Cell-Cell Communication in the Immune System\")"
+  },
+  "held_before_review": "review/batches/2026-12-18/87m-lab-description-homepage-paragraph-b/held.json"
+}

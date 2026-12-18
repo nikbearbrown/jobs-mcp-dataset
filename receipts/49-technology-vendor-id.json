@@ -1,0 +1,53 @@
+{
+  "receipt": "49-technology-vendor-id",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "2965a5ebecae310dde8004dcd705f6b786d79352",
+  "batch": "review/batches/2026-12-18/49-technology-vendor-id",
+  "family": "technology",
+  "field": "facts.vendor_id",
+  "sources": {
+    "lex-verified-swift-language": {
+      "url": "https://www.swift.org/about/",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    },
+    "lex-verified-typescript": {
+      "url": "https://www.typescriptlang.org/",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 667a6c1aea413a96…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 c14275256079c3e3…)"
+  ],
+  "review": "Independent reviewer read both sites in the built-in browser (2026-12-18 ~06:40 UTC) and confirmed the target companies from their SEC ticker evidence. Sources resolve to the existing registry entries lex-verified-typescript and lex-verified-swift-language (the batch's own new-sources file was dropped as duplicate URLs). vendor_id means the organization the official site names as copyright or trademark holder and that runs the site; it does not mean seller or licensor. React held: stewardship moved to a Linux Foundation series LLC.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "typescript",
+      "record_path": "dataset/records/technologies/typescript/record.json",
+      "fields": [
+        "facts.vendor_id"
+      ],
+      "locator": "typescriptlang.org footer: '© 2012-2026 Microsoft'; Privacy -> go.microsoft.com/fwlink/?LinkId=521839; Terms of Use -> go.microsoft.com/fwlink/?LinkID=206977"
+    },
+    {
+      "record_id": "swift-language",
+      "record_path": "dataset/records/technologies/swift-language/record.json",
+      "fields": [
+        "facts.vendor_id"
+      ],
+      "locator": "swift.org/about/ footer: 'Copyright © 2026 Apple Inc. All rights reserved.'; 'Swift and the Swift logo are trademarks of Apple Inc.'"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "typescript": "site footer: \"© 2012-2026 Microsoft\" with \"Made with ♥ in Redmond, Boston, SF & Dublin\""
+  },
+  "held_before_review": "review/batches/2026-12-18/49-technology-vendor-id/held.json"
+}

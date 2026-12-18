@@ -1,0 +1,38 @@
+{
+  "receipt": "83b-research-institute-description-circle",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "34be71d61fddcbb7c74fb5469b3c135a0f22c801",
+  "batch": "review/batches/2026-12-18/83b-research-institute-description-circle",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-id-check-tufts-circle": {
+      "url": "https://circle.tufts.edu/",
+      "reuse": "Official organization or campus name, website, main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:12:54 UTC (HTTP 200; html sha256 1360124a49e10ffe…)"
+  ],
+  "review": "Re-proposal of the CIRCLE line from batch 83, rejected for one word; the value is the reviewer's exact replacement, accepted on a fresh fetch. The org-id-check-tufts-circle reuse line was widened to a short paraphrased self-description in this commit.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "tufts-circle",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-circle/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

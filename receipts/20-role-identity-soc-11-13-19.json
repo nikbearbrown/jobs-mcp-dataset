@@ -1,0 +1,3197 @@
+{
+  "receipt": "20-role-identity-soc-11-13-19",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1def6ef2cf5bacb7b7dbd06b8511decd4e0cfc86",
+  "batch": "review/batches/2026-12-18/20-role-identity-soc-11-13-19",
+  "family": "role",
+  "field": "relations",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 text database (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer re-extracted the pinned O*NET 31.0 archive (sha256 6883548a...) with its own code; checked exact reported-title rows, variant collisions under other codes, target occupation codes and ID collisions. 5 conflicts and 1 duplicate held by reviewer; 10 generic or surprising placements held by applier.",
+  "counts": {
+    "proposed": 323,
+    "accepted_and_applied": 307,
+    "held_by_reviewer": 6,
+    "held_by_applier": 10
+  },
+  "applied": [
+    {
+      "record_id": "ceo",
+      "record_path": "dataset/records/occupations/chief-executives/roles/ceo/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.00 | CEO (Chief Executive Officer)"
+    },
+    {
+      "record_id": "chief-financial-officer",
+      "record_path": "dataset/records/occupations/chief-executives/roles/chief-financial-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.00 | Chief Financial Officer (CFO)"
+    },
+    {
+      "record_id": "chief-operating-officer",
+      "record_path": "dataset/records/occupations/chief-executives/roles/chief-operating-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.00 | Chief Operating Officer (COO)"
+    },
+    {
+      "record_id": "president",
+      "record_path": "dataset/records/occupations/chief-executives/roles/president/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.00 | President"
+    },
+    {
+      "record_id": "sustainability-director",
+      "record_path": "dataset/records/occupations/chief-sustainability-officers/roles/sustainability-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.03 | Sustainability Director"
+    },
+    {
+      "record_id": "sustainability-manager",
+      "record_path": "dataset/records/occupations/chief-sustainability-officers/roles/sustainability-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.03 | Sustainability Manager"
+    },
+    {
+      "record_id": "sustainable-design-director",
+      "record_path": "dataset/records/occupations/chief-sustainability-officers/roles/sustainable-design-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-1011.03 | Sustainable Design Director"
+    },
+    {
+      "record_id": "ad-manager",
+      "record_path": "dataset/records/occupations/advertising-and-promotions-managers/roles/ad-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2011.00 | Ad Manager (Advertising Manager)"
+    },
+    {
+      "record_id": "ad-sales-manager",
+      "record_path": "dataset/records/occupations/advertising-and-promotions-managers/roles/ad-sales-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2011.00 | Ad Sales Manager (Advertising Sales Manager)"
+    },
+    {
+      "record_id": "promotions-director",
+      "record_path": "dataset/records/occupations/advertising-and-promotions-managers/roles/promotions-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2011.00 | Promotions Director"
+    },
+    {
+      "record_id": "promotions-manager",
+      "record_path": "dataset/records/occupations/advertising-and-promotions-managers/roles/promotions-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2011.00 | Promotions Manager"
+    },
+    {
+      "record_id": "brand-manager",
+      "record_path": "dataset/records/occupations/marketing-managers/roles/brand-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2021.00 | Brand Manager"
+    },
+    {
+      "record_id": "marketing-director",
+      "record_path": "dataset/records/occupations/marketing-managers/roles/marketing-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2021.00 | Marketing Director"
+    },
+    {
+      "record_id": "district-sales-manager",
+      "record_path": "dataset/records/occupations/sales-managers/roles/district-sales-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2022.00 | District Sales Manager"
+    },
+    {
+      "record_id": "sales-director",
+      "record_path": "dataset/records/occupations/sales-managers/roles/sales-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2022.00 | Sales Director"
+    },
+    {
+      "record_id": "sales-vp",
+      "record_path": "dataset/records/occupations/sales-managers/roles/sales-vp/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2022.00 | Sales VP (Sales Vice President)"
+    },
+    {
+      "record_id": "communications-director",
+      "record_path": "dataset/records/occupations/public-relations-managers/roles/communications-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2032.00 | Communications Director"
+    },
+    {
+      "record_id": "pr-director",
+      "record_path": "dataset/records/occupations/public-relations-managers/roles/pr-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2032.00 | PR Director (Public Relations Director)"
+    },
+    {
+      "record_id": "public-affairs-director",
+      "record_path": "dataset/records/occupations/public-relations-managers/roles/public-affairs-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2032.00 | Public Affairs Director"
+    },
+    {
+      "record_id": "advancement-director",
+      "record_path": "dataset/records/occupations/fundraising-managers/roles/advancement-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2033.00 | Advancement Director"
+    },
+    {
+      "record_id": "annual-giving-director",
+      "record_path": "dataset/records/occupations/fundraising-managers/roles/annual-giving-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-2033.00 | Annual Giving Director"
+    },
+    {
+      "record_id": "administrative-manager",
+      "record_path": "dataset/records/occupations/administrative-services-managers/roles/administrative-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3012.00 | Administrative Manager"
+    },
+    {
+      "record_id": "business-administrator",
+      "record_path": "dataset/records/occupations/administrative-services-managers/roles/business-administrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3012.00 | Business Administrator"
+    },
+    {
+      "record_id": "facilities-director",
+      "record_path": "dataset/records/occupations/facilities-managers/roles/facilities-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3013.00 | Facilities Director"
+    },
+    {
+      "record_id": "corporate-security-manager",
+      "record_path": "dataset/records/occupations/security-managers/roles/corporate-security-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3013.01 | Corporate Security Manager"
+    },
+    {
+      "record_id": "regional-security-manager",
+      "record_path": "dataset/records/occupations/security-managers/roles/regional-security-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3013.01 | Regional Security Manager"
+    },
+    {
+      "record_id": "information-systems-director",
+      "record_path": "dataset/records/occupations/computer-and-information-systems-managers/roles/information-systems-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3021.00 | Information Systems Director (IS Director)"
+    },
+    {
+      "record_id": "information-systems-manager",
+      "record_path": "dataset/records/occupations/computer-and-information-systems-managers/roles/information-systems-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3021.00 | Information Systems Manager (IS Manager)"
+    },
+    {
+      "record_id": "information-technology-director",
+      "record_path": "dataset/records/occupations/computer-and-information-systems-managers/roles/information-technology-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3021.00 | Information Technology Director (IT Director)"
+    },
+    {
+      "record_id": "banking-center-manager",
+      "record_path": "dataset/records/occupations/financial-managers/roles/banking-center-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.00 | Banking Center Manager (BCM)"
+    },
+    {
+      "record_id": "credit-administration-manager",
+      "record_path": "dataset/records/occupations/financial-managers/roles/credit-administration-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.00 | Credit Administration Manager"
+    },
+    {
+      "record_id": "financial-center-manager",
+      "record_path": "dataset/records/occupations/financial-managers/roles/financial-center-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.00 | Financial Center Manager"
+    },
+    {
+      "record_id": "corporate-treasurer",
+      "record_path": "dataset/records/occupations/treasurers-and-controllers/roles/corporate-treasurer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.01 | Corporate Treasurer"
+    },
+    {
+      "record_id": "treasurer",
+      "record_path": "dataset/records/occupations/treasurers-and-controllers/roles/treasurer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.01 | Treasurer"
+    },
+    {
+      "record_id": "fixed-income-portfolio-manager",
+      "record_path": "dataset/records/occupations/investment-fund-managers/roles/fixed-income-portfolio-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.03 | Fixed Income Portfolio Manager"
+    },
+    {
+      "record_id": "fixed-income-vice-president",
+      "record_path": "dataset/records/occupations/investment-fund-managers/roles/fixed-income-vice-president/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.03 | Fixed Income Vice President (Fixed Income VP)"
+    },
+    {
+      "record_id": "investment-analysis-vice-president",
+      "record_path": "dataset/records/occupations/investment-fund-managers/roles/investment-analysis-vice-president/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3031.03 | Investment Analysis Vice President (Investment Analysis VP)"
+    },
+    {
+      "record_id": "assembly-manager",
+      "record_path": "dataset/records/occupations/industrial-production-managers/roles/assembly-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3051.00 | Assembly Manager"
+    },
+    {
+      "record_id": "power-plant-operations-manager",
+      "record_path": "dataset/records/occupations/geothermal-production-managers/roles/power-plant-operations-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3051.02 | Power Plant Operations Manager"
+    },
+    {
+      "record_id": "power-plant-superintendent",
+      "record_path": "dataset/records/occupations/hydroelectric-production-managers/roles/power-plant-superintendent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3051.06 | Power Plant Superintendent"
+    },
+    {
+      "record_id": "power-plant-supervisor",
+      "record_path": "dataset/records/occupations/hydroelectric-production-managers/roles/power-plant-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3051.06 | Power Plant Supervisor"
+    },
+    {
+      "record_id": "power-project-manager",
+      "record_path": "dataset/records/occupations/hydroelectric-production-managers/roles/power-project-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3051.06 | Power Project Manager"
+    },
+    {
+      "record_id": "procurement-manager",
+      "record_path": "dataset/records/occupations/purchasing-managers/roles/procurement-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3061.00 | Procurement Manager"
+    },
+    {
+      "record_id": "purchasing-director",
+      "record_path": "dataset/records/occupations/purchasing-managers/roles/purchasing-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3061.00 | Purchasing Director"
+    },
+    {
+      "record_id": "distribution-center-manager",
+      "record_path": "dataset/records/occupations/transportation-storage-and-distribution-managers/roles/distribution-center-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3071.00 | Distribution Center Manager"
+    },
+    {
+      "record_id": "logistics-operations-manager",
+      "record_path": "dataset/records/occupations/transportation-storage-and-distribution-managers/roles/logistics-operations-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3071.00 | Logistics Operations Manager"
+    },
+    {
+      "record_id": "global-supply-chain-director",
+      "record_path": "dataset/records/occupations/supply-chain-managers/roles/global-supply-chain-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3071.04 | Global Supply Chain Director"
+    },
+    {
+      "record_id": "material-requirements-planning-manager",
+      "record_path": "dataset/records/occupations/supply-chain-managers/roles/material-requirements-planning-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3071.04 | Material Requirements Planning Manager"
+    },
+    {
+      "record_id": "supply-chain-director",
+      "record_path": "dataset/records/occupations/supply-chain-managers/roles/supply-chain-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3071.04 | Supply Chain Director"
+    },
+    {
+      "record_id": "benefits-manager",
+      "record_path": "dataset/records/occupations/compensation-and-benefits-managers/roles/benefits-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3111.00 | Benefits Manager"
+    },
+    {
+      "record_id": "compensation-director",
+      "record_path": "dataset/records/occupations/compensation-and-benefits-managers/roles/compensation-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3111.00 | Compensation Director"
+    },
+    {
+      "record_id": "compensation-manager",
+      "record_path": "dataset/records/occupations/compensation-and-benefits-managers/roles/compensation-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3111.00 | Compensation Manager"
+    },
+    {
+      "record_id": "employee-relations-manager",
+      "record_path": "dataset/records/occupations/human-resources-managers/roles/employee-relations-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3121.00 | Employee Relations Manager"
+    },
+    {
+      "record_id": "hr-director",
+      "record_path": "dataset/records/occupations/human-resources-managers/roles/hr-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3121.00 | HR Director (Human Resources Director)"
+    },
+    {
+      "record_id": "hr-vp",
+      "record_path": "dataset/records/occupations/human-resources-managers/roles/hr-vp/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3121.00 | HR VP (Human Resources Vice President)"
+    },
+    {
+      "record_id": "l-and-d-director",
+      "record_path": "dataset/records/occupations/training-and-development-managers/roles/l-and-d-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3131.00 | L and D Director (Learning and Development Director)"
+    },
+    {
+      "record_id": "learning-manager",
+      "record_path": "dataset/records/occupations/training-and-development-managers/roles/learning-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3131.00 | Learning Manager"
+    },
+    {
+      "record_id": "training-director",
+      "record_path": "dataset/records/occupations/training-and-development-managers/roles/training-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-3131.00 | Training Director"
+    },
+    {
+      "record_id": "aquaculture-director",
+      "record_path": "dataset/records/occupations/farmers-ranchers-and-other-agricultural-managers/roles/aquaculture-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9013.00 | Aquaculture Director"
+    },
+    {
+      "record_id": "greenhouse-manager",
+      "record_path": "dataset/records/occupations/farmers-ranchers-and-other-agricultural-managers/roles/greenhouse-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9013.00 | Greenhouse Manager"
+    },
+    {
+      "record_id": "ranch-manager",
+      "record_path": "dataset/records/occupations/farmers-ranchers-and-other-agricultural-managers/roles/ranch-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9013.00 | Ranch Manager"
+    },
+    {
+      "record_id": "construction-superintendent",
+      "record_path": "dataset/records/occupations/construction-managers/roles/construction-superintendent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9021.00 | Construction Superintendent"
+    },
+    {
+      "record_id": "child-care-director",
+      "record_path": "dataset/records/occupations/education-and-childcare-administrators-preschool-and-daycare/roles/child-care-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9031.00 | Child Care Director"
+    },
+    {
+      "record_id": "elementary-principal",
+      "record_path": "dataset/records/occupations/education-administrators-kindergarten-through-secondary/roles/elementary-principal/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9032.00 | Elementary Principal"
+    },
+    {
+      "record_id": "ms-principal",
+      "record_path": "dataset/records/occupations/education-administrators-kindergarten-through-secondary/roles/ms-principal/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9032.00 | MS Principal (Middle School Principal)"
+    },
+    {
+      "record_id": "school-administrator",
+      "record_path": "dataset/records/occupations/education-administrators-kindergarten-through-secondary/roles/school-administrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9032.00 | School Administrator (School Admin)"
+    },
+    {
+      "record_id": "academic-affairs-vice-president",
+      "record_path": "dataset/records/occupations/education-administrators-postsecondary/roles/academic-affairs-vice-president/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9033.00 | Academic Affairs Vice President (Academic Affairs VP)"
+    },
+    {
+      "record_id": "academic-dean",
+      "record_path": "dataset/records/occupations/education-administrators-postsecondary/roles/academic-dean/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9033.00 | Academic Dean"
+    },
+    {
+      "record_id": "dean",
+      "record_path": "dataset/records/occupations/education-administrators-postsecondary/roles/dean/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9033.00 | Dean"
+    },
+    {
+      "record_id": "engineering-program-manager",
+      "record_path": "dataset/records/occupations/architectural-and-engineering-managers/roles/engineering-program-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9041.00 | Engineering Program Manager"
+    },
+    {
+      "record_id": "project-engineering-manager",
+      "record_path": "dataset/records/occupations/architectural-and-engineering-managers/roles/project-engineering-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9041.00 | Project Engineering Manager"
+    },
+    {
+      "record_id": "analytical-research-program-manager",
+      "record_path": "dataset/records/occupations/biofuels-biodiesel-technology-and-product-development-managers/roles/analytical-research-program-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9041.01 | Analytical Research Program Manager"
+    },
+    {
+      "record_id": "biodiesel-division-manager",
+      "record_path": "dataset/records/occupations/biofuels-biodiesel-technology-and-product-development-managers/roles/biodiesel-division-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9041.01 | Biodiesel Division Manager"
+    },
+    {
+      "record_id": "project-development-director",
+      "record_path": "dataset/records/occupations/biofuels-biodiesel-technology-and-product-development-managers/roles/project-development-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9041.01 | Project Development Director"
+    },
+    {
+      "record_id": "f-and-b-manager",
+      "record_path": "dataset/records/occupations/food-service-managers/roles/f-and-b-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9051.00 | F and B Manager (Food and Beverage Manager)"
+    },
+    {
+      "record_id": "recreation-manager",
+      "record_path": "dataset/records/occupations/entertainment-and-recreation-managers-except-gambling/roles/recreation-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9072.00 | Recreation Manager"
+    },
+    {
+      "record_id": "front-desk-manager",
+      "record_path": "dataset/records/occupations/lodging-managers/roles/front-desk-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9081.00 | Front Desk Manager"
+    },
+    {
+      "record_id": "hotel-manager",
+      "record_path": "dataset/records/occupations/lodging-managers/roles/hotel-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9081.00 | Hotel Manager"
+    },
+    {
+      "record_id": "resort-manager",
+      "record_path": "dataset/records/occupations/lodging-managers/roles/resort-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9081.00 | Resort Manager"
+    },
+    {
+      "record_id": "clinical-director",
+      "record_path": "dataset/records/occupations/medical-and-health-services-managers/roles/clinical-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9111.00 | Clinical Director"
+    },
+    {
+      "record_id": "health-information-management-director",
+      "record_path": "dataset/records/occupations/medical-and-health-services-managers/roles/health-information-management-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9111.00 | Health Information Management Director (HIM Director)"
+    },
+    {
+      "record_id": "nursing-director",
+      "record_path": "dataset/records/occupations/medical-and-health-services-managers/roles/nursing-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9111.00 | Nursing Director"
+    },
+    {
+      "record_id": "chemical-process-exploration-manager",
+      "record_path": "dataset/records/occupations/natural-sciences-managers/roles/chemical-process-exploration-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9121.00 | Chemical Process Exploration Manager"
+    },
+    {
+      "record_id": "clinical-program-manager",
+      "record_path": "dataset/records/occupations/clinical-research-coordinators/roles/clinical-program-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9121.01 | Clinical Program Manager"
+    },
+    {
+      "record_id": "water-resources-planner",
+      "record_path": "dataset/records/occupations/water-resource-specialists/roles/water-resources-planner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9121.02 | Water Resources Planner"
+    },
+    {
+      "record_id": "postmaster",
+      "record_path": "dataset/records/occupations/postmasters-and-mail-superintendents/roles/postmaster/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9131.00 | Postmaster"
+    },
+    {
+      "record_id": "remote-encoding-center-manager",
+      "record_path": "dataset/records/occupations/postmasters-and-mail-superintendents/roles/remote-encoding-center-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9131.00 | Remote Encoding Center Manager"
+    },
+    {
+      "record_id": "property-manager",
+      "record_path": "dataset/records/occupations/property-real-estate-and-community-association-managers/roles/property-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9141.00 | Property Manager"
+    },
+    {
+      "record_id": "real-estate-manager",
+      "record_path": "dataset/records/occupations/property-real-estate-and-community-association-managers/roles/real-estate-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9141.00 | Real Estate Manager"
+    },
+    {
+      "record_id": "child-welfare-services-director",
+      "record_path": "dataset/records/occupations/social-and-community-service-managers/roles/child-welfare-services-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9151.00 | Child Welfare Services Director"
+    },
+    {
+      "record_id": "social-services-director",
+      "record_path": "dataset/records/occupations/social-and-community-service-managers/roles/social-services-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9151.00 | Social Services Director"
+    },
+    {
+      "record_id": "transitional-care-director",
+      "record_path": "dataset/records/occupations/social-and-community-service-managers/roles/transitional-care-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9151.00 | Transitional Care Director"
+    },
+    {
+      "record_id": "vocational-rehabilitation-administrator",
+      "record_path": "dataset/records/occupations/social-and-community-service-managers/roles/vocational-rehabilitation-administrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9151.00 | Vocational Rehabilitation Administrator"
+    },
+    {
+      "record_id": "emergency-management-system-director",
+      "record_path": "dataset/records/occupations/emergency-management-directors/roles/emergency-management-system-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9161.00 | Emergency Management System Director (EMS Director)"
+    },
+    {
+      "record_id": "emergency-planner",
+      "record_path": "dataset/records/occupations/emergency-management-directors/roles/emergency-planner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9161.00 | Emergency Planner"
+    },
+    {
+      "record_id": "public-safety-director",
+      "record_path": "dataset/records/occupations/emergency-management-directors/roles/public-safety-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9161.00 | Public Safety Director"
+    },
+    {
+      "record_id": "funeral-service-manager",
+      "record_path": "dataset/records/occupations/funeral-home-managers/roles/funeral-service-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9171.00 | Funeral Service Manager"
+    },
+    {
+      "record_id": "fitness-and-wellness-director",
+      "record_path": "dataset/records/occupations/fitness-and-wellness-coordinators/roles/fitness-and-wellness-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.01 | Fitness and Wellness Director"
+    },
+    {
+      "record_id": "fitness-coordinator",
+      "record_path": "dataset/records/occupations/fitness-and-wellness-coordinators/roles/fitness-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.01 | Fitness Coordinator"
+    },
+    {
+      "record_id": "fitness-director",
+      "record_path": "dataset/records/occupations/fitness-and-wellness-coordinators/roles/fitness-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.01 | Fitness Director"
+    },
+    {
+      "record_id": "massage-department-manager",
+      "record_path": "dataset/records/occupations/spa-managers/roles/massage-department-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.02 | Massage Department Manager"
+    },
+    {
+      "record_id": "spa-director",
+      "record_path": "dataset/records/occupations/spa-managers/roles/spa-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.02 | Spa Director"
+    },
+    {
+      "record_id": "spa-operations-manager",
+      "record_path": "dataset/records/occupations/spa-managers/roles/spa-operations-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.02 | Spa Operations Manager (Spa Ops Manager)"
+    },
+    {
+      "record_id": "spa-supervisor",
+      "record_path": "dataset/records/occupations/spa-managers/roles/spa-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9179.02 | Spa Supervisor"
+    },
+    {
+      "record_id": "global-ra-manager",
+      "record_path": "dataset/records/occupations/regulatory-affairs-managers/roles/global-ra-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.01 | Global RA Manager (Global Regulatory Affairs Manager)"
+    },
+    {
+      "record_id": "ra-director",
+      "record_path": "dataset/records/occupations/regulatory-affairs-managers/roles/ra-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.01 | RA Director (Regulatory Affairs Director)"
+    },
+    {
+      "record_id": "environmental-manager",
+      "record_path": "dataset/records/occupations/compliance-managers/roles/environmental-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.02 | Environmental Manager"
+    },
+    {
+      "record_id": "loss-prevention-director",
+      "record_path": "dataset/records/occupations/loss-prevention-managers/roles/loss-prevention-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.08 | Loss Prevention Director"
+    },
+    {
+      "record_id": "loss-prevention-operations-manager",
+      "record_path": "dataset/records/occupations/loss-prevention-managers/roles/loss-prevention-operations-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.08 | Loss Prevention Operations Manager"
+    },
+    {
+      "record_id": "wind-operations-supervisor",
+      "record_path": "dataset/records/occupations/wind-energy-operations-managers/roles/wind-operations-supervisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.09 | Wind Operations Supervisor"
+    },
+    {
+      "record_id": "wind-plant-manager",
+      "record_path": "dataset/records/occupations/wind-energy-operations-managers/roles/wind-plant-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.09 | Wind Plant Manager"
+    },
+    {
+      "record_id": "wind-site-manager",
+      "record_path": "dataset/records/occupations/wind-energy-operations-managers/roles/wind-site-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.09 | Wind Site Manager"
+    },
+    {
+      "record_id": "brownfield-program-director",
+      "record_path": "dataset/records/occupations/brownfield-redevelopment-specialists-and-site-managers/roles/brownfield-program-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.11 | Brownfield Program Director"
+    },
+    {
+      "record_id": "brownfield-redevelopment-coordinator",
+      "record_path": "dataset/records/occupations/brownfield-redevelopment-specialists-and-site-managers/roles/brownfield-redevelopment-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.11 | Brownfield Redevelopment Coordinator"
+    },
+    {
+      "record_id": "brownfields-practice-leader",
+      "record_path": "dataset/records/occupations/brownfield-redevelopment-specialists-and-site-managers/roles/brownfields-practice-leader/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 11-9199.11 | Brownfields Practice Leader"
+    },
+    {
+      "record_id": "theatrical-agent",
+      "record_path": "dataset/records/occupations/agents-and-business-managers-of-artists-performers-and-athletes/roles/theatrical-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1011.00 | Theatrical Agent"
+    },
+    {
+      "record_id": "grain-buyer",
+      "record_path": "dataset/records/occupations/buyers-and-purchasing-agents-farm-products/roles/grain-buyer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1021.00 | Grain Buyer"
+    },
+    {
+      "record_id": "grain-merchandiser",
+      "record_path": "dataset/records/occupations/buyers-and-purchasing-agents-farm-products/roles/grain-merchandiser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1021.00 | Grain Merchandiser"
+    },
+    {
+      "record_id": "bakery-buyer",
+      "record_path": "dataset/records/occupations/wholesale-and-retail-buyers-except-farm-products/roles/bakery-buyer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1022.00 | Bakery Buyer"
+    },
+    {
+      "record_id": "frozen-food-buyer",
+      "record_path": "dataset/records/occupations/wholesale-and-retail-buyers-except-farm-products/roles/frozen-food-buyer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1022.00 | Frozen Food Buyer"
+    },
+    {
+      "record_id": "grocery-buyer",
+      "record_path": "dataset/records/occupations/wholesale-and-retail-buyers-except-farm-products/roles/grocery-buyer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1022.00 | Grocery Buyer"
+    },
+    {
+      "record_id": "procurement-official",
+      "record_path": "dataset/records/occupations/purchasing-agents-except-wholesale-retail-and-farm-products/roles/procurement-official/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1023.00 | Procurement Official"
+    },
+    {
+      "record_id": "claims-examiner",
+      "record_path": "dataset/records/occupations/claims-adjusters-examiners-and-investigators/roles/claims-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1031.00 | Claims Examiner"
+    },
+    {
+      "record_id": "automobile-appraiser",
+      "record_path": "dataset/records/occupations/insurance-appraisers-auto-damage/roles/automobile-appraiser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1032.00 | Automobile Appraiser (Auto Appraiser)"
+    },
+    {
+      "record_id": "automobile-damage-appraiser",
+      "record_path": "dataset/records/occupations/insurance-appraisers-auto-damage/roles/automobile-damage-appraiser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1032.00 | Automobile Damage Appraiser (Auto Damage Appraiser)"
+    },
+    {
+      "record_id": "material-damage-appraiser",
+      "record_path": "dataset/records/occupations/insurance-appraisers-auto-damage/roles/material-damage-appraiser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1032.00 | Material Damage Appraiser"
+    },
+    {
+      "record_id": "driver-license-examiner",
+      "record_path": "dataset/records/occupations/compliance-officers/roles/driver-license-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.00 | Driver License Examiner"
+    },
+    {
+      "record_id": "license-examiner",
+      "record_path": "dataset/records/occupations/compliance-officers/roles/license-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.00 | License Examiner"
+    },
+    {
+      "record_id": "public-service-representative",
+      "record_path": "dataset/records/occupations/compliance-officers/roles/public-service-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.00 | Public Service Representative (PSR)"
+    },
+    {
+      "record_id": "environmental-inspector",
+      "record_path": "dataset/records/occupations/environmental-compliance-inspectors/roles/environmental-inspector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.01 | Environmental Inspector"
+    },
+    {
+      "record_id": "environmental-quality-analyst",
+      "record_path": "dataset/records/occupations/environmental-compliance-inspectors/roles/environmental-quality-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.01 | Environmental Quality Analyst"
+    },
+    {
+      "record_id": "affirmative-action-officer",
+      "record_path": "dataset/records/occupations/equal-opportunity-representatives-and-officers/roles/affirmative-action-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.03 | Affirmative Action Officer (AA Officer)"
+    },
+    {
+      "record_id": "civil-rights-investigator",
+      "record_path": "dataset/records/occupations/equal-opportunity-representatives-and-officers/roles/civil-rights-investigator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.03 | Civil Rights Investigator"
+    },
+    {
+      "record_id": "equal-opportunity-specialist",
+      "record_path": "dataset/records/occupations/equal-opportunity-representatives-and-officers/roles/equal-opportunity-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.03 | Equal Opportunity Specialist"
+    },
+    {
+      "record_id": "housing-quality-standard-inspector",
+      "record_path": "dataset/records/occupations/government-property-inspectors-and-investigators/roles/housing-quality-standard-inspector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.04 | Housing Quality Standard Inspector (HQS Inspector)"
+    },
+    {
+      "record_id": "rehabilitation-construction-specialist",
+      "record_path": "dataset/records/occupations/government-property-inspectors-and-investigators/roles/rehabilitation-construction-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.04 | Rehabilitation Construction Specialist"
+    },
+    {
+      "record_id": "autopsy-facilities-manager",
+      "record_path": "dataset/records/occupations/coroners/roles/autopsy-facilities-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.06 | Autopsy Facilities Manager"
+    },
+    {
+      "record_id": "mdi",
+      "record_path": "dataset/records/occupations/coroners/roles/mdi/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.06 | MDI (Medicolegal Death Investigator)"
+    },
+    {
+      "record_id": "ra-associate",
+      "record_path": "dataset/records/occupations/regulatory-affairs-specialists/roles/ra-associate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.07 | RA Associate (Regulatory Affairs Associate)"
+    },
+    {
+      "record_id": "ra-consultant",
+      "record_path": "dataset/records/occupations/regulatory-affairs-specialists/roles/ra-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.07 | RA Consultant (Regulatory Affairs Consultant)"
+    },
+    {
+      "record_id": "regulatory-consultant",
+      "record_path": "dataset/records/occupations/regulatory-affairs-specialists/roles/regulatory-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.07 | Regulatory Consultant"
+    },
+    {
+      "record_id": "regulatory-specialist",
+      "record_path": "dataset/records/occupations/regulatory-affairs-specialists/roles/regulatory-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.07 | Regulatory Specialist"
+    },
+    {
+      "record_id": "corporate-licensed-broker",
+      "record_path": "dataset/records/occupations/customs-brokers/roles/corporate-licensed-broker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1041.08 | Corporate Licensed Broker"
+    },
+    {
+      "record_id": "construction-estimator",
+      "record_path": "dataset/records/occupations/cost-estimators/roles/construction-estimator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1051.00 | Construction Estimator"
+    },
+    {
+      "record_id": "hr-generalist",
+      "record_path": "dataset/records/occupations/human-resources-specialists/roles/hr-generalist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1071.00 | HR Generalist (Human Resources Generalist)"
+    },
+    {
+      "record_id": "recruiter",
+      "record_path": "dataset/records/occupations/human-resources-specialists/roles/recruiter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1071.00 | Recruiter"
+    },
+    {
+      "record_id": "labor-specialist",
+      "record_path": "dataset/records/occupations/labor-relations-specialists/roles/labor-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1075.00 | Labor Specialist"
+    },
+    {
+      "record_id": "supportability-engineer",
+      "record_path": "dataset/records/occupations/logistics-engineers/roles/supportability-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1081.01 | Supportability Engineer"
+    },
+    {
+      "record_id": "logistics-management-analyst",
+      "record_path": "dataset/records/occupations/logistics-analysts/roles/logistics-management-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1081.02 | Logistics Management Analyst"
+    },
+    {
+      "record_id": "supply-chain-analyst",
+      "record_path": "dataset/records/occupations/logistics-analysts/roles/supply-chain-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1081.02 | Supply Chain Analyst"
+    },
+    {
+      "record_id": "fiber-project-manager",
+      "record_path": "dataset/records/occupations/project-management-specialists/roles/fiber-project-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1082.00 | Fiber Project Manager"
+    },
+    {
+      "record_id": "implementation-project-manager",
+      "record_path": "dataset/records/occupations/project-management-specialists/roles/implementation-project-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1082.00 | Implementation Project Manager"
+    },
+    {
+      "record_id": "project-management-consultant",
+      "record_path": "dataset/records/occupations/project-management-specialists/roles/project-management-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1082.00 | Project Management Consultant"
+    },
+    {
+      "record_id": "conference-planning-manager",
+      "record_path": "dataset/records/occupations/meeting-convention-and-event-planners/roles/conference-planning-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1121.00 | Conference Planning Manager"
+    },
+    {
+      "record_id": "conference-services-manager",
+      "record_path": "dataset/records/occupations/meeting-convention-and-event-planners/roles/conference-services-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1121.00 | Conference Services Manager"
+    },
+    {
+      "record_id": "contract-grant-writer",
+      "record_path": "dataset/records/occupations/fundraisers/roles/contract-grant-writer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1131.00 | Contract Grant Writer"
+    },
+    {
+      "record_id": "development-officer",
+      "record_path": "dataset/records/occupations/fundraisers/roles/development-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1131.00 | Development Officer"
+    },
+    {
+      "record_id": "fundraising-consultant",
+      "record_path": "dataset/records/occupations/fundraisers/roles/fundraising-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1131.00 | Fundraising Consultant"
+    },
+    {
+      "record_id": "philanthropy-officer",
+      "record_path": "dataset/records/occupations/fundraisers/roles/philanthropy-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1131.00 | Philanthropy Officer"
+    },
+    {
+      "record_id": "benefits-analyst",
+      "record_path": "dataset/records/occupations/compensation-benefits-and-job-analysis-specialists/roles/benefits-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1141.00 | Benefits Analyst"
+    },
+    {
+      "record_id": "benefits-specialist",
+      "record_path": "dataset/records/occupations/compensation-benefits-and-job-analysis-specialists/roles/benefits-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1141.00 | Benefits Specialist"
+    },
+    {
+      "record_id": "compensation-analyst",
+      "record_path": "dataset/records/occupations/compensation-benefits-and-job-analysis-specialists/roles/compensation-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1141.00 | Compensation Analyst"
+    },
+    {
+      "record_id": "compensation-specialist",
+      "record_path": "dataset/records/occupations/compensation-benefits-and-job-analysis-specialists/roles/compensation-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1141.00 | Compensation Specialist"
+    },
+    {
+      "record_id": "corporate-trainer",
+      "record_path": "dataset/records/occupations/training-and-development-specialists/roles/corporate-trainer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1151.00 | Corporate Trainer"
+    },
+    {
+      "record_id": "job-training-specialist",
+      "record_path": "dataset/records/occupations/training-and-development-specialists/roles/job-training-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1151.00 | Job Training Specialist"
+    },
+    {
+      "record_id": "market-analyst",
+      "record_path": "dataset/records/occupations/market-research-analysts-and-marketing-specialists/roles/market-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.00 | Market Analyst"
+    },
+    {
+      "record_id": "market-research-analyst",
+      "record_path": "dataset/records/occupations/market-research-analysts-and-marketing-specialists/roles/market-research-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.00 | Market Research Analyst"
+    },
+    {
+      "record_id": "market-research-consultant",
+      "record_path": "dataset/records/occupations/market-research-analysts-and-marketing-specialists/roles/market-research-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.00 | Market Research Consultant"
+    },
+    {
+      "record_id": "market-researcher",
+      "record_path": "dataset/records/occupations/market-research-analysts-and-marketing-specialists/roles/market-researcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.00 | Market Researcher"
+    },
+    {
+      "record_id": "digital-media-planner",
+      "record_path": "dataset/records/occupations/search-marketing-strategists/roles/digital-media-planner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.01 | Digital Media Planner"
+    },
+    {
+      "record_id": "online-marketing-consultant",
+      "record_path": "dataset/records/occupations/search-marketing-strategists/roles/online-marketing-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.01 | Online Marketing Consultant"
+    },
+    {
+      "record_id": "paid-search-strategist",
+      "record_path": "dataset/records/occupations/search-marketing-strategists/roles/paid-search-strategist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.01 | Paid Search Strategist"
+    },
+    {
+      "record_id": "seo-strategist",
+      "record_path": "dataset/records/occupations/search-marketing-strategists/roles/seo-strategist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1161.01 | SEO Strategist (Search Engine Optimization Strategist)"
+    },
+    {
+      "record_id": "business-continuity-administrator",
+      "record_path": "dataset/records/occupations/business-continuity-planners/roles/business-continuity-administrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.04 | Business Continuity Administrator (Business Continuity Admin)"
+    },
+    {
+      "record_id": "business-continuity-analyst",
+      "record_path": "dataset/records/occupations/business-continuity-planners/roles/business-continuity-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.04 | Business Continuity Analyst"
+    },
+    {
+      "record_id": "business-continuity-consultant",
+      "record_path": "dataset/records/occupations/business-continuity-planners/roles/business-continuity-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.04 | Business Continuity Consultant"
+    },
+    {
+      "record_id": "business-continuity-coordinator",
+      "record_path": "dataset/records/occupations/business-continuity-planners/roles/business-continuity-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.04 | Business Continuity Coordinator"
+    },
+    {
+      "record_id": "sustainability-consultant",
+      "record_path": "dataset/records/occupations/sustainability-specialists/roles/sustainability-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.05 | Sustainability Consultant"
+    },
+    {
+      "record_id": "sustainability-coordinator",
+      "record_path": "dataset/records/occupations/sustainability-specialists/roles/sustainability-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.05 | Sustainability Coordinator"
+    },
+    {
+      "record_id": "sustainable-design-coordinator",
+      "record_path": "dataset/records/occupations/sustainability-specialists/roles/sustainable-design-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-1199.05 | Sustainable Design Coordinator"
+    },
+    {
+      "record_id": "accountant",
+      "record_path": "dataset/records/occupations/accountants-and-auditors/roles/accountant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2011.00 | Accountant"
+    },
+    {
+      "record_id": "auditor",
+      "record_path": "dataset/records/occupations/accountants-and-auditors/roles/auditor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2011.00 | Auditor"
+    },
+    {
+      "record_id": "assessor",
+      "record_path": "dataset/records/occupations/appraisers-and-assessors-of-real-estate/roles/assessor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2023.00 | Assessor"
+    },
+    {
+      "record_id": "real-estate-appraiser",
+      "record_path": "dataset/records/occupations/appraisers-and-assessors-of-real-estate/roles/real-estate-appraiser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2023.00 | Real Estate Appraiser"
+    },
+    {
+      "record_id": "budget-and-policy-analyst",
+      "record_path": "dataset/records/occupations/budget-analysts/roles/budget-and-policy-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2031.00 | Budget and Policy Analyst"
+    },
+    {
+      "record_id": "budget-officer",
+      "record_path": "dataset/records/occupations/budget-analysts/roles/budget-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2031.00 | Budget Officer"
+    },
+    {
+      "record_id": "budget-planning-analyst",
+      "record_path": "dataset/records/occupations/budget-analysts/roles/budget-planning-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2031.00 | Budget Planning Analyst"
+    },
+    {
+      "record_id": "investment-analyst",
+      "record_path": "dataset/records/occupations/financial-and-investment-analysts/roles/investment-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2051.00 | Investment Analyst"
+    },
+    {
+      "record_id": "certified-financial-planner",
+      "record_path": "dataset/records/occupations/personal-financial-advisors/roles/certified-financial-planner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2052.00 | Certified Financial Planner (CFP)"
+    },
+    {
+      "record_id": "account-underwriter",
+      "record_path": "dataset/records/occupations/insurance-underwriters/roles/account-underwriter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2053.00 | Account Underwriter"
+    },
+    {
+      "record_id": "life-underwriter",
+      "record_path": "dataset/records/occupations/insurance-underwriters/roles/life-underwriter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2053.00 | Life Underwriter"
+    },
+    {
+      "record_id": "personal-lines-underwriter",
+      "record_path": "dataset/records/occupations/insurance-underwriters/roles/personal-lines-underwriter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2053.00 | Personal Lines Underwriter"
+    },
+    {
+      "record_id": "risk-specialist",
+      "record_path": "dataset/records/occupations/financial-risk-specialists/roles/risk-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2054.00 | Risk Specialist"
+    },
+    {
+      "record_id": "bank-examiner",
+      "record_path": "dataset/records/occupations/financial-examiners/roles/bank-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2061.00 | Bank Examiner"
+    },
+    {
+      "record_id": "bank-secrecy-act-anti-money-laundering-officer",
+      "record_path": "dataset/records/occupations/financial-examiners/roles/bank-secrecy-act-anti-money-laundering-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2061.00 | Bank Secrecy Act Anti-Money Laundering Officer (BSA/AML Officer)"
+    },
+    {
+      "record_id": "credit-union-examiner",
+      "record_path": "dataset/records/occupations/financial-examiners/roles/credit-union-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2061.00 | Credit Union Examiner"
+    },
+    {
+      "record_id": "examining-officer",
+      "record_path": "dataset/records/occupations/financial-examiners/roles/examining-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2061.00 | Examining Officer"
+    },
+    {
+      "record_id": "accredited-financial-counselor",
+      "record_path": "dataset/records/occupations/credit-counselors/roles/accredited-financial-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2071.00 | Accredited Financial Counselor"
+    },
+    {
+      "record_id": "financial-coach",
+      "record_path": "dataset/records/occupations/credit-counselors/roles/financial-coach/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2071.00 | Financial Coach"
+    },
+    {
+      "record_id": "commercial-loan-officer",
+      "record_path": "dataset/records/occupations/loan-officers/roles/commercial-loan-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2072.00 | Commercial Loan Officer"
+    },
+    {
+      "record_id": "loan-counselor",
+      "record_path": "dataset/records/occupations/loan-officers/roles/loan-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2072.00 | Loan Counselor"
+    },
+    {
+      "record_id": "revenue-agent",
+      "record_path": "dataset/records/occupations/tax-examiners-and-collectors-and-revenue-agents/roles/revenue-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2081.00 | Revenue Agent"
+    },
+    {
+      "record_id": "tax-collector",
+      "record_path": "dataset/records/occupations/tax-examiners-and-collectors-and-revenue-agents/roles/tax-collector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2081.00 | Tax Collector"
+    },
+    {
+      "record_id": "tax-compliance-officer",
+      "record_path": "dataset/records/occupations/tax-examiners-and-collectors-and-revenue-agents/roles/tax-compliance-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2081.00 | Tax Compliance Officer"
+    },
+    {
+      "record_id": "tax-examiner",
+      "record_path": "dataset/records/occupations/tax-examiners-and-collectors-and-revenue-agents/roles/tax-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2081.00 | Tax Examiner"
+    },
+    {
+      "record_id": "enrolled-agent",
+      "record_path": "dataset/records/occupations/tax-preparers/roles/enrolled-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2082.00 | Enrolled Agent"
+    },
+    {
+      "record_id": "tax-advisor",
+      "record_path": "dataset/records/occupations/tax-preparers/roles/tax-advisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2082.00 | Tax Advisor"
+    },
+    {
+      "record_id": "investment-strategist",
+      "record_path": "dataset/records/occupations/financial-quantitative-analysts/roles/investment-strategist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2099.01 | Investment Strategist"
+    },
+    {
+      "record_id": "quantitative-analyst",
+      "record_path": "dataset/records/occupations/financial-quantitative-analysts/roles/quantitative-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2099.01 | Quantitative Analyst"
+    },
+    {
+      "record_id": "quantitative-equity-analyst",
+      "record_path": "dataset/records/occupations/financial-quantitative-analysts/roles/quantitative-equity-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2099.01 | Quantitative Equity Analyst"
+    },
+    {
+      "record_id": "anti-fraud-operations-analyst",
+      "record_path": "dataset/records/occupations/fraud-examiners-investigators-and-analysts/roles/anti-fraud-operations-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 13-2099.04 | Anti-Fraud Operations Analyst"
+    },
+    {
+      "record_id": "animal-nutritionist",
+      "record_path": "dataset/records/occupations/animal-scientists/roles/animal-nutritionist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1011.00 | Animal Nutritionist"
+    },
+    {
+      "record_id": "beef-cattle-nutritionist",
+      "record_path": "dataset/records/occupations/animal-scientists/roles/beef-cattle-nutritionist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1011.00 | Beef Cattle Nutritionist"
+    },
+    {
+      "record_id": "food-and-drug-research-scientist",
+      "record_path": "dataset/records/occupations/food-scientists-and-technologists/roles/food-and-drug-research-scientist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1012.00 | Food and Drug Research Scientist"
+    },
+    {
+      "record_id": "food-scientist",
+      "record_path": "dataset/records/occupations/food-scientists-and-technologists/roles/food-scientist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1012.00 | Food Scientist"
+    },
+    {
+      "record_id": "food-technologist",
+      "record_path": "dataset/records/occupations/food-scientists-and-technologists/roles/food-technologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1012.00 | Food Technologist"
+    },
+    {
+      "record_id": "research-chef",
+      "record_path": "dataset/records/occupations/food-scientists-and-technologists/roles/research-chef/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1012.00 | Research Chef"
+    },
+    {
+      "record_id": "analytical-research-chemist",
+      "record_path": "dataset/records/occupations/biochemists-and-biophysicists/roles/analytical-research-chemist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1021.00 | Analytical Research Chemist"
+    },
+    {
+      "record_id": "biochemist",
+      "record_path": "dataset/records/occupations/biochemists-and-biophysicists/roles/biochemist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1021.00 | Biochemist"
+    },
+    {
+      "record_id": "biophysics-researcher",
+      "record_path": "dataset/records/occupations/biochemists-and-biophysicists/roles/biophysics-researcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1021.00 | Biophysics Researcher"
+    },
+    {
+      "record_id": "microbiological-analyst",
+      "record_path": "dataset/records/occupations/microbiologists/roles/microbiological-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1022.00 | Microbiological Analyst"
+    },
+    {
+      "record_id": "conservation-biologist",
+      "record_path": "dataset/records/occupations/zoologists-and-wildlife-biologists/roles/conservation-biologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1023.00 | Conservation Biologist"
+    },
+    {
+      "record_id": "wildlife-biologist",
+      "record_path": "dataset/records/occupations/zoologists-and-wildlife-biologists/roles/wildlife-biologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1023.00 | Wildlife Biologist"
+    },
+    {
+      "record_id": "bioinformaticist",
+      "record_path": "dataset/records/occupations/bioinformatics-scientists/roles/bioinformaticist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1029.01 | Bioinformaticist"
+    },
+    {
+      "record_id": "computational-biology-scientist",
+      "record_path": "dataset/records/occupations/bioinformatics-scientists/roles/computational-biology-scientist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1029.01 | Computational Biology Scientist"
+    },
+    {
+      "record_id": "cardiovascular-geneticist",
+      "record_path": "dataset/records/occupations/geneticists/roles/cardiovascular-geneticist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1029.03 | Cardiovascular Geneticist"
+    },
+    {
+      "record_id": "medical-geneticist",
+      "record_path": "dataset/records/occupations/geneticists/roles/medical-geneticist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1029.03 | Medical Geneticist"
+    },
+    {
+      "record_id": "land-resource-specialist",
+      "record_path": "dataset/records/occupations/conservation-scientists/roles/land-resource-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1031.00 | Land Resource Specialist"
+    },
+    {
+      "record_id": "resource-conservationist",
+      "record_path": "dataset/records/occupations/conservation-scientists/roles/resource-conservationist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1031.00 | Resource Conservationist"
+    },
+    {
+      "record_id": "range-management-consultant",
+      "record_path": "dataset/records/occupations/range-managers/roles/range-management-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1031.02 | Range Management Consultant"
+    },
+    {
+      "record_id": "rangeland-management-specialist",
+      "record_path": "dataset/records/occupations/range-managers/roles/rangeland-management-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1031.02 | Rangeland Management Specialist"
+    },
+    {
+      "record_id": "interpretive-naturalist",
+      "record_path": "dataset/records/occupations/park-naturalists/roles/interpretive-naturalist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1031.03 | Interpretive Naturalist"
+    },
+    {
+      "record_id": "naturalist",
+      "record_path": "dataset/records/occupations/park-naturalists/roles/naturalist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1031.03 | Naturalist"
+    },
+    {
+      "record_id": "area-forester",
+      "record_path": "dataset/records/occupations/foresters/roles/area-forester/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1032.00 | Area Forester"
+    },
+    {
+      "record_id": "procurement-forester",
+      "record_path": "dataset/records/occupations/foresters/roles/procurement-forester/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1032.00 | Procurement Forester"
+    },
+    {
+      "record_id": "silviculturist",
+      "record_path": "dataset/records/occupations/foresters/roles/silviculturist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1032.00 | Silviculturist"
+    },
+    {
+      "record_id": "urban-forester",
+      "record_path": "dataset/records/occupations/foresters/roles/urban-forester/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1032.00 | Urban Forester"
+    },
+    {
+      "record_id": "infection-control-practitioner",
+      "record_path": "dataset/records/occupations/epidemiologists/roles/infection-control-practitioner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1041.00 | Infection Control Practitioner (ICP)"
+    },
+    {
+      "record_id": "nurse-epidemiologist",
+      "record_path": "dataset/records/occupations/epidemiologists/roles/nurse-epidemiologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1041.00 | Nurse Epidemiologist"
+    },
+    {
+      "record_id": "research-epidemiologist",
+      "record_path": "dataset/records/occupations/epidemiologists/roles/research-epidemiologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1041.00 | Research Epidemiologist"
+    },
+    {
+      "record_id": "clinical-research-scientist",
+      "record_path": "dataset/records/occupations/medical-scientists-except-epidemiologists/roles/clinical-research-scientist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1042.00 | Clinical Research Scientist"
+    },
+    {
+      "record_id": "study-director",
+      "record_path": "dataset/records/occupations/medical-scientists-except-epidemiologists/roles/study-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-1042.00 | Study Director"
+    },
+    {
+      "record_id": "astronomy-outreach-coordinator",
+      "record_path": "dataset/records/occupations/astronomers/roles/astronomy-outreach-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2011.00 | Astronomy Outreach Coordinator"
+    },
+    {
+      "record_id": "research-astrophysicist",
+      "record_path": "dataset/records/occupations/astronomers/roles/research-astrophysicist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2011.00 | Research Astrophysicist"
+    },
+    {
+      "record_id": "health-physicist",
+      "record_path": "dataset/records/occupations/physicists/roles/health-physicist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2012.00 | Health Physicist"
+    },
+    {
+      "record_id": "research-physicist",
+      "record_path": "dataset/records/occupations/physicists/roles/research-physicist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2012.00 | Research Physicist"
+    },
+    {
+      "record_id": "meteorologist",
+      "record_path": "dataset/records/occupations/atmospheric-and-space-scientists/roles/meteorologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2021.00 | Meteorologist"
+    },
+    {
+      "record_id": "research-meteorologist",
+      "record_path": "dataset/records/occupations/atmospheric-and-space-scientists/roles/research-meteorologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2021.00 | Research Meteorologist"
+    },
+    {
+      "record_id": "analytical-chemist",
+      "record_path": "dataset/records/occupations/chemists/roles/analytical-chemist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2031.00 | Analytical Chemist"
+    },
+    {
+      "record_id": "research-chemist",
+      "record_path": "dataset/records/occupations/chemists/roles/research-chemist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2031.00 | Research Chemist"
+    },
+    {
+      "record_id": "environmental-programs-specialist",
+      "record_path": "dataset/records/occupations/environmental-scientists-and-specialists-including-health/roles/environmental-programs-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.00 | Environmental Programs Specialist"
+    },
+    {
+      "record_id": "climate-analyst",
+      "record_path": "dataset/records/occupations/climate-change-policy-analysts/roles/climate-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.01 | Climate Analyst"
+    },
+    {
+      "record_id": "climate-and-energy-program-associate",
+      "record_path": "dataset/records/occupations/climate-change-policy-analysts/roles/climate-and-energy-program-associate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.01 | Climate and Energy Program Associate"
+    },
+    {
+      "record_id": "environmental-policy-analyst",
+      "record_path": "dataset/records/occupations/climate-change-policy-analysts/roles/environmental-policy-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.01 | Environmental Policy Analyst"
+    },
+    {
+      "record_id": "coastal-and-estuary-specialist",
+      "record_path": "dataset/records/occupations/environmental-restoration-planners/roles/coastal-and-estuary-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.02 | Coastal and Estuary Specialist"
+    },
+    {
+      "record_id": "habitat-restoration-specialist",
+      "record_path": "dataset/records/occupations/environmental-restoration-planners/roles/habitat-restoration-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.02 | Habitat Restoration Specialist"
+    },
+    {
+      "record_id": "marine-habitat-resources-specialist",
+      "record_path": "dataset/records/occupations/environmental-restoration-planners/roles/marine-habitat-resources-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.02 | Marine Habitat Resources Specialist"
+    },
+    {
+      "record_id": "ecologist",
+      "record_path": "dataset/records/occupations/industrial-ecologists/roles/ecologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2041.03 | Ecologist"
+    },
+    {
+      "record_id": "mine-geologist",
+      "record_path": "dataset/records/occupations/geoscientists-except-hydrologists-and-geographers/roles/mine-geologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2042.00 | Mine Geologist"
+    },
+    {
+      "record_id": "project-geologist",
+      "record_path": "dataset/records/occupations/geoscientists-except-hydrologists-and-geographers/roles/project-geologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2042.00 | Project Geologist"
+    },
+    {
+      "record_id": "research-geologist",
+      "record_path": "dataset/records/occupations/geoscientists-except-hydrologists-and-geographers/roles/research-geologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2042.00 | Research Geologist"
+    },
+    {
+      "record_id": "groundwater-consultant",
+      "record_path": "dataset/records/occupations/hydrologists/roles/groundwater-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2043.00 | Groundwater Consultant"
+    },
+    {
+      "record_id": "hydrogeologist",
+      "record_path": "dataset/records/occupations/hydrologists/roles/hydrogeologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2043.00 | Hydrogeologist"
+    },
+    {
+      "record_id": "research-hydrologist",
+      "record_path": "dataset/records/occupations/hydrologists/roles/research-hydrologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2043.00 | Research Hydrologist"
+    },
+    {
+      "record_id": "source-water-protection-specialist",
+      "record_path": "dataset/records/occupations/hydrologists/roles/source-water-protection-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2043.00 | Source Water Protection Specialist"
+    },
+    {
+      "record_id": "geospatial-intelligence-analyst",
+      "record_path": "dataset/records/occupations/remote-sensing-scientists-and-technologists/roles/geospatial-intelligence-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2099.01 | Geospatial Intelligence Analyst"
+    },
+    {
+      "record_id": "remote-sensing-analyst",
+      "record_path": "dataset/records/occupations/remote-sensing-scientists-and-technologists/roles/remote-sensing-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2099.01 | Remote Sensing Analyst"
+    },
+    {
+      "record_id": "remote-sensing-scientist",
+      "record_path": "dataset/records/occupations/remote-sensing-scientists-and-technologists/roles/remote-sensing-scientist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-2099.01 | Remote Sensing Scientist"
+    },
+    {
+      "record_id": "economic-analyst",
+      "record_path": "dataset/records/occupations/economists/roles/economic-analyst/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3011.00 | Economic Analyst"
+    },
+    {
+      "record_id": "economic-consultant",
+      "record_path": "dataset/records/occupations/economists/roles/economic-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3011.00 | Economic Consultant"
+    },
+    {
+      "record_id": "forensic-economist",
+      "record_path": "dataset/records/occupations/economists/roles/forensic-economist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3011.00 | Forensic Economist"
+    },
+    {
+      "record_id": "natural-resource-economist",
+      "record_path": "dataset/records/occupations/environmental-economists/roles/natural-resource-economist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3011.01 | Natural Resource Economist"
+    },
+    {
+      "record_id": "resource-economist",
+      "record_path": "dataset/records/occupations/environmental-economists/roles/resource-economist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3011.01 | Resource Economist"
+    },
+    {
+      "record_id": "survey-methodologist",
+      "record_path": "dataset/records/occupations/survey-researchers/roles/survey-methodologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3022.00 | Survey Methodologist"
+    },
+    {
+      "record_id": "organizational-consultant",
+      "record_path": "dataset/records/occupations/industrial-organizational-psychologists/roles/organizational-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3032.00 | Organizational Consultant"
+    },
+    {
+      "record_id": "organizational-psychologist",
+      "record_path": "dataset/records/occupations/industrial-organizational-psychologists/roles/organizational-psychologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3032.00 | Organizational Psychologist"
+    },
+    {
+      "record_id": "clinical-psychologist",
+      "record_path": "dataset/records/occupations/clinical-and-counseling-psychologists/roles/clinical-psychologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3033.00 | Clinical Psychologist"
+    },
+    {
+      "record_id": "bilingual-school-psychologist",
+      "record_path": "dataset/records/occupations/school-psychologists/roles/bilingual-school-psychologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3034.00 | Bilingual School Psychologist"
+    },
+    {
+      "record_id": "early-intervention-school-psychologist",
+      "record_path": "dataset/records/occupations/school-psychologists/roles/early-intervention-school-psychologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3034.00 | Early Intervention School Psychologist"
+    },
+    {
+      "record_id": "school-neuropsychologist",
+      "record_path": "dataset/records/occupations/school-psychologists/roles/school-neuropsychologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3034.00 | School Neuropsychologist"
+    },
+    {
+      "record_id": "pediatric-clinical-neuropsychologist",
+      "record_path": "dataset/records/occupations/clinical-neuropsychologists/roles/pediatric-clinical-neuropsychologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3039.03 | Pediatric Clinical Neuropsychologist"
+    },
+    {
+      "record_id": "medical-sociologist",
+      "record_path": "dataset/records/occupations/sociologists/roles/medical-sociologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3041.00 | Medical Sociologist"
+    },
+    {
+      "record_id": "community-development-planner",
+      "record_path": "dataset/records/occupations/urban-and-regional-planners/roles/community-development-planner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3051.00 | Community Development Planner"
+    },
+    {
+      "record_id": "planning-consultant",
+      "record_path": "dataset/records/occupations/urban-and-regional-planners/roles/planning-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3051.00 | Planning Consultant"
+    },
+    {
+      "record_id": "archaeologist",
+      "record_path": "dataset/records/occupations/anthropologists-and-archeologists/roles/archaeologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3091.00 | Archaeologist"
+    },
+    {
+      "record_id": "communication-and-folklore-specialist",
+      "record_path": "dataset/records/occupations/anthropologists-and-archeologists/roles/communication-and-folklore-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3091.00 | Communication and Folklore Specialist"
+    },
+    {
+      "record_id": "forensic-anthropologist",
+      "record_path": "dataset/records/occupations/anthropologists-and-archeologists/roles/forensic-anthropologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3091.00 | Forensic Anthropologist"
+    },
+    {
+      "record_id": "earth-observations-scientist",
+      "record_path": "dataset/records/occupations/geographers/roles/earth-observations-scientist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3092.00 | Earth Observations Scientist"
+    },
+    {
+      "record_id": "transportation-data-programs-manager",
+      "record_path": "dataset/records/occupations/transportation-planners/roles/transportation-data-programs-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-3099.01 | Transportation Data Programs Manager"
+    },
+    {
+      "record_id": "agricultural-research-technician",
+      "record_path": "dataset/records/occupations/agricultural-technicians/roles/agricultural-research-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4012.00 | Agricultural Research Technician (Agricultural Research Tech)"
+    },
+    {
+      "record_id": "agriculture-assistant",
+      "record_path": "dataset/records/occupations/agricultural-technicians/roles/agriculture-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4012.00 | Agriculture Assistant"
+    },
+    {
+      "record_id": "crop-specialist",
+      "record_path": "dataset/records/occupations/precision-agriculture-technicians/roles/crop-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4012.01 | Crop Specialist"
+    },
+    {
+      "record_id": "precision-agriculture-specialist",
+      "record_path": "dataset/records/occupations/precision-agriculture-technicians/roles/precision-agriculture-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4012.01 | Precision Agriculture Specialist (Precision Ag Specialist)"
+    },
+    {
+      "record_id": "central-laboratory-technician",
+      "record_path": "dataset/records/occupations/food-science-technicians/roles/central-laboratory-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4013.00 | Central Laboratory Technician (CLT)"
+    },
+    {
+      "record_id": "biological-science-lab-tech",
+      "record_path": "dataset/records/occupations/biological-technicians/roles/biological-science-lab-tech/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4021.00 | Biological Science Lab Tech (Biological Science Laboratory Technician)"
+    },
+    {
+      "record_id": "environmental-health-officer",
+      "record_path": "dataset/records/occupations/environmental-science-and-protection-technicians-including-health/roles/environmental-health-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4042.00 | Environmental Health Officer (EHO)"
+    },
+    {
+      "record_id": "soil-lab-technician",
+      "record_path": "dataset/records/occupations/environmental-science-and-protection-technicians-including-health/roles/soil-lab-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4042.00 | Soil Lab Technician (Soil Laboratory Technician)"
+    },
+    {
+      "record_id": "geotechnician",
+      "record_path": "dataset/records/occupations/geological-technicians-except-hydrologic-technicians/roles/geotechnician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4043.00 | Geotechnician"
+    },
+    {
+      "record_id": "nuclear-auxiliary-operator",
+      "record_path": "dataset/records/occupations/nuclear-technicians/roles/nuclear-auxiliary-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4051.00 | Nuclear Auxiliary Operator"
+    },
+    {
+      "record_id": "nuclear-equipment-operator",
+      "record_path": "dataset/records/occupations/nuclear-technicians/roles/nuclear-equipment-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4051.00 | Nuclear Equipment Operator (NEO)"
+    },
+    {
+      "record_id": "health-physics-technician",
+      "record_path": "dataset/records/occupations/nuclear-monitoring-technicians/roles/health-physics-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4051.02 | Health Physics Technician (HP Tech)"
+    },
+    {
+      "record_id": "social-research-assistant",
+      "record_path": "dataset/records/occupations/social-science-research-assistants/roles/social-research-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4061.00 | Social Research Assistant"
+    },
+    {
+      "record_id": "forestry-technician",
+      "record_path": "dataset/records/occupations/forest-and-conservation-technicians/roles/forestry-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4071.00 | Forestry Technician (Forestry Tech)"
+    },
+    {
+      "record_id": "resource-technician",
+      "record_path": "dataset/records/occupations/forest-and-conservation-technicians/roles/resource-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4071.00 | Resource Technician"
+    },
+    {
+      "record_id": "digital-cartographic-technician",
+      "record_path": "dataset/records/occupations/remote-sensing-technicians/roles/digital-cartographic-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4099.03 | Digital Cartographic Technician"
+    },
+    {
+      "record_id": "geospatial-extractor",
+      "record_path": "dataset/records/occupations/remote-sensing-technicians/roles/geospatial-extractor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-4099.03 | Geospatial Extractor"
+    },
+    {
+      "record_id": "construction-safety-consultant",
+      "record_path": "dataset/records/occupations/occupational-health-and-safety-technicians/roles/construction-safety-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 19-5012.00 | Construction Safety Consultant"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "learning-and-development-specialist",
+      "record_path": "dataset/records/occupations/training-and-development-specialists/roles/learning-and-development-specialist/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 13-1151.00, but the variant \"Learning Development Specialist\" (dropped \"and\") is listed under 25-9031.00 in both Job Titles.txt and Sample of Reported Titles.txt, so the no-other-code claim fails under the broad variant rule."
+    },
+    {
+      "record_id": "security-advisor",
+      "record_path": "dataset/records/occupations/security-management-specialists/roles/security-advisor/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 13-1199.07, but the singular/plural plus Adviser/Advisor variant \"Securities Adviser\" is listed under 41-3031.00 in Job Titles.txt; the meanings differ (protection vs. financial securities), so a maintainer may override, but under the broad variant rule it is held as a conflict."
+    },
+    {
+      "record_id": "fish-and-wildlife-biologist",
+      "record_path": "dataset/records/occupations/zoologists-and-wildlife-biologists/roles/fish-and-wildlife-biologist/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 19-1023.00, but the near-identical title \"Fisheries and Wildlife Biologist\" is listed under 19-1029.04 (and is proposed on another line of this batch), so the two codes compete for the same title."
+    },
+    {
+      "record_id": "fisheries-and-wildlife-biologist",
+      "record_path": "dataset/records/occupations/biologists/roles/fisheries-and-wildlife-biologist/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 19-1029.04, but the near-identical title \"Fish and Wildlife Biologist\" is listed under 19-1023.00 (and is proposed on another line of this batch), so the two codes compete for the same title."
+    },
+    {
+      "record_id": "board-certified-neuropsychologist",
+      "record_path": "dataset/records/occupations/neuropsychologists/roles/board-certified-neuropsychologist/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 19-3039.02, but with the leading qualifier \"Board Certified\" dropped the title \"Neuropsychologist\" is listed under 19-3039.00 in Job Titles.txt (and it then equals the target occupation's own name, Neuropsychologists), so it is not uniquely placed."
+    },
+    {
+      "record_id": "forest-technician",
+      "record_path": "dataset/records/occupations/forest-and-conservation-technicians/roles/forest-technician/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 19-4071.00, but it is a near-duplicate (Forest vs Forestry) of \"Forestry Technician (Forestry Tech)\" proposed on another line of this batch for the same code; keep forestry-technician, which also carries O*NET's short form, and add this as an alias later if wanted."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "distribution-operations-manager",
+      "record_path": "dataset/records/occupations/postmasters-and-mail-superintendents/roles/distribution-operations-manager/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "agent",
+      "record_path": "dataset/records/occupations/agents-and-business-managers-of-artists-performers-and-athletes/roles/agent/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "client-services-administrator",
+      "record_path": "dataset/records/occupations/logisticians/roles/client-services-administrator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "online-services-manager",
+      "record_path": "dataset/records/occupations/online-merchants/roles/online-services-manager/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "forecaster",
+      "record_path": "dataset/records/occupations/atmospheric-and-space-scientists/roles/forecaster/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "environmental-protection-agency-counselor",
+      "record_path": "dataset/records/occupations/industrial-ecologists/roles/environmental-protection-agency-counselor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "program-officer",
+      "record_path": "dataset/records/occupations/transportation-planners/roles/program-officer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "materials-technician",
+      "record_path": "dataset/records/occupations/geological-technicians-except-hydrologic-technicians/roles/materials-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "physical-science-technician",
+      "record_path": "dataset/records/occupations/geological-technicians-except-hydrologic-technicians/roles/physical-science-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    },
+    {
+      "record_id": "meteorologist-liaison",
+      "record_path": "dataset/records/occupations/remote-sensing-technicians/roles/meteorologist-liaison/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review: the only O*NET placement is one reported title whose everyday meaning usually belongs to other occupations, so a role link here would mislead. Reviewer flagged it as generic or surprising; a maintainer may accept it."
+    }
+  ],
+  "held_before_review": "review/batches/2026-12-18/20-role-identity-soc-11-13-19/held.json"
+}

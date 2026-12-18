@@ -1,0 +1,14 @@
+[
+ {
+  "record_id": "react",
+  "reason": "react.dev footer now reads \"Copyright \u00a9 React a Series of LF Projects, LLC and its contributors\" (Linux Foundation), not Meta; no record exists for that body. Lead, not proposed."
+ },
+ {
+  "record_id": "docker",
+  "reason": "docker.com footer \"\u00a9 2026 Docker Inc.\"; no organization record for Docker, Inc. Creating one needs an identity source first."
+ },
+ {
+  "record_id": "others",
+  "reason": "Python, R, Julia, Ruby, PostgreSQL, Apache Airflow, NumPy, pandas, scikit-learn, Flask, Vue.js, Selenium, Prometheus, JavaScript (ECMA standard), SQL (ISO standard): community, foundation or standards-body stewardship; no vendor convention yet and no records for those bodies."
+ }
+]

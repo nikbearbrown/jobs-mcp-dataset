@@ -1,0 +1,217 @@
+{
+  "receipt": "87l-lab-description-homepage-paragraph",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "0c7336d20e5e9b5abf61d0280ae4bf9d4f30c5f1",
+  "batch": "review/batches/2026-12-18/87l-lab-description-homepage-paragraph",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-boston-university-rubenstein-lab": {
+      "url": "https://sites.bu.edu/rubenstein/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage opening paragraph of body text) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-camargo-lab": {
+      "url": "https://camargolab.squarespace.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage second paragraph of body text) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-richard-liu-research-group": {
+      "url": "https://www.liu-group.org/about-1",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (About page first and second paragraphs of body text) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-albers-lab": {
+      "url": "https://www.alberslab.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage second paragraph of body text) only; no street address, room, phone or other page text."
+    },
+    "lab-site-harvard-university-park-research-group": {
+      "url": "https://hongkunparklab.com",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage second paragraph of body text); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-page-boston-university-alysandratos-lab-home": {
+      "url": "https://sites.bu.edu/alysandratoslab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+    },
+    "org-page-boston-university-fetterman-lab-home": {
+      "url": "https://www.bumc.bu.edu/busm-wci/labs/fetterman-lab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+    },
+    "org-page-boston-university-gouon-evans-lab-home": {
+      "url": "https://sites.bu.edu/gouonevanslab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage second paragraph) only; no other page text."
+    },
+    "org-page-boston-university-lex-lab-home": {
+      "url": "https://sites.bu.edu/lexlab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-irene-ghobrial-lab-home": {
+      "url": "https://labs.dana-farber.org/ghobriallab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage second paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-katherine-janeway-lab-home": {
+      "url": "https://labs.dana-farber.org/janewaylab/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage third paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-stephen-blacklow-lab-home": {
+      "url": "https://bcmp.hms.harvard.edu/faculty-staff/stephen-charles-blacklow",
+      "reuse": "Name, link and a short paraphrased self-description (Faculty profile page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-suneet-agarwal-lab-home": {
+      "url": "https://www.suneetagarwallab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage fourth paragraph of body text, under \"Our approach:\", and the first item of the current research topics list) only; no other page text."
+    },
+    "org-page-harvard-university-balskus-research-group-home": {
+      "url": "https://www.microbialchemist.com/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage third paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 047241acb8d80c56…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 09d49b38d236f007…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 230b04a7471b872e…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 2c9e81fc5a567c15…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 3f8964c187949071…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 4c93bdf1efece799…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 6b0bee3894268bab…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 6bf4f03f4f9453f0…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 70715ad5e7a037ac…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 946e3ace0eac7323…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 9cbced8b98830f74…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 bdc04b8980d2b387…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 c0dc0968aaf2084d…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 d51ca5e62e90cd87…)",
+    "Live page fetched with curl 2026-12-18 11:48:02 UTC (HTTP 200; html sha256 e8dab93f5e7f671d…)"
+  ],
+  "review": "Lab descriptions from the describing paragraph in each lab homepage's body, for labs whose tags were unusable and which have no same-site About link (83g/86d method carried to labs; later paragraphs or ranges named in the locator). Facts only; no promotion, names or years; aims kept as aims; no hosts named. A separate proposer agent proposed 15 of 19; an independent reviewer refetched all 15 (HTTP 200, no bot check) and accepted 14, narrowing one locator and its source's reuse line; one possible effect stated as fact was rejected and is re-proposed with the reviewer's text as 87p. Five reused lab sources widened in this commit (one title corrected to name the About page it points to).",
+  "counts": {
+    "proposed": 15,
+    "accepted_and_applied": 14,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-university-alysandratos-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-alysandratos-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Alysandratos Lab’s\" (under the heading \"Welcome to the Alysandratos Lab!\")"
+    },
+    {
+      "record_id": "boston-university-fetterman-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-fetterman-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"Our lab utilizes\" (under the heading \"Fetterman lab\")"
+    },
+    {
+      "record_id": "boston-university-gouon-evans-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-gouon-evans-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The Gouon-Evans lab\" (under the heading \"Welcome to the Gouon-Evans Lab!\")"
+    },
+    {
+      "record_id": "boston-university-lex-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-lex-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Lex Lab\""
+    },
+    {
+      "record_id": "boston-university-rubenstein-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-rubenstein-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Rubenstein Lab\" (under the heading \"The Rubenstein Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-irene-ghobrial-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-irene-ghobrial-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The Ghobrial Lab\" (under the heading \"About the Ghobrial Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-katherine-janeway-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-katherine-janeway-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text, beginning \"The Janeway Lab\" (under the heading \"Janeway Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-stephen-blacklow-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-stephen-blacklow-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Faculty profile page (the record's website_url), opening paragraph of body text, beginning \"For many years\" (under the heading \"Stephen Charles Blacklow, Ph.D., M.D.\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-suneet-agarwal-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-suneet-agarwal-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, fourth paragraph of body text, beginning \"Certain genetic disorders\" (under the heading \"Our approach:\"), and the first item of the bulleted list that follows \"Current research topics include:\""
+    },
+    {
+      "record_id": "harvard-camargo-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-camargo-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"By developing innovative\" (under the heading \"The Camargo Lab is dedicated to uncovering fundamental principles of stem cell biology, organ regeneration, and disease mechanisms, with a specific emphasis on blood and liver systems.\")"
+    },
+    {
+      "record_id": "harvard-university-balskus-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-balskus-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text, beginning \"The overarching goal\""
+    },
+    {
+      "record_id": "harvard-university-park-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-park-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The group focuses\" (under the heading \"Welcome to the Park Research Group at Harvard\")"
+    },
+    {
+      "record_id": "harvard-university-richard-liu-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-richard-liu-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page (the record's website_url), first and second paragraphs of body text, the first beginning \"We are recruiting\" (under the heading \"Our Research\")"
+    },
+    {
+      "record_id": "mass-general-brigham-albers-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-albers-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"In the Albers\" (under the heading \"Albers Lab\")"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "dana-farber-cancer-institute-kathleen-burns-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kathleen-burns-lab/record.json",
+      "verdict": "rejected",
+      "reason": "p1 under the locator's heading is right, but the value drops the page's hedge. The page says the lab studies how the sequences' expression \"can damage DNA\". The value says \"how its expression damages DNA\", stating a possible effect as fact. Exact replacement (same source and locator; 23 words; longest copied run \"cancer cell biology\", 3): \"A lab studying how repetitive DNA from transposable elements is controlled, and how its expression may harm DNA and influence cancer cell biology.\" Reused lab-loc source needs widening (text in notes)."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "dana-farber-cancer-institute-suneet-agarwal-lab": "Homepage, fourth paragraph of body text, beginning \"Certain genetic disorders\" (under the heading \"Our approach:\"), and the first item of the bulleted list that follows \"Current research topics include:\""
+  },
+  "held_before_review": "review/batches/2026-12-18/87l-lab-description-homepage-paragraph/held.json"
+}

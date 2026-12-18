@@ -1,0 +1,40 @@
+{
+  "receipt": "74d-certification-issuer-capm",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a6b58c36d1871fdb4b31747756d4047a444a806",
+  "batch": "review/batches/2026-12-18/74d-certification-issuer-capm",
+  "family": "certification",
+  "field": "facts.issuer_organization_id",
+  "sources": {
+    "lex-verified-certified-associate-in-project-management": {
+      "url": "https://www.pmi.org/certifications/certified-associate-capm",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    }
+  },
+  "source_releases": [
+    "Page read once in the built-in browser on 2026-12-18 about 04:50 EST (curl got HTTP 403)"
+  ],
+  "review": "Links the CAPM certification to the new project-management-institute record. Reviewer accepted, with the breadcrumb quoted exactly (no trailing 'Certification').",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "certified-associate-in-project-management",
+      "record_path": "dataset/records/certifications/certified-associate-in-project-management/record.json",
+      "fields": [
+        "facts.issuer_organization_id"
+      ],
+      "locator": "CAPM page on pmi.org: breadcrumb \"Home / Certifications / Certified Associate in Project Management (CAPM)®\"; footer \"© 2026 Project Management Institute\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "certified-associate-in-project-management": "CAPM page on pmi.org: breadcrumb \"Home / Certifications / Certified Associate in Project Management (CAPM)®\"; footer \"© 2026 Project Management Institute\""
+  },
+  "held_before_review": null
+}

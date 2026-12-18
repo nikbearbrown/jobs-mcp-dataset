@@ -1,0 +1,103 @@
+{
+  "receipt": "83c-research-institute-description-form-captcha-pages",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "34be71d61fddcbb7c74fb5469b3c135a0f22c801",
+  "batch": "review/batches/2026-12-18/83c-research-institute-description-form-captcha-pages",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-home-burning-glass-institute": {
+      "url": "https://www.burningglassinstitute.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-nanosi": {
+      "url": "https://nanosi.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-whitehead": {
+      "url": "https://wi.mit.edu/",
+      "reuse": "Name, organization type, link, main location city and state, and a short paraphrased self-description (page twitter:description tag) only; no street address, phone or other page text."
+    },
+    "org-page-mit-stone-center-location": {
+      "url": "https://shapingwork.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-roux-location": {
+      "url": "https://roux.northeastern.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-tufts-wpf-location": {
+      "url": "https://worldpeacefoundation.org/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:27:13 UTC (HTTP 200; html sha256 0b1aa90f84735f10…)",
+    "Live page fetched with curl 2026-12-18 10:27:13 UTC (HTTP 200; html sha256 2834e7de13badc8f…)",
+    "Live page fetched with curl 2026-12-18 10:27:13 UTC (HTTP 200; html sha256 6b5b7d19eaa8b2b1…)",
+    "Live page fetched with curl 2026-12-18 10:27:14 UTC (HTTP 200; html sha256 3afaac87a33e9a23…)",
+    "Live page fetched with curl 2026-12-18 10:27:14 UTC (HTTP 200; html sha256 dc668d4587dffa3a…)",
+    "Live page fetched with curl 2026-12-18 10:27:14 UTC (HTTP 200; html sha256 e6abfb9dfe07be88…)"
+  ],
+  "review": "Six research-institute descriptions held in batch 83 only because each homepage carries a CAPTCHA widget inside a contact or newsletter form (the pages are not gated; reading the tags with curl never meets the CAPTCHA), plus Whitehead from its only description tag, twitter:description. Same method as batch 83. The independent reviewer refetched all six (HTTP 200, no challenge page) and accepted all six; the Stone Center verb was changed to the tag's own 'contribute to' in the reviewer's exact wording. Four reused sources' reuse lines widened to a short paraphrased self-description in this commit.",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "whitehead",
+      "record_path": "dataset/records/organizations/research-institutes/whitehead/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "twitter:description (name=\"twitter:description\")"
+    },
+    {
+      "record_id": "burning-glass-institute",
+      "record_path": "dataset/records/organizations/research-institutes/burning-glass-institute/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "northeastern-nanosi",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-nanosi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "mit-stone-center",
+      "record_path": "dataset/records/organizations/research-institutes/mit-stone-center/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "northeastern-roux",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-roux/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "tufts-wpf",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-wpf/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

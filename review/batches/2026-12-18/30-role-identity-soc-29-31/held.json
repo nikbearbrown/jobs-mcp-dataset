@@ -1,0 +1,2082 @@
+[
+ {
+  "code": "29-1011.00",
+  "title": "Chiropractic Neurologist",
+  "my_next_move": "Y",
+  "occupation_id": "chiropractors",
+  "slug": "chiropractic-neurologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1011.00, 29-1217.00"
+ },
+ {
+  "code": "29-1021.00",
+  "title": "DDS (Dental Surgery Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "dentists-general",
+  "slug": "dds",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1021.00, 29-1022.00, 29-1024.00"
+ },
+ {
+  "code": "29-1021.00",
+  "title": "Dentist",
+  "my_next_move": "Y",
+  "occupation_id": "dentists-general",
+  "slug": "dentist",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "29-1021.00",
+  "title": "General Dentist",
+  "my_next_move": "Y",
+  "occupation_id": "dentists-general",
+  "slug": "general-dentist",
+  "reason": "same name as an existing occupation or role: dentists-general"
+ },
+ {
+  "code": "29-1022.00",
+  "title": "DDS (Dental Surgery Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "oral-and-maxillofacial-surgeons",
+  "slug": "dds",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1021.00, 29-1022.00, 29-1024.00"
+ },
+ {
+  "code": "29-1022.00",
+  "title": "Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "oral-and-maxillofacial-surgeons",
+  "slug": "surgeon",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1022.00, 29-1229.03, 29-1242.00, 29-1243.00"
+ },
+ {
+  "code": "29-1023.00",
+  "title": "Orthodontist",
+  "my_next_move": "Y",
+  "occupation_id": "orthodontists",
+  "slug": "orthodontist",
+  "reason": "same name as an existing occupation or role: orthodontists"
+ },
+ {
+  "code": "29-1024.00",
+  "title": "DDS (Doctor of Dental Surgery)",
+  "my_next_move": "Y",
+  "occupation_id": "prosthodontists",
+  "slug": "dds",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1021.00, 29-1022.00, 29-1024.00"
+ },
+ {
+  "code": "29-1024.00",
+  "title": "Denturist",
+  "my_next_move": "Y",
+  "occupation_id": "prosthodontists",
+  "slug": "denturist",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "29-1024.00",
+  "title": "Prosthodontist",
+  "my_next_move": "Y",
+  "occupation_id": "prosthodontists",
+  "slug": "prosthodontist",
+  "reason": "same name as an existing occupation or role: prosthodontists"
+ },
+ {
+  "code": "29-1031.00",
+  "title": "Registered Dietitian",
+  "my_next_move": "Y",
+  "occupation_id": "dietitians-and-nutritionists",
+  "slug": "registered-dietitian",
+  "reason": "spelling variant of another title in this batch: Dietitian"
+ },
+ {
+  "code": "29-1041.00",
+  "title": "Optometrist",
+  "my_next_move": "Y",
+  "occupation_id": "optometrists",
+  "slug": "optometrist",
+  "reason": "same name as an existing occupation or role: optometrists"
+ },
+ {
+  "code": "29-1051.00",
+  "title": "Clinical Pharmacy Specialist (CPS)",
+  "my_next_move": "Y",
+  "occupation_id": "pharmacists",
+  "slug": "clinical-pharmacy-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1051.00, 29-2091.00, 43-9041.00, 49-9094.00, 51-9082.00"
+ },
+ {
+  "code": "29-1051.00",
+  "title": "Registered Pharmacist",
+  "my_next_move": "Y",
+  "occupation_id": "pharmacists",
+  "slug": "registered-pharmacist",
+  "reason": "same name as an existing occupation or role: pharmacists"
+ },
+ {
+  "code": "29-1071.00",
+  "title": "Certified Physician Assistant (PA-C)",
+  "my_next_move": "Y",
+  "occupation_id": "physician-assistants",
+  "slug": "certified-physician-assistant",
+  "reason": "same name as an existing occupation or role: physician-assistants"
+ },
+ {
+  "code": "29-1071.00",
+  "title": "Physician Assistant (PA)",
+  "my_next_move": "Y",
+  "occupation_id": "physician-assistants",
+  "slug": "physician-assistant",
+  "reason": "same name as an existing occupation or role: physician-assistants"
+ },
+ {
+  "code": "29-1071.00",
+  "title": "Physician's Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "physician-assistants",
+  "slug": "physician-s-assistant",
+  "reason": "same name as an existing occupation or role: physician-assistants"
+ },
+ {
+  "code": "29-1071.01",
+  "title": "CAA (Certified Anesthesiologist Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "anesthesiologist-assistants",
+  "slug": "caa",
+  "reason": "same name as an existing occupation or role: anesthesiologist-assistants"
+ },
+ {
+  "code": "29-1071.01",
+  "title": "CAA (Certified Anesthesiology Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "anesthesiologist-assistants",
+  "slug": "caa",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "29-1081.00",
+  "title": "Doctor Podiatric Medicine (DPM)",
+  "my_next_move": "Y",
+  "occupation_id": "podiatrists",
+  "slug": "doctor-podiatric-medicine",
+  "reason": "spelling variant of another title in this batch: Doctor of Podiatric Medicine (DPM)"
+ },
+ {
+  "code": "29-1081.00",
+  "title": "Podiatrist",
+  "my_next_move": "Y",
+  "occupation_id": "podiatrists",
+  "slug": "podiatrist",
+  "reason": "same name as an existing occupation or role: podiatrists"
+ },
+ {
+  "code": "29-1122.00",
+  "title": "Occupational Therapist (OT)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapists",
+  "slug": "occupational-therapist",
+  "reason": "same name as an existing occupation or role: occupational-therapists"
+ },
+ {
+  "code": "29-1122.00",
+  "title": "Registered Occupational Therapist (OTR)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapists",
+  "slug": "registered-occupational-therapist",
+  "reason": "same name as an existing occupation or role: occupational-therapists"
+ },
+ {
+  "code": "29-1122.01",
+  "title": "Orientation and Mobility Specialist (O and M Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists",
+  "slug": "orientation-and-mobility-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1122.01, 51-8013.00"
+ },
+ {
+  "code": "29-1122.01",
+  "title": "Visually Impaired Teacher (TVI)",
+  "my_next_move": "Y",
+  "occupation_id": "low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists",
+  "slug": "visually-impaired-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2057.00, 25-2058.00, 25-2059.00, 29-1122.01"
+ },
+ {
+  "code": "29-1124.00",
+  "title": "Dosimetrist",
+  "my_next_move": "Y",
+  "occupation_id": "radiation-therapists",
+  "slug": "dosimetrist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1124.00, 29-2036.00"
+ },
+ {
+  "code": "29-1124.00",
+  "title": "Radiation Therapist (RT)",
+  "my_next_move": "Y",
+  "occupation_id": "radiation-therapists",
+  "slug": "radiation-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1124.00, 29-1126.00, 29-2034.00"
+ },
+ {
+  "code": "29-1124.00",
+  "title": "Registered Radiation Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "radiation-therapists",
+  "slug": "registered-radiation-therapist",
+  "reason": "same name as an existing occupation or role: radiation-therapists"
+ },
+ {
+  "code": "29-1124.00",
+  "title": "Staff Radiation Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "radiation-therapists",
+  "slug": "staff-radiation-therapist",
+  "reason": "same name as an existing occupation or role: radiation-therapists"
+ },
+ {
+  "code": "29-1125.00",
+  "title": "Certified Therapeutic Recreation Specialist (CTRS)",
+  "my_next_move": "Y",
+  "occupation_id": "recreational-therapists",
+  "slug": "certified-therapeutic-recreation-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1125.00, 29-9021.00, 39-9032.00"
+ },
+ {
+  "code": "29-1125.00",
+  "title": "Recreation Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "recreational-therapists",
+  "slug": "recreation-therapist",
+  "reason": "same name as an existing occupation or role: recreational-therapists"
+ },
+ {
+  "code": "29-1125.00",
+  "title": "Recreational Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "recreational-therapists",
+  "slug": "recreational-therapist",
+  "reason": "same name as an existing occupation or role: recreational-therapists"
+ },
+ {
+  "code": "29-1125.00",
+  "title": "Rehabilitation Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "recreational-therapists",
+  "slug": "rehabilitation-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1122.01, 29-1125.00"
+ },
+ {
+  "code": "29-1126.00",
+  "title": "CRT (Certified Respiratory Therapist)",
+  "my_next_move": "Y",
+  "occupation_id": "respiratory-therapists",
+  "slug": "crt",
+  "reason": "same name as an existing occupation or role: respiratory-therapists"
+ },
+ {
+  "code": "29-1126.00",
+  "title": "Licensed CRT (Licensed Certified Respiratory Therapist)",
+  "my_next_move": "Y",
+  "occupation_id": "respiratory-therapists",
+  "slug": "licensed-crt",
+  "reason": "same name as an existing occupation or role: respiratory-therapists"
+ },
+ {
+  "code": "29-1127.00",
+  "title": "Speech-Language Pathologist (SLP)",
+  "my_next_move": "Y",
+  "occupation_id": "speech-language-pathologists",
+  "slug": "speech-language-pathologist",
+  "reason": "same name as an existing occupation or role: speech-language-pathologists"
+ },
+ {
+  "code": "29-1129.01",
+  "title": "ATR (Registered Art Therapist)",
+  "my_next_move": "Y",
+  "occupation_id": "art-therapists",
+  "slug": "atr",
+  "reason": "same name as an existing occupation or role: art-therapists"
+ },
+ {
+  "code": "29-1129.01",
+  "title": "ATR-BC (Board Certified Art Therapist)",
+  "my_next_move": "Y",
+  "occupation_id": "art-therapists",
+  "slug": "atr-bc",
+  "reason": "same name as an existing occupation or role: art-therapists"
+ },
+ {
+  "code": "29-1129.01",
+  "title": "Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "art-therapists",
+  "slug": "therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 21-1013.00, 21-1014.00, 21-1023.00, 29-1123.00, 29-1125.00, 29-1129.01, 29-1129.02"
+ },
+ {
+  "code": "29-1129.02",
+  "title": "Board Certified Music Therapist (MT-BC)",
+  "my_next_move": "Y",
+  "occupation_id": "music-therapists",
+  "slug": "board-certified-music-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.02, 29-1229.00"
+ },
+ {
+  "code": "29-1129.02",
+  "title": "LCAT (Licensed Creative Arts Therapist)",
+  "my_next_move": "Y",
+  "occupation_id": "music-therapists",
+  "slug": "lcat",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1125.00, 29-1129.01, 29-1129.02"
+ },
+ {
+  "code": "29-1129.02",
+  "title": "Music Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "music-therapists",
+  "slug": "music-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.02, 29-1229.00"
+ },
+ {
+  "code": "29-1131.00",
+  "title": "Veterinary Medicine Doctor (DVM)",
+  "my_next_move": "Y",
+  "occupation_id": "veterinarians",
+  "slug": "veterinary-medicine-doctor",
+  "reason": "spelling variant of another title in this batch: Doctor of Veterinary Medicine (DVM)"
+ },
+ {
+  "code": "29-1141.00",
+  "title": "Charge Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "registered-nurses",
+  "slug": "charge-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.01, 29-2061.00"
+ },
+ {
+  "code": "29-1141.00",
+  "title": "Staff Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "registered-nurses",
+  "slug": "staff-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.01, 29-1141.03"
+ },
+ {
+  "code": "29-1141.01",
+  "title": "Charge Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "acute-care-nurses",
+  "slug": "charge-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.01, 29-2061.00"
+ },
+ {
+  "code": "29-1141.01",
+  "title": "Staff Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "acute-care-nurses",
+  "slug": "staff-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.01, 29-1141.03"
+ },
+ {
+  "code": "29-1141.02",
+  "title": "Advanced Practice Psychiatric Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "advanced-practice-psychiatric-nurses",
+  "slug": "advanced-practice-psychiatric-nurse",
+  "reason": "same name as an existing occupation or role: advanced-practice-psychiatric-nurses"
+ },
+ {
+  "code": "29-1141.02",
+  "title": "PMHNP (Psychiatric-Mental Health Nurse Practitioner)",
+  "my_next_move": "Y",
+  "occupation_id": "advanced-practice-psychiatric-nurses",
+  "slug": "pmhnp",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.02, 29-1171.00"
+ },
+ {
+  "code": "29-1141.02",
+  "title": "Psychiatric Clinical Nurse Specialist (Psychiatric CNS)",
+  "my_next_move": "Y",
+  "occupation_id": "advanced-practice-psychiatric-nurses",
+  "slug": "psychiatric-clinical-nurse-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.02, 29-1141.04"
+ },
+ {
+  "code": "29-1141.02",
+  "title": "Psychiatric NP (Psychiatric Nurse Practitioner)",
+  "my_next_move": "Y",
+  "occupation_id": "advanced-practice-psychiatric-nurses",
+  "slug": "psychiatric-np",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.02, 29-1171.00"
+ },
+ {
+  "code": "29-1141.03",
+  "title": "Staff Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "critical-care-nurses",
+  "slug": "staff-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.01, 29-1141.03"
+ },
+ {
+  "code": "29-1141.04",
+  "title": "APN (Advanced Practice Nurse)",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-nurse-specialists",
+  "slug": "apn",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.02, 29-1141.04, 29-1171.00"
+ },
+ {
+  "code": "29-1141.04",
+  "title": "CNS (Clinical Nurse Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-nurse-specialists",
+  "slug": "cns",
+  "reason": "same name as an existing occupation or role: clinical-nurse-specialists"
+ },
+ {
+  "code": "29-1151.00",
+  "title": "Certified Registered Nurse Anesthetist (CRNA)",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-anesthetists",
+  "slug": "certified-registered-nurse-anesthetist",
+  "reason": "same name as an existing occupation or role: nurse-anesthetists"
+ },
+ {
+  "code": "29-1151.00",
+  "title": "Nurse Anesthetist",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-anesthetists",
+  "slug": "nurse-anesthetist",
+  "reason": "same name as an existing occupation or role: nurse-anesthetists"
+ },
+ {
+  "code": "29-1151.00",
+  "title": "Staff Certified Registered Nurse Anesthetist (Staff CRNA)",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-anesthetists",
+  "slug": "staff-certified-registered-nurse-anesthetist",
+  "reason": "same name as an existing occupation or role: nurse-anesthetists"
+ },
+ {
+  "code": "29-1151.00",
+  "title": "Staff Nurse Anesthetist",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-anesthetists",
+  "slug": "staff-nurse-anesthetist",
+  "reason": "same name as an existing occupation or role: nurse-anesthetists"
+ },
+ {
+  "code": "29-1161.00",
+  "title": "Nurse Midwife",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-midwives",
+  "slug": "nurse-midwife",
+  "reason": "spelling variant of another title in this batch: Certified Nurse-Midwife (CNM)"
+ },
+ {
+  "code": "29-1161.00",
+  "title": "Staff Certified Nurse Midwife",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-midwives",
+  "slug": "staff-certified-nurse-midwife",
+  "reason": "spelling variant of another title in this batch: Certified Nurse-Midwife (CNM)"
+ },
+ {
+  "code": "29-1161.00",
+  "title": "Staff Nurse Midwife",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-midwives",
+  "slug": "staff-nurse-midwife",
+  "reason": "spelling variant of another title in this batch: Certified Nurse-Midwife (CNM)"
+ },
+ {
+  "code": "29-1171.00",
+  "title": "ACNP (Acute Care Nurse Practitioner)",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-practitioners",
+  "slug": "acnp",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "29-1171.00",
+  "title": "Nurse Practitioner (NP)",
+  "my_next_move": "Y",
+  "occupation_id": "nurse-practitioners",
+  "slug": "nurse-practitioner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.04, 29-1171.00"
+ },
+ {
+  "code": "29-1181.00",
+  "title": "Audiologist",
+  "my_next_move": "Y",
+  "occupation_id": "audiologists",
+  "slug": "audiologist",
+  "reason": "same name as an existing occupation or role: audiologists"
+ },
+ {
+  "code": "29-1211.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "anesthesiologists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1213.00",
+  "title": "Board Certified Dermatologist",
+  "my_next_move": "Y",
+  "occupation_id": "dermatologists",
+  "slug": "board-certified-dermatologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1213.00, 29-1229.00, 29-1243.00"
+ },
+ {
+  "code": "29-1213.00",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "dermatologists",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1214.00",
+  "title": "Emergency Medicine Physician (EM Physician)",
+  "my_next_move": "Y",
+  "occupation_id": "emergency-medicine-physicians",
+  "slug": "emergency-medicine-physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1214.00, 29-1229.00"
+ },
+ {
+  "code": "29-1214.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "emergency-medicine-physicians",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1215.00",
+  "title": "Medical Doctor (MD)",
+  "my_next_move": "Y",
+  "occupation_id": "family-medicine-physicians",
+  "slug": "medical-doctor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1215.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "family-medicine-physicians",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1216.00",
+  "title": "Internal Medicine Physician (IM Physician)",
+  "my_next_move": "Y",
+  "occupation_id": "general-internal-medicine-physicians",
+  "slug": "internal-medicine-physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1216.00, 29-1243.00"
+ },
+ {
+  "code": "29-1216.00",
+  "title": "Internist",
+  "my_next_move": "Y",
+  "occupation_id": "general-internal-medicine-physicians",
+  "slug": "internist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1216.00, 29-1229.00, 29-1299.00"
+ },
+ {
+  "code": "29-1216.00",
+  "title": "Medical Doctor (MD)",
+  "my_next_move": "Y",
+  "occupation_id": "general-internal-medicine-physicians",
+  "slug": "medical-doctor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1216.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "general-internal-medicine-physicians",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1217.00",
+  "title": "Neurologist",
+  "my_next_move": "Y",
+  "occupation_id": "neurologists",
+  "slug": "neurologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1217.00, 29-1229.00"
+ },
+ {
+  "code": "29-1217.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "neurologists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1218.00",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "obstetricians-and-gynecologists",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1218.00",
+  "title": "OBGYN (Obstetrician and Gynecologist)",
+  "my_next_move": "Y",
+  "occupation_id": "obstetricians-and-gynecologists",
+  "slug": "obgyn",
+  "reason": "same name as an existing occupation or role: obstetricians-and-gynecologists"
+ },
+ {
+  "code": "29-1218.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "obstetricians-and-gynecologists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1221.00",
+  "title": "General Pediatrician",
+  "my_next_move": "Y",
+  "occupation_id": "pediatricians-general",
+  "slug": "general-pediatrician",
+  "reason": "same name as an existing occupation or role: pediatricians-general"
+ },
+ {
+  "code": "29-1221.00",
+  "title": "Medical Doctor (MD)",
+  "my_next_move": "Y",
+  "occupation_id": "pediatricians-general",
+  "slug": "medical-doctor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1221.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "pediatricians-general",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1222.00",
+  "title": "Dermatopathologist",
+  "my_next_move": "Y",
+  "occupation_id": "physicians-pathologists",
+  "slug": "dermatopathologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1213.00, 29-1222.00"
+ },
+ {
+  "code": "29-1222.00",
+  "title": "Forensic Pathologist",
+  "my_next_move": "Y",
+  "occupation_id": "physicians-pathologists",
+  "slug": "forensic-pathologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.06, 29-1222.00"
+ },
+ {
+  "code": "29-1222.00",
+  "title": "Pathologist",
+  "my_next_move": "Y",
+  "occupation_id": "physicians-pathologists",
+  "slug": "pathologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1222.00, 29-1229.00"
+ },
+ {
+  "code": "29-1223.00",
+  "title": "Medical Doctor (MD)",
+  "my_next_move": "Y",
+  "occupation_id": "psychiatrists",
+  "slug": "medical-doctor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1224.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "radiologists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1224.00",
+  "title": "Radiologist",
+  "my_next_move": "Y",
+  "occupation_id": "radiologists",
+  "slug": "radiologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1224.00, 29-1229.00"
+ },
+ {
+  "code": "29-1229.01",
+  "title": "Immunologist",
+  "my_next_move": "Y",
+  "occupation_id": "allergists-and-immunologists",
+  "slug": "immunologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1229.00, 29-1229.01, 29-1299.00"
+ },
+ {
+  "code": "29-1229.01",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "allergists-and-immunologists",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1229.01",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "allergists-and-immunologists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1229.02",
+  "title": "Hospitalist",
+  "my_next_move": "Y",
+  "occupation_id": "hospitalists",
+  "slug": "hospitalist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1218.00, 29-1229.02"
+ },
+ {
+  "code": "29-1229.02",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "hospitalists",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1229.02",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "hospitalists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1229.03",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "urologists",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1229.03",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "urologists",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1229.03",
+  "title": "Urologist",
+  "my_next_move": "Y",
+  "occupation_id": "urologists",
+  "slug": "urologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1229.00, 29-1229.03, 29-1243.00"
+ },
+ {
+  "code": "29-1229.04",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-medicine-and-rehabilitation-physicians",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1229.04",
+  "title": "Physiatrist",
+  "my_next_move": "Y",
+  "occupation_id": "physical-medicine-and-rehabilitation-physicians",
+  "slug": "physiatrist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1229.00, 29-1229.04, 29-1299.00"
+ },
+ {
+  "code": "29-1229.04",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "physical-medicine-and-rehabilitation-physicians",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1229.05",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "preventive-medicine-physicians",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1229.05",
+  "title": "Public Health Officer",
+  "my_next_move": "Y",
+  "occupation_id": "preventive-medicine-physicians",
+  "slug": "public-health-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 29-1229.05"
+ },
+ {
+  "code": "29-1229.05",
+  "title": "Public Health Physician",
+  "my_next_move": "Y",
+  "occupation_id": "preventive-medicine-physicians",
+  "slug": "public-health-physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1215.00, 29-1229.05"
+ },
+ {
+  "code": "29-1229.06",
+  "title": "MD (Medical Doctor)",
+  "my_next_move": "Y",
+  "occupation_id": "sports-medicine-physicians",
+  "slug": "md",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1211.00, 29-1212.00, 29-1213.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.00"
+ },
+ {
+  "code": "29-1241.00",
+  "title": "Ophthalmologist",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmologists-except-pediatric",
+  "slug": "ophthalmologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1229.00, 29-1241.00, 29-1243.00"
+ },
+ {
+  "code": "29-1241.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmologists-except-pediatric",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1242.00",
+  "title": "Hand Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "orthopedic-surgeons-except-pediatric",
+  "slug": "hand-surgeon",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1242.00, 29-1243.00"
+ },
+ {
+  "code": "29-1242.00",
+  "title": "Orthopedic Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "orthopedic-surgeons-except-pediatric",
+  "slug": "orthopedic-surgeon",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "29-1242.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "orthopedic-surgeons-except-pediatric",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1242.00",
+  "title": "Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "orthopedic-surgeons-except-pediatric",
+  "slug": "surgeon",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1022.00, 29-1229.03, 29-1242.00, 29-1243.00"
+ },
+ {
+  "code": "29-1243.00",
+  "title": "General Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "pediatric-surgeons",
+  "slug": "general-surgeon",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1022.00, 29-1229.03, 29-1242.00, 29-1243.00"
+ },
+ {
+  "code": "29-1243.00",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "pediatric-surgeons",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1243.00",
+  "title": "Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "pediatric-surgeons",
+  "slug": "surgeon",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1022.00, 29-1229.03, 29-1242.00, 29-1243.00"
+ },
+ {
+  "code": "29-1243.00",
+  "title": "Thoracic Surgeon",
+  "my_next_move": "Y",
+  "occupation_id": "pediatric-surgeons",
+  "slug": "thoracic-surgeon",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1243.00, 29-1249.00"
+ },
+ {
+  "code": "29-1291.00",
+  "title": "Acupuncturist",
+  "my_next_move": "Y",
+  "occupation_id": "acupuncturists",
+  "slug": "acupuncturist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1291.00, 29-1299.00"
+ },
+ {
+  "code": "29-1291.00",
+  "title": "Herbalist",
+  "my_next_move": "Y",
+  "occupation_id": "acupuncturists",
+  "slug": "herbalist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1129.00, 29-1291.00, 29-1299.00"
+ },
+ {
+  "code": "29-1291.00",
+  "title": "Licensed Acupuncturist (LAC)",
+  "my_next_move": "Y",
+  "occupation_id": "acupuncturists",
+  "slug": "licensed-acupuncturist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1011.00, 29-1291.00, 29-1299.00, 51-6041.00, 51-6042.00, 51-9199.00"
+ },
+ {
+  "code": "29-1292.00",
+  "title": "Dental Hygienist",
+  "my_next_move": "Y",
+  "occupation_id": "dental-hygienists",
+  "slug": "dental-hygienist",
+  "reason": "same name as an existing occupation or role: dental-hygienists"
+ },
+ {
+  "code": "29-1292.00",
+  "title": "Licensed Dental Hygienist",
+  "my_next_move": "Y",
+  "occupation_id": "dental-hygienists",
+  "slug": "licensed-dental-hygienist",
+  "reason": "same name as an existing occupation or role: dental-hygienists"
+ },
+ {
+  "code": "29-1292.00",
+  "title": "Registered Dental Hygienist (RDH)",
+  "my_next_move": "Y",
+  "occupation_id": "dental-hygienists",
+  "slug": "registered-dental-hygienist",
+  "reason": "same name as an existing occupation or role: dental-hygienists"
+ },
+ {
+  "code": "29-1299.01",
+  "title": "Doctor (Dr)",
+  "my_next_move": "Y",
+  "occupation_id": "naturopathic-physicians",
+  "slug": "doctor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1022.00, 29-1023.00, 29-1129.00, 29-1211.00, 29-1213.00, 29-1215.00, 29-1216.00, 29-1218.00, 29-1221.00, 29-1223.00, 29-1229.00, 29-1229.01, 29-1242.00, 29-1243.00, 29-1299.00, 29-1299.01"
+ },
+ {
+  "code": "29-1299.01",
+  "title": "Naturopathic Doctor",
+  "my_next_move": "Y",
+  "occupation_id": "naturopathic-physicians",
+  "slug": "naturopathic-doctor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1299.00, 29-1299.01"
+ },
+ {
+  "code": "29-1299.01",
+  "title": "Physician",
+  "my_next_move": "Y",
+  "occupation_id": "naturopathic-physicians",
+  "slug": "physician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1081.00, 29-1211.00, 29-1212.00, 29-1214.00, 29-1215.00, 29-1216.00, 29-1217.00, 29-1218.00, 29-1221.00, 29-1222.00, 29-1223.00, 29-1224.00, 29-1229.00, 29-1229.01, 29-1229.02, 29-1229.03, 29-1229.04, 29-1229.05, 29-1229.06, 29-1241.00, 29-1242.00, 29-1243.00, 29-1299.01"
+ },
+ {
+  "code": "29-1299.02",
+  "title": "Clinical Orthoptist (CO)",
+  "my_next_move": "Y",
+  "occupation_id": "orthoptists",
+  "slug": "clinical-orthoptist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1299.02, 29-2091.00, 33-3012.00, 51-9082.00"
+ },
+ {
+  "code": "29-1299.02",
+  "title": "CO (Certified Orthoptist)",
+  "my_next_move": "Y",
+  "occupation_id": "orthoptists",
+  "slug": "co",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1299.02, 29-2091.00, 33-3012.00, 51-9082.00"
+ },
+ {
+  "code": "29-2011.00",
+  "title": "Clinical Laboratory Scientist (CLS)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-and-clinical-laboratory-technologists",
+  "slug": "clinical-laboratory-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1021.00, 19-1022.00, 19-1029.04, 19-1041.00, 19-1042.00, 29-2011.00"
+ },
+ {
+  "code": "29-2011.00",
+  "title": "Medical Technologist (MT)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-and-clinical-laboratory-technologists",
+  "slug": "medical-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1022.00, 29-2011.00, 29-2031.00, 29-2099.00, 29-2099.01, 29-2099.05"
+ },
+ {
+  "code": "29-2011.01",
+  "title": "Certified Cytogenetic Technologist",
+  "my_next_move": "Y",
+  "occupation_id": "cytogenetic-technologists",
+  "slug": "certified-cytogenetic-technologist",
+  "reason": "same name as an existing occupation or role: cytogenetic-technologists"
+ },
+ {
+  "code": "29-2011.02",
+  "title": "Cytologist",
+  "my_next_move": "Y",
+  "occupation_id": "cytotechnologists",
+  "slug": "cytologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1022.00, 19-1042.00, 29-1222.00, 29-2011.01, 29-2011.02"
+ },
+ {
+  "code": "29-2011.02",
+  "title": "Cytotechnologist",
+  "my_next_move": "Y",
+  "occupation_id": "cytotechnologists",
+  "slug": "cytotechnologist",
+  "reason": "same name as an existing occupation or role: cytotechnologists"
+ },
+ {
+  "code": "29-2011.04",
+  "title": "Histotechnologist",
+  "my_next_move": "Y",
+  "occupation_id": "histotechnologists",
+  "slug": "histotechnologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2011.00, 29-2011.04"
+ },
+ {
+  "code": "29-2012.00",
+  "title": "Lab Tech (Laboratory Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-and-clinical-laboratory-technicians",
+  "slug": "lab-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.01, 17-3027.01, 17-3029.00, 19-4012.00, 19-4013.00, 19-4031.00, 19-4042.00, 19-4043.00, 19-4099.00, 19-4099.01, 29-2011.00, 29-2012.00, 29-2031.00, 45-2041.00, 51-9081.00, 51-9082.00, 51-9083.00, 51-9151.00"
+ },
+ {
+  "code": "29-2012.00",
+  "title": "Medical Technician (Medical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-and-clinical-laboratory-technicians",
+  "slug": "medical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2012.00, 29-2042.00, 29-2057.00, 29-2099.00"
+ },
+ {
+  "code": "29-2012.00",
+  "title": "MLT (Medical Laboratory Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-and-clinical-laboratory-technicians",
+  "slug": "mlt",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4031.00, 29-2012.00"
+ },
+ {
+  "code": "29-2012.01",
+  "title": "Histologist",
+  "my_next_move": "Y",
+  "occupation_id": "histology-technicians",
+  "slug": "histologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1042.00, 29-2011.04, 29-2012.01"
+ },
+ {
+  "code": "29-2012.01",
+  "title": "Histology Technician (HT)",
+  "my_next_move": "Y",
+  "occupation_id": "histology-technicians",
+  "slug": "histology-technician",
+  "reason": "same name as an existing occupation or role: histology-technicians"
+ },
+ {
+  "code": "29-2012.01",
+  "title": "Histotechnician",
+  "my_next_move": "Y",
+  "occupation_id": "histology-technicians",
+  "slug": "histotechnician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2011.04, 29-2012.01"
+ },
+ {
+  "code": "29-2031.00",
+  "title": "Cardiovascular Technologist (CVT)",
+  "my_next_move": "Y",
+  "occupation_id": "cardiovascular-technologists-and-technicians",
+  "slug": "cardiovascular-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2056.00"
+ },
+ {
+  "code": "29-2032.00",
+  "title": "RDMS (Registered Diagnostic Medical Sonographer)",
+  "my_next_move": "Y",
+  "occupation_id": "diagnostic-medical-sonographers",
+  "slug": "rdms",
+  "reason": "same name as an existing occupation or role: diagnostic-medical-sonographers"
+ },
+ {
+  "code": "29-2032.00",
+  "title": "Staff Sonographer",
+  "my_next_move": "Y",
+  "occupation_id": "diagnostic-medical-sonographers",
+  "slug": "staff-sonographer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2032.00"
+ },
+ {
+  "code": "29-2032.00",
+  "title": "Ultrasound Technologist (Ultrasound Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "diagnostic-medical-sonographers",
+  "slug": "ultrasound-technologist",
+  "reason": "spelling variant of another title in this batch: Ultrasound Technician (Ultrasound Tech)"
+ },
+ {
+  "code": "29-2033.00",
+  "title": "Certified Nuclear Medicine Technologist (CNMT)",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-medicine-technologists",
+  "slug": "certified-nuclear-medicine-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2033.00"
+ },
+ {
+  "code": "29-2033.00",
+  "title": "Nuclear Medicine Technologist (NMT)",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-medicine-technologists",
+  "slug": "nuclear-medicine-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2033.00"
+ },
+ {
+  "code": "29-2033.00",
+  "title": "Staff Nuclear Medicine Technologist",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-medicine-technologists",
+  "slug": "staff-nuclear-medicine-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2033.00"
+ },
+ {
+  "code": "29-2034.00",
+  "title": "CT Tech (Computed Tomography Technologist)",
+  "my_next_move": "Y",
+  "occupation_id": "radiologic-technologists-and-technicians",
+  "slug": "ct-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2034.00"
+ },
+ {
+  "code": "29-2034.00",
+  "title": "RT (Radiologic Technologist)",
+  "my_next_move": "Y",
+  "occupation_id": "radiologic-technologists-and-technicians",
+  "slug": "rt",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1124.00, 29-1126.00, 29-2034.00"
+ },
+ {
+  "code": "29-2034.00",
+  "title": "X-Ray Tech (X-Ray Technologist)",
+  "my_next_move": "Y",
+  "occupation_id": "radiologic-technologists-and-technicians",
+  "slug": "x-ray-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3029.00, 29-2034.00"
+ },
+ {
+  "code": "29-2035.00",
+  "title": "MRI Technologist (Magnetic Resonance Imaging Technologist)",
+  "my_next_move": "Y",
+  "occupation_id": "magnetic-resonance-imaging-technologists",
+  "slug": "mri-technologist",
+  "reason": "same name as an existing occupation or role: magnetic-resonance-imaging-technologists"
+ },
+ {
+  "code": "29-2036.00",
+  "title": "CMD (Certified Medical Dosimetrist)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-dosimetrists",
+  "slug": "cmd",
+  "reason": "same name as an existing occupation or role: medical-dosimetrists"
+ },
+ {
+  "code": "29-2036.00",
+  "title": "Dosimetrist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-dosimetrists",
+  "slug": "dosimetrist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1124.00, 29-2036.00"
+ },
+ {
+  "code": "29-2036.00",
+  "title": "Medical Dosimetrist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-dosimetrists",
+  "slug": "medical-dosimetrist",
+  "reason": "same name as an existing occupation or role: medical-dosimetrists"
+ },
+ {
+  "code": "29-2036.00",
+  "title": "Medical Physicist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-dosimetrists",
+  "slug": "medical-physicist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1042.00, 19-2012.00, 29-2036.00"
+ },
+ {
+  "code": "29-2042.00",
+  "title": "Emergency Medical Technician (EMT)",
+  "my_next_move": "Y",
+  "occupation_id": "emergency-medical-technicians",
+  "slug": "emergency-medical-technician",
+  "reason": "same name as an existing occupation or role: emergency-medical-technicians"
+ },
+ {
+  "code": "29-2042.00",
+  "title": "First Responder",
+  "my_next_move": "Y",
+  "occupation_id": "emergency-medical-technicians",
+  "slug": "first-responder",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2042.00, 29-2043.00, 53-3011.00"
+ },
+ {
+  "code": "29-2043.00",
+  "title": "Firefighter Paramedic",
+  "my_next_move": "Y",
+  "occupation_id": "paramedics",
+  "slug": "firefighter-paramedic",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2043.00, 33-2011.00"
+ },
+ {
+  "code": "29-2043.00",
+  "title": "First Responder",
+  "my_next_move": "Y",
+  "occupation_id": "paramedics",
+  "slug": "first-responder",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2042.00, 29-2043.00, 53-3011.00"
+ },
+ {
+  "code": "29-2051.00",
+  "title": "Diet Tech (Dietetic Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "dietetic-technicians",
+  "slug": "diet-tech",
+  "reason": "same name as an existing occupation or role: dietetic-technicians"
+ },
+ {
+  "code": "29-2051.00",
+  "title": "Dietary Aide",
+  "my_next_move": "Y",
+  "occupation_id": "dietetic-technicians",
+  "slug": "dietary-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1031.00, 29-2051.00, 35-2012.00, 35-2021.00, 35-3023.00"
+ },
+ {
+  "code": "29-2052.00",
+  "title": "Certified Pharmacy Technician (CPhT)",
+  "my_next_move": "Y",
+  "occupation_id": "pharmacy-technicians",
+  "slug": "certified-pharmacy-technician",
+  "reason": "same name as an existing occupation or role: pharmacy-technicians"
+ },
+ {
+  "code": "29-2052.00",
+  "title": "RPhT (Registered Pharmacy Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "pharmacy-technicians",
+  "slug": "rpht",
+  "reason": "same name as an existing occupation or role: pharmacy-technicians"
+ },
+ {
+  "code": "29-2053.00",
+  "title": "Mental Health Associate",
+  "my_next_move": "Y",
+  "occupation_id": "psychiatric-technicians",
+  "slug": "mental-health-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2053.00, 31-1133.00"
+ },
+ {
+  "code": "29-2053.00",
+  "title": "MHW (Mental Health Worker)",
+  "my_next_move": "Y",
+  "occupation_id": "psychiatric-technicians",
+  "slug": "mhw",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1023.00, 29-2053.00, 31-1133.00"
+ },
+ {
+  "code": "29-2053.00",
+  "title": "Psychiatric Technician (PT)",
+  "my_next_move": "Y",
+  "occupation_id": "psychiatric-technicians",
+  "slug": "psychiatric-technician",
+  "reason": "same name as an existing occupation or role: psychiatric-technicians"
+ },
+ {
+  "code": "29-2055.00",
+  "title": "CST (Certified Surgical Technologist)",
+  "my_next_move": "Y",
+  "occupation_id": "surgical-technologists",
+  "slug": "cst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2055.00, 31-9093.00, 49-2022.00"
+ },
+ {
+  "code": "29-2055.00",
+  "title": "OR Surgical Tech (Operating Room Surgical Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "surgical-technologists",
+  "slug": "or-surgical-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2055.00, 29-9093.00"
+ },
+ {
+  "code": "29-2055.00",
+  "title": "Surgical Scrub Technologist (Surgical Scrub Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "surgical-technologists",
+  "slug": "surgical-scrub-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2055.00, 29-9093.00"
+ },
+ {
+  "code": "29-2056.00",
+  "title": "Certified Veterinary Technician (CVT)",
+  "my_next_move": "Y",
+  "occupation_id": "veterinary-technologists-and-technicians",
+  "slug": "certified-veterinary-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2056.00"
+ },
+ {
+  "code": "29-2056.00",
+  "title": "Registered Veterinary Technician (RVT)",
+  "my_next_move": "Y",
+  "occupation_id": "veterinary-technologists-and-technicians",
+  "slug": "registered-veterinary-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2032.00, 29-2056.00"
+ },
+ {
+  "code": "29-2056.00",
+  "title": "Veterinary Technician (Vet Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "veterinary-technologists-and-technicians",
+  "slug": "veterinary-technician",
+  "reason": "spelling variant of another title in this batch: Licensed Veterinary Technician (LVT)"
+ },
+ {
+  "code": "29-2057.00",
+  "title": "Certified Ophthalmic Technician (COT)",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmic-medical-technicians",
+  "slug": "certified-ophthalmic-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2057.00, 29-2099.05, 51-9083.00"
+ },
+ {
+  "code": "29-2057.00",
+  "title": "Ophthalmic Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmic-medical-technicians",
+  "slug": "ophthalmic-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2057.00, 31-9092.00"
+ },
+ {
+  "code": "29-2057.00",
+  "title": "Ophthalmic Tech (Ophthalmic Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmic-medical-technicians",
+  "slug": "ophthalmic-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2057.00, 29-2099.05, 51-9083.00"
+ },
+ {
+  "code": "29-2061.00",
+  "title": "Charge Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "licensed-practical-and-licensed-vocational-nurses",
+  "slug": "charge-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.01, 29-2061.00"
+ },
+ {
+  "code": "29-2061.00",
+  "title": "Clinic Nurse",
+  "my_next_move": "Y",
+  "occupation_id": "licensed-practical-and-licensed-vocational-nurses",
+  "slug": "clinic-nurse",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1141.00, 29-1141.04, 29-2061.00"
+ },
+ {
+  "code": "29-2072.00",
+  "title": "Medical Records Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "medical-records-specialists",
+  "slug": "medical-records-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2072.00, 29-9021.00, 31-9094.00, 43-4071.00, 43-6013.00"
+ },
+ {
+  "code": "29-2081.00",
+  "title": "Dispensing Optician",
+  "my_next_move": "Y",
+  "occupation_id": "opticians-dispensing",
+  "slug": "dispensing-optician",
+  "reason": "same name as an existing occupation or role: opticians-dispensing"
+ },
+ {
+  "code": "29-2081.00",
+  "title": "Licensed Dispensing Optician (LDO)",
+  "my_next_move": "Y",
+  "occupation_id": "opticians-dispensing",
+  "slug": "licensed-dispensing-optician",
+  "reason": "same name as an existing occupation or role: opticians-dispensing"
+ },
+ {
+  "code": "29-2081.00",
+  "title": "Licensed Optician",
+  "my_next_move": "Y",
+  "occupation_id": "opticians-dispensing",
+  "slug": "licensed-optician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2081.00, 51-9083.00"
+ },
+ {
+  "code": "29-2081.00",
+  "title": "Optician",
+  "my_next_move": "Y",
+  "occupation_id": "opticians-dispensing",
+  "slug": "optician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2081.00, 51-9083.00"
+ },
+ {
+  "code": "29-2091.00",
+  "title": "Certified Orthotist (CO)",
+  "my_next_move": "Y",
+  "occupation_id": "orthotists-and-prosthetists",
+  "slug": "certified-orthotist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1299.02, 29-2091.00, 33-3012.00, 51-9082.00"
+ },
+ {
+  "code": "29-2091.00",
+  "title": "Certified Prosthetist (CP)",
+  "my_next_move": "Y",
+  "occupation_id": "orthotists-and-prosthetists",
+  "slug": "certified-prosthetist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1051.00, 29-2091.00, 43-9041.00, 49-9094.00, 51-9082.00"
+ },
+ {
+  "code": "29-2091.00",
+  "title": "Certified Prosthetist Orthotist (CPO)",
+  "my_next_move": "Y",
+  "occupation_id": "orthotists-and-prosthetists",
+  "slug": "certified-prosthetist-orthotist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2091.00, 33-9032.00"
+ },
+ {
+  "code": "29-2091.00",
+  "title": "Orthotist",
+  "my_next_move": "Y",
+  "occupation_id": "orthotists-and-prosthetists",
+  "slug": "orthotist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2091.00, 51-9082.00"
+ },
+ {
+  "code": "29-2092.00",
+  "title": "Hearing Aid Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "hearing-aid-specialists",
+  "slug": "hearing-aid-specialist",
+  "reason": "same name as an existing occupation or role: hearing-aid-specialists"
+ },
+ {
+  "code": "29-2099.01",
+  "title": "Certified Neurodiagnostic Technologist",
+  "my_next_move": "Y",
+  "occupation_id": "neurodiagnostic-technologists",
+  "slug": "certified-neurodiagnostic-technologist",
+  "reason": "same name as an existing occupation or role: neurodiagnostic-technologists"
+ },
+ {
+  "code": "29-2099.01",
+  "title": "Electroneurodiagnostic Technologist (END Technologist)",
+  "my_next_move": "Y",
+  "occupation_id": "neurodiagnostic-technologists",
+  "slug": "electroneurodiagnostic-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.00, 29-2099.01"
+ },
+ {
+  "code": "29-2099.01",
+  "title": "Registered Electroencephalogram Technologist (Registered EEG Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "neurodiagnostic-technologists",
+  "slug": "registered-electroencephalogram-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2031.00, 29-2099.00, 29-2099.01"
+ },
+ {
+  "code": "29-2099.01",
+  "title": "Registered Polysomnographic Technologist (RPSGT)",
+  "my_next_move": "Y",
+  "occupation_id": "neurodiagnostic-technologists",
+  "slug": "registered-polysomnographic-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.00, 29-2099.01"
+ },
+ {
+  "code": "29-2099.05",
+  "title": "Certified Ophthalmic Medical Technologist (COMT)",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmic-medical-technologists",
+  "slug": "certified-ophthalmic-medical-technologist",
+  "reason": "same name as an existing occupation or role: ophthalmic-medical-technologists"
+ },
+ {
+  "code": "29-2099.05",
+  "title": "Ophthalmic Medical Technologist (Ophthalmic Medical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmic-medical-technologists",
+  "slug": "ophthalmic-medical-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2057.00, 29-2099.05"
+ },
+ {
+  "code": "29-2099.05",
+  "title": "Ophthalmic Technologist (Ophthalmic Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "ophthalmic-medical-technologists",
+  "slug": "ophthalmic-technologist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2057.00, 29-2099.05, 51-9083.00"
+ },
+ {
+  "code": "29-2099.08",
+  "title": "Case Manager",
+  "my_next_move": "Y",
+  "occupation_id": "patient-representatives",
+  "slug": "case-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9151.00, 19-3033.00, 21-1011.00, 21-1014.00, 21-1019.00, 21-1021.00, 21-1022.00, 21-1023.00, 21-1029.00, 21-1099.00, 29-2099.08, 43-4061.00"
+ },
+ {
+  "code": "29-2099.08",
+  "title": "Patient Advocate",
+  "my_next_move": "Y",
+  "occupation_id": "patient-representatives",
+  "slug": "patient-advocate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1022.00, 29-2099.08"
+ },
+ {
+  "code": "29-9021.00",
+  "title": "Medical Records Director",
+  "my_next_move": "Y",
+  "occupation_id": "health-information-technologists-and-medical-registrars",
+  "slug": "medical-records-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9111.00, 29-9021.00"
+ },
+ {
+  "code": "29-9091.00",
+  "title": "Athletic Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "athletic-trainers",
+  "slug": "athletic-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1193.00, 25-2031.00, 25-3021.00, 27-2022.00, 29-9091.00"
+ },
+ {
+  "code": "29-9091.00",
+  "title": "Athletic Trainer",
+  "my_next_move": "Y",
+  "occupation_id": "athletic-trainers",
+  "slug": "athletic-trainer",
+  "reason": "same name as an existing occupation or role: athletic-trainers"
+ },
+ {
+  "code": "29-9091.00",
+  "title": "Certified Athletic Trainer",
+  "my_next_move": "Y",
+  "occupation_id": "athletic-trainers",
+  "slug": "certified-athletic-trainer",
+  "reason": "same name as an existing occupation or role: athletic-trainers"
+ },
+ {
+  "code": "29-9091.00",
+  "title": "Personal Trainer",
+  "my_next_move": "Y",
+  "occupation_id": "athletic-trainers",
+  "slug": "personal-trainer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-9091.00, 39-9031.00"
+ },
+ {
+  "code": "29-9092.00",
+  "title": "Certified Genetic Counselor (CGC)",
+  "my_next_move": "Y",
+  "occupation_id": "genetic-counselors",
+  "slug": "certified-genetic-counselor",
+  "reason": "same name as an existing occupation or role: genetic-counselors"
+ },
+ {
+  "code": "29-9093.00",
+  "title": "CSFA (Certified Surgical First Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "surgical-assistants",
+  "slug": "csfa",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "29-9093.00",
+  "title": "RNFA (Registered Nurse First Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "surgical-assistants",
+  "slug": "rnfa",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "29-9093.00",
+  "title": "Surgical Technician (Surgical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "surgical-assistants",
+  "slug": "surgical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.00, 29-9093.00"
+ },
+ {
+  "code": "29-9099.01",
+  "title": "Licensed Certified Professional Midwife",
+  "my_next_move": "Y",
+  "occupation_id": "midwives",
+  "slug": "licensed-certified-professional-midwife",
+  "reason": "spelling variant of another title in this batch: Certified Professional Midwife (CPM)"
+ },
+ {
+  "code": "29-9099.01",
+  "title": "Licensed Midwife (LM)",
+  "my_next_move": "Y",
+  "occupation_id": "midwives",
+  "slug": "licensed-midwife",
+  "reason": "spelling variant of another title in this batch: Certified Professional Midwife (CPM)"
+ },
+ {
+  "code": "31-1121.00",
+  "title": "Caregiver",
+  "my_next_move": "Y",
+  "occupation_id": "home-health-aides",
+  "slug": "caregiver",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1122.00, 39-9011.00"
+ },
+ {
+  "code": "31-1121.00",
+  "title": "CHHA (Certified Home Health Aide)",
+  "my_next_move": "Y",
+  "occupation_id": "home-health-aides",
+  "slug": "chha",
+  "reason": "same name as an existing occupation or role: home-health-aides"
+ },
+ {
+  "code": "31-1121.00",
+  "title": "CMA (Certified Medical Aide)",
+  "my_next_move": "Y",
+  "occupation_id": "home-health-aides",
+  "slug": "cma",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1131.00, 31-9092.00"
+ },
+ {
+  "code": "31-1121.00",
+  "title": "Home Care Aide",
+  "my_next_move": "Y",
+  "occupation_id": "home-health-aides",
+  "slug": "home-care-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1122.00"
+ },
+ {
+  "code": "31-1122.00",
+  "title": "Caregiver",
+  "my_next_move": "Y",
+  "occupation_id": "personal-care-aides",
+  "slug": "caregiver",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1122.00, 39-9011.00"
+ },
+ {
+  "code": "31-1122.00",
+  "title": "Home Care Aide",
+  "my_next_move": "Y",
+  "occupation_id": "personal-care-aides",
+  "slug": "home-care-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1122.00"
+ },
+ {
+  "code": "31-1122.00",
+  "title": "Personal Care Aide",
+  "my_next_move": "Y",
+  "occupation_id": "personal-care-aides",
+  "slug": "personal-care-aide",
+  "reason": "same name as an existing occupation or role: personal-care-aides"
+ },
+ {
+  "code": "31-1122.00",
+  "title": "Personal Care Attendant (PCA)",
+  "my_next_move": "Y",
+  "occupation_id": "personal-care-aides",
+  "slug": "personal-care-attendant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.08, 31-1122.00, 31-1131.00, 31-1132.00"
+ },
+ {
+  "code": "31-1131.00",
+  "title": "Certified Nurses Aide (CNA)",
+  "my_next_move": "Y",
+  "occupation_id": "nursing-assistants",
+  "slug": "certified-nurses-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1131.00"
+ },
+ {
+  "code": "31-1131.00",
+  "title": "Certified Nursing Assistant (CNA)",
+  "my_next_move": "Y",
+  "occupation_id": "nursing-assistants",
+  "slug": "certified-nursing-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1131.00"
+ },
+ {
+  "code": "31-1131.00",
+  "title": "Nursing Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "nursing-assistants",
+  "slug": "nursing-assistant",
+  "reason": "same name as an existing occupation or role: nursing-assistants"
+ },
+ {
+  "code": "31-1131.00",
+  "title": "Patient Care Assistant (PCA)",
+  "my_next_move": "Y",
+  "occupation_id": "nursing-assistants",
+  "slug": "patient-care-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.08, 31-1122.00, 31-1131.00, 31-1132.00"
+ },
+ {
+  "code": "31-1132.00",
+  "title": "Patient Care Assistant (PCA)",
+  "my_next_move": "Y",
+  "occupation_id": "orderlies",
+  "slug": "patient-care-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.08, 31-1122.00, 31-1131.00, 31-1132.00"
+ },
+ {
+  "code": "31-1132.00",
+  "title": "Patient Care Technician (PCT)",
+  "my_next_move": "Y",
+  "occupation_id": "orderlies",
+  "slug": "patient-care-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.00, 29-2099.08, 31-1131.00, 31-1132.00"
+ },
+ {
+  "code": "31-1132.00",
+  "title": "Patient Transporter",
+  "my_next_move": "Y",
+  "occupation_id": "orderlies",
+  "slug": "patient-transporter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1132.00, 31-9099.00"
+ },
+ {
+  "code": "31-1132.00",
+  "title": "Transporter",
+  "my_next_move": "Y",
+  "occupation_id": "orderlies",
+  "slug": "transporter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1132.00, 43-5021.00, 53-3053.00, 53-3054.00"
+ },
+ {
+  "code": "31-1133.00",
+  "title": "Mental Health Worker (MHW)",
+  "my_next_move": "Y",
+  "occupation_id": "psychiatric-aides",
+  "slug": "mental-health-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1023.00, 29-2053.00, 31-1133.00"
+ },
+ {
+  "code": "31-1133.00",
+  "title": "Psychiatric Aide",
+  "my_next_move": "Y",
+  "occupation_id": "psychiatric-aides",
+  "slug": "psychiatric-aide",
+  "reason": "same name as an existing occupation or role: psychiatric-aides"
+ },
+ {
+  "code": "31-2011.00",
+  "title": "Certified Occupational Therapy Assistant (COTA)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapy-assistants",
+  "slug": "certified-occupational-therapy-assistant",
+  "reason": "same name as an existing occupation or role: occupational-therapy-assistants"
+ },
+ {
+  "code": "31-2011.00",
+  "title": "Licensed Occupational Therapy Assistant (LOTA)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapy-assistants",
+  "slug": "licensed-occupational-therapy-assistant",
+  "reason": "same name as an existing occupation or role: occupational-therapy-assistants"
+ },
+ {
+  "code": "31-2011.00",
+  "title": "Occupational Therapy Assistant (OTA)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapy-assistants",
+  "slug": "occupational-therapy-assistant",
+  "reason": "same name as an existing occupation or role: occupational-therapy-assistants"
+ },
+ {
+  "code": "31-2012.00",
+  "title": "Occupational Therapy Aide (OT Aide)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapy-aides",
+  "slug": "occupational-therapy-aide",
+  "reason": "same name as an existing occupation or role: occupational-therapy-aides"
+ },
+ {
+  "code": "31-2012.00",
+  "title": "Rehabilitation Aide (Rehab Aide)",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapy-aides",
+  "slug": "rehabilitation-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-2012.00, 31-2022.00"
+ },
+ {
+  "code": "31-2012.00",
+  "title": "Restorative Aide",
+  "my_next_move": "Y",
+  "occupation_id": "occupational-therapy-aides",
+  "slug": "restorative-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-2012.00, 31-2022.00"
+ },
+ {
+  "code": "31-2021.00",
+  "title": "Certified Physical Therapist Assistant (CPTA)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-assistants",
+  "slug": "certified-physical-therapist-assistant",
+  "reason": "same name as an existing occupation or role: physical-therapist-assistants"
+ },
+ {
+  "code": "31-2021.00",
+  "title": "Licensed Physical Therapist Assistant (LPTA)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-assistants",
+  "slug": "licensed-physical-therapist-assistant",
+  "reason": "same name as an existing occupation or role: physical-therapist-assistants"
+ },
+ {
+  "code": "31-2021.00",
+  "title": "Physical Therapist Assistant (PTA)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-assistants",
+  "slug": "physical-therapist-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-2021.00, 31-2022.00"
+ },
+ {
+  "code": "31-2021.00",
+  "title": "Physical Therapy Assistant (PTA)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-assistants",
+  "slug": "physical-therapy-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-2021.00, 31-2022.00"
+ },
+ {
+  "code": "31-2022.00",
+  "title": "Physical Therapist Aide (PTA)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-aides",
+  "slug": "physical-therapist-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-2021.00, 31-2022.00"
+ },
+ {
+  "code": "31-2022.00",
+  "title": "Physical Therapy Aide (PTA)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-aides",
+  "slug": "physical-therapy-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-2021.00, 31-2022.00"
+ },
+ {
+  "code": "31-2022.00",
+  "title": "Rehabilitation Technician (Rehabilitation Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "physical-therapist-aides",
+  "slug": "rehabilitation-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1015.00, 29-2053.00, 29-2099.00, 31-2022.00"
+ },
+ {
+  "code": "31-9011.00",
+  "title": "Certified Massage Therapist (CMT)",
+  "my_next_move": "Y",
+  "occupation_id": "massage-therapists",
+  "slug": "certified-massage-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.00, 31-9011.00"
+ },
+ {
+  "code": "31-9011.00",
+  "title": "Licensed Massage Therapist (LMT)",
+  "my_next_move": "Y",
+  "occupation_id": "massage-therapists",
+  "slug": "licensed-massage-therapist",
+  "reason": "same name as an existing occupation or role: massage-therapists"
+ },
+ {
+  "code": "31-9011.00",
+  "title": "Registered Massage Therapist (RMT)",
+  "my_next_move": "Y",
+  "occupation_id": "massage-therapists",
+  "slug": "registered-massage-therapist",
+  "reason": "same name as an existing occupation or role: massage-therapists"
+ },
+ {
+  "code": "31-9091.00",
+  "title": "Certified Dental Assistant (CDA)",
+  "my_next_move": "Y",
+  "occupation_id": "dental-assistants",
+  "slug": "certified-dental-assistant",
+  "reason": "same name as an existing occupation or role: dental-assistants"
+ },
+ {
+  "code": "31-9091.00",
+  "title": "Dental Assistant (DA)",
+  "my_next_move": "Y",
+  "occupation_id": "dental-assistants",
+  "slug": "dental-assistant",
+  "reason": "same name as an existing occupation or role: dental-assistants"
+ },
+ {
+  "code": "31-9091.00",
+  "title": "Registered Dental Assistant (RDA)",
+  "my_next_move": "Y",
+  "occupation_id": "dental-assistants",
+  "slug": "registered-dental-assistant",
+  "reason": "same name as an existing occupation or role: dental-assistants"
+ },
+ {
+  "code": "31-9092.00",
+  "title": "Certified Medical Assistant (CMA)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-assistants",
+  "slug": "certified-medical-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1131.00, 31-9092.00"
+ },
+ {
+  "code": "31-9092.00",
+  "title": "Doctor's Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "medical-assistants",
+  "slug": "doctor-s-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-1071.00, 31-9092.00"
+ },
+ {
+  "code": "31-9092.00",
+  "title": "Registered Medical Assistant (RMA)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-assistants",
+  "slug": "registered-medical-assistant",
+  "reason": "same name as an existing occupation or role: medical-assistants"
+ },
+ {
+  "code": "31-9093.00",
+  "title": "CRCST (Certified Registered Central Supply Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-equipment-preparers",
+  "slug": "crcst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2055.00, 29-2099.00, 29-9099.00, 31-9093.00"
+ },
+ {
+  "code": "31-9093.00",
+  "title": "CST (Central Service Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "medical-equipment-preparers",
+  "slug": "cst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2055.00, 31-9093.00, 49-2022.00"
+ },
+ {
+  "code": "31-9094.00",
+  "title": "Medical Transcriptionist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-transcriptionists",
+  "slug": "medical-transcriptionist",
+  "reason": "same name as an existing occupation or role: medical-transcriptionists"
+ },
+ {
+  "code": "31-9094.00",
+  "title": "Transcriptionist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-transcriptionists",
+  "slug": "transcriptionist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-9094.00, 43-9022.00"
+ },
+ {
+  "code": "31-9095.00",
+  "title": "Pharmacy Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "pharmacy-aides",
+  "slug": "pharmacy-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2052.00, 31-9095.00"
+ },
+ {
+  "code": "31-9096.00",
+  "title": "Animal Caregiver",
+  "my_next_move": "Y",
+  "occupation_id": "veterinary-assistants-and-laboratory-animal-caretakers",
+  "slug": "animal-caregiver",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-9096.00, 39-2021.00"
+ },
+ {
+  "code": "31-9096.00",
+  "title": "Certified Veterinary Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "veterinary-assistants-and-laboratory-animal-caretakers",
+  "slug": "certified-veterinary-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2056.00, 31-9096.00"
+ },
+ {
+  "code": "31-9096.00",
+  "title": "Veterinarian Assistant (Vet Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "veterinary-assistants-and-laboratory-animal-caretakers",
+  "slug": "veterinarian-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2056.00, 31-9096.00"
+ },
+ {
+  "code": "31-9097.00",
+  "title": "Phlebotomy Technician (Phlebotomy Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "phlebotomists",
+  "slug": "phlebotomy-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-9097.00, 31-9099.00"
+ },
+ {
+  "code": "31-9097.00",
+  "title": "Registered Phlebotomist",
+  "my_next_move": "Y",
+  "occupation_id": "phlebotomists",
+  "slug": "registered-phlebotomist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-9097.00, 31-9099.00"
+ },
+ {
+  "code": "31-9097.00",
+  "title": "Registered Phlebotomy Technician (RPT)",
+  "my_next_move": "Y",
+  "occupation_id": "phlebotomists",
+  "slug": "registered-phlebotomy-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4051.02, 29-1123.00, 31-9097.00, 31-9099.00"
+ },
+ {
+  "code": "31-9099.01",
+  "title": "Speech-Language Pathology Assistant (SLPA)",
+  "my_next_move": "Y",
+  "occupation_id": "speech-language-pathology-assistants",
+  "slug": "speech-language-pathology-assistant",
+  "reason": "same name as an existing occupation or role: speech-language-pathology-assistants"
+ },
+ {
+  "code": "31-9099.02",
+  "title": "Certified Endo Tech (Certified Endoscopy Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "endoscopy-technicians",
+  "slug": "certified-endo-tech",
+  "reason": "same name as an existing occupation or role: endoscopy-technicians"
+ },
+ {
+  "code": "31-9099.02",
+  "title": "Endoscopy Technician (Endoscopy Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "endoscopy-technicians",
+  "slug": "endoscopy-technician",
+  "reason": "same name as an existing occupation or role: endoscopy-technicians"
+ },
+ {
+  "code": "31-9099.02",
+  "title": "GI Tech (Gastrointestinal Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "endoscopy-technicians",
+  "slug": "gi-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1299.02, 19-4044.00, 29-9093.00, 31-9099.02"
+ }
+]

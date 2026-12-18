@@ -1,0 +1,59 @@
+{
+  "receipt": "04-certification-renewal",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d19d7e80072402741e3608b278d3a279ef557a90",
+  "batch": "review/batches/2026-12-18/04-certification-renewal",
+  "family": "certification",
+  "field": "facts.renewal",
+  "sources": {
+    "aws-ccp-page": {
+      "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "reuse": "Short factual values (validity, exam cost) restated; no page text or media."
+    },
+    "lex-verified-certified-associate-in-project-management": {
+      "url": "https://www.pmi.org/certifications/certified-associate-capm",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    },
+    "ms-cert-renewal": {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+      "reuse": "Renewal period restated as a fact; no page text or media."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Separate reviewer agent reopened each issuer or regulator page on 2026-12-18 (curl for AWS and Microsoft; built-in browser, read only, for PMI and mass.gov) and confirmed value, unit, identity and field status. Details: review/batches/2026-12-18/credentials-review-notes.md. 3 accepted.",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 3,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "aws-certified-cloud-practitioner",
+      "record_path": "dataset/records/certifications/aws-certified-cloud-practitioner/record.json",
+      "fields": [
+        "facts.renewal"
+      ],
+      "locator": "Key FAQs, 'How long is this certification valid for?': valid for 3 years; recertify before expiry via Cloud Quest, latest CLF exam, or higher exam."
+    },
+    {
+      "record_id": "certified-associate-in-project-management",
+      "record_path": "dataset/records/certifications/certified-associate-in-project-management/record.json",
+      "fields": [
+        "facts.renewal"
+      ],
+      "locator": "Section 'Maintaining your CAPM certification': CAPM holders need 15 PDUs in each 3-year cycle to maintain certification."
+    },
+    {
+      "record_id": "microsoft-certified-azure-solutions-architect-expert",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-solutions-architect-expert/record.json",
+      "fields": [
+        "facts.renewal"
+      ],
+      "locator": "Heading asks about renewing associate, expert, or specialty certifications; 'Six-month renewal window' block: passing extends certification one year from expiration date."
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

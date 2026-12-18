@@ -1,0 +1,6 @@
+[
+ {
+  "record_id": "joslin-diabetes-center",
+  "reason": "Careers page links https://jobs-joslin.icims.com/jobs/intro, which returned HTTP 504 (curl and browser) on 2026-12-18."
+ }
+]

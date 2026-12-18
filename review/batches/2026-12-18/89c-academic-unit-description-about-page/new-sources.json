@@ -1,0 +1,156 @@
+{
+ "org-page-bu-astronomy-about": {
+  "title": "Department of Astronomy: unit website About page",
+  "url": "https://www.bu.edu/astronomy/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-bu-cas-about": {
+  "title": "College of Arts & Sciences: unit website About page",
+  "url": "https://www.bu.edu/cas/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-hms-bcmp-about": {
+  "title": "Biological Chemistry and Molecular Pharmacology (Harvard HMS): unit website About page",
+  "url": "https://bcmp.hms.harvard.edu/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-hms-ghsm-about": {
+  "title": "Department of Global Health and Social Medicine (Harvard HMS): unit website About page",
+  "url": "https://ghsm.hms.harvard.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-hms-hcp-about": {
+  "title": "Department of Health Care Policy (Harvard HMS): unit website About page",
+  "url": "https://hcp.hms.harvard.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-seas-about": {
+  "title": "Harvard John A. Paulson School of Engineering and Applied Sciences: unit website About page",
+  "url": "https://seas.harvard.edu/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-bcs-about": {
+  "title": "MIT Brain and Cognitive Sciences: unit website About page",
+  "url": "https://bcs.mit.edu/about-bcs",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-biology-about": {
+  "title": "MIT Biology: unit website About page",
+  "url": "https://biology.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-dmse-about": {
+  "title": "MIT Materials Science and Engineering: unit website About page",
+  "url": "https://dmse.mit.edu/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-eecs-about": {
+  "title": "MIT EECS: unit website About page",
+  "url": "https://www.eecs.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-global-languages-about": {
+  "title": "Global Languages: unit website Mission page (linked as About from the homepage)",
+  "url": "https://languages.mit.edu/mission/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-hst-about": {
+  "title": "Harvard-MIT Health Sciences and Technology: unit website About page",
+  "url": "https://hst.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-literature-about": {
+  "title": "Literature: unit website About page",
+  "url": "https://lit.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-biology-about": {
+  "title": "Department of Biology: unit website About page",
+  "url": "https://as.tufts.edu/biology/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-chemistry-about": {
+  "title": "Department of Chemistry: unit website About page",
+  "url": "https://chem.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-economics-about": {
+  "title": "Department of Economics: unit website About page",
+  "url": "https://as.tufts.edu/economics/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-ecs-about": {
+  "title": "Department of Earth and Climate Sciences: unit website About page",
+  "url": "https://as.tufts.edu/ecs/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-epcshd-about": {
+  "title": "Eliot-Pearson Department of Child Study and Human Development: unit website About page",
+  "url": "https://as.tufts.edu/epcshd/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-math-about": {
+  "title": "Department of Mathematics: unit website About page",
+  "url": "https://math.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-polisci-about": {
+  "title": "Department of Political Science: unit website About page",
+  "url": "https://as.tufts.edu/politicalscience/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-psychology-about": {
+  "title": "Department of Psychology: unit website About page",
+  "url": "https://as.tufts.edu/psychology/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-tisch-about": {
+  "title": "Tisch College of Civic Life: unit website About page",
+  "url": "https://tischcollege.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ }
+}

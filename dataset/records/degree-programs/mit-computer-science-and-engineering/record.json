@@ -46,14 +46,19 @@
       }
     },
     "cip_code": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "11.0701",
+      "evidence": [
+        {
+          "source_id": "mit-iso-cip-stem-opt-2026-06",
+          "locator": "title \"MIT Academic Programs - STEM OPT Eligible (as of June 26, 2026)\"; page 1 row: Level U | Course 6 | Option 3 | CIP Code 110701 | Long Title \"Computer Science and Engineering (Course 6-3)\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-06-26",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "MIT International Students Office (official STEM OPT program list; CIP code as on the MIT Form I-20)",
+        "method": "Program row matched by Course 6, Option 3; six-digit code written in NCES ##.#### form (CIP 2020)"
       }
     },
     "delivery_mode": {
@@ -133,12 +138,17 @@
     },
     "capability_claims": [],
     "catalog_url": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Page title: Computer Science and Engineering (Course 6-3) | MIT Course Catalog"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -177,6 +187,61 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1010",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1010 Fundamentals of Programming (12 units; required row, no \"or\" alternative)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1200",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1200[J] Mathematics for Computer Science (12 units; required row, no \"or\" alternative)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1210",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1210 Introduction to Algorithms (12 units; required row, no \"or\" alternative)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1903",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1903 Introduction to Low-level Programming in C and Assembly (6 units; required row, no \"or\" alternative)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1910",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1910 Computation Structures (12 units; required row, no \"or\" alternative)"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "aliases": [],
@@ -186,7 +251,7 @@
     "description": "populated",
     "facts.program_code": "populated",
     "facts.catalog_version": "not_researched",
-    "facts.cip_code": "not_researched",
+    "facts.cip_code": "populated",
     "facts.delivery_mode": "not_researched",
     "facts.admissions_prerequisites": "not_researched",
     "facts.duration": "not_researched",
@@ -195,7 +260,7 @@
     "facts.eligibility": "not_researched",
     "facts.program_status": "not_researched",
     "facts.capability_claims": "not_researched",
-    "facts.catalog_url": "not_researched",
+    "facts.catalog_url": "populated",
     "relations": "populated",
     "aliases": "not_researched",
     "external_ids": "not_researched"

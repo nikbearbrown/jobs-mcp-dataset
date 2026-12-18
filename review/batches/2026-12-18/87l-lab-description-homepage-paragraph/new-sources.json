@@ -1,0 +1,65 @@
+{
+ "org-page-boston-university-alysandratos-lab-home": {
+  "title": "Alysandratos Lab: Homepage",
+  "url": "https://sites.bu.edu/alysandratoslab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+ },
+ "org-page-boston-university-fetterman-lab-home": {
+  "title": "Fetterman Lab: Homepage",
+  "url": "https://www.bumc.bu.edu/busm-wci/labs/fetterman-lab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+ },
+ "org-page-boston-university-gouon-evans-lab-home": {
+  "title": "Gouon-Evans Lab: Homepage",
+  "url": "https://sites.bu.edu/gouonevanslab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage second paragraph) only; no other page text."
+ },
+ "org-page-boston-university-lex-lab-home": {
+  "title": "Lex Lab: Homepage",
+  "url": "https://sites.bu.edu/lexlab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-irene-ghobrial-lab-home": {
+  "title": "Irene Ghobrial Lab: Homepage",
+  "url": "https://labs.dana-farber.org/ghobriallab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage second paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-katherine-janeway-lab-home": {
+  "title": "Katherine Janeway Lab: Homepage",
+  "url": "https://labs.dana-farber.org/janewaylab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage third paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-stephen-blacklow-lab-home": {
+  "title": "Stephen Blacklow Lab: Faculty profile page",
+  "url": "https://bcmp.hms.harvard.edu/faculty-staff/stephen-charles-blacklow",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Faculty profile page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-suneet-agarwal-lab-home": {
+  "title": "Suneet Agarwal Lab: Homepage",
+  "url": "https://www.suneetagarwallab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage fourth paragraph of body text, under \"Our approach:\", and the first item of the current research topics list) only; no other page text."
+ },
+ "org-page-harvard-university-balskus-research-group-home": {
+  "title": "Balskus Research Group: Homepage",
+  "url": "https://www.microbialchemist.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Homepage third paragraph) only; no other page text."
+ }
+}

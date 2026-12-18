@@ -1,0 +1,103 @@
+{
+  "receipt": "86c-company-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "0175718d5514fb92010af29d22fbf4ff7b5e4a23",
+  "batch": "review/batches/2026-12-18/86c-company-description-reworded",
+  "family": "company",
+  "field": "description",
+  "sources": {
+    "startup-site-able-innovations": {
+      "url": "https://www.ableinnovations.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-emvolon": {
+      "url": "https://www.emvolon.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-modalai": {
+      "url": "https://www.modalai.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-ras-labs": {
+      "url": "https://raslabs.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-skyline-therapeutics": {
+      "url": "https://www.skytx.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-sublime-systems": {
+      "url": "https://sublime-systems.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page og:description tag) only; no other source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:33:06 UTC (HTTP 200; html sha256 3617f45e669df2f7…)",
+    "Live page fetched with curl 2026-12-18 10:33:06 UTC (HTTP 200; html sha256 97e727d714f630ee…)",
+    "Live page fetched with curl 2026-12-18 10:33:06 UTC (HTTP 200; html sha256 9f57a9058c90c3ea…)",
+    "Live page fetched with curl 2026-12-18 10:33:07 UTC (HTTP 200; html sha256 139703e8554d9502…)",
+    "Live page fetched with curl 2026-12-18 10:33:07 UTC (HTTP 200; html sha256 1b50f7bb1d1bd6f5…)",
+    "Live page fetched with curl 2026-12-18 10:33:09 UTC (HTTP 200; html sha256 98cfb42a16cb4d1c…)"
+  ],
+  "review": "Six batch 86 lines rejected for a claim stated as fact or added wording, re-proposed with the reviewer's exact replacements; the same reviewer refetched the pages and accepted all six. Reuse lines of their startup-site sources widened in this commit.",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "emvolon",
+      "record_path": "dataset/records/organizations/companies/emvolon/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "modalai",
+      "record_path": "dataset/records/organizations/companies/modalai/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "skyline-therapeutics",
+      "record_path": "dataset/records/organizations/companies/skyline-therapeutics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "sublime-systems",
+      "record_path": "dataset/records/organizations/companies/sublime-systems/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "og:description (property=\"og:description\")"
+    },
+    {
+      "record_id": "ras-labs",
+      "record_path": "dataset/records/organizations/companies/ras-labs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "able-innovations",
+      "record_path": "dataset/records/organizations/companies/able-innovations/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

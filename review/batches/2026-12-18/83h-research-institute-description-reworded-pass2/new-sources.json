@@ -1,0 +1,23 @@
+{
+ "org-page-bc-rappaport-about": {
+  "title": "Rappaport Center for Law and Public Policy: About page",
+  "url": "https://www.bc.edu/content/bc-web/schools/law/centers/rappaport-center/about.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+ },
+ "org-page-tufts-hitachi-about": {
+  "title": "Hitachi Center for Technology and International Affairs: institute website Mission page",
+  "url": "https://sites.tufts.edu/hitachi/mission/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-leir-about": {
+  "title": "Henry J. Leir Institute for Migration and Human Security: institute website Mission page",
+  "url": "https://sites.tufts.edu/ihs/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+ }
+}

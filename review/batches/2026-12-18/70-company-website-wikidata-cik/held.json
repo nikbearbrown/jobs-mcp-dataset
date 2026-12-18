@@ -1,0 +1,78 @@
+[
+ {
+  "record_id": "sec-50863",
+  "reason": "Wikidata Q248 lists https://www.intel.com, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-320193",
+  "reason": "Wikidata: several root sites https://apple.com/ https://apple.com.cn/."
+ },
+ {
+  "record_id": "sec-769397",
+  "reason": "No Wikidata item carries SEC CIK 0000769397 (P5531) in the 2026-12-18 query; not researched further tonight (sec.gov not fetched)."
+ },
+ {
+  "record_id": "sec-796343",
+  "reason": "Wikidata Q11463 lists https://www.adobe.com/, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-813672",
+  "reason": "Wikidata Q608776 lists https://www.cadence.com/, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1018724",
+  "reason": "Wikidata Q3884 lists https://www.amazon.com/, but the homepage refused the automated fetch (HTTP 202), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1024478",
+  "reason": "Wikidata Q1529234 lists http://www.rockwellautomation.com, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1091587",
+  "reason": "No Wikidata item carries SEC CIK 0001091587 (P5531) in the 2026-12-18 query; not researched further tonight (sec.gov not fetched)."
+ },
+ {
+  "record_id": "sec-1318605",
+  "reason": "Wikidata Q478214 lists https://www.tesla.com/, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1326801",
+  "reason": "Wikidata Q380 lists https://www.meta.com/, but the homepage refused the automated fetch (HTTP 400), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1341439",
+  "reason": "Wikidata Q19900 lists https://www.oracle.com/, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1373715",
+  "reason": "Wikidata Q7455653 lists https://www.servicenow.com, but the homepage refused the automated fetch (HTTP 000), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1447669",
+  "reason": "Wikidata: several root sites http://www.authy.com http://www.twilio.com/."
+ },
+ {
+  "record_id": "sec-1576280",
+  "reason": "No Wikidata item carries SEC CIK 0001576280 (P5531) in the 2026-12-18 query; not researched further tonight (sec.gov not fetched)."
+ },
+ {
+  "record_id": "sec-1582961",
+  "reason": "Wikidata item Q5275937 carries SEC CIK 0001582961 only at deprecated rank, so the truthy-value query found no item; not researched further tonight (sec.gov not fetched)."
+ },
+ {
+  "record_id": "sec-1640147",
+  "reason": "Wikidata: multiple items Q124040368,Q22078063."
+ },
+ {
+  "record_id": "sec-1652044",
+  "reason": "Wikidata Q20800404 lists https://abc.xyz/, but the homepage refused the automated fetch (HTTP 403), so the site's own naming of the company was not checked."
+ },
+ {
+  "record_id": "sec-1717115",
+  "reason": "No Wikidata item carries SEC CIK 0001717115 (P5531) in the 2026-12-18 query; not researched further tonight (sec.gov not fetched)."
+ },
+ {
+  "record_id": "sec-1932393",
+  "reason": "No Wikidata item carries SEC CIK 0001932393 (P5531) in the 2026-12-18 query; not researched further tonight (sec.gov not fetched)."
+ }
+]

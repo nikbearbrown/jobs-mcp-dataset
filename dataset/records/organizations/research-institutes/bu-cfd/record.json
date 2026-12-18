@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A center that brings together researchers, students, educators, policymakers and activists for interdisciplinary research, discussion and teaching on forced displacement.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-cfd-about",
+        "locator": "Mission page, third paragraph of body text, beginning \"CFD serves as\" (under the heading \"Vision\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/cfd/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

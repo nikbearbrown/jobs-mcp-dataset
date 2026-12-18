@@ -1,0 +1,514 @@
+[
+ {
+  "record_id": "bc-biology",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-carroll-bls",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-carroll-mo",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-carroll",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-chemistry",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-computer-science",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-economics",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-eesc",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-engineering",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-math",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-physics",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-political-science",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-psychology-neuroscience",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bc-sociology",
+  "reason": "Held: the only location on the page is a footer address in Chestnut Hill, MA. Chestnut Hill is a postal place, not a municipality (it spans Newton, Brookline and Boston), so no city can be proposed under the batch convention."
+ },
+ {
+  "record_id": "bu-bme",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a College of Engineering-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-cds",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "bu-ece",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a College of Engineering-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-me",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a College of Engineering-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-mse",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a College of Engineering-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-physics",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "bu-questrom-is",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Questrom School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-questrom-mo",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Questrom School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-questrom-mppl",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Questrom School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-questrom-otm",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Questrom School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-questrom-si",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Questrom School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-questrom",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "bu-sargent",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "bu-se",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a College of Engineering-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-sph-biostatistics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-sph-chs",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-sph-envhealth",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-sph-epi",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-sph-globalhealth",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "bu-ssw",
+  "reason": "Held: two campuses. The footer gives Boston, MA, but the page invites visitors to a Boston campus and a Worcester hybrid campus."
+ },
+ {
+  "record_id": "bu-vim",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "dana-farber-cancer-biology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Dana-Farber-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "dana-farber-data-science",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Dana-Farber-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "harvard-eps",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-government",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "harvard-gsd",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hls",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hms-bcmp",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "harvard-hms-cellbio",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "harvard-hms-ghsm",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, Massachusetts) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hms-hcp",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hms-microbiology",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hms-sysbio",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "harvard-hsph-biostatistics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hsph-environmental-health",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hsph-epidemiology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hsph-ghp",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hsph-hpm",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hsph-iid",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Harvard Chan School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "harvard-hsph-molecular-metabolism",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Harvard Chan School-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "harvard-hsph-nutrition",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-hsph-sbs",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Held: the page returned HTTP 403 with a Cloudflare bot-check page (\"Just a moment...\"). Not retried, per batch rules."
+ },
+ {
+  "record_id": "harvard-scrb",
+  "reason": "Held: two cities. The footer lists the department's administration and several sites in Cambridge, MA and in Boston, MA."
+ },
+ {
+  "record_id": "harvard-seas-applied-math",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-applied-physics",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-bioengineering",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-cs",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-ece",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-ese",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-msme",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "mit-be",
+  "reason": "Held: the page returned HTTP 403 with a Cloudflare bot-check page (\"Just a moment...\"). Not retried, per batch rules."
+ },
+ {
+  "record_id": "mit-biology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "mit-dusp",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Architecture and Planning-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "mit-economics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "mit-global-languages",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "mit-history",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "mit-hst",
+  "reason": "Held: two cities. The footer gives an office in Cambridge, MA and a second address in Boston, MA (Longwood). The existing source entry org-id-check-mit-hst also covers only name and website."
+ },
+ {
+  "record_id": "mit-linguistics",
+  "reason": "Held: the page returned HTTP 403 Forbidden (nginx) to a scripted fetch. Not retried, per batch rules."
+ },
+ {
+  "record_id": "mit-math",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "mit-physics",
+  "reason": "Held: the page returned HTTP 403 with a Cloudflare bot-check page (\"Just a moment...\"). Not retried, per batch rules."
+ },
+ {
+  "record_id": "mit-school-of-engineering",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Cambridge, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "mit-sloan-applied-economics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a MIT Sloan-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "mit-sloan-gem",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a MIT Sloan-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "mit-sloan-it",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a MIT Sloan-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "mit-sloan-ties",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a MIT Sloan-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "mit-sloan-wos",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a MIT Sloan-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "northeastern-biology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-bouve",
+  "reason": "Held: two cities. The college footer gives Boston, MA, but the college menu lists a Speech-Language Center in Charlotte, NC."
+ },
+ {
+  "record_id": "northeastern-chemistry",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-coe",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "northeastern-cos",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "northeastern-csd",
+  "reason": "Held: two cities. The page gives speech-language clinic locations in Boston, MA and Charlotte, NC."
+ },
+ {
+  "record_id": "northeastern-cssh",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-dmsb",
+  "reason": "Held: no city-and-state text found on the fetched website_url page. A contact or about page was not tried in this batch."
+ },
+ {
+  "record_id": "northeastern-economics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-khoury",
+  "reason": "Held: the footer gives Boston, MA, but the page refers to Khoury's Seattle campus; the college runs several campuses, so one city is not clear from this page."
+ },
+ {
+  "record_id": "northeastern-mes",
+  "reason": "Held: two cities. The department contact block is in Boston, MA, but the page places the department's teaching and research at Nahant, MA (Marine Science Center)."
+ },
+ {
+  "record_id": "northeastern-nursing",
+  "reason": "Held: several cities. The page lists the school's programmes in Burlington, MA, Fall River, MA and Charlotte, NC as well as Boston."
+ },
+ {
+  "record_id": "northeastern-pharm-sci",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Pharmacy and Bouvé College-wide footer shared with sibling units (Boston, MA; the college menu also lists a Charlotte, NC clinic); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "northeastern-physics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-policyschool",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-polisci",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-psychology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-sccj",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "northeastern-socant",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page shows a single-city candidate (Boston, MA) in a contact block on the unit's own page that does not name the unit; a good candidate for a follow-up batch."
+ },
+ {
+  "record_id": "tufts-bme",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-cbe",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-cee",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-cs",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-dental-bcts",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Dental Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-ece",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-engineering",
+  "reason": "Held: the footer gives Medford, MA, but the school's menu has an \"Atlanta Campus\" page; two cities."
+ },
+ {
+  "record_id": "tufts-immunology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-me",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-medicine",
+  "reason": "Held: the footer gives Boston, MA, but the page features the school's DPT programme in Seattle; the school has a site outside Boston."
+ },
+ {
+  "record_id": "tufts-neuroscience",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-phcm",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "tufts-vet-cp",
+  "reason": "Held: the only city on the page is North Grafton, MA, a postal village of the town of Grafton, not a municipality."
+ },
+ {
+  "record_id": "tufts-vet-idgh",
+  "reason": "Held: the only city on the page is North Grafton, MA, a postal village of the town of Grafton, not a municipality."
+ },
+ {
+  "record_id": "tufts-vet",
+  "reason": "Held: the only city on the page is North Grafton, MA, a postal village of the town of Grafton, not a municipality."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-biology",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-chemistry",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-engineering",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-mathematics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-physics",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ },
+ {
+  "record_id": "umass-boston-school-for-environment",
+  "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
+ }
+]

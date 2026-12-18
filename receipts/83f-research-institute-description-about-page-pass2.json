@@ -1,0 +1,290 @@
+{
+  "receipt": "83f-research-institute-description-about-page-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d4e9d3de56aaeb55bf47e2c5a9c255715b79cad0",
+  "batch": "review/batches/2026-12-18/83f-research-institute-description-about-page-pass2",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-page-bc-boisi-about": {
+      "url": "https://www.bc.edu/content/bc-web/centers/boisi-center/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page second paragraph) only; no other page text."
+    },
+    "org-page-bc-center-on-aging-work-about": {
+      "url": "https://www.bc.edu/content/bc-web/schools/ssw/sites/center-on-aging-and-work/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page second paragraph) only; no other page text."
+    },
+    "org-page-bc-chrij-about": {
+      "url": "https://www.bc.edu/content/bc-web/centers/chrij/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bc-isr-about": {
+      "url": "https://www.bc.edu/content/bc-web/research/sites/institute-for-scientific-research/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page second paragraph) only; no other page text."
+    },
+    "org-page-bc-schiller-about": {
+      "url": "https://www.bc.edu/content/bc-web/centers/schiller-institute/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bc-weston-observatory-about": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/sites/weston-observatory/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-brandeis-crown-about": {
+      "url": "https://www.brandeis.edu/crown/mission.html",
+      "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-bdc-about": {
+      "url": "https://www.bu.edu/bdc/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+    },
+    "org-page-bu-cfd-about": {
+      "url": "https://www.bu.edu/cfd/the-center/mission/",
+      "reuse": "Name, link and a short paraphrased self-description (Mission page third paragraph) only; no other page text."
+    },
+    "org-page-bu-cise-about": {
+      "url": "https://www.bu.edu/cise/about-cise/",
+      "reuse": "Name, link and a short paraphrased self-description (About CISE page third paragraph) only; no other page text."
+    },
+    "org-page-bu-ctsi-about": {
+      "url": "https://www.bu.edu/ctsi/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-gdp-about": {
+      "url": "https://www.bu.edu/gdp/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-igs-about": {
+      "url": "https://www.bu.edu/igs/about-igs/",
+      "reuse": "Name, link and a short paraphrased self-description (About IGS page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-mechanobiology-about": {
+      "url": "https://www.bu.edu/mechanobiology/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-neurophotonics-about": {
+      "url": "https://www.bu.edu/neurophotonics/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+    },
+    "org-page-bu-photonics-about": {
+      "url": "https://www.bu.edu/photonics/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-gsd-cgbc-about": {
+      "url": "https://harvardcgbc.org/about/",
+      "reuse": "Host-organization statement and a short paraphrased self-description (About page opening paragraph) only; no street address or other page text."
+    },
+    "org-page-harvard-hls-petrie-flom-about": {
+      "url": "https://petrieflom.law.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-hks-carr-ryan-about": {
+      "url": "https://www.hks.harvard.edu/centers/carr-ryan/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 05ef1c8684b21d6c…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 0c421d3bf03a67fa…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 0ef3e2c639f41026…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 216ac11de40b6107…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 25dfc8d5ee941d91…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 34f74aa637e68fc0…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 4ad7dff7a4e1dfcc…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 74af1576f9c8f79e…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 7fef99f81093ddc4…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 8772bf9de70578e0…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 8b8e4eb745338cd4…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 950c419a8e49e432…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 9b216601832269a9…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 9ef96b53c7884f95…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 c4f3d6621f3b8f3c…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 d7918e86ada145fa…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 de354c1dfc135cb5…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 eb6c62248662c3b0…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 ec2f9a1ed7fdca87…)",
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 f8deed0327972df7…)",
+    "Live page fetched with curl 2026-12-18 11:37:09 UTC (HTTP 200; html sha256 870cb927a2b166a7…)"
+  ],
+  "review": "Second institute pass of the 83d method on batch 83 holds never retried: one-sentence paraphrases of each institute's own About or Mission paragraph, with 87i-style locators (page, position, first words, heading). Facts only; no promotion, names or years; aims kept as aims; hosts named only where the page names one and it fits the record. A separate proposer agent proposed 21 of 35; an independent reviewer refetched all 21 (HTTP 200, no challenge) and accepted 19, with two locators corrected (one to stop quoting the start of a street address); one mission-only value was rejected and re-proposed with the reviewer's text as 83h; one is held as an identity conflict (the page describes a differently named center). One reused source widened in this commit; 18 new page sources.",
+  "counts": {
+    "proposed": 21,
+    "accepted_and_applied": 19,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-weston-observatory",
+      "record_path": "dataset/records/organizations/research-institutes/bc-weston-observatory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"Weston Observatory is\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bc-isr",
+      "record_path": "dataset/records/organizations/research-institutes/bc-isr/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text, beginning \"Our highly skilled\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bc-schiller",
+      "record_path": "dataset/records/organizations/research-institutes/bc-schiller/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"Boston College’s Schiller\" (under the heading \"About the Schiller Institute\")"
+    },
+    {
+      "record_id": "bc-boisi",
+      "record_path": "dataset/records/organizations/research-institutes/bc-boisi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text, beginning \"The Boisi Center\" (under the heading \"Mission of the Boisi Center for Religion and American Public Life\")"
+    },
+    {
+      "record_id": "bc-center-on-aging-work",
+      "record_path": "dataset/records/organizations/research-institutes/bc-center-on-aging-work/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text, beginning \"To promote opportunity\" (under the heading \"Our Mission\")"
+    },
+    {
+      "record_id": "harvard-gsd-cgbc",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gsd-cgbc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text (under the heading \"About\")"
+    },
+    {
+      "record_id": "harvard-hls-petrie-flom",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-petrie-flom/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"The Petrie-Flom Center\" (under the heading \"About The Petrie-Flom Center\")"
+    },
+    {
+      "record_id": "bu-cise",
+      "record_path": "dataset/records/organizations/research-institutes/bu-cise/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About CISE page, third paragraph of body text, beginning \"The mission of\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bu-mechanobiology",
+      "record_path": "dataset/records/organizations/research-institutes/bu-mechanobiology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text, beginning \"The Center for\" (under the heading \"People\")"
+    },
+    {
+      "record_id": "bu-bdc",
+      "record_path": "dataset/records/organizations/research-institutes/bu-bdc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first two paragraphs of body text, beginning \"The Biological Design\" and \"Spanning synthetic biology\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bu-photonics",
+      "record_path": "dataset/records/organizations/research-institutes/bu-photonics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"From its inception\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bu-ctsi",
+      "record_path": "dataset/records/organizations/research-institutes/bu-ctsi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"Through collaborative approaches\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "hks-carr-ryan",
+      "record_path": "dataset/records/organizations/research-institutes/hks-carr-ryan/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"Since its founding\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bu-neurophotonics",
+      "record_path": "dataset/records/organizations/research-institutes/bu-neurophotonics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, third paragraph of body text, beginning \"At the interface\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bc-chrij",
+      "record_path": "dataset/records/organizations/research-institutes/bc-chrij/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"The Center for\" (under the heading \"Mission\")"
+    },
+    {
+      "record_id": "bu-cfd",
+      "record_path": "dataset/records/organizations/research-institutes/bu-cfd/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Mission page, third paragraph of body text, beginning \"CFD serves as\" (under the heading \"Vision\")"
+    },
+    {
+      "record_id": "bu-igs",
+      "record_path": "dataset/records/organizations/research-institutes/bu-igs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About IGS page, opening paragraph of body text, beginning \"The Boston University\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "bu-gdp",
+      "record_path": "dataset/records/organizations/research-institutes/bu-gdp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text, beginning \"The Boston University\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "brandeis-crown",
+      "record_path": "dataset/records/organizations/research-institutes/brandeis-crown/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Mission page, opening paragraph of body text, beginning \"The Crown Center\" (under the heading \"Mission\")"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "bc-early-childhood-policy",
+      "record_path": "dataset/records/organizations/research-institutes/bc-early-childhood-policy/record.json",
+      "verdict": "conflict",
+      "reason": "The value is accurate for the page: p2 under \"About\" describes the Center for Child and Family Policy, a cross-disciplinary effort of the Lynch School and the School of Social Work (the school names are the long runs; leaders and the launch date are left out). But it is the wrong identity for the record. The record display_name is \"Institute of Early Childhood Policy\", taken from targets.csv. The page at the record's own website_url never uses that name; it mentions early childhood only as a member of a national consortium and in a program title. Settle the record's identity first: rename the record to the Center for Child and Family Policy (with the old name as a search_variant, or as a former_name only if a source shows a renaming), or fix its URL. Then the value can be applied as written."
+    },
+    {
+      "record_id": "bc-rappaport",
+      "record_path": "dataset/records/organizations/research-institutes/bc-rappaport/record.json",
+      "verdict": "rejected",
+      "reason": "The value is close to a slogan. p1 is only the mission (to inspire, sustain and improve leadership in state and local law and public policy), and the value says nothing about what the center does. The very next paragraph does: a lecture series, a fellowship program, and visiting senior fellows and professors. Exact replacement: \"A Boston College Law School center that aims to strengthen state and local leadership in public policy and law through lectures, fellowships and visiting scholars.\" No copied run over 4 words except the school name. Locator for the replacement: About page, first two paragraphs of body text, beginning \"The mission of\" and \"We accomplish this\" (under the heading \"About\"). Reuse for org-page-bc-rappaport-about: \"Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text.\""
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "bu-bdc": "About page, first two paragraphs of body text, beginning \"The Biological Design\" and \"Spanning synthetic biology\" (under the heading \"About\")",
+    "harvard-gsd-cgbc": "About page, opening paragraph of body text (under the heading \"About\")"
+  },
+  "held_before_review": "review/batches/2026-12-18/83f-research-institute-description-about-page-pass2/held.json"
+}

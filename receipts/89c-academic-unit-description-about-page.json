@@ -1,0 +1,306 @@
+{
+  "receipt": "89c-academic-unit-description-about-page",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "61a2170ebc74a301cd1bd8fd4d24fcb17b7d2120",
+  "batch": "review/batches/2026-12-18/89c-academic-unit-description-about-page",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-bu-astronomy-about": {
+      "url": "https://www.bu.edu/astronomy/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-cas-about": {
+      "url": "https://www.bu.edu/cas/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-hms-bcmp-about": {
+      "url": "https://bcmp.hms.harvard.edu/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-hms-ghsm-about": {
+      "url": "https://ghsm.hms.harvard.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-hms-hcp-about": {
+      "url": "https://hcp.hms.harvard.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-seas-about": {
+      "url": "https://seas.harvard.edu/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-bcs-about": {
+      "url": "https://bcs.mit.edu/about-bcs",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-biology-about": {
+      "url": "https://biology.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-dmse-about": {
+      "url": "https://dmse.mit.edu/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-eecs-about": {
+      "url": "https://www.eecs.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-global-languages-about": {
+      "url": "https://languages.mit.edu/mission/",
+      "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-hst-about": {
+      "url": "https://hst.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-literature-about": {
+      "url": "https://lit.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-biology-about": {
+      "url": "https://as.tufts.edu/biology/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-chemistry-about": {
+      "url": "https://chem.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-economics-about": {
+      "url": "https://as.tufts.edu/economics/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-ecs-about": {
+      "url": "https://as.tufts.edu/ecs/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-math-about": {
+      "url": "https://math.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-polisci-about": {
+      "url": "https://as.tufts.edu/politicalscience/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-psychology-about": {
+      "url": "https://as.tufts.edu/psychology/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-tisch-about": {
+      "url": "https://tischcollege.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:00:27 UTC (HTTP 200; html sha256 2c1ea37f121d735c…)",
+    "Live page fetched with curl 2026-12-18 11:00:27 UTC (HTTP 200; html sha256 9966d06cc98b57a2…)",
+    "Live page fetched with curl 2026-12-18 11:00:28 UTC (HTTP 200; html sha256 a7cbd399824c523e…)",
+    "Live page fetched with curl 2026-12-18 11:00:28 UTC (HTTP 200; html sha256 f651936b05552ebf…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 222545c52aaa6f79…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 2d7128f814fd7901…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 481beba0c445a82c…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 69970f74ae133ce2…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 ae7aa9c2f7866940…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 fa18743c26c74e67…)",
+    "Live page fetched with curl 2026-12-18 11:00:29 UTC (HTTP 200; html sha256 fef1b77842276ff4…)",
+    "Live page fetched with curl 2026-12-18 11:00:30 UTC (HTTP 200; html sha256 240ba761de0a9b1a…)",
+    "Live page fetched with curl 2026-12-18 11:00:30 UTC (HTTP 200; html sha256 c9fccd722bcc296f…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 0cf4928646ed2d3e…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 3d8bed096f535e63…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 7a18d66d598ca617…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 7d5ea238202aab98…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 91917f0c7448e870…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 ba0cee00bb329e3b…)",
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 c5a648da2f726dc7…)",
+    "Live page fetched with curl 2026-12-18 11:00:32 UTC (HTTP 200; html sha256 3d288752b8fe62bd…)",
+    "Live page fetched with curl 2026-12-18 11:00:32 UTC (HTTP 200; html sha256 4c46dcef62f5cc1c…)"
+  ],
+  "review": "One-sentence paraphrases of the opening paragraph of each academic unit's own About page (one Mission page linked as About), for units whose homepage had no usable or only a default description tag (batch 89 holds). Facts only; no rankings, years, head counts, people's names or promotion; aims kept as aims. A separate proposer agent wrote 22 lines; an independent reviewer refetched all 22 (HTTP 200, no challenge, same site as the record) and accepted all 22, with one source title and reuse line corrected to name the Mission page. The coordinator held one accepted line (tufts-epcshd) for the reviewer's closer wording, re-proposed as 89d. 64 held before review.",
+  "counts": {
+    "proposed": 22,
+    "accepted_and_applied": 21,
+    "held_by_reviewer": 0,
+    "held_by_applier": 1
+  },
+  "applied": [
+    {
+      "record_id": "bu-astronomy",
+      "record_path": "dataset/records/organizations/academic-units/bu-astronomy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About the Department\")"
+    },
+    {
+      "record_id": "bu-cas",
+      "record_path": "dataset/records/organizations/academic-units/bu-cas/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first full paragraph (under \"When Arts meet Sciences\", after a one-line tagline)"
+    },
+    {
+      "record_id": "harvard-hms-bcmp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-bcmp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph (under \"Welcome!\")"
+    },
+    {
+      "record_id": "harvard-hms-ghsm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-ghsm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"The Department of Global Health and Social Medicine\")"
+    },
+    {
+      "record_id": "harvard-hms-hcp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-hcp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "harvard-seas",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, first full paragraph (under \"About Us\", after a one-line tagline)"
+    },
+    {
+      "record_id": "mit-bcs",
+      "record_path": "dataset/records/organizations/academic-units/mit-bcs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About BCS page, opening paragraph (under \"Our Mission\")"
+    },
+    {
+      "record_id": "mit-biology",
+      "record_path": "dataset/records/organizations/academic-units/mit-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "mit-dmse",
+      "record_path": "dataset/records/organizations/academic-units/mit-dmse/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph (under \"About Us\")"
+    },
+    {
+      "record_id": "mit-eecs",
+      "record_path": "dataset/records/organizations/academic-units/mit-eecs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"EECS is everywhere.\")"
+    },
+    {
+      "record_id": "mit-global-languages",
+      "record_path": "dataset/records/organizations/academic-units/mit-global-languages/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Mission page, opening paragraph (under \"Our Mission\")"
+    },
+    {
+      "record_id": "mit-hst",
+      "record_path": "dataset/records/organizations/academic-units/mit-hst/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"A Partnership with Purpose\")"
+    },
+    {
+      "record_id": "mit-literature",
+      "record_path": "dataset/records/organizations/academic-units/mit-literature/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"Statement\")"
+    },
+    {
+      "record_id": "tufts-biology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "tufts-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/tufts-chemistry/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "tufts-economics",
+      "record_path": "dataset/records/organizations/academic-units/tufts-economics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"Our Mission\")"
+    },
+    {
+      "record_id": "tufts-ecs",
+      "record_path": "dataset/records/organizations/academic-units/tufts-ecs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "tufts-math",
+      "record_path": "dataset/records/organizations/academic-units/tufts-math/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "tufts-polisci",
+      "record_path": "dataset/records/organizations/academic-units/tufts-polisci/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    },
+    {
+      "record_id": "tufts-psychology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-psychology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"Mission Statement\")"
+    },
+    {
+      "record_id": "tufts-tisch",
+      "record_path": "dataset/records/organizations/academic-units/tufts-tisch/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [
+    {
+      "record_id": "tufts-epcshd",
+      "record_path": "dataset/records/organizations/academic-units/tufts-epcshd/record.json",
+      "verdict": "accepted",
+      "reason": "Accepted by the reviewer, but held by the coordinator: the reviewer noted the value stretches the page a little (it says the department studies its subject through teaching) and offered a closer wording; re-proposed with the reviewer's exact text as 89d."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/89c-academic-unit-description-about-page/held.json"
+}

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A laboratory that uses biotechnology to find new ways of tackling heart and metabolic disease, with projects on diabetes, aging, metabolism and heart regeneration.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-lee-lab",
+        "locator": "homepage <meta name=\"description\">"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hscrb.harvard.edu/labs/lee-lab/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-lee-lab",
+        "locator": "lab page \"Contact Information\" block (lab-specific, above the department footer), address ending \"Cambridge, MA 02138\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

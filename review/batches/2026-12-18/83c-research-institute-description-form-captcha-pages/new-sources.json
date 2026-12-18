@@ -1,0 +1,16 @@
+{
+  "org-home-burning-glass-institute": {
+    "title": "Burning Glass Institute: homepage",
+    "url": "https://www.burningglassinstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+  },
+  "org-home-northeastern-nanosi": {
+    "title": "Institute for NanoSystems Innovation: homepage",
+    "url": "https://nanosi.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+  }
+}

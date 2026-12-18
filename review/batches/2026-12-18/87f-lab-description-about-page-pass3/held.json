@@ -1,0 +1,482 @@
+[
+ {
+  "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-neural-prosthetic-lab",
+  "reason": "Held: the Research Projects page opens with one project's background."
+ },
+ {
+  "record_id": "mass-general-brigham-neurorehabilitation-lab",
+  "reason": "Held: the About page's first paragraphs are staff biographies."
+ },
+ {
+  "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-ogino-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-ott-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-rahimi-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-rezende-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-scott-rodig-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-sen-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-sengupta-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-serrano-pozo-lab",
+  "reason": "Held: the Research page opens with one project."
+ },
+ {
+  "record_id": "mass-general-brigham-shin-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-solt-laboratory",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+  "reason": "Held: the About page's text is placeholder (lorem ipsum)."
+ },
+ {
+  "record_id": "mass-general-brigham-stern-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-stott-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-tesfaigzi-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+  "reason": "Held: the Research page opens with one line of study; left for a later pass."
+ },
+ {
+  "record_id": "mass-general-brigham-the-dwyer-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-the-galloway-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-the-hollenhorst-laboratory",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-the-petti-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-tokuda-laboratory",
+  "reason": "Held: the About page's first block is a contact block for the lab head, not a description."
+ },
+ {
+  "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mass-general-brigham-van-galen-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-vazquez-garcia-laboratory",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-vesela-kovacheva-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-villani-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-walt-lab",
+  "reason": "Held: the linked page is about the lab head."
+ },
+ {
+  "record_id": "mass-general-brigham-wein-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mass-general-brigham-wesemann-lab",
+  "reason": "Held: the Research page opens with a list of project aims, not a description."
+ },
+ {
+  "record_id": "mit-chakraborty-lab",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "mit-d-lab",
+  "reason": "Held: the matched About paragraph lists programs rather than describing the lab."
+ },
+ {
+  "record_id": "mit-dusp-civic-data-design",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-dusp-colab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mit-dusp-political-economy-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mit-gabrieli-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mit-jones-lab-at-mit",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mit-laboratory-for-multiscale-regenerative-technologies",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mit-lincoln-lab",
+  "reason": "Held: the matched About link is the Technology Transfer Office page, not the laboratory as a whole."
+ },
+ {
+  "record_id": "mit-lmp",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-biomechatronics",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-city-science",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-critical-matter",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-fluid-interfaces",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-future-sketches",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-lifelong-kindergarten",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-molecular-machines",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-sculpting-evolution",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-media-lab-viral-communications",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "mit-mrl",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "mit-sloan-behavioral-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+  "reason": "Held: the Research page opens with one project area."
+ },
+ {
+  "record_id": "northeastern-university-aramaki-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "northeastern-university-barecka-laboratory",
+  "reason": "Held: the 'Who we are' page's usable text is mission wording past the opening; left for a later pass."
+ },
+ {
+  "record_id": "northeastern-university-biointeractive-design-laboratory",
+  "reason": "Held: the About page's opening describes the building and biosafety level, not what the lab studies."
+ },
+ {
+  "record_id": "northeastern-university-booth-lab",
+  "reason": "Held: the Research page opens with one project."
+ },
+ {
+  "record_id": "northeastern-university-bowen-laboratory",
+  "reason": "Held: the linked page is an 'About me' page about the lab head."
+ },
+ {
+  "record_id": "northeastern-university-collaborative-social-systems-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-copos-laboratory",
+  "reason": "Held: the linked About page is about the lab head."
+ },
+ {
+  "record_id": "northeastern-university-cram-laboratory",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-dai-lab",
+  "reason": "Held: the Research page's opening is template placeholder text."
+ },
+ {
+  "record_id": "northeastern-university-day-laboratory",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-dmas-research-group",
+  "reason": "Held: the Research page opens with the field's general problem; left for a later pass."
+ },
+ {
+  "record_id": "northeastern-university-earth-surface-systems-lab",
+  "reason": "Held: the Research page opens with current projects and collaborators' names."
+ },
+ {
+  "record_id": "northeastern-university-ebong-laboratory",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-geisinger-laboratory",
+  "reason": "Held: the Research page opens with one project area."
+ },
+ {
+  "record_id": "northeastern-university-generative-ai-research-group",
+  "reason": "Held: the Research page's opening is a one-line generic goal."
+ },
+ {
+  "record_id": "northeastern-university-grabowski-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-hughes-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-ionescu-laboratory",
+  "reason": "Held: the Research page opens with background biology, not the lab."
+ },
+ {
+  "record_id": "northeastern-university-knowledge-discovery-lab",
+  "reason": "Held: the About page frames the lab around coursework and publication; left for a later pass."
+ },
+ {
+  "record_id": "northeastern-university-laboratory-for-movement-neuroscience",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+  "reason": "Held: the Research page opens with the field in general; left for a later pass."
+ },
+ {
+  "record_id": "northeastern-university-language-and-mind-lab",
+  "reason": "Held: the linked page is about one question (innateness), not the lab."
+ },
+ {
+  "record_id": "northeastern-university-lee-parsons-laboratory",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-lewis-laboratory",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-makowski-lab",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+  "reason": "Held: the linked page is an 'About me' page about the lab head."
+ },
+ {
+  "record_id": "northeastern-university-mattos-laboratory",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-mhealth-research-group",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-mig-lab",
+  "reason": "Held: the Research page's opening is generic promotion."
+ },
+ {
+  "record_id": "northeastern-university-mind-lab-music-imaging-and-neural-dynamics",
+  "reason": "Held: the Research page opens with a media item."
+ },
+ {
+  "record_id": "northeastern-university-neurai-lab",
+  "reason": "Held: the Research page's opening is mainly promotional wording."
+ },
+ {
+  "record_id": "northeastern-university-ondrechen-research-group",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "northeastern-university-peltier-research-group",
+  "reason": "Held: the Research page opens with the field's general problem."
+ },
+ {
+  "record_id": "northeastern-university-plasticity-in-neurodevelopment-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+  "reason": "Held: the Research page opens with one topic described in general terms."
+ },
+ {
+  "record_id": "northeastern-university-reality-design-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-reid-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-ries-lab",
+  "reason": "Held: the Research page opens with one project and collaborators' names."
+ },
+ {
+  "record_id": "northeastern-university-saavedra-laboratory-of-host-microbe-interactions",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-sayre-photocatalysis-research-group",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-sherbo-laboratory",
+  "reason": "Held: the Research page opens with one project."
+ },
+ {
+  "record_id": "northeastern-university-simbiosys-lab",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "northeastern-university-social-development-and-wellbeing-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-sociotechnical-equity-and-agency-lab",
+  "reason": "Not attempted in the time box: the linked page was fetched but its opening was not reworded."
+ },
+ {
+  "record_id": "northeastern-university-sustainability-science-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-synergetic-media-learning-lab",
+  "reason": "Held: the Research page's text is about one dataset project."
+ },
+ {
+  "record_id": "northeastern-university-technology-equity-and-accessibility-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-the-northeastern-university-systems-security-lab",
+  "reason": "Held: the About page opens with the field in general."
+ },
+ {
+  "record_id": "northeastern-university-tian-research-laboratory",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-vahabikashi-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "northeastern-university-venkatachalam-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-vision-laboratory",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-voice-of-women-voxx-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "northeastern-university-weng-laboratory",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab",
+  "reason": "Held: no same-site About, Research or Overview link within the lab's site was found on the homepage; the homepage opening was not checked in the time box."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "umass-boston-ssl",
+  "reason": "Held: the matched page is about one collaborative project."
+ },
+ {
+  "record_id": "whitehead-institute-for-biomedical-research-jain-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ },
+ {
+  "record_id": "whitehead-institute-for-biomedical-research-li-lab",
+  "reason": "Held: the linked page has no paragraph text of 120+ characters readable without scripts."
+ }
+]

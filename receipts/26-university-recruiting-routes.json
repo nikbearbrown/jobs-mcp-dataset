@@ -1,0 +1,110 @@
+{
+  "receipt": "26-university-recruiting-routes",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "4e1049aec602f124ad97d557bed801bfd6c0e786",
+  "batch": "review/batches/2026-12-18/26-university-recruiting-routes",
+  "family": "university",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-home-boston-college": {
+      "url": "https://www.bc.edu/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-brandeis-university": {
+      "url": "https://www.brandeis.edu/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-harvard-university": {
+      "url": "https://www.harvard.edu/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-route-boston-university-1": {
+      "url": "https://www.bu.edu/hr/",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    },
+    "org-route-mit-1": {
+      "url": "https://web.mit.edu/",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    },
+    "org-route-northeastern-university-1": {
+      "url": "https://hr.northeastern.edu/",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    },
+    "org-route-umass-boston-1": {
+      "url": "https://hr.umb.edu/",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    }
+  },
+  "source_releases": [
+    "Official site as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer refetched every linking page and route URL (curl and built-in browser, read only, 2026-12-18 06:08-06:18 UTC); each link is on the organization's own site and each route answers 200 or a normal redirect. Hospital routes are recorded as parent-system routes, not as claims that the page lists that hospital's jobs. No vacancy details recorded.",
+  "counts": {
+    "proposed": 7,
+    "accepted_and_applied": 7,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bc.edu/ anchor 'Careers at BC' href https://www.bc.edu/jobs; GET 302 -> https://bc.csod.com/ux/ats/careersite/2/home?c=bc 200, page title 'Current Openings - bc' (curl 2026-12-18T06:08:48Z; browser ~06:12Z)"
+    },
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bu.edu/ anchor 'Employment' -> https://www.bu.edu/hr/; https://www.bu.edu/hr/ anchor 'Careers' -> https://www.bu.edu/hr/careers/ 200, title 'Careers | Human Resources' (curl 2026-12-18T06:08:48-49Z)"
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.brandeis.edu/ anchor 'Employment' -> https://www.brandeis.edu/human-resources/careers/index.html 200, title 'Careers at Brandeis | Office of Human Resources | Brandeis University' (curl 2026-12-18T06:08:49Z)"
+    },
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.harvard.edu/ anchor 'Work at Harvard' -> https://www.harvard.edu/campus/work-at-harvard/ 200, title 'Work at Harvard University', H1 'Work at Harvard' (curl 2026-12-18T06:08:50Z)"
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://web.mit.edu/ anchor 'Jobs' -> https://hr.mit.edu/jobs 200, title 'Jobs at MIT | MIT Human Resources' (curl 2026-12-18T06:08:50Z)"
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.northeastern.edu/ anchor 'Careers at Northeastern' -> https://hr.northeastern.edu/; https://hr.northeastern.edu/ anchor 'Job Listings' -> https://hr.northeastern.edu/careers/job-listings/ 200, title 'Job Listings - Human Resources at Northeastern University' (curl 2026-12-18T06:08:51Z)"
+    },
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.umb.edu/ anchor 'Employment' -> https://hr.umb.edu/; https://hr.umb.edu/ anchor 'Job Seekers' -> https://hr.umb.edu/job-seekers/ 200, title 'Job Seekers - UMass Boston' (curl 2026-12-18T06:08:51Z)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/26-university-recruiting-routes/held.json"
+}

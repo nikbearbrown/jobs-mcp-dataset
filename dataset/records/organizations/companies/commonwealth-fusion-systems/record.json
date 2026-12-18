@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company working to bring fusion energy onto the power grid and to help build a fusion energy industry.",
+    "evidence": [
+      {
+        "source_id": "org-page-commonwealth-fusion-systems-about",
+        "locator": "Our Mission page (the homepage's About us link), second and third paragraphs of body text, the first beginning \"It’s urgent. The\" (under the heading \"Mission\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.cfs.energy/",
@@ -255,7 +260,7 @@
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

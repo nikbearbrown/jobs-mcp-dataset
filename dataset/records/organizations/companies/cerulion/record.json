@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company that connects a customer's new robot models to existing robotics apps, so app workflows carry over when the customer switches robots.",
+    "evidence": [
+      {
+        "source_id": "startup-site-cerulion",
+        "locator": "Homepage, opening paragraph of body text, beginning \"Your customer wants\" (under the heading \"Your app. Their next robot.\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://cerulion.com",
@@ -190,7 +195,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -1,0 +1,58 @@
+{
+ "org-page-boston-municipal-research-bureau-about": {
+  "title": "Boston Municipal Research Bureau: About page",
+  "url": "https://www.bmrb.org/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-gse-digital-thriving-about": {
+  "title": "Center for Digital Thriving (Harvard HGSE): About page",
+  "url": "https://digitalthriving.gse.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+ },
+ "org-page-mass-taxpayers-foundation-about": {
+  "title": "Massachusetts Taxpayers Foundation: About page",
+  "url": "https://www.masstaxpayers.org/about-mtf",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-northeastern-kostas-about": {
+  "title": "George J. Kostas Research Institute for Homeland Security: About page",
+  "url": "https://kostas.northeastern.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-lincoln-institute-about": {
+  "title": "Lincoln Institute of Land Policy: About page",
+  "url": "https://www.lincolninst.edu/about-lincoln-institute/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page \"Who We Are\" and \"Mission\" paragraphs) only; no other page text."
+ },
+ "org-page-mit-cs3-about": {
+  "title": "Center for Sustainability Science and Strategy (CS3): Our Purpose page",
+  "url": "https://cs3.mit.edu/centers-purpose",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Our Purpose page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-ceepr-about": {
+  "title": "Center for Energy and Environmental Policy Research (CEEPR): About page",
+  "url": "https://ceepr.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-ragon-about": {
+  "title": "Ragon Institute of Mass General Brigham, MIT and Harvard: About page",
+  "url": "https://ragoninstitute.org/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ }
+}

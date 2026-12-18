@@ -25,9 +25,14 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.meta.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1326801",
+        "locator": "site footer (read in a browser): \"©2026 Meta.\"; reached from Wikidata Q380, whose SEC CIK (P5531) 0001326801 matches this record and whose official website (P856) is https://www.meta.com/"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
@@ -191,12 +196,24 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q380",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q380 (English label \"Meta Platforms\") has SEC CIK (P5531) \"0001326801\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
+    "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",

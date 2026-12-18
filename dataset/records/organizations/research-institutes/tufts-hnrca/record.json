@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Tufts University research center that studies aging and nutrition, including how diet, physical activity and biology affect healthy aging.",
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-hnrca-about",
+        "locator": "About page, \"About the Center\" paragraph"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hnrca.tufts.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-tufts-hnrca-location",
+        "locator": "homepage \"Contact Us\" block headed \"Human Nutrition Research Center on Aging\": \"Boston, MA 02111\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -206,9 +216,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

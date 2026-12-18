@@ -1,0 +1,233 @@
+{
+ "org-home-beth-israel-deaconess-medical-center-kirby-lab": {
+  "title": "Kirby Lab: lab website homepage",
+  "url": "https://research.bidmc.org/james-kirby",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-beth-israel-deaconess-medical-center-shahawy-lab": {
+  "title": "Shahawy Lab: lab website homepage",
+  "url": "https://research.bidmc.org/sarrah-shahawy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-beth-israel-deaconess-medical-center-tsokos-lab": {
+  "title": "Tsokos Lab: lab website homepage",
+  "url": "https://research.bidmc.org/george-tsokos",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-harvard-digital-reskilling-lab": {
+  "title": "Digital Reskilling Lab: lab website homepage",
+  "url": "https://aiinstitute.hbs.edu/digital-reskilling",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-harvard-gsd-grg": {
+  "title": "Grinham Research Group (Harvard GSD): lab website homepage",
+  "url": "https://research.gsd.harvard.edu/grg/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-harvard-gse-creative-computing": {
+  "title": "Creative Computing Lab (Harvard HGSE): lab website homepage",
+  "url": "https://creativecomputing.gse.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-allegretti-lab": {
+  "title": "Allegretti Lab: lab website homepage",
+  "url": "https://www.allegrettilab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-brain-modulation-lab": {
+  "title": "Brain Modulation Lab: lab website homepage",
+  "url": "https://www.brainmodulationlab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-inspire-lab": {
+  "title": "Inspire Lab: lab website homepage",
+  "url": "https://www.inspire-lab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-laboratory-of-ang-cui-phd": {
+  "title": "Laboratory of Ang Cui, PhD: lab website homepage",
+  "url": "https://sites.harvard.edu/angcui-lab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-langenau-lab": {
+  "title": "Langenau Lab: lab website homepage",
+  "url": "https://www.langenaulab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab": {
+  "title": "Mapping & Engineering Neural Dynamics (MEND) Lab: lab website homepage",
+  "url": "https://www.rolstonlab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-mentzer-lab": {
+  "title": "Mentzer Lab: lab website homepage",
+  "url": "https://mentzerlab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-rajagopal-lab": {
+  "title": "Rajagopal Lab: lab website homepage",
+  "url": "https://www.rajagopallab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-riella-lab": {
+  "title": "Riella Lab: lab website homepage",
+  "url": "https://www.leoriella.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+ },
+ "org-home-mass-general-brigham-the-manoach-lab": {
+  "title": "The Manoach Lab: lab website homepage",
+  "url": "https://manoachlab.mgh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-venkatesh-lab": {
+  "title": "Venkatesh Lab: lab website homepage",
+  "url": "https://venkateshlab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mass-general-brigham-wheeler-lab": {
+  "title": "Wheeler Lab: lab website homepage",
+  "url": "https://www.thewheelerlab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mit-arch-self-assembly-lab": {
+  "title": "Self-Assembly Lab: lab website homepage",
+  "url": "https://selfassemblylab.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+ },
+ "org-home-mit-arch-urban-risk-lab": {
+  "title": "Urban Risk Lab: lab website homepage",
+  "url": "https://urbanrisklab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mit-dusp-data-feminism": {
+  "title": "Data + Feminism Lab: lab website homepage",
+  "url": "https://dataplusfeminism.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-mit-media-lab": {
+  "title": "MIT Media Lab: lab website homepage",
+  "url": "https://www.media.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-act-lab": {
+  "title": "ACT Lab: lab website homepage",
+  "url": "https://actlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-civic-a-i-lab": {
+  "title": "Civic A.I. Lab: lab website homepage",
+  "url": "https://civicai.khoury.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+ },
+ "org-home-northeastern-university-helping-hands-lab": {
+  "title": "Helping Hands Lab: lab website homepage",
+  "url": "https://www2.ccs.neu.edu/research/helpinghands/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-net-lab": {
+  "title": "NET Lab: lab website homepage",
+  "url": "https://www.networkscienceinstitute.org/netlab",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-northeastern-university-public-evaluation-lab-nu-pel": {
+  "title": "Northeastern University Public Evaluation Lab (NU-PEL): lab website homepage",
+  "url": "https://bouve.northeastern.edu/northeastern-university-public-evaluation-lab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-slavov-laboratory": {
+  "title": "Slavov Laboratory: lab website homepage",
+  "url": "https://slavovlab.net/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-social-urban-networks-lab": {
+  "title": "Social Urban Networks Lab: lab website homepage",
+  "url": "https://www.socialurban.net/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-water-resources-ecohydrology-lab": {
+  "title": "Water Resources Ecohydrology Lab: lab website homepage",
+  "url": "https://www.wrelab.science/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-williams-laboratory-for-single-molecule-biophysics": {
+  "title": "Williams Laboratory for Single Molecule Biophysics: lab website homepage",
+  "url": "https://williamslab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+ },
+ "org-home-tufts-university-climate-policy-lab": {
+  "title": "Climate Policy Lab: lab website homepage",
+  "url": "https://www.climatepolicylab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-whitehead-institute-for-biomedical-research-page-lab": {
+  "title": "Page Lab: lab website homepage",
+  "url": "https://www.pagelab.wi.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ }
+}

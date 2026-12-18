@@ -1,0 +1,127 @@
+[
+ {
+  "cik": "0000002488",
+  "item": "Q128896",
+  "P856_used": "https://www.amd.com/"
+ },
+ {
+  "cik": "0000051143",
+  "item": "Q37156",
+  "P856_used": "https://www.ibm.com/"
+ },
+ {
+  "cik": "0000097210",
+  "item": "Q2404292",
+  "P856_used": "https://www.teradyne.com/"
+ },
+ {
+  "cik": "0000804328",
+  "item": "Q544847",
+  "P856_used": "https://www.qualcomm.com/"
+ },
+ {
+  "cik": "0000877212",
+  "item": "Q2443609",
+  "P856_used": "https://www.zebra.com/"
+ },
+ {
+  "cik": "0000883241",
+  "item": "Q2303478",
+  "P856_used": "https://www.synopsys.com/"
+ },
+ {
+  "cik": "0001035267",
+  "item": "Q2743863",
+  "P856_used": "https://www.intuitive.com"
+ },
+ {
+  "cik": "0001045810",
+  "item": "Q182477",
+  "P856_used": "https://www.nvidia.com/"
+ },
+ {
+  "cik": "0001048477",
+  "item": "Q4914632",
+  "P856_used": "http://www.biomarin.com"
+ },
+ {
+  "cik": "0001056696",
+  "item": "Q3285819",
+  "P856_used": "https://www.manh.com"
+ },
+ {
+  "cik": "0001108524",
+  "item": "Q941127",
+  "P856_used": "https://www.salesforce.com"
+ },
+ {
+  "cik": "0001321655",
+  "item": "Q2047336",
+  "P856_used": "https://www.palantir.com/"
+ },
+ {
+  "cik": "0001327567",
+  "item": "Q7128508",
+  "P856_used": "https://www.paloaltonetworks.com"
+ },
+ {
+  "cik": "0001393052",
+  "item": "Q24204493",
+  "P856_used": "https://www.veeva.com/"
+ },
+ {
+  "cik": "0001404655",
+  "item": "Q5926631",
+  "P856_used": "http://www.hubspot.com"
+ },
+ {
+  "cik": "0001441816",
+  "item": "Q4546965",
+  "P856_used": "https://www.mongodb.com/"
+ },
+ {
+  "cik": "0001477333",
+  "item": "Q4778915",
+  "P856_used": "https://www.cloudflare.com/"
+ },
+ {
+  "cik": "0001477449",
+  "item": "Q20715093",
+  "P856_used": "http://www.teladoc.com/"
+ },
+ {
+  "cik": "0001517413",
+  "item": "Q34045622",
+  "P856_used": "https://www.fastly.com"
+ },
+ {
+  "cik": "0001535527",
+  "item": "Q24890758",
+  "P856_used": "https://www.crowdstrike.com/"
+ },
+ {
+  "cik": "0001561550",
+  "item": "Q16248637",
+  "P856_used": "https://www.datadoghq.com/"
+ },
+ {
+  "cik": "0001596532",
+  "item": "Q2861324",
+  "P856_used": "https://www.arista.com/"
+ },
+ {
+  "cik": "0001713683",
+  "item": "Q8074786",
+  "P856_used": "https://www.zscaler.com/"
+ },
+ {
+  "cik": "0001730168",
+  "item": "Q790060",
+  "P856_used": "https://www.broadcom.com/"
+ },
+ {
+  "cik": "0001734722",
+  "item": "Q55080120",
+  "P856_used": "https://www.uipath.com/"
+ }
+]

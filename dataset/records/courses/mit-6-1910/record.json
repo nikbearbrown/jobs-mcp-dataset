@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "course",
+  "entity_id": "mit-6-1910",
+  "visibility": "public",
+  "display_name": {
+    "value": "MIT 6.1910 Computation Structures",
+    "evidence": [
+      {
+        "source_id": "mit-six-three",
+        "locator": "Departmental Program table: \"6.1910 Computation Structures\" | 12 (units)"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An MIT subject on the design of digital systems and computer architecture. This is a catalog entry, not a particular term section.",
+    "evidence": [
+      {
+        "source_id": "mit-subject-six",
+        "locator": "Entry \"6.1910 Computation Structures\": the description paragraph after the units line"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "course_code": {
+      "value": "6.1910",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Departmental Program table: \"6.1910 Computation Structures\" | 12 (units)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "credits": {
+      "value": {
+        "value": 12,
+        "unit": "MIT units"
+      },
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Departmental Program table: \"6.1910 Computation Structures\" | 12 (units)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "catalog_version": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "syllabus_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "catalog_url": {
+      "value": "https://catalog.mit.edu/subjects/6/",
+      "evidence": [
+        {
+          "source_id": "mit-subject-six",
+          "locator": "Course 6 subject listing: entry \"6.1910 Computation Structures\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
+      "verification": {
+        "as_of": "2026-12-18",
+        "authority": null,
+        "method": null
+      }
+    },
+    "prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_claims": [],
+    "delivery_mode": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [
+    {
+      "predicate": "offered_by",
+      "target_id": "mit",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Departmental Program table: \"6.1910 Computation Structures\" | 12 (units)"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.course_code": "populated",
+    "facts.credits": "populated",
+    "facts.catalog_version": "not_researched",
+    "facts.syllabus_url": "not_researched",
+    "facts.catalog_url": "populated",
+    "facts.prerequisites": "not_researched",
+    "facts.capability_claims": "not_researched",
+    "facts.delivery_mode": "not_researched",
+    "relations": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

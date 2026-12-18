@@ -1,0 +1,290 @@
+{
+  "receipt": "83-research-institute-description-own-site",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "bb43c90c4c4dc7a6ceb0b75d78a4b1950d800931",
+  "batch": "review/batches/2026-12-18/83-research-institute-description-own-site",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-home-harvard-gse-developing-child": {
+      "url": "https://developingchild.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-hbs-ai-institute": {
+      "url": "https://aiinstitute.hbs.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-hls-clje": {
+      "url": "https://clje.law.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-hls-iemi": {
+      "url": "https://endmassincarceration.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-iop": {
+      "url": "https://iop.harvard.edu",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-mrsec": {
+      "url": "https://www.mrsec.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-hks-bloomberg-cities": {
+      "url": "https://cities.harvard.edu",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-hks-cpl": {
+      "url": "https://cpl.hks.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-hsl-marcus": {
+      "url": "https://www.marcusinstituteforaging.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-massbudget": {
+      "url": "https://massbudget.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-burnes": {
+      "url": "https://burnes.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+    },
+    "org-page-hks-belfer-location": {
+      "url": "https://www.belfercenter.org/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-mit-deshpande-location": {
+      "url": "https://deshpande.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-mit-haystack-location": {
+      "url": "https://www.haystack.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page og:description tag) only; no street address, phone or other page text."
+    },
+    "org-page-mit-ipc-location": {
+      "url": "https://ipc.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-mit-mcgovern-location": {
+      "url": "https://mcgovern.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-mit-picower-location": {
+      "url": "https://picower.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-mit-trust-center-location": {
+      "url": "https://entrepreneurship.mit.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-insi-location": {
+      "url": "https://insi.northeastern.edu/",
+      "reuse": "Main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:12:51 UTC (HTTP 200; html sha256 fb6b9563ab0ae073…)",
+    "Live page fetched with curl 2026-12-18 10:12:52 UTC (HTTP 200; html sha256 54e0b94dbb09912e…)",
+    "Live page fetched with curl 2026-12-18 10:12:52 UTC (HTTP 200; html sha256 8c1833f372289968…)",
+    "Live page fetched with curl 2026-12-18 10:12:52 UTC (HTTP 200; html sha256 ff96a4b12ee8a439…)",
+    "Live page fetched with curl 2026-12-18 10:12:53 UTC (HTTP 200; html sha256 b3477c8ce0768d9b…)",
+    "Live page fetched with curl 2026-12-18 10:12:54 UTC (HTTP 200; html sha256 1360124a49e10ffe…)",
+    "Live page fetched with curl 2026-12-18 10:12:56 UTC (HTTP 200; html sha256 58812b0f0f042244…)",
+    "Live page fetched with curl 2026-12-18 10:12:58 UTC (HTTP 200; html sha256 04ebda2167968198…)",
+    "Live page fetched with curl 2026-12-18 10:12:58 UTC (HTTP 200; html sha256 cfc7e7d136735ad7…)",
+    "Live page fetched with curl 2026-12-18 10:12:59 UTC (HTTP 200; html sha256 94a76a112ba48dea…)",
+    "Live page fetched with curl 2026-12-18 10:13:04 UTC (HTTP 200; html sha256 f5d545c3933cb87b…)",
+    "Live page fetched with curl 2026-12-18 10:13:05 UTC (HTTP 200; html sha256 471440ac0cce1cd8…)",
+    "Live page fetched with curl 2026-12-18 10:13:06 UTC (HTTP 200; html sha256 9ab37c0b6ae8ea4d…)",
+    "Live page fetched with curl 2026-12-18 10:13:07 UTC (HTTP 200; html sha256 4bcffe2afef16cd8…)",
+    "Live page fetched with curl 2026-12-18 10:13:09 UTC (HTTP 200; html sha256 0918974413b029f0…)",
+    "Live page fetched with curl 2026-12-18 10:13:10 UTC (HTTP 200; html sha256 de4c358802ffc3e7…)",
+    "Live page fetched with curl 2026-12-18 10:13:11 UTC (HTTP 200; html sha256 196c6f6cd1da7e31…)",
+    "Live page fetched with curl 2026-12-18 10:13:13 UTC (HTTP 200; html sha256 dc3f11889158c832…)",
+    "Live page fetched with curl 2026-12-18 10:13:14 UTC (HTTP 200; html sha256 54f16c8eca6eb27c…)",
+    "Live page fetched with curl 2026-12-18 10:13:15 UTC (HTTP 200; html sha256 ab7caa9a93e7dbaa…)",
+    "Live page fetched with curl 2026-12-18 10:13:16 UTC (HTTP 200; html sha256 b8191371abb9a635…)"
+  ],
+  "review": "One-sentence paraphrases of each research institute's own site-root meta description (two from og:description where the name tag was only a tagline), facts only, no copied run over 4 words other than names and subject terms. A separate proposer agent wrote 21 lines; an independent reviewer refetched all 21 (HTTP 200, no challenge) and accepted 19. Held: tufts-feinstein (the tag is a slogan) and tufts-circle (one word; re-proposed as 83b). Reuse lines of 8 reused location sources widened to a short paraphrased self-description in this commit. 67 more held before review (no tag, generic tag, news text, blocked, or a CAPTCHA widget in a page form).",
+  "counts": {
+    "proposed": 21,
+    "accepted_and_applied": 19,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-deshpande",
+      "record_path": "dataset/records/organizations/research-institutes/mit-deshpande/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hls-iemi",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-iemi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-haystack",
+      "record_path": "dataset/records/organizations/research-institutes/mit-haystack/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage og:description"
+    },
+    {
+      "record_id": "mit-mcgovern",
+      "record_path": "dataset/records/organizations/research-institutes/mit-mcgovern/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-trust-center",
+      "record_path": "dataset/records/organizations/research-institutes/mit-trust-center/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "hks-cpl",
+      "record_path": "dataset/records/organizations/research-institutes/hks-cpl/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "meta name=\"description\" on the landing page (https://www.hks.harvard.edu/centers/cpl, reached by 301 from the cited URL)"
+    },
+    {
+      "record_id": "massbudget",
+      "record_path": "dataset/records/organizations/research-institutes/massbudget/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "hks-bloomberg-cities",
+      "record_path": "dataset/records/organizations/research-institutes/hks-bloomberg-cities/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> (https://www.cities.harvard.edu/, reached by 301 from the cited URL)"
+    },
+    {
+      "record_id": "northeastern-insi",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-insi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-iop",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-iop/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hbs-ai-institute",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hbs-ai-institute/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-mrsec",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-mrsec/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">, first sentence"
+    },
+    {
+      "record_id": "harvard-gse-developing-child",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gse-developing-child/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-burnes",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-burnes/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage og:description"
+    },
+    {
+      "record_id": "mit-picower",
+      "record_path": "dataset/records/organizations/research-institutes/mit-picower/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-ipc",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ipc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hls-clje",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-clje/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "hsl-marcus",
+      "record_path": "dataset/records/organizations/research-institutes/hsl-marcus/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "hks-belfer",
+      "record_path": "dataset/records/organizations/research-institutes/hks-belfer/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "tufts-circle",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-circle/record.json",
+      "verdict": "rejected",
+      "reason": "curl at 10:20:59 UTC on 2026-12-18, HTTP 200. description is null with no evidence and not_researched at HEAD bb43c90. Wording only. All three tags are identical: CIRCLE calls itself a non-partisan, independent research organization focused on youth civic engagement in the United States. The value is faithful, with a longest copied run of 4 words. But 'independent' sits badly in a record whose host_organization_id is tufts-university: a reader could take it to mean CIRCLE is not part of Tufts. Dropping the word removes no fact the record needs. Replacement: 'A nonpartisan research organization that studies civic engagement among young people in the United States.' (longest copied run 4 words; validates against the schema in memory). The source is the registered org-id-check-tufts-circle; widen its reuse line when the replacement is applied."
+    },
+    {
+      "record_id": "tufts-feinstein",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-feinstein/record.json",
+      "verdict": "rejected",
+      "reason": "curl at 10:21:00 UTC on 2026-12-18, HTTP 200; https://fic.tufts.edu is served directly, with no server redirect (curl only adds the empty-path '/'). description is null with no evidence and not_researched at HEAD bb43c90. The tag is a slogan, not a description. name=\"description\" and og:description are the same one-line mission phrase: strengthening the humanity and dignity of people in crises through evidence and learning. It names no kind of work (research, teaching or programs) and no field. The value turns it into 'a center that uses evidence and learning to strengthen the dignity and humanity of people facing crises', which is still mission wording. No factual sentence can be built from this tag alone. Hold until a fuller self-description, such as an about page, is cited. Do not register the new source org-home-tufts-feinstein, because no accepted line cites it. The only 'captcha' strings on the page are a forms plugin's messages; there is no widget."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "hks-cpl": "meta name=\"description\" on the landing page (https://www.hks.harvard.edu/centers/cpl, reached by 301 from the cited URL)",
+    "harvard-mrsec": "page meta description (name=\"description\"), first sentence"
+  },
+  "held_before_review": "review/batches/2026-12-18/83-research-institute-description-own-site/held.json"
+}

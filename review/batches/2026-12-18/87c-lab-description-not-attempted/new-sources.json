@@ -1,0 +1,23 @@
+{
+  "org-home-harvard-gsd-maps": {
+    "title": "Material Processes and Systems Group (Harvard GSD): homepage",
+    "url": "https://research.gsd.harvard.edu/maps/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+  },
+  "org-home-mass-general-brigham-abudayyeh-lab": {
+    "title": "Abudayyeh Lab: homepage",
+    "url": "https://www.abugootlab.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+  },
+  "org-home-mass-general-brigham-the-amit-choudhary-lab": {
+    "title": "The Amit Choudhary Lab: homepage",
+    "url": "https://choudharylab.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+  }
+}

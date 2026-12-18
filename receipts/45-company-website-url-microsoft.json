@@ -1,0 +1,38 @@
+{
+  "receipt": "45-company-website-url-microsoft",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "92ed0fe3196fcfce6b6cf36102b21b7cfdfd799e",
+  "batch": "review/batches/2026-12-18/45-company-website-url-microsoft",
+  "family": "company",
+  "field": "website_url",
+  "sources": {
+    "org-site-microsoft-investor-relations": {
+      "url": "https://www.microsoft.com/en-us/investor/default",
+      "reuse": "Company name, ticker and website URL only; no page text, financial data or media."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18 (built-in browser, read only)"
+  ],
+  "review": "Independent reviewer read the Microsoft investor page and Microsoft Learn credentials page in the built-in browser (2026-12-18 ~06:32 UTC) and confirmed microsoft.com -> MSFT -> CIK 0000789019 -> sec-789019; dry-ran both lines.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "sec-789019",
+      "record_path": "dataset/records/organizations/companies/sec-789019/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "microsoft.com/en-us/investor/default: text 'Microsoft Corp (MSFT)'; banner link aria-label 'Microsoft' -> https://www.microsoft.com; footer '© Microsoft 2026'. Cross-check: sec.gov/files/company_tickers_exchange.json row [789019, MICROSOFT CORP, MSFT, Nasdaq]"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

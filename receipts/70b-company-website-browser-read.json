@@ -1,0 +1,144 @@
+{
+  "receipt": "70b-company-website-browser-read",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6b5cb577b802ac3af562320cc7a33069e8b9fb5b",
+  "batch": "review/batches/2026-12-18/70b-company-website-browser-read",
+  "family": "company",
+  "field": "website_url",
+  "sources": {
+    "org-site-sec-1024478": {
+      "url": "https://www.rockwellautomation.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-1318605": {
+      "url": "https://www.tesla.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-1326801": {
+      "url": "https://www.meta.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-1341439": {
+      "url": "https://www.oracle.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-1373715": {
+      "url": "https://www.servicenow.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-1652044": {
+      "url": "https://abc.xyz/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-50863": {
+      "url": "https://www.intel.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-796343": {
+      "url": "https://www.adobe.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    },
+    "org-site-sec-813672": {
+      "url": "https://www.cadence.com/",
+      "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://abc.xyz/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.adobe.com/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.cadence.com/en_US/home.html); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.intel.com/content/www/us/en/homepage.html); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.meta.com/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.oracle.com/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.rockwellautomation.com/en-us.html); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.servicenow.com/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json",
+    "Homepage read in the built-in browser 2026-12-18 about 04:30 EST (landed on https://www.tesla.com/); Wikidata result in ../70-company-website-wikidata-cik/wikidata-result.json"
+  ],
+  "review": "Batch 70 holds whose homepages gave curl a plain refusal (403, 400 or a stream error, not a bot challenge). Each homepage was read once in the built-in browser with no clicks, logins or forms; the footer or title names the company, and the Wikidata item carrying the record's SEC CIK lists the site. An independent reviewer read each page again in its own browser tab, confirmed the Wikidata join from batch 70's saved result (same hash), and accepted 9 of 9. Rockwell's footer is a web component that did not render for the reviewer, so its locator is the page's schema.org legalName instead. Amazon held: its site is not reachable in the built-in browser. Value: https root of the final host.",
+  "counts": {
+    "proposed": 9,
+    "accepted_and_applied": 9,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "sec-50863",
+      "record_path": "dataset/records/organizations/companies/sec-50863/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"© Intel Corporation\"; reached from Wikidata Q248, whose SEC CIK (P5531) 0000050863 matches this record and whose official website (P856) is https://www.intel.com"
+    },
+    {
+      "record_id": "sec-796343",
+      "record_path": "dataset/records/organizations/companies/sec-796343/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"© 2026 Adobe Inc. Adobe. All rights reserved.\"; reached from Wikidata Q11463, whose SEC CIK (P5531) 0000796343 matches this record and whose official website (P856) is https://www.adobe.com/"
+    },
+    {
+      "record_id": "sec-813672",
+      "record_path": "dataset/records/organizations/companies/sec-813672/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"© 2026 Cadence Design Systems, Inc.\"; reached from Wikidata Q608776, whose SEC CIK (P5531) 0000813672 matches this record and whose official website (P856) is https://www.cadence.com/"
+    },
+    {
+      "record_id": "sec-1318605",
+      "record_path": "dataset/records/organizations/companies/sec-1318605/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"Tesla © 2026\"; reached from Wikidata Q478214, whose SEC CIK (P5531) 0001318605 matches this record and whose official website (P856) is https://www.tesla.com/"
+    },
+    {
+      "record_id": "sec-1341439",
+      "record_path": "dataset/records/organizations/companies/sec-1341439/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"© 2026 Oracle\"; reached from Wikidata Q19900, whose SEC CIK (P5531) 0001341439 matches this record and whose official website (P856) is https://www.oracle.com/"
+    },
+    {
+      "record_id": "sec-1652044",
+      "record_path": "dataset/records/organizations/companies/sec-1652044/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "page title (read in a browser): \"Alphabet Investor Relations - Home\"; reached from Wikidata Q20800404, whose SEC CIK (P5531) 0001652044 matches this record and whose official website (P856) is https://abc.xyz/"
+    },
+    {
+      "record_id": "sec-1024478",
+      "record_path": "dataset/records/organizations/companies/sec-1024478/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "homepage schema.org Corporation data (read in a browser): \"legalName\": \"Rockwell Automation, Inc.\", url https://www.rockwellautomation.com/; reached from Wikidata Q1529234, whose SEC CIK (P5531) 0001024478 matches this record and whose official website (P856) is http://www.rockwellautomation.com"
+    },
+    {
+      "record_id": "sec-1373715",
+      "record_path": "dataset/records/organizations/companies/sec-1373715/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"© 2026 ServiceNow. All rights reserved.\"; reached from Wikidata Q7455653, whose SEC CIK (P5531) 0001373715 matches this record and whose official website (P856) is https://www.servicenow.com"
+    },
+    {
+      "record_id": "sec-1326801",
+      "record_path": "dataset/records/organizations/companies/sec-1326801/record.json",
+      "fields": [
+        "website_url"
+      ],
+      "locator": "site footer (read in a browser): \"©2026 Meta.\"; reached from Wikidata Q380, whose SEC CIK (P5531) 0001326801 matches this record and whose official website (P856) is https://www.meta.com/"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "sec-1024478": "homepage schema.org Corporation data (read in a browser): \"legalName\": \"Rockwell Automation, Inc.\", url https://www.rockwellautomation.com/; reached from Wikidata Q1529234, whose SEC CIK (P5531) 0001024478 matches this record and whose official website (P856) is http://www.rockwellautomation.com"
+  },
+  "held_before_review": "review/batches/2026-12-18/70b-company-website-browser-read/held.json"
+}

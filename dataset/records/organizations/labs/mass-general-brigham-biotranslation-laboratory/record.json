@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab in Brigham and Women's Hospital's Center for Nanomedicine that aims to develop drug delivery technologies for unmet clinical needs.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-biotranslation-laboratory-about",
+        "locator": "Homepage, opening paragraph of body text, beginning \"The BioTranslation Lab\" (under the heading \"Engineering next-generation drug delivery platforms\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.thejoshilab.com/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-biotranslation-laboratory",
+        "locator": "\"Contact Us\" page \"Lab 1 Address:\" and \"Lab 2 Address:\" entries, address lines ending \"Boston, MA 02115\" and \"Boston MA 02115\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

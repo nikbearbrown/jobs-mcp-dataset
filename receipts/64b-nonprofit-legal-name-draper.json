@@ -1,0 +1,38 @@
+{
+  "receipt": "64b-nonprofit-legal-name-draper",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5c1927f4f9c0e4d121a00d32136784bfbd71c274",
+  "batch": "review/batches/2026-12-18/64b-nonprofit-legal-name-draper",
+  "family": "nonprofit",
+  "field": "legal_name",
+  "sources": {
+    "org-page-draper-privacy-policy": {
+      "url": "https://www.draper.com/privacy-policy",
+      "reuse": "Legal entity name only; no address, contacts, charges or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200) at 07:11:07 UTC; saved page sha256 e38c0b1ef79cc212…"
+  ],
+  "review": "Draper's own privacy policy names The Charles Stark Draper Laboratory, Inc., and its history page says the corporation was introduced under that name; reviewer accepted. Draper publishes no EIN, so the name-matched IRS row (042505372) is noted here only and is not evidence.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "draper",
+      "record_path": "dataset/records/organizations/nonprofits/draper/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "Privacy Policy (Last updated: August 27, 2024): \"The Charles Stark Draper Laboratory, Inc. (“Draper”) respects the privacy of our customers and visitors\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

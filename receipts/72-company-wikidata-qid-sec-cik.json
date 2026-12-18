@@ -1,0 +1,334 @@
+{
+  "receipt": "72-company-wikidata-qid-sec-cik",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "47d342d9f2a500638b3fecb34c9f747d28eb4358",
+  "batch": "review/batches/2026-12-18/72-company-wikidata-qid-sec-cik",
+  "family": "company",
+  "field": "external_ids",
+  "sources": {
+    "wikidata-query-service": {
+      "url": "https://query.wikidata.org/",
+      "reuse": "Wikidata CC0. Item IDs, English labels, SEC CIK (P5531) and official website (P856) values only, as identifier crosswalk; each query and its raw result are kept in the batch folder."
+    }
+  },
+  "source_releases": [
+    "Query run 2026-12-18 09:25 UTC (result sha256 c6eace05d86ef99b…)"
+  ],
+  "review": "Join on the record's own SEC CIK: exactly one Wikidata item carries it (P5531). An independent reviewer re-ran the query, confirmed every row, checked uniqueness at every rank and in both CIK forms, that each label and official name is the record's company, that each item is a company with no dissolution date, and that no QID is already in the dataset. 38 of 38 accepted. Snowflake held: its CIK is on two items (Snowflake Inc. and Castor Maritime). A P5531 match is one-way, weaker than batch 51's two-way ROR check; it is accepted here because of those extra checks. Query and raw result are in the batch folder (result row order is not stable, so the hash does not reproduce).",
+  "counts": {
+    "proposed": 38,
+    "accepted_and_applied": 38,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "sec-1018724",
+      "record_path": "dataset/records/organizations/companies/sec-1018724/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q3884 (English label \"Amazon\") has SEC CIK (P5531) \"0001018724\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1024478",
+      "record_path": "dataset/records/organizations/companies/sec-1024478/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q1529234 (English label \"Rockwell Automation\") has SEC CIK (P5531) \"0001024478\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1035267",
+      "record_path": "dataset/records/organizations/companies/sec-1035267/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2743863 (English label \"Intuitive Surgical\") has SEC CIK (P5531) \"0001035267\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1045810",
+      "record_path": "dataset/records/organizations/companies/sec-1045810/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q182477 (English label \"Nvidia\") has SEC CIK (P5531) \"0001045810\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1048477",
+      "record_path": "dataset/records/organizations/companies/sec-1048477/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q4914632 (English label \"BioMarin Pharmaceutical\") has SEC CIK (P5531) \"0001048477\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1056696",
+      "record_path": "dataset/records/organizations/companies/sec-1056696/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q3285819 (English label \"Manhattan Associates\") has SEC CIK (P5531) \"0001056696\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1108524",
+      "record_path": "dataset/records/organizations/companies/sec-1108524/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q941127 (English label \"Salesforce\") has SEC CIK (P5531) \"0001108524\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1318605",
+      "record_path": "dataset/records/organizations/companies/sec-1318605/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q478214 (English label \"Tesla\") has SEC CIK (P5531) \"0001318605\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1321655",
+      "record_path": "dataset/records/organizations/companies/sec-1321655/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2047336 (English label \"Palantir Technologies\") has SEC CIK (P5531) \"0001321655\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1326801",
+      "record_path": "dataset/records/organizations/companies/sec-1326801/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q380 (English label \"Meta Platforms\") has SEC CIK (P5531) \"0001326801\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1327567",
+      "record_path": "dataset/records/organizations/companies/sec-1327567/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q7128508 (English label \"Palo Alto Networks\") has SEC CIK (P5531) \"0001327567\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1341439",
+      "record_path": "dataset/records/organizations/companies/sec-1341439/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q19900 (English label \"Oracle Corporation\") has SEC CIK (P5531) \"0001341439\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1373715",
+      "record_path": "dataset/records/organizations/companies/sec-1373715/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q7455653 (English label \"ServiceNow\") has SEC CIK (P5531) \"0001373715\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1393052",
+      "record_path": "dataset/records/organizations/companies/sec-1393052/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q24204493 (English label \"Veeva Systems\") has SEC CIK (P5531) \"0001393052\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1404655",
+      "record_path": "dataset/records/organizations/companies/sec-1404655/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q5926631 (English label \"HubSpot\") has SEC CIK (P5531) \"0001404655\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1441816",
+      "record_path": "dataset/records/organizations/companies/sec-1441816/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q4546965 (English label \"MongoDB Inc.\") has SEC CIK (P5531) \"0001441816\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1447669",
+      "record_path": "dataset/records/organizations/companies/sec-1447669/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q7858039 (English label \"Twilio\") has SEC CIK (P5531) \"0001447669\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1477333",
+      "record_path": "dataset/records/organizations/companies/sec-1477333/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q4778915 (English label \"Cloudflare\") has SEC CIK (P5531) \"0001477333\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1477449",
+      "record_path": "dataset/records/organizations/companies/sec-1477449/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q20715093 (English label \"Teladoc\") has SEC CIK (P5531) \"0001477449\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1517413",
+      "record_path": "dataset/records/organizations/companies/sec-1517413/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q34045622 (English label \"Fastly\") has SEC CIK (P5531) \"0001517413\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1535527",
+      "record_path": "dataset/records/organizations/companies/sec-1535527/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q24890758 (English label \"CrowdStrike\") has SEC CIK (P5531) \"0001535527\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1561550",
+      "record_path": "dataset/records/organizations/companies/sec-1561550/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q16248637 (English label \"Datadog\") has SEC CIK (P5531) \"0001561550\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1596532",
+      "record_path": "dataset/records/organizations/companies/sec-1596532/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2861324 (English label \"Arista Networks\") has SEC CIK (P5531) \"0001596532\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1652044",
+      "record_path": "dataset/records/organizations/companies/sec-1652044/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q20800404 (English label \"Alphabet Inc.\") has SEC CIK (P5531) \"0001652044\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1713683",
+      "record_path": "dataset/records/organizations/companies/sec-1713683/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q8074786 (English label \"Zscaler\") has SEC CIK (P5531) \"0001713683\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1730168",
+      "record_path": "dataset/records/organizations/companies/sec-1730168/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q790060 (English label \"Broadcom\") has SEC CIK (P5531) \"0001730168\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-1734722",
+      "record_path": "dataset/records/organizations/companies/sec-1734722/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q55080120 (English label \"UiPath\") has SEC CIK (P5531) \"0001734722\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-2488",
+      "record_path": "dataset/records/organizations/companies/sec-2488/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q128896 (English label \"AMD\") has SEC CIK (P5531) \"0000002488\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-320193",
+      "record_path": "dataset/records/organizations/companies/sec-320193/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q312 (English label \"Apple Inc.\") has SEC CIK (P5531) \"0000320193\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-50863",
+      "record_path": "dataset/records/organizations/companies/sec-50863/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q248 (English label \"Intel\") has SEC CIK (P5531) \"0000050863\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-51143",
+      "record_path": "dataset/records/organizations/companies/sec-51143/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q37156 (English label \"IBM\") has SEC CIK (P5531) \"0000051143\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-789019",
+      "record_path": "dataset/records/organizations/companies/sec-789019/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2283 (English label \"Microsoft\") has SEC CIK (P5531) \"0000789019\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-796343",
+      "record_path": "dataset/records/organizations/companies/sec-796343/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q11463 (English label \"Adobe\") has SEC CIK (P5531) \"0000796343\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-804328",
+      "record_path": "dataset/records/organizations/companies/sec-804328/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q544847 (English label \"Qualcomm\") has SEC CIK (P5531) \"0000804328\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-813672",
+      "record_path": "dataset/records/organizations/companies/sec-813672/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q608776 (English label \"Cadence Design Systems\") has SEC CIK (P5531) \"0000813672\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-877212",
+      "record_path": "dataset/records/organizations/companies/sec-877212/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2443609 (English label \"Zebra Technologies\") has SEC CIK (P5531) \"0000877212\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-883241",
+      "record_path": "dataset/records/organizations/companies/sec-883241/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2303478 (English label \"Synopsys\") has SEC CIK (P5531) \"0000883241\", the CIK in this record's external_ids; it is the only item with that CIK"
+    },
+    {
+      "record_id": "sec-97210",
+      "record_path": "dataset/records/organizations/companies/sec-97210/record.json",
+      "fields": [
+        "external_ids"
+      ],
+      "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2404292 (English label \"Teradyne\") has SEC CIK (P5531) \"0000097210\", the CIK in this record's external_ids; it is the only item with that CIK"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/72-company-wikidata-qid-sec-cik/held.json"
+}

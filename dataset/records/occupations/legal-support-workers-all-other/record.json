@@ -83,25 +83,35 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "BLS Employment Projections: typical education needed for entry is “Associate's degree” (2025 National Employment Matrix code 23-2099). This is a BLS assignment for the occupation, not an individual hiring requirement.",
+      "evidence": [
+        {
+          "source_id": "bls-ep-table-5-4",
+          "locator": "Table 5.4, 2025: 23-2099 | Typical education needed for entry = Associate's degree"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "BLS Employment Projections, Table 5.4 (2025 National Employment Matrix, page last modified 2026-09-01)",
+        "method": "Exact 6-digit SOC row match to the O*NET-SOC .00 record; category label copied verbatim"
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "BLS Employment Projections: typical work experience in a related occupation is “None” (2025 National Employment Matrix code 23-2099). This is a BLS assignment for the occupation, not an individual hiring requirement.",
+      "evidence": [
+        {
+          "source_id": "bls-ep-table-5-4",
+          "locator": "Table 5.4, 2025: 23-2099 | Work experience in a related occupation = None"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "BLS Employment Projections, Table 5.4 (2025 National Employment Matrix, page last modified 2026-09-01)",
+        "method": "Exact 6-digit SOC row match to the O*NET-SOC .00 record; work-experience category copied verbatim"
       }
     },
     "capability_requirements": [],
@@ -126,7 +136,20 @@
   },
   "relations": [],
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "23-2099.00",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 23-2099.00 | Legal Support Workers, All Other"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -135,13 +158,13 @@
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
     "facts.ratings_ref": "not_researched",
     "relations": "unknown",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

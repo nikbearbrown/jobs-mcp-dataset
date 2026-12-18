@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that builds AI interfaces and systems for exploration, learning and speculation, meant to help people form new ideas and perspectives, with a growing focus on giving people control over how they interact with platforms and algorithms.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-viral-communications-home",
+        "locator": "Homepage, first paragraph of text under the heading \"People and intelligent machines in a creative loop\" (after image credit lines)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/viral-communications/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A private not-for-profit university that awards doctoral degrees. IPEDS gives its 2025 Carnegie research activity designation as Research 1: Very High Spending and Doctorate Production.",
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv UNITID 164988 (Boston University): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 164988 | CITY Boston | STABBR MA | FIPS 25 (Massachusetts)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -44,16 +54,76 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://www.bu.edu/hr/careers/",
+      "scope": "Employer recruiting navigation. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-route-boston-university-1",
+          "locator": "Link \"Careers\" to https://www.bu.edu/hr/careers/ (HTTP 200 on 2026-12-18); BU homepage links \"Employment\" to https://www.bu.edu/hr/"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "route_type": "verified_board",
+      "route_url": "https://jobs.silkroad.com/BU/External",
+      "scope": "Staff job board linked from the employer careers page. Current vacancies not verified.",
+      "ats_provider": "SilkRoad",
+      "board_key": "BU/External",
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-careers-boston-university",
+          "locator": "Links \"External Staff Applicants\" and \"Open Positions\" to https://jobs.silkroad.com/BU/External and \"Faculty Applicants\" to https://jobs.silkroad.com/BU/Faculty; both boards HTTP 200 on 2026-12-18, page title \"Boston University - Boston University Talent Recruitment Services\""
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "route_type": "verified_board",
+      "route_url": "https://jobs.silkroad.com/BU/Faculty",
+      "scope": "Faculty job board linked from the employer careers page. Current vacancies not verified.",
+      "ats_provider": "SilkRoad",
+      "board_key": "BU/Faculty",
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-careers-boston-university",
+          "locator": "Links \"External Staff Applicants\" and \"Open Positions\" to https://jobs.silkroad.com/BU/External and \"Faculty Applicants\" to https://jobs.silkroad.com/BU/Faculty; both boards HTTP 200 on 2026-12-18, page title \"Boston University - Boston University Talent Recruitment Services\""
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Trustees of Boston University",
+    "evidence": [
+      {
+        "source_id": "irs-eo-bmf-ma",
+        "locator": "eo_ma.csv row EIN 042103547 | NAME TRUSTEES OF BOSTON UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 164988 (INSTNM Boston University), the UNITID in this record's external_ids"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-07",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "IRS Exempt Organizations Business Master File (Massachusetts extract), joined by the EIN that IPEDS HD2024 reports for the record's UNITID",
+      "method": "EIN chain UNITID -> EIN -> IRS NAME; value written in the institution's own rendering (casing, word order), confirmed by its own legal-name statement"
     }
   },
   "legal_jurisdiction": {
@@ -80,14 +150,19 @@
     }
   },
   "ownership": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "Private not-for-profit",
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 164988 | CONTROL 2 (Private not-for-profit)"
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "NCES IPEDS HD2024 (2024-25 directory, Release 1, September 2025)",
+      "method": "HD2024 CONTROL code and its dictionary value label for the record's linked UNITID; IPEDS control category, not a legal-entity or listing claim"
     }
   },
   "business_stage": {
@@ -156,29 +231,64 @@
   },
   "subtype_details": {
     "institution_type": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "Private not-for-profit, 4-year or above",
+      "evidence": [
+        {
+          "source_id": "ipeds-hd2024",
+          "locator": "HD2024.csv UNITID 164988 (INSTNM Boston University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "NCES IPEDS HD2024 (2024-25 Institutional Characteristics, Release 1, September 2025)",
+        "method": "SECTOR code for the record's own UNITID, written as its HD2024 dictionary value label verbatim (IPEDS control x level; not a Carnegie classification)"
       }
     },
     "accreditation": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": [
+        "New England Commission of Higher Education"
+      ],
+      "evidence": [
+        {
+          "source_id": "neche-institution-boston-university",
+          "locator": "neche.org/institutions/boston-university/: H1 'Boston University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: March 2020 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.bu.edu"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "New England Commission of Higher Education institution directory; cross-checked in US Department of Education DAPIP",
+        "method": "Institutional accreditor with status Member (full accreditation) on the accreditor's own directory page; programmatic accreditations and candidacy or preaccreditation are not included"
       }
     }
   },
-  "aliases": [],
+  "aliases": [
+    {
+      "name": "BU",
+      "kind": "common_name",
+      "evidence": [
+        {
+          "source_id": "ipeds-hd2024",
+          "locator": "HD2024.csv UNITID 164988 (INSTNM Boston University): IALIAS \"BU|Boston U\""
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "name": "Boston U",
+      "kind": "common_name",
+      "evidence": [
+        {
+          "source_id": "ipeds-hd2024",
+          "locator": "HD2024.csv UNITID 164988 (INSTNM Boston University): IALIAS \"BU|Boston U\""
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "external_ids": [
     {
       "scheme": "ipeds",
@@ -203,29 +313,41 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q49110",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/05qwgg493: external_ids type wikidata, all [Q49110]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "recruiting_routes": "populated",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",
-    "ownership": "not_researched",
+    "ownership": "populated",
     "business_stage": "not_researched",
     "founded_on": "not_researched",
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.institution_type": "not_researched",
-    "subtype_details.accreditation": "not_researched",
-    "aliases": "not_researched",
+    "subtype_details.institution_type": "populated",
+    "subtype_details.accreditation": "populated",
+    "aliases": "populated",
     "external_ids": "populated"
   }
 }

@@ -1,0 +1,6 @@
+[
+ {
+  "record_id": "sec-1018724",
+  "reason": "amazon.com refused curl (HTTP 202) and is not reachable in the built-in browser by policy; homepage naming not checked."
+ }
+]

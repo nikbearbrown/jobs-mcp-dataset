@@ -39,12 +39,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0002054472-25-000002; CIK 0001940981; IS_PRIMARYISSUER_FLAG YES; CITY CAMBRIDGE; STATEORCOUNTRY MA (MASSACHUSETTS); FORMDSUBMISSION.tsv FILING_DATE 06-FEB-2025"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -97,14 +102,19 @@
     }
   },
   "legal_jurisdiction": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Delaware",
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0002054472-25-000002; CIK 0001940981; JURISDICTIONOFINC DELAWARE; FORMDSUBMISSION.tsv FILING_DATE 06-FEB-2025"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2025-02-06",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "SEC Form D data sets, ISSUERS.tsv JURISDICTIONOFINC (issuer-reported)",
+      "method": "Latest issuer row for the CIK already linked in external_ids, across 2018q1-2026q3; every row for the CIK agrees; filings older than mid-2024 held"
     }
   },
   "locations": [],
@@ -245,12 +255,12 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",
     "legal_name": "populated",
-    "legal_jurisdiction": "not_researched",
+    "legal_jurisdiction": "populated",
     "locations": "not_researched",
     "industry": "not_researched",
     "ownership": "not_researched",

@@ -1,0 +1,69 @@
+{
+  "receipt": "75-course-description-mit",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5a1852696813cd666f5828c1cb442cd7eddd2a72",
+  "batch": "review/batches/2026-12-18/75-course-description-mit",
+  "family": "course",
+  "field": "description",
+  "sources": {
+    "mit-subject-six": {
+      "url": "https://catalog.mit.edu/subjects/6/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Live catalog page fetched 2026-12-18 about 04:35 EST (HTTP 200; html sha256 c50bee9db780b663…); the page does not state its catalog edition"
+  ],
+  "review": "One-sentence paraphrases of the MIT Course 6 catalog descriptions, in the form of the existing mit-6-1020 description. An independent reviewer refetched the catalog page (same hash) and accepted 4 of 5 as faithful, with no catalog prose copied beyond subject terms. mit-6-1010 held for wording ('taught in Python' went beyond the catalog's 'Python basics' topic); re-proposed as 75b.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-6-1200",
+      "record_path": "dataset/records/courses/mit-6-1200/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Entry \"6.1200[J] Mathematics for Computer Science\": the description paragraph after the units line"
+    },
+    {
+      "record_id": "mit-6-1210",
+      "record_path": "dataset/records/courses/mit-6-1210/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Entry \"6.1210 Introduction to Algorithms\": the description paragraph after the units line"
+    },
+    {
+      "record_id": "mit-6-1903",
+      "record_path": "dataset/records/courses/mit-6-1903/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Entry \"6.1903 Introduction to Low-level Programming in C and Assembly\": the description paragraph after the units line"
+    },
+    {
+      "record_id": "mit-6-1910",
+      "record_path": "dataset/records/courses/mit-6-1910/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Entry \"6.1910 Computation Structures\": the description paragraph after the units line"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mit-6-1010",
+      "record_path": "dataset/records/courses/mit-6-1010/record.json",
+      "verdict": "rejected",
+      "reason": "Wording fix only. The catalog entry says the subject introduces fundamental concepts of programming and develops skills in applying basic methods from programming languages to abstract problems. Its topics list includes Python basics. 'Taught in Python' claims the language of instruction, which the entry does not state; it only lists Python basics as a topic. The longest run of words shared with the catalog is 3 ('concepts of programming'). Re-propose with exactly this value and I would accept it: \"An MIT subject on the basic concepts of programming and on applying them to abstract problems; Python basics are among its topics. This is a catalog entry, not a particular term section.\" Fetched https://catalog.mit.edu/subjects/6/ with curl at 09:47:25 UTC: HTTP 200, no redirect, sha256 c50bee9db780b663…, the same as the proposal. description is null, has no evidence and is not_researched at HEAD 5a18526, which is the base; the record is unchanged. The form follows mit-6-1020: 'An MIT subject …' plus the closing sentence 'This is a catalog entry, not a particular term section.' The locator, 'the description paragraph after the units line', is accurate."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

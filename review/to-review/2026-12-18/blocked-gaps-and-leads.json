@@ -1,0 +1,598 @@
+{
+ "generated": "2026-12-18",
+ "items": [
+  {
+   "kind": "blocked_source",
+   "target": "company subtype_details.ticker / exchange; legal_jurisdiction from 10-K covers",
+   "detail": "sec.gov returns HTTP 403 to automated requests without a contact User-Agent; we do not send contact details. Form D bulk files already on the cluster were used instead for 16 companies. The 2026-12-17 leads (batch-03-legal-jurisdiction-sec) need a human-approved SEC access route.",
+   "next": "Decide on an SEC access route (declared UA from a human-run machine) or use the cluster's EDGAR copies if any."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "tufts-university recruiting_routes",
+   "detail": "https://jobs.tufts.edu/ timed out on 2026-12-18 from curl and the built-in browser.",
+   "next": "Retry from another network."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "ROR GeoNames location fields",
+   "detail": "Not republished, per the existing ror-v2-15 reuse note.",
+   "next": "None unless the reuse basis changes."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "occupation relations",
+   "detail": "O*NET 31.0 Related Occupations.txt gives tiered occupation-to-occupation links, but the occupation relations enum (role_of, offered_by, awards, includes_course) has no predicate for them.",
+   "next": "Add a related_occupation predicate (with tier) if wanted."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "workforce degree attainment (degrees held)",
+   "detail": "BLS educational attainment of current workers has no field; kept distinct from typical entry education, which is now populated.",
+   "next": "Add a field for degrees held, separate from entry requirements."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "course prerequisites logic",
+   "detail": "MIT 6.1010 prerequisites are 6.1000, or 6.100A with 6.100B or 16.C20[J]; a flat list of record IDs cannot express and/or logic.",
+   "next": "Add a structured prerequisite expression, or a text note field."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "certificate credits",
+   "detail": "Northeastern Data Analytics Engineering certificate requires 16 total semester hours; the certificate template has no credits field.",
+   "next": "Add credits to the certificate template."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "license cost with several fees",
+   "detail": "Massachusetts PE license: $82 application plus $150 license; renewal $150; late fee $57. The cost field holds one amount.",
+   "next": "Allow a list of fee components."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "certification eligibility targets",
+   "detail": "Azure Solutions Architect Expert requires Azure Administrator Associate; CAPM requires a secondary degree and 23 hours of project management education. Neither prerequisite is a dataset record. UPDATE 2026-12-18: the Azure part is resolved by batches 78 and 78b (new record microsoft-certified-azure-administrator-associate and the eligibility item). CAPM remains.",
+   "next": "Add the prerequisite credential/education records, then link."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "legal_jurisdiction format",
+   "detail": "Values written as the title-cased Form D state name (\"Delaware\"). Multi-word or ambiguous values (\"Washington\" for the US state; \"CANADA (FEDERAL LEVEL)\") need a written convention before more batches.",
+   "next": "Choose plain names vs ISO 3166-2 codes and document it."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "occupation typical_entry_education and typical_experience methods",
+   "detail": "Both fields now mix O*NET survey summaries (407 and 96 records) with BLS Table 5.4 assignments (495 and 732 records). Each value names its method. Reviewer suggested the BLS experience sentence add 'needed for entry'.",
+   "next": "Decide whether to keep both methods in one field or split them; consider the wording change."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "role ID style",
+   "detail": "Role IDs keep the abbreviation form of the reported title (e.g. gis-analyst, l-and-d-director) and the occupation family's apostrophe style (\"-s-\").",
+   "next": "Confirm."
+  },
+  {
+   "kind": "value_question",
+   "target": "boston-college headquarters_area",
+   "detail": "IPEDS gives Chestnut Hill, a postal village in the City of Newton; held in batch 02.",
+   "next": "Decide whether headquarters_area.city means postal city or municipality; re-propose from a municipal or Census source if municipality."
+  },
+  {
+   "kind": "value_question",
+   "target": "Azure Solutions Architect Expert cost",
+   "detail": "Exam price varies by country; held in batch 04-09.",
+   "next": "Record a US price with geography scope, or leave unknown."
+  },
+  {
+   "kind": "value_question",
+   "target": "MIT catalog_version",
+   "detail": "MIT catalog pages show the edition only in an image file name; not enough to set catalog_version.",
+   "next": "Find a visible edition label."
+  },
+  {
+   "kind": "lead",
+   "target": "pison-technology recruiting route",
+   "detail": "About page links https://jobs.lever.co/pison, which returned 404 on 2026-12-18.",
+   "next": "Recheck; do not add a dead route."
+  },
+  {
+   "kind": "lead",
+   "target": "Northeastern certificate external_ids",
+   "detail": "Page metadata holds program code CERTG-DAAE; only metadata, not visible text.",
+   "next": "Find a visible source before adding."
+  },
+  {
+   "kind": "lead",
+   "target": "Microsoft credential renewal page",
+   "detail": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/renew/ could be a second locator for Azure renewal.",
+   "next": "Optional."
+  },
+  {
+   "kind": "note",
+   "target": "cluster versioned copies",
+   "detail": "Memory rule says downloads get a versioned copy under <research-cluster>, but this run was read-only on the cluster, so nothing was written there. New downloads tonight: none from sec.gov; BLS Table 5.4 read in a browser (extract in scratchpad); catalog and lab pages fetched live.",
+   "next": "Bear decides whether to store the BLS extract and page copies on the cluster."
+  },
+  {
+   "kind": "lead",
+   "target": "43 startup companies without recruiting_routes",
+   "detail": "Browser pass on 2026-12-18 (built-in browser, rendered DOM): 40 homepages show no careers/jobs link (only waitlist, mailing-list or contact links); 3 (idx20, matrisome-bio, untill) showed a bot-challenge page and were not bypassed. pison-technology's earlier Lever link returned 404.",
+   "next": "Leave recruiting_routes not_researched; recheck in a later quarter or from another source (e.g. company LinkedIn is out of scope)."
+  },
+  {
+   "kind": "resolved",
+   "target": "project-management-institute (CAPM issuer)",
+   "detail": "pmi.org states no organization type; a nonprofit record would claim more than the page shows. The annual report financial statements or IRS Tax Exempt Organization Search would state the legal form. UPDATE 2026-12-18: resolved by batches 74, 74b, 74c, 74e and 74d (record created from pmi.org and the IRS EO BMF Pennsylvania file; CAPM issuer linked). The reviewer found pmi.org's own page metadata calls PMI a not-for-profit organization.",
+   "next": "Create the organization record from that source, then set certified-associate-in-project-management issuer_organization_id."
+  },
+  {
+   "kind": "lead",
+   "target": "role: Pastor (Clergy)",
+   "detail": "Batch 23 reviewer: held as cautious, but it appears under no other code and the link would not mislead.",
+   "next": "Propose in a later role batch."
+  },
+  {
+   "kind": "lead",
+   "target": "labs: harvard-rubin-lab, mass-general-brigham-hwang-lab",
+   "detail": "Batch 31 reviewer: weaker leads (7 Divinity Ave labelled Harvard in the footer; PI bio says he leads the lab at MGH). Shakhnovich lab returns 403 to scripted fetch.",
+   "next": "Browser check, then propose if a lab-level statement is found."
+  },
+  {
+   "kind": "lead",
+   "target": "labs: narrower host records",
+   "detail": "Some labs set to a hospital or university could point to narrower existing records (hks-taubman, mgh-cgm, harvard-gsd, harvard-hls, harvard-scrb, mgh-research-institute, harvard-hbs-ai-institute).",
+   "next": "Decide whether host_organization_id should be the narrowest unit or the employer-level institution."
+  },
+  {
+   "kind": "lead",
+   "target": "joslin-diabetes-center job board",
+   "detail": "Careers page links https://jobs-joslin.icims.com/jobs/intro, HTTP 504 (curl and browser) on 2026-12-18.",
+   "next": "Retry."
+  },
+  {
+   "kind": "note",
+   "target": "ROR IDs for research institutes, labs and academic units",
+   "detail": "Exact website-path and exact-name matching against ROR v2.15 (cluster copy, sha256 7a7bf58d…) found no new matches beyond the 15 existing research-institute ROR IDs: centre websites sit under parent university domains and ROR names differ in form.",
+   "next": "A fuzzy name pass with parent-relationship checks would need human review per match."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "occupation external_ids vs facts.classification",
+   "detail": "onet_soc in external_ids now mirrors facts.classification.value.code on all 1016 occupations. SOC 2018 codes were not added: 225 records share 76 SOC codes.",
+   "next": "Add a check in check_public_dataset.py that the two agree, or document which wins."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "role vs occupation alias",
+   "detail": "Titles that equal one part of a compound occupation name were held from role batches (alias candidates); batch 44 proposes them as occupation aliases (kind alternate_title) where no role exists. Where a role with that name already exists (e.g. Paralegal, Accountant, Auditor), both models now overlap. Batch 44 reviewer: 86 of the 177 accepted aliases are role-shaped (one joined job of a compound title, e.g. Biophysicist, Zoologist, Umpire); in 16 occupations the sibling part is already a role. Recommendation: whole-occupation names become aliases, joined jobs become roles, and a title is never both under one occupation. Each such alias's receipt reason says 'Role-shaped'. Tonight: batches 34/35 marked exact compound-name parts as duplicates, and batch 40's 23 component lines were held by the applier for consistency. All 34 titles went to batch 63 as occupation aliases.",
+   "next": "Decide the rule and convert one way."
+  },
+  {
+   "kind": "note",
+   "target": "government_level and new-record verification fields",
+   "detail": "new_record mode fills value and evidence but leaves as_of and verification null on fields that have them (e.g. the MA PE board's government_level).",
+   "next": "Optional fill."
+  },
+  {
+   "kind": "lead",
+   "target": "harvard-university careers route",
+   "detail": "Batch 41/42 reviewer: hr.harvard.edu/careers returns 403 to curl but loads in the browser; it is linked as \"Jobs\" from harvard.edu and links careers.harvard.edu.",
+   "next": "Propose a verified_board route from a browser read."
+  },
+  {
+   "kind": "lead",
+   "target": "beth-israel-deaconess-medical-center: BILH Workday board",
+   "detail": "BIDMC location page job cards link bilh.wd1.myworkdayjobs.com/External (Beth Israel Lahey Health parent board).",
+   "next": "Consider a second shared_or_parent_route item; scope could name Beth Israel Lahey Health."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "recruiting_routes board_key format",
+   "detail": "Only one route set a board_key before tonight (Lever account slug). Tonight's: Workday tenant/site, SilkRoad BU/External and BU/Faculty, BrassRing partnerid=368&siteid=5205, PageUp null (instance 822 possible).",
+   "next": "Write one rule for board_key per ATS."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "technology facts.vendor_id",
+   "detail": "Batch 49 set the first two (TypeScript -> Microsoft, Swift -> Apple). Reviewer's proposed rule: vendor_id names the single organization that the technology's official site names as copyright or trademark holder and that runs the site; it does not mean seller, licensor or proprietary. A foundation, series LLC, standards body or community is used only if it has its own record; never fall back to the original creator or largest contributor; always set as_of and recheck when stewardship moves.",
+   "next": "Adopt or amend; then React (React Foundation / LF Projects), Docker (Docker, Inc.) and the community projects need records or stay not_researched."
+  },
+  {
+   "kind": "lead",
+   "target": "ROR data error: Harvard University",
+   "detail": "ROR v2.15 lists two Wikidata IDs for Harvard University (03vek6s52): Q13371 (preferred, Harvard University) and Q5676556, which Wikidata labels Harvard T.H. Chan School of Public Health.",
+   "next": "Report upstream to ROR curation if wanted; only Q13371 is used."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "university subtype_details.accreditation",
+   "detail": "Batch 47 filled it with the institutional accreditor only (NECHE, status Member, for 8 universities). Reviewer suggests writing down: institutional accreditors with full accreditation only, not candidacy or preaccreditation (Boston College also has a 2025 ACME preaccreditation for one nurse-midwifery program in DAPIP). Programmatic accreditation lives on degree and degree-program records.",
+   "next": "Adopt the wording in CONTRIBUTING or PASSES."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "CMS Hospital General Information (data.cms.gov)",
+   "detail": "Metastore API returned HTTP 403 to curl on 2026-12-18.",
+   "next": "Try the browser or a cluster copy for hospital addresses and CCNs."
+  },
+  {
+   "kind": "value_question",
+   "target": "website_url for massachusetts-general-hospital, brigham-and-womens-hospital, mass-eye-and-ear",
+   "detail": "massgeneral.org, brighamandwomens.org and masseyeandear.org now redirect (2026-12-18) to about pages on massgeneralbrigham.org (/en/about/massachusetts-general-hospital, /en/about/brigham-and-womens-hospital, /en/about/mass-eye-and-ear).",
+   "next": "Decide whether website_url should follow the redirect to the parent-domain about page or keep the hospital domain."
+  },
+  {
+   "kind": "lead",
+   "target": "mass-general-brigham legal_name",
+   "detail": "Site footer (rendered by script) reads \"© 2026 Mass General Brigham Incorporated\". Headquarters was resolved in batch 56 (Somerville).",
+   "next": "Find an official statement (IRS EO file via an EIN anchor, Form 990, or a state filing)."
+  },
+  {
+   "kind": "value_question",
+   "target": "sec-1640147 (Snowflake) headquarters_area",
+   "detail": "Two official sources disagree: SEC Form D filed 2026-02-17 gives principal place of business Bozeman, MT; snowflake.com/en/contact/ (read 2026-12-18) lists \"Menlo Park (HQ)\", 135 Constitution Drive, Menlo Park, CA. Not applied.",
+   "next": "Decide which wins (company's own HQ label vs filing address), or check the latest 10-K cover page."
+  },
+  {
+   "kind": "value_question",
+   "target": "cambridge-terahertz and electrified-thermal-solutions headquarters_area",
+   "detail": "Form D cities (Sunnyvale, CA; Medford, MA) disagree with the companies' current sites (Santa Clara, CA and Cambridge, MA listed with no HQ label; job board lists Charlestown, MA). Not applied.",
+   "next": "Propose from an explicit HQ statement on the company's own site if one exists."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "ability facts.task_contexts",
+   "detail": "Batch 52 set it to the generalized work activities O*NET links to each ability (Abilities to Work Activities.txt). Not occupation-specific, not ratings, not exhaustive (11 abilities have one link); O*NET Work Context links deliberately left out. No document defines the field.",
+   "next": "Add a one-line definition (reviewer's wording in review/batches/2026-12-18/52-ability-task-contexts/review-notes.md)."
+  },
+  {
+   "kind": "note",
+   "target": "occupation facts.tools",
+   "detail": "O*NET 31.0 has Software Skills.txt but no Tools Used file, so filling tools from it would list only software, even for manual trades (misleading).",
+   "next": "Decide whether tools may be software-only, or find a tools source."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "occupation capability_requirements from O*NET ratings",
+   "detail": "capability_requirements items need a strength (required/preferred/typical/...). O*NET gives continuous importance and level ratings; any mapping needs a written threshold rule.",
+   "next": "Write the rule (e.g. importance >= 3.5 -> typical) before any batch."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "company subtype_details.ticker / exchange (batches 59-60)",
+   "detail": "41 single-row CIK matches in SEC company_tickers_exchange.json are proposed, but not reviewed or applied. The proposer read the file once in the built-in browser, against the night's no-sec.gov rule. Auto mode then blocked the reviewer's browser read of sec.gov. 4 multi-ticker CIKs are held (Alphabet, Meta, Oracle, ABB), and 24 CIKs have no row; a missing row is not evidence of \"no ticker\". See STATUS.md in each folder."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "university subtype_details.institution_type",
+   "detail": "Batch 61 set it to the IPEDS SECTOR value label, verbatim (8 universities). Reviewer's suggested convention: the IPEDS SECTOR label for the record's own UNITID from the HD file. It means IPEDS control x level only, not Carnegie, a research designation, religious affiliation or legal-entity type. Its control half must match ownership from the same HD release. Codes 0 and 99 are not used; no UNITID means not_researched."
+  },
+  {
+   "kind": "lead",
+   "target": "research-institute records with a website that may be wrong",
+   "detail": "Batch 57 proposer: bc-early-childhood-policy's URL serves the \"Center for Child and Family Policy\"; harvard-hms-primarycare's URL redirects to an HMS MD-programme page. Check identity and website_url separately."
+  },
+  {
+   "kind": "note",
+   "target": "bot checks during the company HQ pass (batch 55)",
+   "detail": "12 startup sites returned a SiteGround bot check (HTTP 202, /.well-known/sgcaptcha) to curl. The proposer then loaded some of them in the built-in browser, where 8 cleared after a short wait with no clicks; 4 showed a real CAPTCHA and were left alone. None of the 20 batch-55 proposals cites one of those sites; all 20 come from pages that returned HTTP 200 to curl. From now on, treat a page that clears itself after a bot check as blocked."
+  },
+  {
+   "kind": "value_question",
+   "target": "us-bureau-of-labor-statistics headquarters_area",
+   "detail": "The BLS contact-page footer gives a Suitland Federal Center address with postal city \"Washington, DC 20212\". The Census geocoder places the street address in Suitland CDP, Prince George's County, Maryland. Postal and physical location differ in state, so the city convention must also define region and say whether a CDP counts as a city."
+  },
+  {
+   "kind": "lead",
+   "target": "harvard-hls-iemi host_organization_id",
+   "detail": "The batch 62 reviewer found https://endmassincarceration.org/our-relationship-with-harvard/: \"The Institute to End Mass Incarceration is housed at Harvard Law School\", and \"a distinct and independent project within the Law School and University\". Under the convention, propose harvard-university."
+  },
+  {
+   "kind": "lead",
+   "target": "umass-boston-cpdd website_url",
+   "detail": "www.umb.edu/cpdd/ now says \"We have moved!\" and links https://sites.google.com/umb.edu/cpdd/home."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "school-level host for institutes and labs",
+   "detail": "host_organization_id always points to the university (Harvard, UMass Boston and others), even where a school record exists (harvard-gsd, harvard-hbs, umass-boston-mccormack). Recording the school would need a separate field or relation and a dataset-wide pass."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "organization aliases (kinds and IPEDS IALIAS splitting)",
+   "detail": "Batch 66 added the first organization aliases. Reviewer's suggested rule: common_name for acronyms and spoken short names, shown to users. search_variant for punctuation, spacing, case or diacritic variants and written-only abbreviations, used for matching only. former_name only with evidence the name is no longer used. trade_name only with evidence of a registered or assumed name, never from IALIAS. alternate_title for occupations only. Skip anything that repeats the display or legal name or names a campus, system, team or other institution. IALIAS is free text: split on \"|\" only; other separators only after a hand check. Aliases are not unique keys (\"BU\" is also Baker University)."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "certification facts.scope",
+   "detail": "Batch 67 reviewer's suggested convention: the issuer's own top-level exam domain or skill-area names for the record's current exam_code, verbatim and in the issuer's order, joined by \"; \", with no numbers or weightings. Cite the issuer-hosted exam guide. as_of is the date the outline takes effect, or the check date if the issuer gives none. If several exams are required, prefix each list with its exam code. If no issuer-hosted outline can be read, hold the line (CAPM: PMI's outline is only in a third-party flipbook viewer)."
+  },
+  {
+   "kind": "note",
+   "target": "batch 57 proposer browser reads after Cloudflare checks",
+   "detail": "The batch 57 proposer read harvard-kempner, harvard-cmsa and harvard-jchs in the built-in browser after curl got Cloudflare challenge pages, which goes against the rule to treat bot-checked pages as blocked. None of these was applied: kempner was held before review, and cmsa and jchs were marked needs_evidence by the reviewer, who did not load them. Treat all three as blocked sources."
+  },
+  {
+   "kind": "lead",
+   "target": "mit-cci headquarters_area",
+   "detail": "Reviewer accepted Cambridge, MA from cci.mit.edu, but the page has a hidden injected spam link right after the contact block (the site looks compromised). Held by the applier; propose again from a second source, such as an MIT directory page."
+  },
+  {
+   "kind": "lead",
+   "target": "HKS and Fletcher centers headquarters_area",
+   "detail": "hks-cpl, hks-wiener, tufts-cilg, tufts-css and tufts-hitachi cite only their school's shared footer. Look for a center-specific contact block. tufts-fletcher is a group record (\"Fletcher School research centers\") spanning Medford and Somerville; decide whether a group record can have one headquarters."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "organization founded_on",
+   "detail": "Batch 69 proposed year precision (\"YYYY\") from each university's own about or history page. Open questions: whether to use establishment, charter or opening (UMass Boston: established 1964, opened 1965; MIT: incorporated 1861, classes 1865); how to treat precursor institutions (BU: Newbury Biblical Institute 1839 vs university charter 1869, held); and whether to keep a full date when the source gives one (Harvard: October 28, 1636). Batch 69 reviewer's suggested convention: use the year the organization itself names, on its own official pages, as its founding or establishment, written as ISO 8601 \"YYYY\". Legal creation (charter, incorporation, act of legislature) wins over first classes or opening. If the organization explicitly dates its founding from an earlier form of itself, use that year. Hold when its pages give only partial dates. Use year precision only; Harvard's \"October 28, 1636\" is an Old Style date, so 1636-10-28 would be ten days off. as_of is null. UMass Boston (1964) needs a dated source such as the 1964 act."
+  },
+  {
+   "kind": "note",
+   "target": "institutional street addresses in the review trail",
+   "detail": "No dataset record contains a street address, checked by regex over records.jsonl. But about 22 review-trail files from tonight (receipts 22, 31 and 53; proposals, verdicts and review notes of batches 22, 31, 43, 47, 48, 53, 55, 56, 57 and 65) quote institutional street addresses of hospitals, universities and companies. These are not personal data, but they go beyond the \"no street address\" reuse lines. Decide before pushing whether to redact them as \"[street omitted]\"."
+  },
+  {
+   "kind": "lead",
+   "target": "certification facts.eligibility (AZ-305 expert certification)",
+   "detail": "Microsoft's credential page for Azure Solutions Architect Expert names a prerequisite certification (Azure Administrator Associate). The eligibility field is a list of requirement objects with a target_id, and the dataset has no record for the prerequisite certification. Adding it needs a new certification record first (issuer page as the source)."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "organization legal_name (own statement vs IRS NAME; parents and members)",
+   "detail": "Batch 64 reviewer's suggested rule: use the organization's own formal legal-name statement, as it writes it (keep \"The\" and the printed apostrophe). Use the EIN-tied IRS NAME only as a cross-check, or to choose between the organization's own variants. Never copy a parent's name to a member organization, or a member's to the parent. Hold a record whose EIN row in the IRS file shows the parent's name (MGH, BWH, Mass Eye and Ear). Without a published EIN, an own-site statement alone is enough; a name-matched IRS row goes in the receipt only."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "ability facts.measurement_note",
+   "detail": "Batch 71 reviewer's suggested rule: one to three plain sentences stating only what the pinned O*NET release shows. Include the scales and ranges, the number of occupations rated, the Domain Source label and rater N as written, and the count of Level ratings flagged Not Relevant. Describe raters or method only in the files' own words. File names go in the locator, and the release is named in the value. as_of is null; regenerate when a new O*NET release is loaded."
+  },
+  {
+   "kind": "note",
+   "target": "onet-31 source entry has no hash",
+   "detail": "The O*NET 31.0 archive hash (sha256 6883548a…23a9) is pinned in dataset/evidence/onet-31.0/index.json (archive_sha256) but not in the onet-31 entry of dataset/sources.json. Consider adding it there."
+  },
+  {
+   "kind": "value_question",
+   "target": "dana-farber-cancer-institute-alec-kimmelman-lab (host and identity)",
+   "detail": "The lab's own site places it at NYU Langone in New York (\"New York, NY 10016\") and does not mention Dana-Farber, but the record id and its host link say Dana-Farber. Either the host link is stale (the lab moved) or the record should be retired. Batch 58 held headquarters_area (New York, New York, US is supported once the identity is settled)."
+  },
+  {
+   "kind": "lead",
+   "target": "northeastern-university-day-laboratory headquarters_area",
+   "detail": "Batch 58 reviewer: the lab's contact page https://daylab.northeastern.edu/contact/ (HTTP 200) gives an office address ending \"Boston, MA 02115\". Re-cite and register that URL; the line can then be accepted. Civic A.I. Lab: only the Khoury College footer, so it stays held."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "lab and institute headquarters_area",
+   "detail": "Batch 58 reviewer's suggested rules. A neighbourhood takes its city's name (Charlestown is Boston). A footer address counts only when it is tied to the lab (lab name, lab email, lab copyright line or room); an institution-wide footer alone does not. The lab's own address beats its host's. The state may be taken from the host record when the page gives only the city. When there are several sites, prefer the address labelled as the laboratory."
+  },
+  {
+   "kind": "lead",
+   "target": "MIT course facts.catalog_version (6 course records)",
+   "detail": "catalog.mit.edu/subjects/6/ does not state its edition. The archive page (catalog.mit.edu/archive/) lists 2025–2026 as the newest archived catalog, and alternate-year subjects say \"Acad Year 2027-2028\", which implies the live catalog is 2026–2027. That is inference, so nothing was proposed. A page that states the current edition would settle it."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "research institute host_organization_id for independent bodies",
+   "detail": "15 research institutes have no host researched: NBER, Pioneer Institute, MassINC, MassBudget, Massachusetts Taxpayers Foundation, Boston Municipal Research Bureau, Boston Global Forum, Burning Glass Institute, Lincoln Institute, Allen Institute for AI and ADA Forsyth are independent organizations. Broad, Ragon and Whitehead have several partner institutions, and the Boston Fed's New England Public Policy Center is part of the Federal Reserve Bank of Boston, which has no record. Decide how to record \"no host\" (a null value with a status that says so) as distinct from unknown, and how to record multiple partners."
+  },
+  {
+   "kind": "lead",
+   "target": "website_url of brigham-and-womens-hospital, mass-eye-and-ear, massachusetts-general-hospital",
+   "detail": "On 2026-12-18 each record's website_url (brighamandwomens.org, masseyeandear.org, massgeneral.org) redirected to a page on massgeneralbrigham.org (/en/about/<hospital>). The old URLs still resolve, so this is not yet an outdated value. Decide whether website_url should follow the redirect."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "occupation relations (related occupations)",
+   "detail": "O*NET 31.0 Related Occupations.txt links each occupation to 20 others in three tiers (Primary-Short, Primary-Long, Supplemental; 18,460 rows). The relations predicate allows only role_of, offered_by, awards and includes_course, so these links cannot be recorded. A related_occupation predicate with a tier qualifier would be needed; occupation relations are currently \"unknown\" on all 1016 records."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "founded_on for merged and renamed organizations",
+   "detail": "Batch 73 reviewer: Brigham and Women's (three hospitals merged to form it, 1980), BIDMC (two hospitals merged, 1996), Mass General Brigham (system formation) and Dana-Farber (renamed; 1947 foundation vs 1983 incorporation under its present name) need one rule: is a merger year or a rename year the founding year, or the earliest predecessor? Joslin and Boston Children's need a page that names a founding year."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "organization external_ids: no EIN scheme",
+   "detail": "external_ids allows sec_cik, wikidata, ipeds, onet_soc, soc, other, work_lexicon and ror, but not an IRS EIN. Only the nonprofit type has subtype_details.registration_id, so EINs for universities, hospitals and research institutes (several confirmed by batch 50 through IPEDS and FDP Clearinghouse) cannot be recorded. Batch 74e puts PMI's EIN in registration_id."
+  },
+  {
+   "kind": "lead",
+   "target": "draper and massrobotics subtype_details.tax_classification and registration_id",
+   "detail": "IRS eo_ma.csv (2026-12-07) has one row by name for each: CHARLES STARK DRAPER LABORATORY INC (EIN 042505372; subsection 03, class 1, corporation, status 01) and MASSROBOTICS INC (EIN 471919574; subsection 03, class 1, corporation, status 01). Neither organization publishes its EIN (batch 64b checked Draper; massrobotics.org about and sponsors pages checked 2026-12-18), so these are name-only matches, which batch 64b treated as context only. MassRobotics' about page says it \"was formed as a non-profit\" in 2015. A page or filing giving the EIN would complete the chain."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "course facts.prerequisites with and/or logic",
+   "detail": "MIT catalog prerequisites for 6.1010 (\"6.1000 or (6.100A and (6.100B or 16.C20[J]))\"), 6.1210 (\"6.100A and (6.1200[J] or (6.120A and (6.3700, 6.3800, 18.05, or 18.600)))\"), 6.1910 (\"(Physics II (GIR), 6.100A, and (6.1903 or 6.1904)) or permission of instructor\") and 6.1200 (\"Calculus I (GIR)\", not a course) cannot be stored as a flat list of course IDs without changing their meaning. A structured prerequisite expression (or a note field) would be needed. Only 6.1903 (single prerequisite) was proposed (batch 76b)."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "technology facts.lifecycle_status (19 records)",
+   "detail": "The field is free text with no defined vocabulary or source rule. Decide the allowed values (for example active, maintenance-only, end-of-life) and the evidence (project release page or end-of-life policy, with as_of) before filling it."
+  },
+  {
+   "kind": "note",
+   "target": "microsoft-certified-azure-solutions-architect-expert facts.issuer_organization_id locator",
+   "detail": "Batch 78c reviewer: the batch 39 locator's banner link \"Microsoft\" to https://www.microsoft.com is built by script and is not in the static HTML of https://learn.microsoft.com/en-us/credentials/. Trim the locator to the heading and footer in a later pass."
+  },
+  {
+   "kind": "note",
+   "target": "occupation facts.tasks (93 records)",
+   "detail": "Checked 2026-12-18: none of the 93 occupations whose tasks are not_researched has any row in O*NET 31.0 Task Statements.txt (they are mostly \"All Other\" and similar SOC residual titles). Their status could become \"unknown\" (researched, no source data) rather than not_researched; the applier cannot change a status without a value, so this needs a maintainer decision."
+  },
+  {
+   "kind": "note",
+   "target": "occupation facts.typical_entry_education (27 records with O*NET Education rows)",
+   "detail": "27 occupations still not_researched have O*NET 31.0 Education.txt rows; batch 10 held them (see its held.json for reasons). Nothing new was proposed tonight."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "headquarters_area: postal city vs municipality",
+   "detail": "One rule would settle several holds: Chestnut Hill (Boston College, five research institutes), North Grafton, Devens (CFS), Armonk (IBM), Newtown Square (PMI) and now Tesla, whose Giga Texas \"Global Headquarters\" page says Austin, Texas while leads place the site in unincorporated Travis County (batch 79 reviewer). Either accept the postal city the organization itself uses, or require the municipality and allow city null with region set."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "headquarters_area: schema.org address or \"corporate address\" without headquarters wording",
+   "detail": "Batch 79 held AMD (schema.org Corporation address on ir.amd.com, Santa Clara, California; no page says headquarters) and batch 79's proposer held IBM (\"Corporate address\", Armonk), NVIDIA (\"NVIDIA Corporate\") and Manhattan Associates. A rule that a company's own structured address or corporate-address label counts would reopen all four."
+  },
+  {
+   "kind": "lead",
+   "target": "sec-1477333 (Cloudflare) headquarters_area",
+   "detail": "The batch 79 proposer read cloudflare.com's about-overview page with curl (HTTP 200) and saw \"San Francisco (HQ)\"; the next request to another page hit a \"Just a moment\" challenge, so the record was held under tonight's bot-check rule. Decide whether evidence read before a challenge on a different page may be used."
+  },
+  {
+   "kind": "value_question",
+   "target": "sec-1404655 (HubSpot) headquarters_area",
+   "detail": "HubSpot's contact page gives a Cambridge, MA \"Global Headquarters\" and its our-story page says Boston; its investor site returned a Cloudflare block. Held in batch 79."
+  },
+  {
+   "kind": "note",
+   "target": "sec-1341439 (Oracle) headquarters_area",
+   "detail": "Oracle's newsroom refers to a \"future global headquarters\" in Nashville; its site also showed Cloudflare challenges to the batch 79 proposer. Wait for a current headquarters statement."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "project-management-institute description, headquarters_area",
+   "detail": "At 10:13 UTC a curl request to https://www.pmi.org/ and /about returned HTTP 403 with an \"Error | PMI\" page whose HTML carries \"challenge\" and \"cf-\" markers. It was treated as a bot check, so the site was not read in a browser and no PMI description was proposed. Earlier tonight pmi.org/terms was readable (batch 74b)."
+  },
+  {
+   "kind": "process_note",
+   "target": "batch 81 browser reads after a curl challenge",
+   "detail": "The batch 81 proposer logged two curl responses (abc.xyz and cadence.com, HTTP 403) as plain refusals and read both sites once in the built-in browser, where no challenge was shown. It then found the Cloudflare \"Just a moment\" text in the saved bodies and held both records. The coordinator discarded what those reads showed, held Cloudflare (sec-1477333) too because cloudflare.com had challenged batch 79, and records here that no CAPTCHA was solved and no challenge was bypassed. A maintainer may decide whether those holds should be retried in daylight with a person reading the pages."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "company legal_name: subsidiaries and multi-entity clauses",
+   "detail": "Batch 81 held CrowdStrike (its terms name CrowdStrike, Inc., the subsidiary, not CrowdStrike Holdings, Inc.) and Meta (meta.com is the Meta Platforms Technologies supplement; its terms link to facebook.com). A rule is needed for when an own-site statement names an operating subsidiary rather than the SEC registrant."
+  },
+  {
+   "kind": "value_question",
+   "target": "us-bureau-of-labor-statistics headquarters_area",
+   "detail": "Read once in a browser on 2026-12-18 at 10:17 UTC, after curl got an Akamai \"Access Denied\" 403. The BLS contact page footer gives the Office of Publications and Special Studies at the \"Suitland Federal Center\" with a \"Washington, DC\" mailing line; no page wording says headquarters. Whether that campus lies in the District of Columbia or in Maryland needs a source: the same postal-city question as Chestnut Hill and Devens. Also, the bls-contact-page reuse line excludes addresses, so it would need widening to city and state. Not proposed."
+  },
+  {
+   "kind": "lead",
+   "target": "research institute description (5 records with a CAPTCHA widget in a page form)",
+   "detail": "Batch 83 held northeastern-nanosi, northeastern-roux, burning-glass-institute, mit-stone-center and tufts-wpf only because each homepage carries a CAPTCHA widget inside a contact or newsletter form. The pages loaded fully (HTTP 200) with usable meta descriptions. If a form widget that does not block reading is acceptable, they can be proposed in a follow-up batch. Whitehead has a usable self-description only in twitter:description. The batch 83 reviewer recommends allowing them (the pages are not gated, and reading the tags with curl never meets the CAPTCHA) and allowing Whitehead's twitter:description if the locator names the tag."
+  },
+  {
+   "kind": "note",
+   "target": "research institute description (60 other holds)",
+   "detail": "Batch 83 held 35 sites with no description tag, 14 with a generic tag and 7 whose tag is news or promotion rather than a self-description; 4 were blocked (Kempner Cloudflare; Broad and NBER 403; HMS primary care Incapsula), and CMSA and JCHS were skipped after earlier bot checks. These need the about page instead (see held.json)."
+  },
+  {
+   "kind": "lead",
+   "target": "academic-unit headquarters_area (best next batch)",
+   "detail": "Batch 84 left 31 academic units whose own page has a contact block that does not name the unit (seven Harvard Chan \"Location\" blocks, HLS, EPS, GSD, ten Northeastern science and social-science units, five MIT units) and 47 with only a parent school or university footer. A ruling on whether an unnamed contact block on the unit's own page counts would open the 31. Two-city units (8 SEAS Allston/Cambridge, HSCRB, HST, Nahant, Worcester, Seattle, Atlanta) and Chestnut Hill (14 Boston College units) and North Grafton (3 Tufts veterinary units) wait on the postal-city and two-campus conventions."
+  },
+  {
+   "kind": "lead",
+   "target": "brandeis-computer-science aliases",
+   "detail": "The batch 84 reviewer found that the site at the record's own URL is titled \"Michtom School of Computer Science\" while its body calls the unit \"The Department of Computer Science\". \"Michtom School of Computer Science\" may belong as an alias; not proposed tonight."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "company legal_name comma form (sec-1404655 HubSpot, UiPath, Rockwell)",
+   "detail": "Batch 81 kept the no-comma form (\"HubSpot Inc.\", \"UiPath Inc.\", \"Rockwell Automation Inc.\") that each company's own formal statement uses, per the convention. For UiPath and Rockwell the SEC conformed name in display_name has the comma, and other pages on the same sites use \"UiPath, Inc.\" and \"HubSpot, Inc.\". If the charter form is preferred, these three are the ones to revisit."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "company description (13 startup sites behind SiteGround CAPTCHA)",
+   "detail": "Batch 86 held osmoses, sanaheal, form-energy, droplet-biosciences, electrified-thermal-solutions, matrisome-bio, contactile, quantivly, via-separations, copernic-catalysts, untill, black-i-robotics and idx20: their homepages returned an HTTP 202 SiteGround CAPTCHA page to curl. Not bypassed."
+  },
+  {
+   "kind": "lead",
+   "target": "company description (46 not attempted in batch 86)",
+   "detail": "Batch 86 left 46 startup homepages with a description tag unread in its time box (for example rstream, magnendo, humanoid, isee, kytopen, whelix, dusty-robotics). Same method; see held.json."
+  },
+  {
+   "kind": "conflict",
+   "target": "lab host_organization_id (Kim lab, Sampson lab)",
+   "detail": "Batch 87 proposer: the Kim lab's own homepage description tag describes a lab in MIT's Biology department, but the record's host is Mass General Brigham; the Sampson lab's tag places it at Boston Children's Hospital, but the record's host is Mass General Brigham. Not changed tonight; check each lab's page and the source of the host link (batches 22, 31, 43)."
+  },
+  {
+   "kind": "lead",
+   "target": "lab description (batch 87 holds)",
+   "detail": "Batch 87 fetched all 510 lab homepages: 275 have no description tag, 78 a short tag, 25 a site default, 19 slogans (14 MIT Media Lab groups). Six usable tags were not attempted (harvard-gsd-maps, Shair, Abudayyeh, Choudhary, Goldstein sex-differences lab, Ragon Liu lab). Labs without a tag need their about or research page."
+  },
+  {
+   "kind": "note",
+   "target": "role aliases and other role facts from O*NET 31.0",
+   "detail": "Checked 2026-12-18: 1,161 of the 1,162 role titles appear exactly in O*NET 31.0 Job Titles.txt under their own occupation code; only \"UX Engineer (User Experience Engineer)\" carries an expansion (batch 88). Job Titles.txt has 4,455 short titles, but none matches another role. O*NET has no per-title tasks, tools or settings, so role facts (example_tasks, tools, work_settings, deliverables) need employer or professional-body sources, not O*NET."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "descriptions: regulatory status claims (activ-surgical)",
+   "detail": "Batch 86b kept \"has FDA clearance\" in activ-surgical's description because the company's own tag says \"FDA-cleared\" (a regulatory status, not promotion). The reviewer offered a version without it: \"A company making real-time perfusion imaging for surgical platforms that works without dye.\" Decide whether descriptions may restate a regulatory clearance claimed on the company's own page, or whether that needs the regulator's own record."
+  },
+  {
+   "kind": "note",
+   "target": "scripts/apply_reviewed_batch.py --source-map",
+   "detail": "Added in commit 0175718: a JSON {record_id: source_id} map that picks the registry source when a URL is registered more than once (startup homepages are also registered as careers-route and SEC-identity sources). Each mapped source must have the line's URL, or the applier stops."
+  },
+  {
+   "kind": "conflict",
+   "target": "mass-general-brigham-the-amit-choudhary-lab host_organization_id",
+   "detail": "The lab's own homepage description tag places it at the Broad Institute and the Harvard Institutes of Medicine; the record id has a mass-general-brigham prefix and host_organization_id is unset. Batch 87c's description names no host. Decide the host from the lab's pages."
+  },
+  {
+   "kind": "value_question",
+   "target": "mit-cisr (research institute status)",
+   "detail": "Batch 83d found that the MIT Center for Information Systems Research's own About page says the center ceased operations in October 2026. No description was proposed. The record's status (and whether it should stay in the dataset as a current organization) needs a maintainer decision."
+  },
+  {
+   "kind": "lead",
+   "target": "tufts-vet-idgh founded_on",
+   "detail": "The department's own homepage description tag gives a founding year of 2013 (batch 89 reviewer). It was kept out of the description; it could be proposed as founded_on from that tag."
+  },
+  {
+   "kind": "lead",
+   "target": "research_institute founded_on (7 institutes)",
+   "detail": "Batch 83d About pages give founding or launch years that the reviewer kept out of descriptions: boston-municipal-research-bureau 1932, mass-taxpayers-foundation 1932, northeastern-kostas 2014, lincoln-institute 1946, mit-ceepr 1977, ragon 2009, mit-cs3 2024. Each can be proposed as founded_on (year precision) from the same About page once the founded_on convention (precursors, renames) is settled."
+  },
+  {
+   "kind": "value_question",
+   "target": "mit-hst subtype_details.unit_kind",
+   "detail": "The record's unit_kind is \"department\" (from the original targets list), but the unit's own About page calls Harvard-MIT Health Sciences and Technology a program (batch 89c reviewer). Check whether unit_kind should be \"program\" or another value the schema allows."
+  },
+  {
+   "kind": "lead",
+   "target": "mass-general-brigham-surgical-planning-laboratory-spl subtype_details.host_organization_id",
+   "detail": "Batch 87f reviewer: the lab's own Research page says it sits in Brigham and Women's Hospital's Department of Radiology; the record's host is null. brigham-and-womens-hospital is an existing record. Propose as a separate host line."
+  },
+  {
+   "kind": "lead",
+   "target": "mass-general-brigham-elia-lab, mass-general-brigham-miyamoto-lab subtype_details.host_organization_id",
+   "detail": "Batch 87j reviewer: the Elia lab's own homepage paragraph says it is part of Massachusetts General Hospital, and the Miyamoto lab's homepage affiliation line names Massachusetts General Hospital. Both records have a null host; massachusetts-general-hospital is an existing record. Propose as separate host lines."
+  },
+  {
+   "kind": "value_question",
+   "target": "academic_unit subtype_details.unit_kind (MIT STS, Sloan IT, Sloan TIES, Sloan WOS)",
+   "detail": "Batch 89f: the three Sloan units call themselves groups (matching their display names) and are recorded with unit_kind \"department\"; STS's page calls it both a program and \"our department\", so no conflict there (reviewer). Same question as mit-hst: decide whether unit_kind should follow the unit's own wording."
+  },
+  {
+   "kind": "conflict",
+   "target": "bc-early-childhood-policy (identity)",
+   "detail": "Batch 83f reviewer: the page at the record's website_url describes Boston College's Center for Child and Family Policy; the record's name, Institute of Early Childhood Policy (from the original targets list), never appears there. Settle identity first (rename with the old name as an alias, or correct the URL); the 83f description can then be applied as written (it is in that batch's proposals.jsonl, verdict conflict)."
+  },
+  {
+   "kind": "value_question",
+   "target": "gelsight description (batch 86d)",
+   "detail": "Reviewer accepted the description but found a hidden off-screen casino link right after the cited homepage paragraph (likely planted spam). Held by the applier; re-read the page when it is clean, or use another page on the company's own site."
+  },
+  {
+   "kind": "lead",
+   "target": "mass-general-brigham-biotranslation-laboratory subtype_details.host_organization_id",
+   "detail": "Batch 90 reviewer: the lab's homepage says it is part of a department and center at Brigham and Women's Hospital (with MGB and HMS also named), a statement about the lab; under batch 31's hospital convention the candidate host is brigham-and-womens-hospital. Not proposed tonight."
+  },
+  {
+   "kind": "lead",
+   "target": "mass-general-brigham-cuenca-lab (host and identity)",
+   "detail": "Batch 87m reviewer: the lab's page (the record's website_url, which redirects once on the same site) is on Boston Children's Hospital's website, while the record id carries a mass-general-brigham prefix. Check the lab's host from its own page before any host_organization_id is set."
+  }
+ ]
+}

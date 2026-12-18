@@ -1,0 +1,23 @@
+{
+  "org-careers-beth-israel-deaconess-medical-center": {
+    "title": "Beth Israel Deaconess Medical Center careers page",
+    "url": "https://bidmc.org/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+  },
+  "org-careers-boston-childrens-hospital": {
+    "title": "Boston Children's Hospital careers site",
+    "url": "https://jobs.bostonchildrens.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+  },
+  "org-careers-hebrew-seniorlife": {
+    "title": "Hebrew SeniorLife careers page",
+    "url": "https://www.hebrewseniorlife.org/about-us/careers-hebrew-seniorlife",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+  }
+}

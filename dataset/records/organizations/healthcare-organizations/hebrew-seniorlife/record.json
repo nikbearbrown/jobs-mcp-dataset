@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A provider of senior living communities and senior health care for older adults in the Boston area.",
+    "evidence": [
+      {
+        "source_id": "org-home-hebrew-seniorlife",
+        "locator": "page meta description (name=\"description\" / og:description)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.hebrewseniorlife.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-home-hebrew-seniorlife",
+        "locator": "homepage footer: \"© 2026 Hebrew SeniorLife\" followed by an address ending \"Boston, MA 02131\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -44,16 +54,58 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://www.hebrewseniorlife.org/about-us/careers-hebrew-seniorlife",
+      "scope": "Employer recruiting navigation. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-home-hebrew-seniorlife",
+          "locator": "Link \"Careers\" to https://www.hebrewseniorlife.org/about-us/careers-hebrew-seniorlife (HTTP 200 on 2026-12-18)"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "route_type": "verified_board",
+      "route_url": "https://hebrewseniorlife.wd501.myworkdayjobs.com/HebrewSeniorLifeCareers",
+      "scope": "Job board linked from the employer careers page. Current vacancies not verified.",
+      "ats_provider": "Workday",
+      "board_key": "hebrewseniorlife/HebrewSeniorLifeCareers",
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-careers-hebrew-seniorlife",
+          "locator": "Links \"View Open Positions\" and \"Find Jobs and Apply Today\" to https://hebrewseniorlife.wd501.myworkdayjobs.com/HebrewSeniorLifeCareers; board HTTP 200 on 2026-12-18 with og:title \"Hebrew SeniorLife\" and \"Welcome to Hebrew SeniorLife Careers!\""
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Hebrew SeniorLife, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-hebrew-seniorlife-bequests",
+        "locator": "Sample bequest wording: \"to Hebrew SeniorLife, Inc., a qualified 501(c)(3) charitable organization\" and \"HSL’s Federal Tax ID: 90-0183119\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Organization's own website (formal legal-name statement)",
+      "method": "Legal name as the organization itself writes it in a formal statement (privacy notice, terms of use, bequest or advisor language); where the organization publishes its EIN, the IRS Exempt Organizations BMF NAME for that EIN checked as a cross-check; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -102,14 +154,19 @@
     }
   },
   "founded_on": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "1903",
+    "evidence": [
+      {
+        "source_id": "org-page-hebrew-seniorlife-heritage",
+        "locator": "\"Our Mission and Heritage\" page, \"Hebrew SeniorLife at a Glance\": \"1903 year established\""
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "The organization's own website, or its health system's page about it",
+      "method": "Founding or establishment year as the organization states it, at year precision; where no year is called the founding, the charter or incorporation year (legal creation) is used over an opening date; reopened by a separate reviewer"
     }
   },
   "employee_count": {
@@ -189,19 +246,19 @@
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "recruiting_routes": "populated",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",
     "ownership": "not_researched",
     "business_stage": "not_researched",
-    "founded_on": "not_researched",
+    "founded_on": "populated",
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",

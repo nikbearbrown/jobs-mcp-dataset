@@ -1,0 +1,3987 @@
+{
+  "receipt": "10-occupation-typical-entry-education",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "dfd736e37fab890622f345f2f95c54df72d9848d",
+  "batch": "review/batches/2026-12-18/10-occupation-typical-entry-education",
+  "family": "occupation",
+  "field": "facts.typical_entry_education",
+  "sources": {
+    "bls-ep-table-5-4": {
+      "url": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+      "reuse": "U.S. Bureau of Labor Statistics publication, public domain (https://www.bls.gov/opub/copyright-information.htm); category labels restated with citation. Page last modified September 1, 2026."
+    }
+  },
+  "source_releases": [
+    "Table 5.4 Education and training assignments by detailed occupation, 2025 (page last modified September 1, 2026)"
+  ],
+  "review": "Independent reviewer reopened Table 5.4 in its own browser tab, hash-checked its extract, and re-matched all 495 code/category pairs against the live page. Field now mixes O*NET survey (407 earlier records, onet-31) and BLS assignment (these 495); each value names its method.",
+  "counts": {
+    "proposed": 495,
+    "accepted_and_applied": 495,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "chief-executives",
+      "record_path": "dataset/records/occupations/chief-executives/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-1011 | Chief executives | Bachelor's degree"
+    },
+    {
+      "record_id": "general-and-operations-managers",
+      "record_path": "dataset/records/occupations/general-and-operations-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-1021 | General and operations managers | Bachelor's degree"
+    },
+    {
+      "record_id": "advertising-and-promotions-managers",
+      "record_path": "dataset/records/occupations/advertising-and-promotions-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-2011 | Advertising and promotions managers | Bachelor's degree"
+    },
+    {
+      "record_id": "marketing-managers",
+      "record_path": "dataset/records/occupations/marketing-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-2021 | Marketing managers | Bachelor's degree"
+    },
+    {
+      "record_id": "public-relations-managers",
+      "record_path": "dataset/records/occupations/public-relations-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-2032 | Public relations managers | Bachelor's degree"
+    },
+    {
+      "record_id": "fundraising-managers",
+      "record_path": "dataset/records/occupations/fundraising-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-2033 | Fundraising managers | Bachelor's degree"
+    },
+    {
+      "record_id": "administrative-services-managers",
+      "record_path": "dataset/records/occupations/administrative-services-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-3012 | Administrative services managers | Bachelor's degree"
+    },
+    {
+      "record_id": "computer-and-information-systems-managers",
+      "record_path": "dataset/records/occupations/computer-and-information-systems-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-3021 | Computer and information systems managers | Bachelor's degree"
+    },
+    {
+      "record_id": "industrial-production-managers",
+      "record_path": "dataset/records/occupations/industrial-production-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-3051 | Industrial production managers | Bachelor's degree"
+    },
+    {
+      "record_id": "transportation-storage-and-distribution-managers",
+      "record_path": "dataset/records/occupations/transportation-storage-and-distribution-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-3071 | Transportation, storage, and distribution managers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "farmers-ranchers-and-other-agricultural-managers",
+      "record_path": "dataset/records/occupations/farmers-ranchers-and-other-agricultural-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9013 | Farmers, ranchers, and other agricultural managers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "construction-managers",
+      "record_path": "dataset/records/occupations/construction-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9021 | Construction managers | Bachelor's degree"
+    },
+    {
+      "record_id": "education-and-childcare-administrators-preschool-and-daycare",
+      "record_path": "dataset/records/occupations/education-and-childcare-administrators-preschool-and-daycare/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9031 | Education and childcare administrators, preschool and daycare | Bachelor's degree"
+    },
+    {
+      "record_id": "education-administrators-kindergarten-through-secondary",
+      "record_path": "dataset/records/occupations/education-administrators-kindergarten-through-secondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9032 | Education administrators, kindergarten through secondary | Master's degree"
+    },
+    {
+      "record_id": "education-administrators-postsecondary",
+      "record_path": "dataset/records/occupations/education-administrators-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9033 | Education administrators, postsecondary | Master's degree"
+    },
+    {
+      "record_id": "education-administrators-all-other",
+      "record_path": "dataset/records/occupations/education-administrators-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9039 | Education administrators, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "architectural-and-engineering-managers",
+      "record_path": "dataset/records/occupations/architectural-and-engineering-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9041 | Architectural and engineering managers | Bachelor's degree"
+    },
+    {
+      "record_id": "food-service-managers",
+      "record_path": "dataset/records/occupations/food-service-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9051 | Food service managers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "entertainment-and-recreation-managers-except-gambling",
+      "record_path": "dataset/records/occupations/entertainment-and-recreation-managers-except-gambling/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9072 | Entertainment and recreation managers, except gambling | Bachelor's degree"
+    },
+    {
+      "record_id": "lodging-managers",
+      "record_path": "dataset/records/occupations/lodging-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9081 | Lodging managers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "medical-and-health-services-managers",
+      "record_path": "dataset/records/occupations/medical-and-health-services-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9111 | Medical and health services managers | Bachelor's degree"
+    },
+    {
+      "record_id": "natural-sciences-managers",
+      "record_path": "dataset/records/occupations/natural-sciences-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9121 | Natural sciences managers | Bachelor's degree"
+    },
+    {
+      "record_id": "property-real-estate-and-community-association-managers",
+      "record_path": "dataset/records/occupations/property-real-estate-and-community-association-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9141 | Property, real estate, and community association managers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "funeral-home-managers",
+      "record_path": "dataset/records/occupations/funeral-home-managers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9171 | Funeral home managers | Associate's degree"
+    },
+    {
+      "record_id": "personal-service-managers-all-other",
+      "record_path": "dataset/records/occupations/personal-service-managers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9179 | Personal service managers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "managers-all-other",
+      "record_path": "dataset/records/occupations/managers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 11-9199 | Managers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "agents-and-business-managers-of-artists-performers-and-athletes",
+      "record_path": "dataset/records/occupations/agents-and-business-managers-of-artists-performers-and-athletes/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1011 | Agents and business managers of artists, performers, and athletes | Bachelor's degree"
+    },
+    {
+      "record_id": "insurance-appraisers-auto-damage",
+      "record_path": "dataset/records/occupations/insurance-appraisers-auto-damage/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1032 | Insurance appraisers, auto damage | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "compliance-officers",
+      "record_path": "dataset/records/occupations/compliance-officers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1041 | Compliance officers | Bachelor's degree"
+    },
+    {
+      "record_id": "human-resources-specialists",
+      "record_path": "dataset/records/occupations/human-resources-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1071 | Human resources specialists | Bachelor's degree"
+    },
+    {
+      "record_id": "farm-labor-contractors",
+      "record_path": "dataset/records/occupations/farm-labor-contractors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1074 | Farm labor contractors | No formal educational credential"
+    },
+    {
+      "record_id": "labor-relations-specialists",
+      "record_path": "dataset/records/occupations/labor-relations-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1075 | Labor relations specialists | Bachelor's degree"
+    },
+    {
+      "record_id": "project-management-specialists",
+      "record_path": "dataset/records/occupations/project-management-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1082 | Project management specialists | Bachelor's degree"
+    },
+    {
+      "record_id": "meeting-convention-and-event-planners",
+      "record_path": "dataset/records/occupations/meeting-convention-and-event-planners/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1121 | Meeting, convention, and event planners | Bachelor's degree"
+    },
+    {
+      "record_id": "market-research-analysts-and-marketing-specialists",
+      "record_path": "dataset/records/occupations/market-research-analysts-and-marketing-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1161 | Market research analysts and marketing specialists | Bachelor's degree"
+    },
+    {
+      "record_id": "business-operations-specialists-all-other",
+      "record_path": "dataset/records/occupations/business-operations-specialists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-1199 | Business operations specialists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "accountants-and-auditors",
+      "record_path": "dataset/records/occupations/accountants-and-auditors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2011 | Accountants and auditors | Bachelor's degree"
+    },
+    {
+      "record_id": "financial-and-investment-analysts",
+      "record_path": "dataset/records/occupations/financial-and-investment-analysts/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2051 | Financial and investment analysts | Bachelor's degree"
+    },
+    {
+      "record_id": "financial-risk-specialists",
+      "record_path": "dataset/records/occupations/financial-risk-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2054 | Financial risk specialists | Bachelor's degree"
+    },
+    {
+      "record_id": "credit-counselors",
+      "record_path": "dataset/records/occupations/credit-counselors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2071 | Credit counselors | Bachelor's degree"
+    },
+    {
+      "record_id": "tax-examiners-and-collectors-and-revenue-agents",
+      "record_path": "dataset/records/occupations/tax-examiners-and-collectors-and-revenue-agents/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2081 | Tax examiners and collectors, and revenue agents | Bachelor's degree"
+    },
+    {
+      "record_id": "tax-preparers",
+      "record_path": "dataset/records/occupations/tax-preparers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2082 | Tax preparers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "financial-specialists-all-other",
+      "record_path": "dataset/records/occupations/financial-specialists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 13-2099 | Financial specialists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "computer-systems-analysts",
+      "record_path": "dataset/records/occupations/computer-systems-analysts/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1211 | Computer systems analysts | Bachelor's degree"
+    },
+    {
+      "record_id": "computer-and-information-research-scientists",
+      "record_path": "dataset/records/occupations/computer-and-information-research-scientists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1221 | Computer and information research scientists | Master's degree"
+    },
+    {
+      "record_id": "computer-network-support-specialists",
+      "record_path": "dataset/records/occupations/computer-network-support-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1231 | Computer network support specialists | Associate's degree"
+    },
+    {
+      "record_id": "computer-user-support-specialists",
+      "record_path": "dataset/records/occupations/computer-user-support-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1232 | Computer user support specialists | Some college, no degree"
+    },
+    {
+      "record_id": "network-and-computer-systems-administrators",
+      "record_path": "dataset/records/occupations/network-and-computer-systems-administrators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1244 | Network and computer systems administrators | Bachelor's degree"
+    },
+    {
+      "record_id": "software-quality-assurance-analysts-and-testers",
+      "record_path": "dataset/records/occupations/software-quality-assurance-analysts-and-testers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1253 | Software quality assurance analysts and testers | Bachelor's degree"
+    },
+    {
+      "record_id": "web-developers",
+      "record_path": "dataset/records/occupations/web-developers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1254 | Web developers | Bachelor's degree"
+    },
+    {
+      "record_id": "web-and-digital-interface-designers",
+      "record_path": "dataset/records/occupations/web-and-digital-interface-designers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1255 | Web and digital interface designers | Bachelor's degree"
+    },
+    {
+      "record_id": "computer-occupations-all-other",
+      "record_path": "dataset/records/occupations/computer-occupations-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-1299 | Computer occupations, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "actuaries",
+      "record_path": "dataset/records/occupations/actuaries/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-2011 | Actuaries | Bachelor's degree"
+    },
+    {
+      "record_id": "mathematicians",
+      "record_path": "dataset/records/occupations/mathematicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-2021 | Mathematicians | Master's degree"
+    },
+    {
+      "record_id": "operations-research-analysts",
+      "record_path": "dataset/records/occupations/operations-research-analysts/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-2031 | Operations research analysts | Bachelor's degree"
+    },
+    {
+      "record_id": "data-scientists",
+      "record_path": "dataset/records/occupations/data-scientists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-2051 | Data scientists | Bachelor's degree"
+    },
+    {
+      "record_id": "mathematical-science-occupations-all-other",
+      "record_path": "dataset/records/occupations/mathematical-science-occupations-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 15-2099 | Mathematical science occupations, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "architects-except-landscape-and-naval",
+      "record_path": "dataset/records/occupations/architects-except-landscape-and-naval/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-1011 | Architects, except landscape and naval | Bachelor's degree"
+    },
+    {
+      "record_id": "cartographers-and-photogrammetrists",
+      "record_path": "dataset/records/occupations/cartographers-and-photogrammetrists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-1021 | Cartographers and photogrammetrists | Bachelor's degree"
+    },
+    {
+      "record_id": "surveyors",
+      "record_path": "dataset/records/occupations/surveyors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-1022 | Surveyors | Bachelor's degree"
+    },
+    {
+      "record_id": "aerospace-engineers",
+      "record_path": "dataset/records/occupations/aerospace-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-2011 | Aerospace engineers | Bachelor's degree"
+    },
+    {
+      "record_id": "bioengineers-and-biomedical-engineers",
+      "record_path": "dataset/records/occupations/bioengineers-and-biomedical-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-2031 | Bioengineers and biomedical engineers | Bachelor's degree"
+    },
+    {
+      "record_id": "computer-hardware-engineers",
+      "record_path": "dataset/records/occupations/computer-hardware-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-2061 | Computer hardware engineers | Bachelor's degree"
+    },
+    {
+      "record_id": "health-and-safety-engineers-except-mining-safety-engineers-and-inspectors",
+      "record_path": "dataset/records/occupations/health-and-safety-engineers-except-mining-safety-engineers-and-inspectors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-2111 | Health and safety engineers, except mining safety engineers and inspectors | Bachelor's degree"
+    },
+    {
+      "record_id": "petroleum-engineers",
+      "record_path": "dataset/records/occupations/petroleum-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-2171 | Petroleum engineers | Bachelor's degree"
+    },
+    {
+      "record_id": "engineers-all-other",
+      "record_path": "dataset/records/occupations/engineers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-2199 | Engineers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "architectural-and-civil-drafters",
+      "record_path": "dataset/records/occupations/architectural-and-civil-drafters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3011 | Architectural and civil drafters | Associate's degree"
+    },
+    {
+      "record_id": "electrical-and-electronics-drafters",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-drafters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3012 | Electrical and electronics drafters | Associate's degree"
+    },
+    {
+      "record_id": "mechanical-drafters",
+      "record_path": "dataset/records/occupations/mechanical-drafters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3013 | Mechanical drafters | Associate's degree"
+    },
+    {
+      "record_id": "drafters-all-other",
+      "record_path": "dataset/records/occupations/drafters-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3019 | Drafters, all other | Associate's degree"
+    },
+    {
+      "record_id": "aerospace-engineering-and-operations-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/aerospace-engineering-and-operations-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3021 | Aerospace engineering and operations technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "civil-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/civil-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3022 | Civil engineering technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "electrical-and-electronic-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/electrical-and-electronic-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3023 | Electrical and electronic engineering technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "electro-mechanical-and-mechatronics-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/electro-mechanical-and-mechatronics-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3024 | Electro-mechanical and mechatronics technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "industrial-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/industrial-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3026 | Industrial engineering technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "mechanical-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/mechanical-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3027 | Mechanical engineering technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "calibration-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/calibration-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3028 | Calibration technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "engineering-technologists-and-technicians-except-drafters-all-other",
+      "record_path": "dataset/records/occupations/engineering-technologists-and-technicians-except-drafters-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3029 | Engineering technologists and technicians, except drafters, all other | Associate's degree"
+    },
+    {
+      "record_id": "surveying-and-mapping-technicians",
+      "record_path": "dataset/records/occupations/surveying-and-mapping-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 17-3031 | Surveying and mapping technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "animal-scientists",
+      "record_path": "dataset/records/occupations/animal-scientists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1011 | Animal scientists | Bachelor's degree"
+    },
+    {
+      "record_id": "soil-and-plant-scientists",
+      "record_path": "dataset/records/occupations/soil-and-plant-scientists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1013 | Soil and plant scientists | Bachelor's degree"
+    },
+    {
+      "record_id": "biochemists-and-biophysicists",
+      "record_path": "dataset/records/occupations/biochemists-and-biophysicists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1021 | Biochemists and biophysicists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "zoologists-and-wildlife-biologists",
+      "record_path": "dataset/records/occupations/zoologists-and-wildlife-biologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1023 | Zoologists and wildlife biologists | Bachelor's degree"
+    },
+    {
+      "record_id": "biological-scientists-all-other",
+      "record_path": "dataset/records/occupations/biological-scientists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1029 | Biological scientists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "foresters",
+      "record_path": "dataset/records/occupations/foresters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1032 | Foresters | Bachelor's degree"
+    },
+    {
+      "record_id": "medical-scientists-except-epidemiologists",
+      "record_path": "dataset/records/occupations/medical-scientists-except-epidemiologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1042 | Medical scientists, except epidemiologists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "life-scientists-all-other",
+      "record_path": "dataset/records/occupations/life-scientists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-1099 | Life scientists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "physicists",
+      "record_path": "dataset/records/occupations/physicists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-2012 | Physicists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "environmental-scientists-and-specialists-including-health",
+      "record_path": "dataset/records/occupations/environmental-scientists-and-specialists-including-health/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-2041 | Environmental scientists and specialists, including health | Bachelor's degree"
+    },
+    {
+      "record_id": "geoscientists-except-hydrologists-and-geographers",
+      "record_path": "dataset/records/occupations/geoscientists-except-hydrologists-and-geographers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-2042 | Geoscientists, except hydrologists and geographers | Bachelor's degree"
+    },
+    {
+      "record_id": "hydrologists",
+      "record_path": "dataset/records/occupations/hydrologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-2043 | Hydrologists | Bachelor's degree"
+    },
+    {
+      "record_id": "physical-scientists-all-other",
+      "record_path": "dataset/records/occupations/physical-scientists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-2099 | Physical scientists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "economists",
+      "record_path": "dataset/records/occupations/economists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3011 | Economists | Master's degree"
+    },
+    {
+      "record_id": "survey-researchers",
+      "record_path": "dataset/records/occupations/survey-researchers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3022 | Survey researchers | Master's degree"
+    },
+    {
+      "record_id": "clinical-and-counseling-psychologists",
+      "record_path": "dataset/records/occupations/clinical-and-counseling-psychologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3033 | Clinical and counseling psychologists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "psychologists-all-other",
+      "record_path": "dataset/records/occupations/psychologists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3039 | Psychologists, all other | Master's degree"
+    },
+    {
+      "record_id": "sociologists",
+      "record_path": "dataset/records/occupations/sociologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3041 | Sociologists | Master's degree"
+    },
+    {
+      "record_id": "anthropologists-and-archeologists",
+      "record_path": "dataset/records/occupations/anthropologists-and-archeologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3091 | Anthropologists and archeologists | Master's degree"
+    },
+    {
+      "record_id": "geographers",
+      "record_path": "dataset/records/occupations/geographers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3092 | Geographers | Bachelor's degree"
+    },
+    {
+      "record_id": "social-scientists-and-related-workers-all-other",
+      "record_path": "dataset/records/occupations/social-scientists-and-related-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-3099 | Social scientists and related workers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "agricultural-technicians",
+      "record_path": "dataset/records/occupations/agricultural-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4012 | Agricultural technicians | Associate's degree"
+    },
+    {
+      "record_id": "food-science-technicians",
+      "record_path": "dataset/records/occupations/food-science-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4013 | Food science technicians | Associate's degree"
+    },
+    {
+      "record_id": "biological-technicians",
+      "record_path": "dataset/records/occupations/biological-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4021 | Biological technicians | Bachelor's degree"
+    },
+    {
+      "record_id": "chemical-technicians",
+      "record_path": "dataset/records/occupations/chemical-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4031 | Chemical technicians | Associate's degree"
+    },
+    {
+      "record_id": "geological-technicians-except-hydrologic-technicians",
+      "record_path": "dataset/records/occupations/geological-technicians-except-hydrologic-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4043 | Geological technicians, except hydrologic technicians | Associate's degree"
+    },
+    {
+      "record_id": "hydrologic-technicians",
+      "record_path": "dataset/records/occupations/hydrologic-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4044 | Hydrologic technicians | Associate's degree"
+    },
+    {
+      "record_id": "nuclear-technicians",
+      "record_path": "dataset/records/occupations/nuclear-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4051 | Nuclear technicians | Associate's degree"
+    },
+    {
+      "record_id": "forest-and-conservation-technicians",
+      "record_path": "dataset/records/occupations/forest-and-conservation-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4071 | Forest and conservation technicians | Associate's degree"
+    },
+    {
+      "record_id": "forensic-science-technicians",
+      "record_path": "dataset/records/occupations/forensic-science-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4092 | Forensic science technicians | Bachelor's degree"
+    },
+    {
+      "record_id": "life-physical-and-social-science-technicians-all-other",
+      "record_path": "dataset/records/occupations/life-physical-and-social-science-technicians-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-4099 | Life, physical, and social science technicians, all other | Associate's degree"
+    },
+    {
+      "record_id": "occupational-health-and-safety-technicians",
+      "record_path": "dataset/records/occupations/occupational-health-and-safety-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 19-5012 | Occupational health and safety technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "educational-guidance-and-career-counselors-and-advisors",
+      "record_path": "dataset/records/occupations/educational-guidance-and-career-counselors-and-advisors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1012 | Educational, guidance, and career counselors and advisors | Master's degree"
+    },
+    {
+      "record_id": "marriage-and-family-therapists",
+      "record_path": "dataset/records/occupations/marriage-and-family-therapists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1013 | Marriage and family therapists | Master's degree"
+    },
+    {
+      "record_id": "rehabilitation-counselors",
+      "record_path": "dataset/records/occupations/rehabilitation-counselors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1015 | Rehabilitation counselors | Master's degree"
+    },
+    {
+      "record_id": "counselors-all-other",
+      "record_path": "dataset/records/occupations/counselors-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1019 | Counselors, all other | Master's degree"
+    },
+    {
+      "record_id": "social-workers-all-other",
+      "record_path": "dataset/records/occupations/social-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1029 | Social workers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "social-and-human-service-assistants",
+      "record_path": "dataset/records/occupations/social-and-human-service-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1093 | Social and human service assistants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "community-health-workers",
+      "record_path": "dataset/records/occupations/community-health-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1094 | Community health workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "community-and-social-service-specialists-all-other",
+      "record_path": "dataset/records/occupations/community-and-social-service-specialists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-1099 | Community and social service specialists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "clergy",
+      "record_path": "dataset/records/occupations/clergy/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-2011 | Clergy | Bachelor's degree"
+    },
+    {
+      "record_id": "religious-workers-all-other",
+      "record_path": "dataset/records/occupations/religious-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 21-2099 | Religious workers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "judicial-law-clerks",
+      "record_path": "dataset/records/occupations/judicial-law-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 23-1012 | Judicial law clerks | Doctoral or professional degree"
+    },
+    {
+      "record_id": "administrative-law-judges-adjudicators-and-hearing-officers",
+      "record_path": "dataset/records/occupations/administrative-law-judges-adjudicators-and-hearing-officers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 23-1021 | Administrative law judges, adjudicators, and hearing officers | Doctoral or professional degree"
+    },
+    {
+      "record_id": "arbitrators-mediators-and-conciliators",
+      "record_path": "dataset/records/occupations/arbitrators-mediators-and-conciliators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 23-1022 | Arbitrators, mediators, and conciliators | Bachelor's degree"
+    },
+    {
+      "record_id": "paralegals-and-legal-assistants",
+      "record_path": "dataset/records/occupations/paralegals-and-legal-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 23-2011 | Paralegals and legal assistants | Associate's degree"
+    },
+    {
+      "record_id": "legal-support-workers-all-other",
+      "record_path": "dataset/records/occupations/legal-support-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 23-2099 | Legal support workers, all other | Associate's degree"
+    },
+    {
+      "record_id": "computer-science-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/computer-science-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1021 | Computer science teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "mathematical-science-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/mathematical-science-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1022 | Mathematical science teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "architecture-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/architecture-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1031 | Architecture teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "engineering-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/engineering-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1032 | Engineering teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "biological-science-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/biological-science-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1042 | Biological science teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "forestry-and-conservation-science-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/forestry-and-conservation-science-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1043 | Forestry and conservation science teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "atmospheric-earth-marine-and-space-sciences-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1051 | Atmospheric, earth, marine, and space sciences teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "chemistry-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/chemistry-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1052 | Chemistry teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "social-sciences-teachers-postsecondary-all-other",
+      "record_path": "dataset/records/occupations/social-sciences-teachers-postsecondary-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1069 | Social sciences teachers, postsecondary, all other | Doctoral or professional degree"
+    },
+    {
+      "record_id": "health-specialties-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/health-specialties-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1071 | Health specialties teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "criminal-justice-and-law-enforcement-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/criminal-justice-and-law-enforcement-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1111 | Criminal justice and law enforcement teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "law-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/law-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1112 | Law teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "history-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/history-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1125 | History teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "family-and-consumer-sciences-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/family-and-consumer-sciences-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1192 | Family and consumer sciences teachers, postsecondary | Doctoral or professional degree"
+    },
+    {
+      "record_id": "career-technical-education-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/career-technical-education-teachers-postsecondary/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1194 | Career/technical education teachers, postsecondary | Bachelor's degree"
+    },
+    {
+      "record_id": "postsecondary-teachers-all-other",
+      "record_path": "dataset/records/occupations/postsecondary-teachers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-1199 | Postsecondary teachers, all other | Doctoral or professional degree"
+    },
+    {
+      "record_id": "preschool-teachers-except-special-education",
+      "record_path": "dataset/records/occupations/preschool-teachers-except-special-education/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-2011 | Preschool teachers, except special education | Associate's degree"
+    },
+    {
+      "record_id": "career-technical-education-teachers-middle-school",
+      "record_path": "dataset/records/occupations/career-technical-education-teachers-middle-school/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-2023 | Career/technical education teachers, middle school | Bachelor's degree"
+    },
+    {
+      "record_id": "career-technical-education-teachers-secondary-school",
+      "record_path": "dataset/records/occupations/career-technical-education-teachers-secondary-school/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-2032 | Career/technical education teachers, secondary school | Bachelor's degree"
+    },
+    {
+      "record_id": "special-education-teachers-preschool",
+      "record_path": "dataset/records/occupations/special-education-teachers-preschool/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-2051 | Special education teachers, preschool | Bachelor's degree"
+    },
+    {
+      "record_id": "special-education-teachers-secondary-school",
+      "record_path": "dataset/records/occupations/special-education-teachers-secondary-school/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-2058 | Special education teachers, secondary school | Bachelor's degree"
+    },
+    {
+      "record_id": "special-education-teachers-all-other",
+      "record_path": "dataset/records/occupations/special-education-teachers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-2059 | Special education teachers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors",
+      "record_path": "dataset/records/occupations/adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-3011 | Adult basic education, adult secondary education, and english as a second language instructors | Bachelor's degree"
+    },
+    {
+      "record_id": "self-enrichment-teachers",
+      "record_path": "dataset/records/occupations/self-enrichment-teachers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-3021 | Self-enrichment teachers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "substitute-teachers-short-term",
+      "record_path": "dataset/records/occupations/substitute-teachers-short-term/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-3031 | Substitute teachers, short-term | Bachelor's degree"
+    },
+    {
+      "record_id": "tutors",
+      "record_path": "dataset/records/occupations/tutors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-3041 | Tutors | Some college, no degree"
+    },
+    {
+      "record_id": "teachers-and-instructors-all-other",
+      "record_path": "dataset/records/occupations/teachers-and-instructors-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-3099 | Teachers and instructors, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "curators",
+      "record_path": "dataset/records/occupations/curators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-4012 | Curators | Master's degree"
+    },
+    {
+      "record_id": "museum-technicians-and-conservators",
+      "record_path": "dataset/records/occupations/museum-technicians-and-conservators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-4013 | Museum technicians and conservators | Bachelor's degree"
+    },
+    {
+      "record_id": "librarians-and-media-collections-specialists",
+      "record_path": "dataset/records/occupations/librarians-and-media-collections-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-4022 | Librarians and media collections specialists | Master's degree"
+    },
+    {
+      "record_id": "library-technicians",
+      "record_path": "dataset/records/occupations/library-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-4031 | Library technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "educational-instruction-and-library-workers-all-other",
+      "record_path": "dataset/records/occupations/educational-instruction-and-library-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 25-9099 | Educational instruction and library workers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "craft-artists",
+      "record_path": "dataset/records/occupations/craft-artists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1012 | Craft artists | No formal educational credential"
+    },
+    {
+      "record_id": "fine-artists-including-painters-sculptors-and-illustrators",
+      "record_path": "dataset/records/occupations/fine-artists-including-painters-sculptors-and-illustrators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1013 | Fine artists, including painters, sculptors, and illustrators | Bachelor's degree"
+    },
+    {
+      "record_id": "special-effects-artists-and-animators",
+      "record_path": "dataset/records/occupations/special-effects-artists-and-animators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1014 | Special effects artists and animators | Bachelor's degree"
+    },
+    {
+      "record_id": "artists-and-related-workers-all-other",
+      "record_path": "dataset/records/occupations/artists-and-related-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1019 | Artists and related workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "floral-designers",
+      "record_path": "dataset/records/occupations/floral-designers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1023 | Floral designers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "merchandise-displayers-and-window-trimmers",
+      "record_path": "dataset/records/occupations/merchandise-displayers-and-window-trimmers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1026 | Merchandise displayers and window trimmers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "set-and-exhibit-designers",
+      "record_path": "dataset/records/occupations/set-and-exhibit-designers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1027 | Set and exhibit designers | Bachelor's degree"
+    },
+    {
+      "record_id": "designers-all-other",
+      "record_path": "dataset/records/occupations/designers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-1029 | Designers, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "actors",
+      "record_path": "dataset/records/occupations/actors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2011 | Actors | Some college, no degree"
+    },
+    {
+      "record_id": "athletes-and-sports-competitors",
+      "record_path": "dataset/records/occupations/athletes-and-sports-competitors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2021 | Athletes and sports competitors | No formal educational credential"
+    },
+    {
+      "record_id": "coaches-and-scouts",
+      "record_path": "dataset/records/occupations/coaches-and-scouts/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2022 | Coaches and scouts | Bachelor's degree"
+    },
+    {
+      "record_id": "umpires-referees-and-other-sports-officials",
+      "record_path": "dataset/records/occupations/umpires-referees-and-other-sports-officials/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2023 | Umpires, referees, and other sports officials | High school diploma or equivalent"
+    },
+    {
+      "record_id": "dancers",
+      "record_path": "dataset/records/occupations/dancers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2031 | Dancers | No formal educational credential"
+    },
+    {
+      "record_id": "choreographers",
+      "record_path": "dataset/records/occupations/choreographers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2032 | Choreographers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "music-directors-and-composers",
+      "record_path": "dataset/records/occupations/music-directors-and-composers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2041 | Music directors and composers | Bachelor's degree"
+    },
+    {
+      "record_id": "musicians-and-singers",
+      "record_path": "dataset/records/occupations/musicians-and-singers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2042 | Musicians and singers | No formal educational credential"
+    },
+    {
+      "record_id": "disc-jockeys-except-radio",
+      "record_path": "dataset/records/occupations/disc-jockeys-except-radio/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2091 | Disc jockeys, except radio | High school diploma or equivalent"
+    },
+    {
+      "record_id": "entertainers-and-performers-sports-and-related-workers-all-other",
+      "record_path": "dataset/records/occupations/entertainers-and-performers-sports-and-related-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-2099 | Entertainers and performers, sports and related workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "broadcast-announcers-and-radio-disc-jockeys",
+      "record_path": "dataset/records/occupations/broadcast-announcers-and-radio-disc-jockeys/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3011 | Broadcast announcers and radio disc jockeys | Bachelor's degree"
+    },
+    {
+      "record_id": "news-analysts-reporters-and-journalists",
+      "record_path": "dataset/records/occupations/news-analysts-reporters-and-journalists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3023 | News analysts, reporters, and journalists | Bachelor's degree"
+    },
+    {
+      "record_id": "editors",
+      "record_path": "dataset/records/occupations/editors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3041 | Editors | Bachelor's degree"
+    },
+    {
+      "record_id": "technical-writers",
+      "record_path": "dataset/records/occupations/technical-writers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3042 | Technical writers | Bachelor's degree"
+    },
+    {
+      "record_id": "writers-and-authors",
+      "record_path": "dataset/records/occupations/writers-and-authors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3043 | Writers and authors | Bachelor's degree"
+    },
+    {
+      "record_id": "court-reporters-and-simultaneous-captioners",
+      "record_path": "dataset/records/occupations/court-reporters-and-simultaneous-captioners/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3092 | Court reporters and simultaneous captioners | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "media-and-communication-workers-all-other",
+      "record_path": "dataset/records/occupations/media-and-communication-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-3099 | Media and communication workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "audio-and-video-technicians",
+      "record_path": "dataset/records/occupations/audio-and-video-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-4011 | Audio and video technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "broadcast-technicians",
+      "record_path": "dataset/records/occupations/broadcast-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-4012 | Broadcast technicians | Associate's degree"
+    },
+    {
+      "record_id": "sound-engineering-technicians",
+      "record_path": "dataset/records/occupations/sound-engineering-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-4014 | Sound engineering technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "lighting-technicians",
+      "record_path": "dataset/records/occupations/lighting-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-4015 | Lighting technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "photographers",
+      "record_path": "dataset/records/occupations/photographers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-4021 | Photographers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "media-and-communication-equipment-workers-all-other",
+      "record_path": "dataset/records/occupations/media-and-communication-equipment-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 27-4099 | Media and communication equipment workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "dentists-all-other-specialists",
+      "record_path": "dataset/records/occupations/dentists-all-other-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1029 | Dentists, all other specialists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "physical-therapists",
+      "record_path": "dataset/records/occupations/physical-therapists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1123 | Physical therapists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "respiratory-therapists",
+      "record_path": "dataset/records/occupations/respiratory-therapists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1126 | Respiratory therapists | Associate's degree"
+    },
+    {
+      "record_id": "exercise-physiologists",
+      "record_path": "dataset/records/occupations/exercise-physiologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1128 | Exercise physiologists | Bachelor's degree"
+    },
+    {
+      "record_id": "therapists-all-other",
+      "record_path": "dataset/records/occupations/therapists-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1129 | Therapists, all other | Bachelor's degree"
+    },
+    {
+      "record_id": "registered-nurses",
+      "record_path": "dataset/records/occupations/registered-nurses/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1141 | Registered nurses | Bachelor's degree"
+    },
+    {
+      "record_id": "cardiologists",
+      "record_path": "dataset/records/occupations/cardiologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1212 | Cardiologists | Doctoral or professional degree"
+    },
+    {
+      "record_id": "family-medicine-physicians",
+      "record_path": "dataset/records/occupations/family-medicine-physicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1215 | Family medicine physicians | Doctoral or professional degree"
+    },
+    {
+      "record_id": "physicians-all-other",
+      "record_path": "dataset/records/occupations/physicians-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1229 | Physicians, all other | Doctoral or professional degree"
+    },
+    {
+      "record_id": "ophthalmologists-except-pediatric",
+      "record_path": "dataset/records/occupations/ophthalmologists-except-pediatric/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1241 | Ophthalmologists, except pediatric | Doctoral or professional degree"
+    },
+    {
+      "record_id": "orthopedic-surgeons-except-pediatric",
+      "record_path": "dataset/records/occupations/orthopedic-surgeons-except-pediatric/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1242 | Orthopedic surgeons, except pediatric | Doctoral or professional degree"
+    },
+    {
+      "record_id": "pediatric-surgeons",
+      "record_path": "dataset/records/occupations/pediatric-surgeons/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1243 | Pediatric surgeons | Doctoral or professional degree"
+    },
+    {
+      "record_id": "surgeons-all-other",
+      "record_path": "dataset/records/occupations/surgeons-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1249 | Surgeons, all other | Doctoral or professional degree"
+    },
+    {
+      "record_id": "healthcare-diagnosing-or-treating-practitioners-all-other",
+      "record_path": "dataset/records/occupations/healthcare-diagnosing-or-treating-practitioners-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-1299 | Healthcare diagnosing or treating practitioners, all other | Master's degree"
+    },
+    {
+      "record_id": "diagnostic-medical-sonographers",
+      "record_path": "dataset/records/occupations/diagnostic-medical-sonographers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2032 | Diagnostic medical sonographers | Associate's degree"
+    },
+    {
+      "record_id": "radiologic-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/radiologic-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2034 | Radiologic technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "medical-dosimetrists",
+      "record_path": "dataset/records/occupations/medical-dosimetrists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2036 | Medical dosimetrists | Bachelor's degree"
+    },
+    {
+      "record_id": "emergency-medical-technicians",
+      "record_path": "dataset/records/occupations/emergency-medical-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2042 | Emergency medical technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "paramedics",
+      "record_path": "dataset/records/occupations/paramedics/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2043 | Paramedics | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "dietetic-technicians",
+      "record_path": "dataset/records/occupations/dietetic-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2051 | Dietetic technicians | Associate's degree"
+    },
+    {
+      "record_id": "pharmacy-technicians",
+      "record_path": "dataset/records/occupations/pharmacy-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2052 | Pharmacy technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "psychiatric-technicians",
+      "record_path": "dataset/records/occupations/psychiatric-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2053 | Psychiatric technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "surgical-technologists",
+      "record_path": "dataset/records/occupations/surgical-technologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2055 | Surgical technologists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "veterinary-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/veterinary-technologists-and-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2056 | Veterinary technologists and technicians | Associate's degree"
+    },
+    {
+      "record_id": "licensed-practical-and-licensed-vocational-nurses",
+      "record_path": "dataset/records/occupations/licensed-practical-and-licensed-vocational-nurses/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2061 | Licensed practical and licensed vocational nurses | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "medical-records-specialists",
+      "record_path": "dataset/records/occupations/medical-records-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2072 | Medical records specialists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "opticians-dispensing",
+      "record_path": "dataset/records/occupations/opticians-dispensing/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2081 | Opticians, dispensing | High school diploma or equivalent"
+    },
+    {
+      "record_id": "hearing-aid-specialists",
+      "record_path": "dataset/records/occupations/hearing-aid-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2092 | Hearing aid specialists | High school diploma or equivalent"
+    },
+    {
+      "record_id": "health-technologists-and-technicians-all-other",
+      "record_path": "dataset/records/occupations/health-technologists-and-technicians-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-2099 | Health technologists and technicians, all other | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "health-information-technologists-and-medical-registrars",
+      "record_path": "dataset/records/occupations/health-information-technologists-and-medical-registrars/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-9021 | Health information technologists and medical registrars | Associate's degree"
+    },
+    {
+      "record_id": "surgical-assistants",
+      "record_path": "dataset/records/occupations/surgical-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-9093 | Surgical assistants | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "healthcare-practitioners-and-technical-workers-all-other",
+      "record_path": "dataset/records/occupations/healthcare-practitioners-and-technical-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 29-9099 | Healthcare practitioners and technical workers, all other | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "nursing-assistants",
+      "record_path": "dataset/records/occupations/nursing-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-1131 | Nursing assistants | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "psychiatric-aides",
+      "record_path": "dataset/records/occupations/psychiatric-aides/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-1133 | Psychiatric aides | High school diploma or equivalent"
+    },
+    {
+      "record_id": "occupational-therapy-aides",
+      "record_path": "dataset/records/occupations/occupational-therapy-aides/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-2012 | Occupational therapy aides | High school diploma or equivalent"
+    },
+    {
+      "record_id": "physical-therapist-aides",
+      "record_path": "dataset/records/occupations/physical-therapist-aides/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-2022 | Physical therapist aides | High school diploma or equivalent"
+    },
+    {
+      "record_id": "massage-therapists",
+      "record_path": "dataset/records/occupations/massage-therapists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9011 | Massage therapists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "dental-assistants",
+      "record_path": "dataset/records/occupations/dental-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9091 | Dental assistants | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "medical-assistants",
+      "record_path": "dataset/records/occupations/medical-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9092 | Medical assistants | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "medical-equipment-preparers",
+      "record_path": "dataset/records/occupations/medical-equipment-preparers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9093 | Medical equipment preparers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "medical-transcriptionists",
+      "record_path": "dataset/records/occupations/medical-transcriptionists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9094 | Medical transcriptionists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "pharmacy-aides",
+      "record_path": "dataset/records/occupations/pharmacy-aides/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9095 | Pharmacy aides | High school diploma or equivalent"
+    },
+    {
+      "record_id": "phlebotomists",
+      "record_path": "dataset/records/occupations/phlebotomists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9097 | Phlebotomists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "healthcare-support-workers-all-other",
+      "record_path": "dataset/records/occupations/healthcare-support-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 31-9099 | Healthcare support workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-firefighting-and-prevention-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-firefighting-and-prevention-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-1021 | First-line supervisors of firefighting and prevention workers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "first-line-supervisors-of-security-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-security-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-1091 | First-line supervisors of security workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-protective-service-workers-all-other",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-protective-service-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-1099 | First-line supervisors of protective service workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "firefighters",
+      "record_path": "dataset/records/occupations/firefighters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-2011 | Firefighters | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "fire-inspectors-and-investigators",
+      "record_path": "dataset/records/occupations/fire-inspectors-and-investigators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-2021 | Fire inspectors and investigators | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "forest-fire-inspectors-and-prevention-specialists",
+      "record_path": "dataset/records/occupations/forest-fire-inspectors-and-prevention-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-2022 | Forest fire inspectors and prevention specialists | High school diploma or equivalent"
+    },
+    {
+      "record_id": "bailiffs",
+      "record_path": "dataset/records/occupations/bailiffs/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-3011 | Bailiffs | High school diploma or equivalent"
+    },
+    {
+      "record_id": "detectives-and-criminal-investigators",
+      "record_path": "dataset/records/occupations/detectives-and-criminal-investigators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-3021 | Detectives and criminal investigators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "fish-and-game-wardens",
+      "record_path": "dataset/records/occupations/fish-and-game-wardens/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-3031 | Fish and game wardens | Bachelor's degree"
+    },
+    {
+      "record_id": "parking-enforcement-workers",
+      "record_path": "dataset/records/occupations/parking-enforcement-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-3041 | Parking enforcement workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "police-and-sheriff-s-patrol-officers",
+      "record_path": "dataset/records/occupations/police-and-sheriff-s-patrol-officers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-3051 | Police and sheriff's patrol officers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "transit-and-railroad-police",
+      "record_path": "dataset/records/occupations/transit-and-railroad-police/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-3052 | Transit and railroad police | High school diploma or equivalent"
+    },
+    {
+      "record_id": "private-detectives-and-investigators",
+      "record_path": "dataset/records/occupations/private-detectives-and-investigators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-9021 | Private detectives and investigators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "lifeguards-ski-patrol-and-other-recreational-protective-service-workers",
+      "record_path": "dataset/records/occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-9092 | Lifeguards, ski patrol, and other recreational protective service workers | No formal educational credential"
+    },
+    {
+      "record_id": "school-bus-monitors",
+      "record_path": "dataset/records/occupations/school-bus-monitors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-9094 | School bus monitors | High school diploma or equivalent"
+    },
+    {
+      "record_id": "protective-service-workers-all-other",
+      "record_path": "dataset/records/occupations/protective-service-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 33-9099 | Protective service workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "cooks-fast-food",
+      "record_path": "dataset/records/occupations/cooks-fast-food/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-2011 | Cooks, fast food | No formal educational credential"
+    },
+    {
+      "record_id": "cooks-private-household",
+      "record_path": "dataset/records/occupations/cooks-private-household/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-2013 | Cooks, private household | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "cooks-restaurant",
+      "record_path": "dataset/records/occupations/cooks-restaurant/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-2014 | Cooks, restaurant | No formal educational credential"
+    },
+    {
+      "record_id": "cooks-all-other",
+      "record_path": "dataset/records/occupations/cooks-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-2019 | Cooks, all other | No formal educational credential"
+    },
+    {
+      "record_id": "food-preparation-workers",
+      "record_path": "dataset/records/occupations/food-preparation-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-2021 | Food preparation workers | No formal educational credential"
+    },
+    {
+      "record_id": "bartenders",
+      "record_path": "dataset/records/occupations/bartenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-3011 | Bartenders | No formal educational credential"
+    },
+    {
+      "record_id": "food-servers-nonrestaurant",
+      "record_path": "dataset/records/occupations/food-servers-nonrestaurant/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-3041 | Food servers, nonrestaurant | No formal educational credential"
+    },
+    {
+      "record_id": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop",
+      "record_path": "dataset/records/occupations/hosts-and-hostesses-restaurant-lounge-and-coffee-shop/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-9031 | Hosts and hostesses, restaurant, lounge, and coffee shop | No formal educational credential"
+    },
+    {
+      "record_id": "food-preparation-and-serving-related-workers-all-other",
+      "record_path": "dataset/records/occupations/food-preparation-and-serving-related-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 35-9099 | Food preparation and serving related workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "first-line-supervisors-of-housekeeping-and-janitorial-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-housekeeping-and-janitorial-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-1011 | First-line supervisors of housekeeping and janitorial workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-1012 | First-line supervisors of landscaping, lawn service, and groundskeeping workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
+      "record_path": "dataset/records/occupations/janitors-and-cleaners-except-maids-and-housekeeping-cleaners/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-2011 | Janitors and cleaners, except maids and housekeeping cleaners | No formal educational credential"
+    },
+    {
+      "record_id": "maids-and-housekeeping-cleaners",
+      "record_path": "dataset/records/occupations/maids-and-housekeeping-cleaners/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-2012 | Maids and housekeeping cleaners | No formal educational credential"
+    },
+    {
+      "record_id": "building-cleaning-workers-all-other",
+      "record_path": "dataset/records/occupations/building-cleaning-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-2019 | Building cleaning workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "pest-control-workers",
+      "record_path": "dataset/records/occupations/pest-control-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-2021 | Pest control workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "landscaping-and-groundskeeping-workers",
+      "record_path": "dataset/records/occupations/landscaping-and-groundskeeping-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-3011 | Landscaping and groundskeeping workers | No formal educational credential"
+    },
+    {
+      "record_id": "pesticide-handlers-sprayers-and-applicators-vegetation",
+      "record_path": "dataset/records/occupations/pesticide-handlers-sprayers-and-applicators-vegetation/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-3012 | Pesticide handlers, sprayers, and applicators, vegetation | High school diploma or equivalent"
+    },
+    {
+      "record_id": "grounds-maintenance-workers-all-other",
+      "record_path": "dataset/records/occupations/grounds-maintenance-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 37-3019 | Grounds maintenance workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "first-line-supervisors-of-gambling-services-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-gambling-services-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-1013 | First-line supervisors of gambling services workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-1014 | First-line supervisors of entertainment and recreation workers, except gambling services | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-personal-service-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-personal-service-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-1022 | First-line supervisors of personal service workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "animal-trainers",
+      "record_path": "dataset/records/occupations/animal-trainers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-2011 | Animal trainers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "gambling-service-workers-all-other",
+      "record_path": "dataset/records/occupations/gambling-service-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-3019 | Gambling service workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "ushers-lobby-attendants-and-ticket-takers",
+      "record_path": "dataset/records/occupations/ushers-lobby-attendants-and-ticket-takers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-3031 | Ushers, lobby attendants, and ticket takers | No formal educational credential"
+    },
+    {
+      "record_id": "costume-attendants",
+      "record_path": "dataset/records/occupations/costume-attendants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-3092 | Costume attendants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "entertainment-attendants-and-related-workers-all-other",
+      "record_path": "dataset/records/occupations/entertainment-attendants-and-related-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-3099 | Entertainment attendants and related workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "crematory-operators",
+      "record_path": "dataset/records/occupations/crematory-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-4012 | Crematory operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "funeral-attendants",
+      "record_path": "dataset/records/occupations/funeral-attendants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-4021 | Funeral attendants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "barbers",
+      "record_path": "dataset/records/occupations/barbers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-5011 | Barbers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "hairdressers-hairstylists-and-cosmetologists",
+      "record_path": "dataset/records/occupations/hairdressers-hairstylists-and-cosmetologists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-5012 | Hairdressers, hairstylists, and cosmetologists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "makeup-artists-theatrical-and-performance",
+      "record_path": "dataset/records/occupations/makeup-artists-theatrical-and-performance/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-5091 | Makeup artists, theatrical and performance | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "manicurists-and-pedicurists",
+      "record_path": "dataset/records/occupations/manicurists-and-pedicurists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-5092 | Manicurists and pedicurists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "skincare-specialists",
+      "record_path": "dataset/records/occupations/skincare-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-5094 | Skincare specialists | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "baggage-porters-and-bellhops",
+      "record_path": "dataset/records/occupations/baggage-porters-and-bellhops/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-6011 | Baggage porters and bellhops | High school diploma or equivalent"
+    },
+    {
+      "record_id": "concierges",
+      "record_path": "dataset/records/occupations/concierges/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-6012 | Concierges | High school diploma or equivalent"
+    },
+    {
+      "record_id": "childcare-workers",
+      "record_path": "dataset/records/occupations/childcare-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-9011 | Childcare workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "exercise-trainers-and-group-fitness-instructors",
+      "record_path": "dataset/records/occupations/exercise-trainers-and-group-fitness-instructors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-9031 | Exercise trainers and group fitness instructors | High school diploma or equivalent"
+    },
+    {
+      "record_id": "personal-care-and-service-workers-all-other",
+      "record_path": "dataset/records/occupations/personal-care-and-service-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 39-9099 | Personal care and service workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-non-retail-sales-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-non-retail-sales-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-1012 | First-line supervisors of non-retail sales workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "cashiers",
+      "record_path": "dataset/records/occupations/cashiers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-2011 | Cashiers | No formal educational credential"
+    },
+    {
+      "record_id": "parts-salespersons",
+      "record_path": "dataset/records/occupations/parts-salespersons/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-2022 | Parts salespersons | No formal educational credential"
+    },
+    {
+      "record_id": "advertising-sales-agents",
+      "record_path": "dataset/records/occupations/advertising-sales-agents/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-3011 | Advertising sales agents | High school diploma or equivalent"
+    },
+    {
+      "record_id": "insurance-sales-agents",
+      "record_path": "dataset/records/occupations/insurance-sales-agents/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-3021 | Insurance sales agents | High school diploma or equivalent"
+    },
+    {
+      "record_id": "travel-agents",
+      "record_path": "dataset/records/occupations/travel-agents/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-3041 | Travel agents | High school diploma or equivalent"
+    },
+    {
+      "record_id": "sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel",
+      "record_path": "dataset/records/occupations/sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-3091 | Sales representatives of services, except advertising, insurance, financial services, and travel | High school diploma or equivalent"
+    },
+    {
+      "record_id": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+      "record_path": "dataset/records/occupations/sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-4011 | Sales representatives, wholesale and manufacturing, technical and scientific products | Bachelor's degree"
+    },
+    {
+      "record_id": "sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+      "record_path": "dataset/records/occupations/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-4012 | Sales representatives, wholesale and manufacturing, except technical and scientific products | High school diploma or equivalent"
+    },
+    {
+      "record_id": "real-estate-brokers",
+      "record_path": "dataset/records/occupations/real-estate-brokers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-9021 | Real estate brokers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "real-estate-sales-agents",
+      "record_path": "dataset/records/occupations/real-estate-sales-agents/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-9022 | Real estate sales agents | High school diploma or equivalent"
+    },
+    {
+      "record_id": "sales-engineers",
+      "record_path": "dataset/records/occupations/sales-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-9031 | Sales engineers | Bachelor's degree"
+    },
+    {
+      "record_id": "telemarketers",
+      "record_path": "dataset/records/occupations/telemarketers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-9041 | Telemarketers | No formal educational credential"
+    },
+    {
+      "record_id": "sales-and-related-workers-all-other",
+      "record_path": "dataset/records/occupations/sales-and-related-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 41-9099 | Sales and related workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-office-and-administrative-support-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-office-and-administrative-support-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-1011 | First-line supervisors of office and administrative support workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "communications-equipment-operators-all-other",
+      "record_path": "dataset/records/occupations/communications-equipment-operators-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-2099 | Communications equipment operators, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "bill-and-account-collectors",
+      "record_path": "dataset/records/occupations/bill-and-account-collectors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-3011 | Bill and account collectors | High school diploma or equivalent"
+    },
+    {
+      "record_id": "billing-and-posting-clerks",
+      "record_path": "dataset/records/occupations/billing-and-posting-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-3021 | Billing and posting clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "bookkeeping-accounting-and-auditing-clerks",
+      "record_path": "dataset/records/occupations/bookkeeping-accounting-and-auditing-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-3031 | Bookkeeping, accounting, and auditing clerks | Some college, no degree"
+    },
+    {
+      "record_id": "payroll-and-timekeeping-clerks",
+      "record_path": "dataset/records/occupations/payroll-and-timekeeping-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-3051 | Payroll and timekeeping clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "procurement-clerks",
+      "record_path": "dataset/records/occupations/procurement-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-3061 | Procurement clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "financial-clerks-all-other",
+      "record_path": "dataset/records/occupations/financial-clerks-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-3099 | Financial clerks, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "brokerage-clerks",
+      "record_path": "dataset/records/occupations/brokerage-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4011 | Brokerage clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "correspondence-clerks",
+      "record_path": "dataset/records/occupations/correspondence-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4021 | Correspondence clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "court-municipal-and-license-clerks",
+      "record_path": "dataset/records/occupations/court-municipal-and-license-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4031 | Court, municipal, and license clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "credit-authorizers-checkers-and-clerks",
+      "record_path": "dataset/records/occupations/credit-authorizers-checkers-and-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4041 | Credit authorizers, checkers, and clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "eligibility-interviewers-government-programs",
+      "record_path": "dataset/records/occupations/eligibility-interviewers-government-programs/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4061 | Eligibility interviewers, government programs | High school diploma or equivalent"
+    },
+    {
+      "record_id": "file-clerks",
+      "record_path": "dataset/records/occupations/file-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4071 | File clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "interviewers-except-eligibility-and-loan",
+      "record_path": "dataset/records/occupations/interviewers-except-eligibility-and-loan/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4111 | Interviewers, except eligibility and loan | High school diploma or equivalent"
+    },
+    {
+      "record_id": "library-assistants-clerical",
+      "record_path": "dataset/records/occupations/library-assistants-clerical/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4121 | Library assistants, clerical | High school diploma or equivalent"
+    },
+    {
+      "record_id": "loan-interviewers-and-clerks",
+      "record_path": "dataset/records/occupations/loan-interviewers-and-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4131 | Loan interviewers and clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "new-accounts-clerks",
+      "record_path": "dataset/records/occupations/new-accounts-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4141 | New accounts clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "human-resources-assistants-except-payroll-and-timekeeping",
+      "record_path": "dataset/records/occupations/human-resources-assistants-except-payroll-and-timekeeping/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4161 | Human resources assistants, except payroll and timekeeping | Associate's degree"
+    },
+    {
+      "record_id": "receptionists-and-information-clerks",
+      "record_path": "dataset/records/occupations/receptionists-and-information-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4171 | Receptionists and information clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "reservation-and-transportation-ticket-agents-and-travel-clerks",
+      "record_path": "dataset/records/occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4181 | Reservation and transportation ticket agents and travel clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "information-and-record-clerks-all-other",
+      "record_path": "dataset/records/occupations/information-and-record-clerks-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-4199 | Information and record clerks, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "cargo-and-freight-agents",
+      "record_path": "dataset/records/occupations/cargo-and-freight-agents/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5011 | Cargo and freight agents | High school diploma or equivalent"
+    },
+    {
+      "record_id": "couriers-and-messengers",
+      "record_path": "dataset/records/occupations/couriers-and-messengers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5021 | Couriers and messengers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "public-safety-telecommunicators",
+      "record_path": "dataset/records/occupations/public-safety-telecommunicators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5031 | Public safety telecommunicators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "dispatchers-except-police-fire-and-ambulance",
+      "record_path": "dataset/records/occupations/dispatchers-except-police-fire-and-ambulance/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5032 | Dispatchers, except police, fire, and ambulance | High school diploma or equivalent"
+    },
+    {
+      "record_id": "meter-readers-utilities",
+      "record_path": "dataset/records/occupations/meter-readers-utilities/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5041 | Meter readers, utilities | High school diploma or equivalent"
+    },
+    {
+      "record_id": "production-planning-and-expediting-clerks",
+      "record_path": "dataset/records/occupations/production-planning-and-expediting-clerks/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5061 | Production, planning, and expediting clerks | High school diploma or equivalent"
+    },
+    {
+      "record_id": "weighers-measurers-checkers-and-samplers-recordkeeping",
+      "record_path": "dataset/records/occupations/weighers-measurers-checkers-and-samplers-recordkeeping/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-5111 | Weighers, measurers, checkers, and samplers, recordkeeping | High school diploma or equivalent"
+    },
+    {
+      "record_id": "executive-secretaries-and-executive-administrative-assistants",
+      "record_path": "dataset/records/occupations/executive-secretaries-and-executive-administrative-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-6011 | Executive secretaries and executive administrative assistants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "legal-secretaries-and-administrative-assistants",
+      "record_path": "dataset/records/occupations/legal-secretaries-and-administrative-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-6012 | Legal secretaries and administrative assistants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "medical-secretaries-and-administrative-assistants",
+      "record_path": "dataset/records/occupations/medical-secretaries-and-administrative-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-6013 | Medical secretaries and administrative assistants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "secretaries-and-administrative-assistants-except-legal-medical-and-executive",
+      "record_path": "dataset/records/occupations/secretaries-and-administrative-assistants-except-legal-medical-and-executive/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-6014 | Secretaries and administrative assistants, except legal, medical, and executive | High school diploma or equivalent"
+    },
+    {
+      "record_id": "data-entry-keyers",
+      "record_path": "dataset/records/occupations/data-entry-keyers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9021 | Data entry keyers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "word-processors-and-typists",
+      "record_path": "dataset/records/occupations/word-processors-and-typists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9022 | Word processors and typists | High school diploma or equivalent"
+    },
+    {
+      "record_id": "desktop-publishers",
+      "record_path": "dataset/records/occupations/desktop-publishers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9031 | Desktop publishers | Associate's degree"
+    },
+    {
+      "record_id": "mail-clerks-and-mail-machine-operators-except-postal-service",
+      "record_path": "dataset/records/occupations/mail-clerks-and-mail-machine-operators-except-postal-service/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9051 | Mail clerks and mail machine operators, except postal service | High school diploma or equivalent"
+    },
+    {
+      "record_id": "office-clerks-general",
+      "record_path": "dataset/records/occupations/office-clerks-general/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9061 | Office clerks, general | High school diploma or equivalent"
+    },
+    {
+      "record_id": "proofreaders-and-copy-markers",
+      "record_path": "dataset/records/occupations/proofreaders-and-copy-markers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9081 | Proofreaders and copy markers | Bachelor's degree"
+    },
+    {
+      "record_id": "statistical-assistants",
+      "record_path": "dataset/records/occupations/statistical-assistants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9111 | Statistical assistants | Bachelor's degree"
+    },
+    {
+      "record_id": "office-and-administrative-support-workers-all-other",
+      "record_path": "dataset/records/occupations/office-and-administrative-support-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 43-9199 | Office and administrative support workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-farming-fishing-and-forestry-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-farming-fishing-and-forestry-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-1011 | First-line supervisors of farming, fishing, and forestry workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "farmworkers-and-laborers-crop-nursery-and-greenhouse",
+      "record_path": "dataset/records/occupations/farmworkers-and-laborers-crop-nursery-and-greenhouse/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-2092 | Farmworkers and laborers, crop, nursery, and greenhouse | No formal educational credential"
+    },
+    {
+      "record_id": "farmworkers-farm-ranch-and-aquacultural-animals",
+      "record_path": "dataset/records/occupations/farmworkers-farm-ranch-and-aquacultural-animals/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-2093 | Farmworkers, farm, ranch, and aquacultural animals | No formal educational credential"
+    },
+    {
+      "record_id": "agricultural-workers-all-other",
+      "record_path": "dataset/records/occupations/agricultural-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-2099 | Agricultural workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "fishing-and-hunting-workers",
+      "record_path": "dataset/records/occupations/fishing-and-hunting-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-3031 | Fishing and hunting workers | No formal educational credential"
+    },
+    {
+      "record_id": "forest-and-conservation-workers",
+      "record_path": "dataset/records/occupations/forest-and-conservation-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-4011 | Forest and conservation workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "fallers",
+      "record_path": "dataset/records/occupations/fallers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-4021 | Fallers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "logging-workers-all-other",
+      "record_path": "dataset/records/occupations/logging-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 45-4029 | Logging workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-construction-trades-and-extraction-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-construction-trades-and-extraction-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-1011 | First-line supervisors of construction trades and extraction workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "boilermakers",
+      "record_path": "dataset/records/occupations/boilermakers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2011 | Boilermakers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "stonemasons",
+      "record_path": "dataset/records/occupations/stonemasons/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2022 | Stonemasons | High school diploma or equivalent"
+    },
+    {
+      "record_id": "floor-sanders-and-finishers",
+      "record_path": "dataset/records/occupations/floor-sanders-and-finishers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2043 | Floor sanders and finishers | No formal educational credential"
+    },
+    {
+      "record_id": "tile-and-stone-setters",
+      "record_path": "dataset/records/occupations/tile-and-stone-setters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2044 | Tile and stone setters | No formal educational credential"
+    },
+    {
+      "record_id": "construction-laborers",
+      "record_path": "dataset/records/occupations/construction-laborers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2061 | Construction laborers | No formal educational credential"
+    },
+    {
+      "record_id": "paving-surfacing-and-tamping-equipment-operators",
+      "record_path": "dataset/records/occupations/paving-surfacing-and-tamping-equipment-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2071 | Paving, surfacing, and tamping equipment operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "operating-engineers-and-other-construction-equipment-operators",
+      "record_path": "dataset/records/occupations/operating-engineers-and-other-construction-equipment-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2073 | Operating engineers and other construction equipment operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "drywall-and-ceiling-tile-installers",
+      "record_path": "dataset/records/occupations/drywall-and-ceiling-tile-installers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2081 | Drywall and ceiling tile installers | No formal educational credential"
+    },
+    {
+      "record_id": "tapers",
+      "record_path": "dataset/records/occupations/tapers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2082 | Tapers | No formal educational credential"
+    },
+    {
+      "record_id": "glaziers",
+      "record_path": "dataset/records/occupations/glaziers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2121 | Glaziers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "painters-construction-and-maintenance",
+      "record_path": "dataset/records/occupations/painters-construction-and-maintenance/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2141 | Painters, construction and maintenance | No formal educational credential"
+    },
+    {
+      "record_id": "paperhangers",
+      "record_path": "dataset/records/occupations/paperhangers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2142 | Paperhangers | No formal educational credential"
+    },
+    {
+      "record_id": "pipelayers",
+      "record_path": "dataset/records/occupations/pipelayers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2151 | Pipelayers | No formal educational credential"
+    },
+    {
+      "record_id": "plumbers-pipefitters-and-steamfitters",
+      "record_path": "dataset/records/occupations/plumbers-pipefitters-and-steamfitters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2152 | Plumbers, pipefitters, and steamfitters | High school diploma or equivalent"
+    },
+    {
+      "record_id": "reinforcing-iron-and-rebar-workers",
+      "record_path": "dataset/records/occupations/reinforcing-iron-and-rebar-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2171 | Reinforcing iron and rebar workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "roofers",
+      "record_path": "dataset/records/occupations/roofers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2181 | Roofers | No formal educational credential"
+    },
+    {
+      "record_id": "sheet-metal-workers",
+      "record_path": "dataset/records/occupations/sheet-metal-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2211 | Sheet metal workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "structural-iron-and-steel-workers",
+      "record_path": "dataset/records/occupations/structural-iron-and-steel-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2221 | Structural iron and steel workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "solar-photovoltaic-installers",
+      "record_path": "dataset/records/occupations/solar-photovoltaic-installers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-2231 | Solar photovoltaic installers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "helpers-carpenters",
+      "record_path": "dataset/records/occupations/helpers-carpenters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-3012 | Helpers--carpenters | No formal educational credential"
+    },
+    {
+      "record_id": "helpers-pipelayers-plumbers-pipefitters-and-steamfitters",
+      "record_path": "dataset/records/occupations/helpers-pipelayers-plumbers-pipefitters-and-steamfitters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-3015 | Helpers--pipelayers, plumbers, pipefitters, and steamfitters | High school diploma or equivalent"
+    },
+    {
+      "record_id": "helpers-roofers",
+      "record_path": "dataset/records/occupations/helpers-roofers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-3016 | Helpers--roofers | No formal educational credential"
+    },
+    {
+      "record_id": "helpers-construction-trades-all-other",
+      "record_path": "dataset/records/occupations/helpers-construction-trades-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-3019 | Helpers, construction trades, all other | No formal educational credential"
+    },
+    {
+      "record_id": "construction-and-building-inspectors",
+      "record_path": "dataset/records/occupations/construction-and-building-inspectors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-4011 | Construction and building inspectors | High school diploma or equivalent"
+    },
+    {
+      "record_id": "elevator-and-escalator-installers-and-repairers",
+      "record_path": "dataset/records/occupations/elevator-and-escalator-installers-and-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-4021 | Elevator and escalator installers and repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "fence-erectors",
+      "record_path": "dataset/records/occupations/fence-erectors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-4031 | Fence erectors | No formal educational credential"
+    },
+    {
+      "record_id": "hazardous-materials-removal-workers",
+      "record_path": "dataset/records/occupations/hazardous-materials-removal-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-4041 | Hazardous materials removal workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "rail-track-laying-and-maintenance-equipment-operators",
+      "record_path": "dataset/records/occupations/rail-track-laying-and-maintenance-equipment-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-4061 | Rail-track laying and maintenance equipment operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "septic-tank-servicers-and-sewer-pipe-cleaners",
+      "record_path": "dataset/records/occupations/septic-tank-servicers-and-sewer-pipe-cleaners/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-4071 | Septic tank servicers and sewer pipe cleaners | High school diploma or equivalent"
+    },
+    {
+      "record_id": "rotary-drill-operators-oil-and-gas",
+      "record_path": "dataset/records/occupations/rotary-drill-operators-oil-and-gas/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-5012 | Rotary drill operators, oil and gas | No formal educational credential"
+    },
+    {
+      "record_id": "service-unit-operators-oil-and-gas",
+      "record_path": "dataset/records/occupations/service-unit-operators-oil-and-gas/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-5013 | Service unit operators, oil and gas | No formal educational credential"
+    },
+    {
+      "record_id": "underground-mining-machine-operators-all-other",
+      "record_path": "dataset/records/occupations/underground-mining-machine-operators-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-5049 | Underground mining machine operators, all other | No formal educational credential"
+    },
+    {
+      "record_id": "rock-splitters-quarry",
+      "record_path": "dataset/records/occupations/rock-splitters-quarry/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-5051 | Rock splitters, quarry | No formal educational credential"
+    },
+    {
+      "record_id": "roustabouts-oil-and-gas",
+      "record_path": "dataset/records/occupations/roustabouts-oil-and-gas/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-5071 | Roustabouts, oil and gas | No formal educational credential"
+    },
+    {
+      "record_id": "extraction-workers-all-other",
+      "record_path": "dataset/records/occupations/extraction-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 47-5099 | Extraction workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "computer-automated-teller-and-office-machine-repairers",
+      "record_path": "dataset/records/occupations/computer-automated-teller-and-office-machine-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2011 | Computer, automated teller, and office machine repairers | Some college, no degree"
+    },
+    {
+      "record_id": "radio-cellular-and-tower-equipment-installers-and-repairers",
+      "record_path": "dataset/records/occupations/radio-cellular-and-tower-equipment-installers-and-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2021 | Radio, cellular, and tower equipment installers and repairers | Associate's degree"
+    },
+    {
+      "record_id": "telecommunications-equipment-installers-and-repairers-except-line-installers",
+      "record_path": "dataset/records/occupations/telecommunications-equipment-installers-and-repairers-except-line-installers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2022 | Telecommunications equipment installers and repairers, except line installers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "avionics-technicians",
+      "record_path": "dataset/records/occupations/avionics-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2091 | Avionics technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "electric-motor-power-tool-and-related-repairers",
+      "record_path": "dataset/records/occupations/electric-motor-power-tool-and-related-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2092 | Electric motor, power tool, and related repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "electrical-and-electronics-installers-and-repairers-transportation-equipment",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2093 | Electrical and electronics installers and repairers, transportation equipment | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "electrical-and-electronics-repairers-commercial-and-industrial-equipment",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-repairers-commercial-and-industrial-equipment/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2094 | Electrical and electronics repairers, commercial and industrial equipment | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "electronic-equipment-installers-and-repairers-motor-vehicles",
+      "record_path": "dataset/records/occupations/electronic-equipment-installers-and-repairers-motor-vehicles/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2096 | Electronic equipment installers and repairers, motor vehicles | High school diploma or equivalent"
+    },
+    {
+      "record_id": "audiovisual-equipment-installers-and-repairers",
+      "record_path": "dataset/records/occupations/audiovisual-equipment-installers-and-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2097 | Audiovisual equipment installers and repairers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "security-and-fire-alarm-systems-installers",
+      "record_path": "dataset/records/occupations/security-and-fire-alarm-systems-installers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-2098 | Security and fire alarm systems installers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "automotive-body-and-related-repairers",
+      "record_path": "dataset/records/occupations/automotive-body-and-related-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3021 | Automotive body and related repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "automotive-service-technicians-and-mechanics",
+      "record_path": "dataset/records/occupations/automotive-service-technicians-and-mechanics/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3023 | Automotive service technicians and mechanics | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "bus-and-truck-mechanics-and-diesel-engine-specialists",
+      "record_path": "dataset/records/occupations/bus-and-truck-mechanics-and-diesel-engine-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3031 | Bus and truck mechanics and diesel engine specialists | High school diploma or equivalent"
+    },
+    {
+      "record_id": "motorcycle-mechanics",
+      "record_path": "dataset/records/occupations/motorcycle-mechanics/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3052 | Motorcycle mechanics | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "outdoor-power-equipment-and-other-small-engine-mechanics",
+      "record_path": "dataset/records/occupations/outdoor-power-equipment-and-other-small-engine-mechanics/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3053 | Outdoor power equipment and other small engine mechanics | High school diploma or equivalent"
+    },
+    {
+      "record_id": "bicycle-repairers",
+      "record_path": "dataset/records/occupations/bicycle-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3091 | Bicycle repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "recreational-vehicle-service-technicians",
+      "record_path": "dataset/records/occupations/recreational-vehicle-service-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3092 | Recreational vehicle service technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "tire-repairers-and-changers",
+      "record_path": "dataset/records/occupations/tire-repairers-and-changers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-3093 | Tire repairers and changers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "mechanical-door-repairers",
+      "record_path": "dataset/records/occupations/mechanical-door-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9011 | Mechanical door repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "control-and-valve-installers-and-repairers-except-mechanical-door",
+      "record_path": "dataset/records/occupations/control-and-valve-installers-and-repairers-except-mechanical-door/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9012 | Control and valve installers and repairers, except mechanical door | High school diploma or equivalent"
+    },
+    {
+      "record_id": "heating-air-conditioning-and-refrigeration-mechanics-and-installers",
+      "record_path": "dataset/records/occupations/heating-air-conditioning-and-refrigeration-mechanics-and-installers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9021 | Heating, air conditioning, and refrigeration mechanics and installers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "industrial-machinery-mechanics",
+      "record_path": "dataset/records/occupations/industrial-machinery-mechanics/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9041 | Industrial machinery mechanics | High school diploma or equivalent"
+    },
+    {
+      "record_id": "millwrights",
+      "record_path": "dataset/records/occupations/millwrights/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9044 | Millwrights | High school diploma or equivalent"
+    },
+    {
+      "record_id": "telecommunications-line-installers-and-repairers",
+      "record_path": "dataset/records/occupations/telecommunications-line-installers-and-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9052 | Telecommunications line installers and repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "camera-and-photographic-equipment-repairers",
+      "record_path": "dataset/records/occupations/camera-and-photographic-equipment-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9061 | Camera and photographic equipment repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "medical-equipment-repairers",
+      "record_path": "dataset/records/occupations/medical-equipment-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9062 | Medical equipment repairers | Associate's degree"
+    },
+    {
+      "record_id": "watch-and-clock-repairers",
+      "record_path": "dataset/records/occupations/watch-and-clock-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9064 | Watch and clock repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "precision-instrument-and-equipment-repairers-all-other",
+      "record_path": "dataset/records/occupations/precision-instrument-and-equipment-repairers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9069 | Precision instrument and equipment repairers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "wind-turbine-service-technicians",
+      "record_path": "dataset/records/occupations/wind-turbine-service-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9081 | Wind turbine service technicians | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "commercial-divers",
+      "record_path": "dataset/records/occupations/commercial-divers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9092 | Commercial divers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "signal-and-track-switch-repairers",
+      "record_path": "dataset/records/occupations/signal-and-track-switch-repairers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9097 | Signal and track switch repairers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "helpers-installation-maintenance-and-repair-workers",
+      "record_path": "dataset/records/occupations/helpers-installation-maintenance-and-repair-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9098 | Helpers--installation, maintenance, and repair workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "installation-maintenance-and-repair-workers-all-other",
+      "record_path": "dataset/records/occupations/installation-maintenance-and-repair-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 49-9099 | Installation, maintenance, and repair workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "first-line-supervisors-of-production-and-operating-workers",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-production-and-operating-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-1011 | First-line supervisors of production and operating workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "fiberglass-laminators-and-fabricators",
+      "record_path": "dataset/records/occupations/fiberglass-laminators-and-fabricators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-2051 | Fiberglass laminators and fabricators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "bakers",
+      "record_path": "dataset/records/occupations/bakers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-3011 | Bakers | No formal educational credential"
+    },
+    {
+      "record_id": "meat-poultry-and-fish-cutters-and-trimmers",
+      "record_path": "dataset/records/occupations/meat-poultry-and-fish-cutters-and-trimmers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-3022 | Meat, poultry, and fish cutters and trimmers | No formal educational credential"
+    },
+    {
+      "record_id": "food-batchmakers",
+      "record_path": "dataset/records/occupations/food-batchmakers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-3092 | Food batchmakers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "food-processing-workers-all-other",
+      "record_path": "dataset/records/occupations/food-processing-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-3099 | Food processing workers, all other | No formal educational credential"
+    },
+    {
+      "record_id": "extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic",
+      "record_path": "dataset/records/occupations/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4021 | Extruding and drawing machine setters, operators, and tenders, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "forging-machine-setters-operators-and-tenders-metal-and-plastic",
+      "record_path": "dataset/records/occupations/forging-machine-setters-operators-and-tenders-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4022 | Forging machine setters, operators, and tenders, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic",
+      "record_path": "dataset/records/occupations/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4033 | Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic",
+      "record_path": "dataset/records/occupations/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4034 | Lathe and turning machine tool setters, operators, and tenders, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic",
+      "record_path": "dataset/records/occupations/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4035 | Milling and planing machine setters, operators, and tenders, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "machinists",
+      "record_path": "dataset/records/occupations/machinists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4041 | Machinists | High school diploma or equivalent"
+    },
+    {
+      "record_id": "metal-refining-furnace-operators-and-tenders",
+      "record_path": "dataset/records/occupations/metal-refining-furnace-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4051 | Metal-refining furnace operators and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "model-makers-metal-and-plastic",
+      "record_path": "dataset/records/occupations/model-makers-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4061 | Model makers, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "patternmakers-metal-and-plastic",
+      "record_path": "dataset/records/occupations/patternmakers-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4062 | Patternmakers, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "tool-and-die-makers",
+      "record_path": "dataset/records/occupations/tool-and-die-makers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4111 | Tool and die makers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "welding-soldering-and-brazing-machine-setters-operators-and-tenders",
+      "record_path": "dataset/records/occupations/welding-soldering-and-brazing-machine-setters-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4122 | Welding, soldering, and brazing machine setters, operators, and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "plating-machine-setters-operators-and-tenders-metal-and-plastic",
+      "record_path": "dataset/records/occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4193 | Plating machine setters, operators, and tenders, metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "tool-grinders-filers-and-sharpeners",
+      "record_path": "dataset/records/occupations/tool-grinders-filers-and-sharpeners/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4194 | Tool grinders, filers, and sharpeners | High school diploma or equivalent"
+    },
+    {
+      "record_id": "metal-workers-and-plastic-workers-all-other",
+      "record_path": "dataset/records/occupations/metal-workers-and-plastic-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-4199 | Metal workers and plastic workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "prepress-technicians-and-workers",
+      "record_path": "dataset/records/occupations/prepress-technicians-and-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-5111 | Prepress technicians and workers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "laundry-and-dry-cleaning-workers",
+      "record_path": "dataset/records/occupations/laundry-and-dry-cleaning-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-6011 | Laundry and dry-cleaning workers | No formal educational credential"
+    },
+    {
+      "record_id": "shoe-machine-operators-and-tenders",
+      "record_path": "dataset/records/occupations/shoe-machine-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-6042 | Shoe machine operators and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "fabric-and-apparel-patternmakers",
+      "record_path": "dataset/records/occupations/fabric-and-apparel-patternmakers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-6092 | Fabric and apparel patternmakers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "textile-apparel-and-furnishings-workers-all-other",
+      "record_path": "dataset/records/occupations/textile-apparel-and-furnishings-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-6099 | Textile, apparel, and furnishings workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "cabinetmakers-and-bench-carpenters",
+      "record_path": "dataset/records/occupations/cabinetmakers-and-bench-carpenters/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-7011 | Cabinetmakers and bench carpenters | High school diploma or equivalent"
+    },
+    {
+      "record_id": "model-makers-wood",
+      "record_path": "dataset/records/occupations/model-makers-wood/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-7031 | Model makers, wood | High school diploma or equivalent"
+    },
+    {
+      "record_id": "woodworkers-all-other",
+      "record_path": "dataset/records/occupations/woodworkers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-7099 | Woodworkers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "power-distributors-and-dispatchers",
+      "record_path": "dataset/records/occupations/power-distributors-and-dispatchers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-8012 | Power distributors and dispatchers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "stationary-engineers-and-boiler-operators",
+      "record_path": "dataset/records/occupations/stationary-engineers-and-boiler-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-8021 | Stationary engineers and boiler operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "water-and-wastewater-treatment-plant-and-system-operators",
+      "record_path": "dataset/records/occupations/water-and-wastewater-treatment-plant-and-system-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-8031 | Water and wastewater treatment plant and system operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "chemical-plant-and-system-operators",
+      "record_path": "dataset/records/occupations/chemical-plant-and-system-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-8091 | Chemical plant and system operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "plant-and-system-operators-all-other",
+      "record_path": "dataset/records/occupations/plant-and-system-operators-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-8099 | Plant and system operators, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "chemical-equipment-operators-and-tenders",
+      "record_path": "dataset/records/occupations/chemical-equipment-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9011 | Chemical equipment operators and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "separating-filtering-clarifying-precipitating-and-still-machine-setters-operators-and-tenders",
+      "record_path": "dataset/records/occupations/separating-filtering-clarifying-precipitating-and-still-machine-setters-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9012 | Separating, filtering, clarifying, precipitating, and still machine setters, operators, and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "crushing-grinding-and-polishing-machine-setters-operators-and-tenders",
+      "record_path": "dataset/records/occupations/crushing-grinding-and-polishing-machine-setters-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9021 | Crushing, grinding, and polishing machine setters, operators, and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "grinding-and-polishing-workers-hand",
+      "record_path": "dataset/records/occupations/grinding-and-polishing-workers-hand/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9022 | Grinding and polishing workers, hand | No formal educational credential"
+    },
+    {
+      "record_id": "cutting-and-slicing-machine-setters-operators-and-tenders",
+      "record_path": "dataset/records/occupations/cutting-and-slicing-machine-setters-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9032 | Cutting and slicing machine setters, operators, and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "jewelers-and-precious-stone-and-metal-workers",
+      "record_path": "dataset/records/occupations/jewelers-and-precious-stone-and-metal-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9071 | Jewelers and precious stone and metal workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "medical-appliance-technicians",
+      "record_path": "dataset/records/occupations/medical-appliance-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9082 | Medical appliance technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "packaging-and-filling-machine-operators-and-tenders",
+      "record_path": "dataset/records/occupations/packaging-and-filling-machine-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9111 | Packaging and filling machine operators and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "computer-numerically-controlled-tool-operators",
+      "record_path": "dataset/records/occupations/computer-numerically-controlled-tool-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9161 | Computer numerically controlled tool operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "computer-numerically-controlled-tool-programmers",
+      "record_path": "dataset/records/occupations/computer-numerically-controlled-tool-programmers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9162 | Computer numerically controlled tool programmers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "cleaning-washing-and-metal-pickling-equipment-operators-and-tenders",
+      "record_path": "dataset/records/occupations/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9192 | Cleaning, washing, and metal pickling equipment operators and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "cooling-and-freezing-equipment-operators-and-tenders",
+      "record_path": "dataset/records/occupations/cooling-and-freezing-equipment-operators-and-tenders/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9193 | Cooling and freezing equipment operators and tenders | High school diploma or equivalent"
+    },
+    {
+      "record_id": "molders-shapers-and-casters-except-metal-and-plastic",
+      "record_path": "dataset/records/occupations/molders-shapers-and-casters-except-metal-and-plastic/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9195 | Molders, shapers, and casters, except metal and plastic | High school diploma or equivalent"
+    },
+    {
+      "record_id": "helpers-production-workers",
+      "record_path": "dataset/records/occupations/helpers-production-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9198 | Helpers--production workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "production-workers-all-other",
+      "record_path": "dataset/records/occupations/production-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 51-9199 | Production workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "commercial-pilots",
+      "record_path": "dataset/records/occupations/commercial-pilots/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-2012 | Commercial pilots | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "air-traffic-controllers",
+      "record_path": "dataset/records/occupations/air-traffic-controllers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-2021 | Air traffic controllers | Associate's degree"
+    },
+    {
+      "record_id": "airfield-operations-specialists",
+      "record_path": "dataset/records/occupations/airfield-operations-specialists/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-2022 | Airfield operations specialists | High school diploma or equivalent"
+    },
+    {
+      "record_id": "ambulance-drivers-and-attendants-except-emergency-medical-technicians",
+      "record_path": "dataset/records/occupations/ambulance-drivers-and-attendants-except-emergency-medical-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-3011 | Ambulance drivers and attendants, except emergency medical technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "driver-sales-workers",
+      "record_path": "dataset/records/occupations/driver-sales-workers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-3031 | Driver/sales workers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "shuttle-drivers-and-chauffeurs",
+      "record_path": "dataset/records/occupations/shuttle-drivers-and-chauffeurs/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-3053 | Shuttle drivers and chauffeurs | No formal educational credential"
+    },
+    {
+      "record_id": "taxi-drivers",
+      "record_path": "dataset/records/occupations/taxi-drivers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-3054 | Taxi drivers | No formal educational credential"
+    },
+    {
+      "record_id": "motor-vehicle-operators-all-other",
+      "record_path": "dataset/records/occupations/motor-vehicle-operators-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-3099 | Motor vehicle operators, all other | No formal educational credential"
+    },
+    {
+      "record_id": "locomotive-engineers",
+      "record_path": "dataset/records/occupations/locomotive-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-4011 | Locomotive engineers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "railroad-brake-signal-and-switch-operators-and-locomotive-firers",
+      "record_path": "dataset/records/occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-4022 | Railroad brake, signal, and switch operators and locomotive firers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "rail-transportation-workers-all-other",
+      "record_path": "dataset/records/occupations/rail-transportation-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-4099 | Rail transportation workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "sailors-and-marine-oilers",
+      "record_path": "dataset/records/occupations/sailors-and-marine-oilers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-5011 | Sailors and marine oilers | No formal educational credential"
+    },
+    {
+      "record_id": "captains-mates-and-pilots-of-water-vessels",
+      "record_path": "dataset/records/occupations/captains-mates-and-pilots-of-water-vessels/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-5021 | Captains, mates, and pilots of water vessels | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "motorboat-operators",
+      "record_path": "dataset/records/occupations/motorboat-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-5022 | Motorboat operators | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "ship-engineers",
+      "record_path": "dataset/records/occupations/ship-engineers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-5031 | Ship engineers | Postsecondary nondegree award"
+    },
+    {
+      "record_id": "aircraft-service-attendants",
+      "record_path": "dataset/records/occupations/aircraft-service-attendants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-6032 | Aircraft service attendants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "traffic-technicians",
+      "record_path": "dataset/records/occupations/traffic-technicians/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-6041 | Traffic technicians | High school diploma or equivalent"
+    },
+    {
+      "record_id": "transportation-inspectors",
+      "record_path": "dataset/records/occupations/transportation-inspectors/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-6051 | Transportation inspectors | High school diploma or equivalent"
+    },
+    {
+      "record_id": "passenger-attendants",
+      "record_path": "dataset/records/occupations/passenger-attendants/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-6061 | Passenger attendants | High school diploma or equivalent"
+    },
+    {
+      "record_id": "transportation-workers-all-other",
+      "record_path": "dataset/records/occupations/transportation-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-6099 | Transportation workers, all other | High school diploma or equivalent"
+    },
+    {
+      "record_id": "hoist-and-winch-operators",
+      "record_path": "dataset/records/occupations/hoist-and-winch-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7041 | Hoist and winch operators | No formal educational credential"
+    },
+    {
+      "record_id": "industrial-truck-and-tractor-operators",
+      "record_path": "dataset/records/occupations/industrial-truck-and-tractor-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7051 | Industrial truck and tractor operators | No formal educational credential"
+    },
+    {
+      "record_id": "cleaners-of-vehicles-and-equipment",
+      "record_path": "dataset/records/occupations/cleaners-of-vehicles-and-equipment/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7061 | Cleaners of vehicles and equipment | No formal educational credential"
+    },
+    {
+      "record_id": "laborers-and-freight-stock-and-material-movers-hand",
+      "record_path": "dataset/records/occupations/laborers-and-freight-stock-and-material-movers-hand/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7062 | Laborers and freight, stock, and material movers, hand | No formal educational credential"
+    },
+    {
+      "record_id": "stockers-and-order-fillers",
+      "record_path": "dataset/records/occupations/stockers-and-order-fillers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7065 | Stockers and order fillers | No formal educational credential"
+    },
+    {
+      "record_id": "gas-compressor-and-gas-pumping-station-operators",
+      "record_path": "dataset/records/occupations/gas-compressor-and-gas-pumping-station-operators/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7071 | Gas compressor and gas pumping station operators | High school diploma or equivalent"
+    },
+    {
+      "record_id": "pump-operators-except-wellhead-pumpers",
+      "record_path": "dataset/records/occupations/pump-operators-except-wellhead-pumpers/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7072 | Pump operators, except wellhead pumpers | High school diploma or equivalent"
+    },
+    {
+      "record_id": "material-moving-workers-all-other",
+      "record_path": "dataset/records/occupations/material-moving-workers-all-other/record.json",
+      "fields": [
+        "facts.typical_entry_education"
+      ],
+      "locator": "Table 5.4, 2025: 53-7199 | Material moving workers, all other | No formal educational credential"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": "review/batches/2026-12-18/10-occupation-typical-entry-education/held.json"
+}

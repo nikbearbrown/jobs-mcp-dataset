@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An institute that works to end mass incarceration by supporting and empowering the communities most harmed by it.",
+    "evidence": [
+      {
+        "source_id": "org-home-harvard-hls-iemi",
+        "locator": "page meta description (name=\"description\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://endmassincarceration.org/",
@@ -156,14 +161,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "harvard-university",
+      "evidence": [
+        {
+          "source_id": "org-page-harvard-hls-iemi-harvard",
+          "locator": "page \"Our Relationship with Harvard University and Harvard Law School\": \"The Institute to End Mass Incarceration is housed at Harvard Law School.\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "The institute's own website",
+        "method": "Host set to the university record, following the dataset convention; 'housed at' supports a host link, not a legal-employer claim (the institute describes itself as a distinct, self-funded project within the Law School and University)"
       }
     },
     "research_areas": {
@@ -182,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
@@ -198,7 +208,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company making Niko, a compact robotic mobility device used in place of ceiling or Hoyer lifts at home and in care facilities.",
+    "evidence": [
+      {
+        "source_id": "startup-site-revimo",
+        "locator": "page meta description (name=\"description\"), first sentence"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.revimo.care/",
@@ -190,7 +195,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

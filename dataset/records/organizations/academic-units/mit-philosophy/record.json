@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A philosophy section that makes up half of the Department of Linguistics and Philosophy, whose faculty work on mind, language, metaphysics and ethics among other areas.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-philosophy-home",
+        "locator": "homepage <meta property=\"og:description\">, complete part only (the tag is cut off)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://philosophy.mit.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mit-philosophy-home",
+        "locator": "site footer, contact block naming the Department of Linguistics and Philosophy: city line \"Cambridge, MA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -192,9 +202,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

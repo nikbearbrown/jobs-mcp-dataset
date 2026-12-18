@@ -1,0 +1,407 @@
+[
+ {
+  "code": "11-2011.00",
+  "occupation": "Advertising and Promotions Managers",
+  "alias": "Promotions Manager",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "11-3021.00",
+  "occupation": "Computer and Information Systems Managers",
+  "alias": "Information Systems Manager (IS Manager)",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "11-3031.01",
+  "occupation": "Treasurers and Controllers",
+  "alias": "Treasurer",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,08",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "11-3111.00",
+  "occupation": "Compensation and Benefits Managers",
+  "alias": "Benefits Manager",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "11-9072.00",
+  "occupation": "Entertainment and Recreation Managers, Except Gambling",
+  "alias": "Recreation Manager",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "11-9131.00",
+  "occupation": "Postmasters and Mail Superintendents",
+  "alias": "Postmaster",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,08,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "13-1011.00",
+  "occupation": "Agents and Business Managers of Artists, Performers, and Athletes",
+  "alias": "Agent",
+  "in_roles": false,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "Generic one-word title."
+ },
+ {
+  "code": "13-1161.00",
+  "occupation": "Market Research Analysts and Marketing Specialists",
+  "alias": "Market Research Analyst",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "13-2011.00",
+  "occupation": "Accountants and Auditors",
+  "alias": "Accountant",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "13-2011.00",
+  "occupation": "Accountants and Auditors",
+  "alias": "Auditor",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "13-2051.00",
+  "occupation": "Financial and Investment Analysts",
+  "alias": "Investment Analyst",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "13-2081.00",
+  "occupation": "Tax Examiners and Collectors, and Revenue Agents",
+  "alias": "Tax Examiner",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "17-1021.00",
+  "occupation": "Cartographers and Photogrammetrists",
+  "alias": "Cartographer",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "17-1021.00",
+  "occupation": "Cartographers and Photogrammetrists",
+  "alias": "Photogrammetrist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "17-2112.01",
+  "occupation": "Human Factors Engineers and Ergonomists",
+  "alias": "Ergonomist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "17-2112.01",
+  "occupation": "Human Factors Engineers and Ergonomists",
+  "alias": "Human Factors Engineer",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,08,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "17-2121.00",
+  "occupation": "Marine Engineers and Naval Architects",
+  "alias": "Naval Architect",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "17-3029.00",
+  "occupation": "Engineering Technologists and Technicians, Except Drafters, All Other",
+  "alias": "Technician",
+  "in_roles": false,
+  "source": "Job Titles.txt",
+  "sources_col": "04",
+  "reason": "\"All Other\" residual occupation: the bare title would read as the whole field."
+ },
+ {
+  "code": "17-3031.00",
+  "occupation": "Surveying and Mapping Technicians",
+  "alias": "Mapping Technician (Mapping Tech)",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,08",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "19-1012.00",
+  "occupation": "Food Scientists and Technologists",
+  "alias": "Food Scientist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "19-1021.00",
+  "occupation": "Biochemists and Biophysicists",
+  "alias": "Biochemist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "19-1023.00",
+  "occupation": "Zoologists and Wildlife Biologists",
+  "alias": "Wildlife Biologist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "19-2099.01",
+  "occupation": "Remote Sensing Scientists and Technologists",
+  "alias": "Remote Sensing Scientist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,08,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "21-1012.00",
+  "occupation": "Educational, Guidance, and Career Counselors and Advisors",
+  "alias": "Advisor",
+  "in_roles": false,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,09",
+  "reason": "Generic one-word title."
+ },
+ {
+  "code": "21-1013.00",
+  "occupation": "Marriage and Family Therapists",
+  "alias": "Family Therapist",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "21-1092.00",
+  "occupation": "Probation Officers and Correctional Treatment Specialists",
+  "alias": "Probation Officer",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "23-2011.00",
+  "occupation": "Paralegals and Legal Assistants",
+  "alias": "Legal Assistant",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "23-2011.00",
+  "occupation": "Paralegals and Legal Assistants",
+  "alias": "Paralegal",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,08,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "25-1072.00",
+  "occupation": "Nursing Instructors and Teachers, Postsecondary",
+  "alias": "Nursing Instructor",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "25-4013.00",
+  "occupation": "Museum Technicians and Conservators",
+  "alias": "Conservator",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,07,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "25-4022.00",
+  "occupation": "Librarians and Media Collections Specialists",
+  "alias": "Librarian",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-1013.00",
+  "occupation": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+  "alias": "Sculptor",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-1014.00",
+  "occupation": "Special Effects Artists and Animators",
+  "alias": "Animator",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,08,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-1021.00",
+  "occupation": "Commercial and Industrial Designers",
+  "alias": "Industrial Designer",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,08,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-1027.00",
+  "occupation": "Set and Exhibit Designers",
+  "alias": "Exhibit Designer",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-2012.00",
+  "occupation": "Producers and Directors",
+  "alias": "Director",
+  "in_roles": false,
+  "source": "Job Titles.txt",
+  "sources_col": "02,08",
+  "reason": "Generic one-word title."
+ },
+ {
+  "code": "27-2023.00",
+  "occupation": "Umpires, Referees, and Other Sports Officials",
+  "alias": "Referee",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,07,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-2041.00",
+  "occupation": "Music Directors and Composers",
+  "alias": "Music Director",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-2042.00",
+  "occupation": "Musicians and Singers",
+  "alias": "Musician",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,08",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-3091.00",
+  "occupation": "Interpreters and Translators",
+  "alias": "Interpreter",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-3091.00",
+  "occupation": "Interpreters and Translators",
+  "alias": "Translator",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,04,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-3092.00",
+  "occupation": "Court Reporters and Simultaneous Captioners",
+  "alias": "Court Reporter",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "27-4032.00",
+  "occupation": "Film and Video Editors",
+  "alias": "Video Editor",
+  "in_roles": true,
+  "source": "Job Titles.txt",
+  "sources_col": "02,10",
+  "reason": "A role record with this name already exists under the occupation; alias vs role is a maintainer decision."
+ },
+ {
+  "code": "43-2099.00",
+  "occupation": "Communications Equipment Operators, All Other",
+  "alias": "Communications Equipment Operator",
+  "in_roles": false,
+  "source": "Job Titles.txt",
+  "sources_col": "04",
+  "reason": "\"All Other\" residual occupation: the bare title would read as the whole field."
+ },
+ {
+  "code": "45-4029.00",
+  "occupation": "Logging Workers, All Other",
+  "alias": "Logging Worker",
+  "in_roles": false,
+  "source": "Job Titles.txt",
+  "sources_col": "04",
+  "reason": "\"All Other\" residual occupation: the bare title would read as the whole field."
+ }
+]

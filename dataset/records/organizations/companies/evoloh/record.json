@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company that manufactures AEM electrolyzer stacks for projects producing electrolytic hydrogen.",
+    "evidence": [
+      {
+        "source_id": "startup-site-evoloh",
+        "locator": "page meta description (name=\"description\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://evoloh.com/",
@@ -39,12 +44,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Santa Clara",
+      "region": "California",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-evoloh-hq",
+        "locator": "about page, 'Our locations' section: \"Headquarters Santa Clara, California\" and \"Our headquarters in Santa Clara, California, is home to EVOLOH's leadership, research, and engineering teams\"; site footer on every page: \"Headquarters Santa Clara, CA Manufacturing center Lowell, MA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -209,9 +219,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

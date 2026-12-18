@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company whose mission is to modernize heavy machinery and make it electric, replacing its hydraulic systems.",
+    "evidence": [
+      {
+        "source_id": "org-page-rise-robotics-hq",
+        "locator": "About page, opening paragraph (under the heading \"About RISE Robotics.\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.riserobotics.com/",
@@ -39,12 +44,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Somerville",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-rise-robotics-hq",
+        "locator": "company page, stats row under 'Overview': \"2011 Founded\" then \"Somerville Massachusetts headquarters\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -190,9 +200,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "unknown",

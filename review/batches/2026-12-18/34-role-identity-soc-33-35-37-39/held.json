@@ -1,0 +1,1530 @@
+[
+ {
+  "code": "33-1012.00",
+  "title": "Lieutenant",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-police-and-detectives",
+  "slug": "lieutenant",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "33-1012.00",
+  "title": "Police Captain",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-police-and-detectives",
+  "slug": "police-captain",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-1012.00, 33-3052.00"
+ },
+ {
+  "code": "33-1091.00",
+  "title": "Security Director",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-security-workers",
+  "slug": "security-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 33-1091.00, 33-1099.00"
+ },
+ {
+  "code": "33-1091.00",
+  "title": "Security Shift Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-security-workers",
+  "slug": "security-shift-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 33-1091.00"
+ },
+ {
+  "code": "33-1091.00",
+  "title": "Security Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-security-workers",
+  "slug": "security-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 33-1091.00, 39-1013.00"
+ },
+ {
+  "code": "33-1091.00",
+  "title": "Shift Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-security-workers",
+  "slug": "shift-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 33-1011.00, 33-1012.00, 33-1091.00, 35-1012.00, 39-1014.00, 41-1011.00, 41-1012.00, 51-1011.00"
+ },
+ {
+  "code": "33-2011.00",
+  "title": "Fireman",
+  "my_next_move": "Y",
+  "occupation_id": "firefighters",
+  "slug": "fireman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-2011.00, 53-4022.00"
+ },
+ {
+  "code": "33-2011.00",
+  "title": "Wildland Firefighter",
+  "my_next_move": "Y",
+  "occupation_id": "firefighters",
+  "slug": "wildland-firefighter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-2011.00, 33-2022.00"
+ },
+ {
+  "code": "33-2021.00",
+  "title": "Fire Inspector",
+  "my_next_move": "Y",
+  "occupation_id": "fire-inspectors-and-investigators",
+  "slug": "fire-inspector",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-3011.00",
+  "title": "Bailiff",
+  "my_next_move": "Y",
+  "occupation_id": "bailiffs",
+  "slug": "bailiff",
+  "reason": "same name as an existing occupation or role: bailiffs"
+ },
+ {
+  "code": "33-3012.00",
+  "title": "Correctional Officer",
+  "my_next_move": "Y",
+  "occupation_id": "correctional-officers-and-jailers",
+  "slug": "correctional-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1092.00, 33-3012.00"
+ },
+ {
+  "code": "33-3012.00",
+  "title": "Corrections Officer (CO)",
+  "my_next_move": "Y",
+  "occupation_id": "correctional-officers-and-jailers",
+  "slug": "corrections-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1092.00, 25-9043.00, 29-1299.02, 29-2091.00, 33-3012.00, 49-2022.00, 51-9082.00"
+ },
+ {
+  "code": "33-3012.00",
+  "title": "Detention Officer",
+  "my_next_move": "Y",
+  "occupation_id": "correctional-officers-and-jailers",
+  "slug": "detention-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1092.00, 33-3012.00"
+ },
+ {
+  "code": "33-3012.00",
+  "title": "Jailer",
+  "my_next_move": "Y",
+  "occupation_id": "correctional-officers-and-jailers",
+  "slug": "jailer",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-3021.00",
+  "title": "Criminal Investigator",
+  "my_next_move": "Y",
+  "occupation_id": "detectives-and-criminal-investigators",
+  "slug": "criminal-investigator",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-3021.00",
+  "title": "Detective",
+  "my_next_move": "Y",
+  "occupation_id": "detectives-and-criminal-investigators",
+  "slug": "detective",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-3021.00, 33-9021.00"
+ },
+ {
+  "code": "33-3021.00",
+  "title": "Investigator",
+  "my_next_move": "Y",
+  "occupation_id": "detectives-and-criminal-investigators",
+  "slug": "investigator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1031.00, 19-3091.00, 19-4092.00, 33-3021.00, 33-3021.02, 33-9021.00, 43-4041.00"
+ },
+ {
+  "code": "33-3021.02",
+  "title": "Crime Scene Investigator (CSI)",
+  "my_next_move": "Y",
+  "occupation_id": "police-identification-and-records-officers",
+  "slug": "crime-scene-investigator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.00, 33-3021.02, 45-2011.00"
+ },
+ {
+  "code": "33-3021.02",
+  "title": "Crime Scene Technician",
+  "my_next_move": "Y",
+  "occupation_id": "police-identification-and-records-officers",
+  "slug": "crime-scene-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.02"
+ },
+ {
+  "code": "33-3021.02",
+  "title": "Criminalist",
+  "my_next_move": "Y",
+  "occupation_id": "police-identification-and-records-officers",
+  "slug": "criminalist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.00, 33-3021.02"
+ },
+ {
+  "code": "33-3021.02",
+  "title": "Forensic Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "police-identification-and-records-officers",
+  "slug": "forensic-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.02"
+ },
+ {
+  "code": "33-3021.06",
+  "title": "Crime Analyst (Criminal Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "intelligence-analysts",
+  "slug": "crime-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4092.00, 33-3021.00, 33-3021.06"
+ },
+ {
+  "code": "33-3021.06",
+  "title": "Intel Analyst (Intelligence Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "intelligence-analysts",
+  "slug": "intel-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2051.01, 33-3021.06, 55-3015.00, 55-3019.00"
+ },
+ {
+  "code": "33-3021.06",
+  "title": "Intel Research Specialist (Intelligence Research Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "intelligence-analysts",
+  "slug": "intel-research-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3099.00, 33-3021.06"
+ },
+ {
+  "code": "33-3031.00",
+  "title": "Game Warden",
+  "my_next_move": "Y",
+  "occupation_id": "fish-and-game-wardens",
+  "slug": "game-warden",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-3031.00",
+  "title": "Wildlife Officer",
+  "my_next_move": "Y",
+  "occupation_id": "fish-and-game-wardens",
+  "slug": "wildlife-officer",
+  "reason": "spelling variant of another title in this batch: State Wildlife Officer"
+ },
+ {
+  "code": "33-3041.00",
+  "title": "Ticket Writer",
+  "my_next_move": "Y",
+  "occupation_id": "parking-enforcement-workers",
+  "slug": "ticket-writer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-3041.00, 43-9199.00"
+ },
+ {
+  "code": "33-3051.00",
+  "title": "Deputy Sheriff",
+  "my_next_move": "Y",
+  "occupation_id": "police-and-sheriff-s-patrol-officers",
+  "slug": "deputy-sheriff",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-1012.00, 33-3051.00"
+ },
+ {
+  "code": "33-3051.00",
+  "title": "Patrol Officer",
+  "my_next_move": "Y",
+  "occupation_id": "police-and-sheriff-s-patrol-officers",
+  "slug": "patrol-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-3051.00, 33-3052.00, 33-9032.00"
+ },
+ {
+  "code": "33-3051.00",
+  "title": "Police Officer",
+  "my_next_move": "Y",
+  "occupation_id": "police-and-sheriff-s-patrol-officers",
+  "slug": "police-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-3021.02, 33-3051.00"
+ },
+ {
+  "code": "33-3051.04",
+  "title": "Customs Inspector",
+  "my_next_move": "Y",
+  "occupation_id": "customs-and-border-protection-officers",
+  "slug": "customs-inspector",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2081.00, 33-3051.04"
+ },
+ {
+  "code": "33-3051.04",
+  "title": "Special Agent",
+  "my_next_move": "Y",
+  "occupation_id": "customs-and-border-protection-officers",
+  "slug": "special-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.00, 13-2081.00, 33-3021.00, 33-3051.04"
+ },
+ {
+  "code": "33-3052.00",
+  "title": "Patrolman",
+  "my_next_move": "Y",
+  "occupation_id": "transit-and-railroad-police",
+  "slug": "patrolman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-3051.00, 33-3052.00, 33-9032.00"
+ },
+ {
+  "code": "33-3052.00",
+  "title": "Railroad Police",
+  "my_next_move": "Y",
+  "occupation_id": "transit-and-railroad-police",
+  "slug": "railroad-police",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-9011.00",
+  "title": "ACO (Animal Control Officer)",
+  "my_next_move": "Y",
+  "occupation_id": "animal-control-workers",
+  "slug": "aco",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "33-9021.00",
+  "title": "Investigator",
+  "my_next_move": "Y",
+  "occupation_id": "private-detectives-and-investigators",
+  "slug": "investigator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1031.00, 19-3091.00, 19-4092.00, 33-3021.00, 33-3021.02, 33-9021.00, 43-4041.00"
+ },
+ {
+  "code": "33-9021.00",
+  "title": "Loss Prevention Detective",
+  "my_next_move": "Y",
+  "occupation_id": "private-detectives-and-investigators",
+  "slug": "loss-prevention-detective",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9099.02"
+ },
+ {
+  "code": "33-9021.00",
+  "title": "Loss Prevention Officer",
+  "my_next_move": "Y",
+  "occupation_id": "private-detectives-and-investigators",
+  "slug": "loss-prevention-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-1099.00, 33-9021.00, 33-9032.00, 33-9099.02"
+ },
+ {
+  "code": "33-9031.00",
+  "title": "Surveillance Agent",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-surveillance-officers-and-gambling-investigators",
+  "slug": "surveillance-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9031.00"
+ },
+ {
+  "code": "33-9031.00",
+  "title": "Surveillance Officer",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-surveillance-officers-and-gambling-investigators",
+  "slug": "surveillance-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9031.00, 33-9032.00"
+ },
+ {
+  "code": "33-9031.00",
+  "title": "Surveillance Operator",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-surveillance-officers-and-gambling-investigators",
+  "slug": "surveillance-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9031.00, 49-2098.00"
+ },
+ {
+  "code": "33-9032.00",
+  "title": "Security Agent",
+  "my_next_move": "Y",
+  "occupation_id": "security-guards",
+  "slug": "security-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.07, 33-9032.00"
+ },
+ {
+  "code": "33-9032.00",
+  "title": "Security Guard",
+  "my_next_move": "Y",
+  "occupation_id": "security-guards",
+  "slug": "security-guard",
+  "reason": "same name as an existing occupation or role: security-guards"
+ },
+ {
+  "code": "33-9032.00",
+  "title": "Security Officer",
+  "my_next_move": "Y",
+  "occupation_id": "security-guards",
+  "slug": "security-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3013.01, 33-3011.00, 33-3012.00, 33-9031.00, 33-9032.00, 33-9093.00"
+ },
+ {
+  "code": "33-9091.00",
+  "title": "Community Service Officer",
+  "my_next_move": "Y",
+  "occupation_id": "crossing-guards-and-flaggers",
+  "slug": "community-service-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-3012.00, 33-3021.02, 33-3051.00, 33-9011.00, 33-9091.00"
+ },
+ {
+  "code": "33-9091.00",
+  "title": "Crossing Guard",
+  "my_next_move": "Y",
+  "occupation_id": "crossing-guards-and-flaggers",
+  "slug": "crossing-guard",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-9091.00",
+  "title": "School Crossing Guard",
+  "my_next_move": "Y",
+  "occupation_id": "crossing-guards-and-flaggers",
+  "slug": "school-crossing-guard",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-9092.00",
+  "title": "Lifeguard",
+  "my_next_move": "Y",
+  "occupation_id": "lifeguards-ski-patrol-and-other-recreational-protective-service-workers",
+  "slug": "lifeguard",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "33-9092.00",
+  "title": "Pool Attendant",
+  "my_next_move": "Y",
+  "occupation_id": "lifeguards-ski-patrol-and-other-recreational-protective-service-workers",
+  "slug": "pool-attendant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9092.00, 39-3091.00"
+ },
+ {
+  "code": "33-9093.00",
+  "title": "Security Screener",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-security-screeners",
+  "slug": "security-screener",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9032.00, 33-9093.00"
+ },
+ {
+  "code": "33-9093.00",
+  "title": "Transportation Security Officer (TSO)",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-security-screeners",
+  "slug": "transportation-security-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9093.00, 51-8012.00"
+ },
+ {
+  "code": "33-9094.00",
+  "title": "Bus Aide",
+  "my_next_move": "Y",
+  "occupation_id": "school-bus-monitors",
+  "slug": "bus-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9094.00, 53-6061.00"
+ },
+ {
+  "code": "33-9094.00",
+  "title": "Bus Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "school-bus-monitors",
+  "slug": "bus-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9094.00, 53-6061.00"
+ },
+ {
+  "code": "33-9094.00",
+  "title": "Bus Monitor",
+  "my_next_move": "Y",
+  "occupation_id": "school-bus-monitors",
+  "slug": "bus-monitor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9092.00, 33-9094.00, 33-9099.00, 53-6061.00"
+ },
+ {
+  "code": "33-9099.02",
+  "title": "Loss Prevention Agent",
+  "my_next_move": "Y",
+  "occupation_id": "retail-loss-prevention-specialists",
+  "slug": "loss-prevention-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9099.02"
+ },
+ {
+  "code": "33-9099.02",
+  "title": "Loss Prevention Associate (LPA)",
+  "my_next_move": "Y",
+  "occupation_id": "retail-loss-prevention-specialists",
+  "slug": "loss-prevention-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9099.02"
+ },
+ {
+  "code": "33-9099.02",
+  "title": "Loss Prevention Detective",
+  "my_next_move": "Y",
+  "occupation_id": "retail-loss-prevention-specialists",
+  "slug": "loss-prevention-detective",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-9021.00, 33-9099.02"
+ },
+ {
+  "code": "33-9099.02",
+  "title": "Loss Prevention Officer",
+  "my_next_move": "Y",
+  "occupation_id": "retail-loss-prevention-specialists",
+  "slug": "loss-prevention-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 33-1099.00, 33-9021.00, 33-9032.00, 33-9099.02"
+ },
+ {
+  "code": "35-1011.00",
+  "title": "Chef",
+  "my_next_move": "Y",
+  "occupation_id": "chefs-and-head-cooks",
+  "slug": "chef",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-3021.00, 35-1011.00"
+ },
+ {
+  "code": "35-1011.00",
+  "title": "Kitchen Manager",
+  "my_next_move": "Y",
+  "occupation_id": "chefs-and-head-cooks",
+  "slug": "kitchen-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1011.00, 35-1012.00"
+ },
+ {
+  "code": "35-1011.00",
+  "title": "Sous Chef",
+  "my_next_move": "Y",
+  "occupation_id": "chefs-and-head-cooks",
+  "slug": "sous-chef",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-1011.00, 35-2012.00"
+ },
+ {
+  "code": "35-1012.00",
+  "title": "Dietary Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-food-preparation-and-serving-workers",
+  "slug": "dietary-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "35-1012.00",
+  "title": "Food Service Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-food-preparation-and-serving-workers",
+  "slug": "food-service-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "35-1012.00",
+  "title": "Kitchen Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-food-preparation-and-serving-workers",
+  "slug": "kitchen-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1011.00, 35-1012.00"
+ },
+ {
+  "code": "35-1012.00",
+  "title": "Restaurant Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-food-preparation-and-serving-workers",
+  "slug": "restaurant-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-1012.00"
+ },
+ {
+  "code": "35-2011.00",
+  "title": "Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-fast-food",
+  "slug": "cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1192.00, 25-2032.00, 25-3021.00, 35-1011.00, 35-2011.00, 35-2012.00, 35-2013.00, 35-2014.00, 35-2015.00, 35-2019.00, 35-2021.00, 51-3093.00"
+ },
+ {
+  "code": "35-2011.00",
+  "title": "Grill Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-fast-food",
+  "slug": "grill-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2014.00, 35-2015.00"
+ },
+ {
+  "code": "35-2011.00",
+  "title": "Line Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-fast-food",
+  "slug": "line-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2012.00, 35-2014.00, 35-2015.00, 35-2021.00"
+ },
+ {
+  "code": "35-2011.00",
+  "title": "Pizza Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-fast-food",
+  "slug": "pizza-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2015.00, 51-3091.00"
+ },
+ {
+  "code": "35-2012.00",
+  "title": "Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-institution-and-cafeteria",
+  "slug": "cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1192.00, 25-2032.00, 25-3021.00, 35-1011.00, 35-2011.00, 35-2012.00, 35-2013.00, 35-2014.00, 35-2015.00, 35-2019.00, 35-2021.00, 51-3093.00"
+ },
+ {
+  "code": "35-2012.00",
+  "title": "School Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-institution-and-cafeteria",
+  "slug": "school-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1192.00, 25-2032.00, 25-3021.00, 35-1011.00, 35-2011.00, 35-2012.00, 35-2013.00, 35-2014.00, 35-2015.00, 35-2019.00, 35-2021.00, 51-3093.00"
+ },
+ {
+  "code": "35-2013.00",
+  "title": "Certified Personal Chef (CPC)",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-private-household",
+  "slug": "certified-personal-chef",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2072.00, 35-1011.00, 35-2013.00, 53-2021.00"
+ },
+ {
+  "code": "35-2013.00",
+  "title": "Personal Chef",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-private-household",
+  "slug": "personal-chef",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-1011.00, 35-2013.00"
+ },
+ {
+  "code": "35-2013.00",
+  "title": "Private Chef",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-private-household",
+  "slug": "private-chef",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-1011.00, 35-2013.00"
+ },
+ {
+  "code": "35-2014.00",
+  "title": "Grill Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-restaurant",
+  "slug": "grill-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2014.00, 35-2015.00"
+ },
+ {
+  "code": "35-2014.00",
+  "title": "Line Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-restaurant",
+  "slug": "line-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2012.00, 35-2014.00, 35-2015.00, 35-2021.00"
+ },
+ {
+  "code": "35-2014.00",
+  "title": "Prep Cook (Preparation Cook)",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-restaurant",
+  "slug": "prep-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2012.00, 35-2014.00, 35-2015.00"
+ },
+ {
+  "code": "35-2015.00",
+  "title": "Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-short-order",
+  "slug": "cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1192.00, 25-2032.00, 25-3021.00, 35-1011.00, 35-2011.00, 35-2012.00, 35-2013.00, 35-2014.00, 35-2015.00, 35-2019.00, 35-2021.00, 51-3093.00"
+ },
+ {
+  "code": "35-2015.00",
+  "title": "Grill Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-short-order",
+  "slug": "grill-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2014.00, 35-2015.00"
+ },
+ {
+  "code": "35-2015.00",
+  "title": "Line Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-short-order",
+  "slug": "line-cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2011.00, 35-2012.00, 35-2014.00, 35-2015.00, 35-2021.00"
+ },
+ {
+  "code": "35-2015.00",
+  "title": "Short Order Cook",
+  "my_next_move": "Y",
+  "occupation_id": "cooks-short-order",
+  "slug": "short-order-cook",
+  "reason": "same name as an existing occupation or role: cooks-short-order"
+ },
+ {
+  "code": "35-2021.00",
+  "title": "Cook",
+  "my_next_move": "Y",
+  "occupation_id": "food-preparation-workers",
+  "slug": "cook",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1192.00, 25-2032.00, 25-3021.00, 35-1011.00, 35-2011.00, 35-2012.00, 35-2013.00, 35-2014.00, 35-2015.00, 35-2019.00, 35-2021.00, 51-3093.00"
+ },
+ {
+  "code": "35-2021.00",
+  "title": "Deli Clerk (Delicatessen Clerk)",
+  "my_next_move": "Y",
+  "occupation_id": "food-preparation-workers",
+  "slug": "deli-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2021.00, 35-3023.00"
+ },
+ {
+  "code": "35-2021.00",
+  "title": "Dietary Aide",
+  "my_next_move": "Y",
+  "occupation_id": "food-preparation-workers",
+  "slug": "dietary-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1071.00, 25-1194.00, 29-1031.00, 29-2051.00, 35-2012.00, 35-2021.00, 35-3023.00"
+ },
+ {
+  "code": "35-2021.00",
+  "title": "Food Service Worker (FSW)",
+  "my_next_move": "Y",
+  "occupation_id": "food-preparation-workers",
+  "slug": "food-service-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-2012.00, 35-2021.00, 35-3023.00, 35-3041.00, 35-9011.00"
+ },
+ {
+  "code": "35-3011.00",
+  "title": "Bartender",
+  "my_next_move": "Y",
+  "occupation_id": "bartenders",
+  "slug": "bartender",
+  "reason": "same name as an existing occupation or role: bartenders"
+ },
+ {
+  "code": "35-3011.00",
+  "title": "Mixologist",
+  "my_next_move": "Y",
+  "occupation_id": "bartenders",
+  "slug": "mixologist",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "35-3023.00",
+  "title": "Cafeteria Worker",
+  "my_next_move": "Y",
+  "occupation_id": "fast-food-and-counter-workers",
+  "slug": "cafeteria-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 35-9011.00"
+ },
+ {
+  "code": "35-3023.00",
+  "title": "Counter Worker",
+  "my_next_move": "Y",
+  "occupation_id": "fast-food-and-counter-workers",
+  "slug": "counter-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 43-5111.00, 51-9199.00"
+ },
+ {
+  "code": "35-3023.00",
+  "title": "Food Service Worker",
+  "my_next_move": "Y",
+  "occupation_id": "fast-food-and-counter-workers",
+  "slug": "food-service-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-2012.00, 35-2021.00, 35-3023.00, 35-3041.00, 35-9011.00"
+ },
+ {
+  "code": "35-3023.00",
+  "title": "Server",
+  "my_next_move": "Y",
+  "occupation_id": "fast-food-and-counter-workers",
+  "slug": "server",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 35-3031.00"
+ },
+ {
+  "code": "35-3023.01",
+  "title": "Bobarista",
+  "my_next_move": "Y",
+  "occupation_id": "baristas",
+  "slug": "bobarista",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "35-3031.00",
+  "title": "Food Server",
+  "my_next_move": "Y",
+  "occupation_id": "waiters-and-waitresses",
+  "slug": "food-server",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2021.00, 35-3023.00, 35-3031.00, 35-3041.00"
+ },
+ {
+  "code": "35-3031.00",
+  "title": "Server",
+  "my_next_move": "Y",
+  "occupation_id": "waiters-and-waitresses",
+  "slug": "server",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 35-3031.00"
+ },
+ {
+  "code": "35-3031.00",
+  "title": "Waiter",
+  "my_next_move": "Y",
+  "occupation_id": "waiters-and-waitresses",
+  "slug": "waiter",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "35-3031.00",
+  "title": "Waitress",
+  "my_next_move": "Y",
+  "occupation_id": "waiters-and-waitresses",
+  "slug": "waitress",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "35-3041.00",
+  "title": "Food Service Worker",
+  "my_next_move": "Y",
+  "occupation_id": "food-servers-nonrestaurant",
+  "slug": "food-service-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 35-2012.00, 35-2021.00, 35-3023.00, 35-3041.00, 35-9011.00"
+ },
+ {
+  "code": "35-3041.00",
+  "title": "Room Service Server",
+  "my_next_move": "Y",
+  "occupation_id": "food-servers-nonrestaurant",
+  "slug": "room-service-server",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3031.00, 35-3041.00"
+ },
+ {
+  "code": "35-9011.00",
+  "title": "Barback",
+  "my_next_move": "Y",
+  "occupation_id": "dining-room-and-cafeteria-attendants-and-bartender-helpers",
+  "slug": "barback",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "35-9011.00",
+  "title": "Bus Person",
+  "my_next_move": "Y",
+  "occupation_id": "dining-room-and-cafeteria-attendants-and-bartender-helpers",
+  "slug": "bus-person",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-9011.00, 35-9021.00"
+ },
+ {
+  "code": "35-9011.00",
+  "title": "Busser",
+  "my_next_move": "Y",
+  "occupation_id": "dining-room-and-cafeteria-attendants-and-bartender-helpers",
+  "slug": "busser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3031.00, 35-9011.00, 35-9021.00"
+ },
+ {
+  "code": "35-9021.00",
+  "title": "Busser",
+  "my_next_move": "Y",
+  "occupation_id": "dishwashers",
+  "slug": "busser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3031.00, 35-9011.00, 35-9021.00"
+ },
+ {
+  "code": "35-9021.00",
+  "title": "Dishwasher",
+  "my_next_move": "Y",
+  "occupation_id": "dishwashers",
+  "slug": "dishwasher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2021.00, 35-9021.00"
+ },
+ {
+  "code": "35-9021.00",
+  "title": "Kitchen Steward",
+  "my_next_move": "Y",
+  "occupation_id": "dishwashers",
+  "slug": "kitchen-steward",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2021.00, 35-9021.00, 35-9099.00"
+ },
+ {
+  "code": "35-9021.00",
+  "title": "Steward",
+  "my_next_move": "Y",
+  "occupation_id": "dishwashers",
+  "slug": "steward",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2021.00, 35-9021.00, 53-2031.00"
+ },
+ {
+  "code": "35-9031.00",
+  "title": "Greeter",
+  "my_next_move": "Y",
+  "occupation_id": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop",
+  "slug": "greeter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-9031.00, 39-3031.00, 39-4021.00, 39-9099.00, 41-9099.00, 43-4171.00"
+ },
+ {
+  "code": "35-9031.00",
+  "title": "Host",
+  "my_next_move": "Y",
+  "occupation_id": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop",
+  "slug": "host",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 35-9031.00"
+ },
+ {
+  "code": "35-9031.00",
+  "title": "Hostess",
+  "my_next_move": "Y",
+  "occupation_id": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop",
+  "slug": "hostess",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 35-9031.00"
+ },
+ {
+  "code": "37-1011.00",
+  "title": "Housekeeping Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-housekeeping-and-janitorial-workers",
+  "slug": "housekeeping-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-1011.00, 39-1022.00"
+ },
+ {
+  "code": "37-1011.00",
+  "title": "Maintenance Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-housekeeping-and-janitorial-workers",
+  "slug": "maintenance-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.04, 37-1011.00, 47-1011.00, 49-1011.00"
+ },
+ {
+  "code": "37-2011.00",
+  "title": "Cleaner",
+  "my_next_move": "Y",
+  "occupation_id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
+  "slug": "cleaner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-2011.00, 37-2012.00, 51-6011.00, 51-9199.00, 53-7061.00"
+ },
+ {
+  "code": "37-2011.00",
+  "title": "Custodian",
+  "my_next_move": "Y",
+  "occupation_id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
+  "slug": "custodian",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "37-2011.00",
+  "title": "Janitor",
+  "my_next_move": "Y",
+  "occupation_id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
+  "slug": "janitor",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "37-2012.00",
+  "title": "Environmental Services Aide",
+  "my_next_move": "Y",
+  "occupation_id": "maids-and-housekeeping-cleaners",
+  "slug": "environmental-services-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-2011.00, 37-2012.00"
+ },
+ {
+  "code": "37-2012.00",
+  "title": "Environmental Services Worker",
+  "my_next_move": "Y",
+  "occupation_id": "maids-and-housekeeping-cleaners",
+  "slug": "environmental-services-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-2041.00, 37-2012.00"
+ },
+ {
+  "code": "37-2012.00",
+  "title": "Housekeeping Laundry Worker",
+  "my_next_move": "Y",
+  "occupation_id": "maids-and-housekeeping-cleaners",
+  "slug": "housekeeping-laundry-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-2012.00, 51-6011.00"
+ },
+ {
+  "code": "37-2021.00",
+  "title": "Pest Control Technician (Pest Control Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "pest-control-workers",
+  "slug": "pest-control-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-2021.00, 37-3012.00"
+ },
+ {
+  "code": "37-3011.00",
+  "title": "Greenskeeper",
+  "my_next_move": "Y",
+  "occupation_id": "landscaping-and-groundskeeping-workers",
+  "slug": "greenskeeper",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "37-3011.00",
+  "title": "Groundskeeper",
+  "my_next_move": "Y",
+  "occupation_id": "landscaping-and-groundskeeping-workers",
+  "slug": "groundskeeper",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "37-3011.00",
+  "title": "Groundsman",
+  "my_next_move": "Y",
+  "occupation_id": "landscaping-and-groundskeeping-workers",
+  "slug": "groundsman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-3011.00, 37-3013.00, 49-9099.00"
+ },
+ {
+  "code": "37-3011.00",
+  "title": "Landscaper",
+  "my_next_move": "Y",
+  "occupation_id": "landscaping-and-groundskeeping-workers",
+  "slug": "landscaper",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "37-3012.00",
+  "title": "Applicator",
+  "my_next_move": "Y",
+  "occupation_id": "pesticide-handlers-sprayers-and-applicators-vegetation",
+  "slug": "applicator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-3012.00, 47-2161.00"
+ },
+ {
+  "code": "37-3012.00",
+  "title": "Chemical Applicator",
+  "my_next_move": "Y",
+  "occupation_id": "pesticide-handlers-sprayers-and-applicators-vegetation",
+  "slug": "chemical-applicator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4012.00, 37-3012.00"
+ },
+ {
+  "code": "37-3012.00",
+  "title": "Spray Technician (Spray Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "pesticide-handlers-sprayers-and-applicators-vegetation",
+  "slug": "spray-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-3012.00, 51-9123.00, 51-9124.00"
+ },
+ {
+  "code": "37-3013.00",
+  "title": "Arborist",
+  "my_next_move": "Y",
+  "occupation_id": "tree-trimmers-and-pruners",
+  "slug": "arborist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1013.00, 37-3013.00, 51-9071.00, 51-9199.00"
+ },
+ {
+  "code": "37-3013.00",
+  "title": "Groundsman",
+  "my_next_move": "Y",
+  "occupation_id": "tree-trimmers-and-pruners",
+  "slug": "groundsman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-3011.00, 37-3013.00, 49-9099.00"
+ },
+ {
+  "code": "37-3013.00",
+  "title": "Tree Climber",
+  "my_next_move": "Y",
+  "occupation_id": "tree-trimmers-and-pruners",
+  "slug": "tree-climber",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-3013.00, 45-4011.00"
+ },
+ {
+  "code": "37-3013.00",
+  "title": "Tree Trimmer",
+  "my_next_move": "Y",
+  "occupation_id": "tree-trimmers-and-pruners",
+  "slug": "tree-trimmer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 37-3013.00, 45-4011.00, 45-4029.00"
+ },
+ {
+  "code": "39-1013.00",
+  "title": "Casino Shift Manager (CSM)",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-gambling-services-workers",
+  "slug": "casino-shift-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9071.00, 13-1121.00, 39-1013.00"
+ },
+ {
+  "code": "39-1013.00",
+  "title": "Floor Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-gambling-services-workers",
+  "slug": "floor-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-1012.00, 39-1013.00, 41-1011.00, 53-1042.00"
+ },
+ {
+  "code": "39-1014.00",
+  "title": "Guest Services Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services",
+  "slug": "guest-services-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9081.00, 39-1014.00"
+ },
+ {
+  "code": "39-1014.00",
+  "title": "Recreation Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services",
+  "slug": "recreation-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9072.00, 39-1014.00, 39-9032.00"
+ },
+ {
+  "code": "39-1022.00",
+  "title": "Aquatics Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-personal-service-workers",
+  "slug": "aquatics-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-1014.00, 39-1022.00"
+ },
+ {
+  "code": "39-2011.00",
+  "title": "Trainer",
+  "my_next_move": "Y",
+  "occupation_id": "animal-trainers",
+  "slug": "trainer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9179.01, 13-1151.00, 19-3032.00, 39-2011.00"
+ },
+ {
+  "code": "39-2021.00",
+  "title": "Aquarist",
+  "my_next_move": "Y",
+  "occupation_id": "animal-caretakers",
+  "slug": "aquarist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-1023.00, 39-2021.00"
+ },
+ {
+  "code": "39-2021.00",
+  "title": "Dog Groomer",
+  "my_next_move": "Y",
+  "occupation_id": "animal-caretakers",
+  "slug": "dog-groomer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-2011.00, 39-2021.00"
+ },
+ {
+  "code": "39-2021.00",
+  "title": "Groomer",
+  "my_next_move": "Y",
+  "occupation_id": "animal-caretakers",
+  "slug": "groomer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-2021.00, 45-2093.00"
+ },
+ {
+  "code": "39-3012.00",
+  "title": "Casino Floor Runner",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-and-sports-book-writers-and-runners",
+  "slug": "casino-floor-runner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-1013.00, 39-3012.00"
+ },
+ {
+  "code": "39-3031.00",
+  "title": "Lobby Attendant",
+  "my_next_move": "Y",
+  "occupation_id": "ushers-lobby-attendants-and-ticket-takers",
+  "slug": "lobby-attendant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3031.00, 43-4081.00"
+ },
+ {
+  "code": "39-3031.00",
+  "title": "Ticket Taker",
+  "my_next_move": "Y",
+  "occupation_id": "ushers-lobby-attendants-and-ticket-takers",
+  "slug": "ticket-taker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3031.00, 43-9199.00"
+ },
+ {
+  "code": "39-3031.00",
+  "title": "Usher",
+  "my_next_move": "Y",
+  "occupation_id": "ushers-lobby-attendants-and-ticket-takers",
+  "slug": "usher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-1014.00, 39-3031.00"
+ },
+ {
+  "code": "39-3031.00",
+  "title": "Visitor Services Associate",
+  "my_next_move": "Y",
+  "occupation_id": "ushers-lobby-attendants-and-ticket-takers",
+  "slug": "visitor-services-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3031.00, 41-2011.00"
+ },
+ {
+  "code": "39-3091.00",
+  "title": "Recreation Attendant",
+  "my_next_move": "Y",
+  "occupation_id": "amusement-and-recreation-attendants",
+  "slug": "recreation-attendant",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-3091.00",
+  "title": "Ride Operator",
+  "my_next_move": "Y",
+  "occupation_id": "amusement-and-recreation-attendants",
+  "slug": "ride-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3091.00, 53-4041.00"
+ },
+ {
+  "code": "39-3092.00",
+  "title": "Costumer",
+  "my_next_move": "Y",
+  "occupation_id": "costume-attendants",
+  "slug": "costumer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1022.00, 39-3092.00"
+ },
+ {
+  "code": "39-3092.00",
+  "title": "Dresser",
+  "my_next_move": "Y",
+  "occupation_id": "costume-attendants",
+  "slug": "dresser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3092.00, 39-9099.00, 51-9199.00"
+ },
+ {
+  "code": "39-3093.00",
+  "title": "Locker Attendant",
+  "my_next_move": "Y",
+  "occupation_id": "locker-room-coatroom-and-dressing-room-attendants",
+  "slug": "locker-attendant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3093.00, 53-7062.00"
+ },
+ {
+  "code": "39-4011.00",
+  "title": "Embalmer",
+  "my_next_move": "Y",
+  "occupation_id": "embalmers",
+  "slug": "embalmer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-4011.00, 39-4031.00"
+ },
+ {
+  "code": "39-4011.00",
+  "title": "Licensed Embalmer",
+  "my_next_move": "Y",
+  "occupation_id": "embalmers",
+  "slug": "licensed-embalmer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-4011.00, 39-4031.00"
+ },
+ {
+  "code": "39-4021.00",
+  "title": "Funeral Attendant",
+  "my_next_move": "Y",
+  "occupation_id": "funeral-attendants",
+  "slug": "funeral-attendant",
+  "reason": "same name as an existing occupation or role: funeral-attendants"
+ },
+ {
+  "code": "39-4021.00",
+  "title": "Funeral Director",
+  "my_next_move": "Y",
+  "occupation_id": "funeral-attendants",
+  "slug": "funeral-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9171.00, 39-4021.00, 39-4031.00"
+ },
+ {
+  "code": "39-4031.00",
+  "title": "Funeral Arranger",
+  "my_next_move": "Y",
+  "occupation_id": "morticians-undertakers-and-funeral-arrangers",
+  "slug": "funeral-arranger",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-4031.00",
+  "title": "Funeral Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "morticians-undertakers-and-funeral-arrangers",
+  "slug": "funeral-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9171.00, 39-4031.00"
+ },
+ {
+  "code": "39-4031.00",
+  "title": "Funeral Director",
+  "my_next_move": "Y",
+  "occupation_id": "morticians-undertakers-and-funeral-arrangers",
+  "slug": "funeral-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9171.00, 39-4021.00, 39-4031.00"
+ },
+ {
+  "code": "39-4031.00",
+  "title": "Mortician",
+  "my_next_move": "Y",
+  "occupation_id": "morticians-undertakers-and-funeral-arrangers",
+  "slug": "mortician",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-5011.00",
+  "title": "Hair Stylist",
+  "my_next_move": "Y",
+  "occupation_id": "barbers",
+  "slug": "hair-stylist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-5011.00, 39-5012.00"
+ },
+ {
+  "code": "39-5011.00",
+  "title": "Stylist",
+  "my_next_move": "Y",
+  "occupation_id": "barbers",
+  "slug": "stylist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1022.00, 27-1025.00, 39-5011.00, 39-5012.00"
+ },
+ {
+  "code": "39-5012.00",
+  "title": "Cosmetologist",
+  "my_next_move": "Y",
+  "occupation_id": "hairdressers-hairstylists-and-cosmetologists",
+  "slug": "cosmetologist",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-5012.00",
+  "title": "Hair Stylist",
+  "my_next_move": "Y",
+  "occupation_id": "hairdressers-hairstylists-and-cosmetologists",
+  "slug": "hair-stylist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-5011.00, 39-5012.00"
+ },
+ {
+  "code": "39-5012.00",
+  "title": "Hairdresser",
+  "my_next_move": "Y",
+  "occupation_id": "hairdressers-hairstylists-and-cosmetologists",
+  "slug": "hairdresser",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-5012.00",
+  "title": "Stylist",
+  "my_next_move": "Y",
+  "occupation_id": "hairdressers-hairstylists-and-cosmetologists",
+  "slug": "stylist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1022.00, 27-1025.00, 39-5011.00, 39-5012.00"
+ },
+ {
+  "code": "39-5091.00",
+  "title": "Makeup Artist (MUA)",
+  "my_next_move": "Y",
+  "occupation_id": "makeup-artists-theatrical-and-performance",
+  "slug": "makeup-artist",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-5092.00",
+  "title": "Manicurist",
+  "my_next_move": "Y",
+  "occupation_id": "manicurists-and-pedicurists",
+  "slug": "manicurist",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-5092.00",
+  "title": "Pedicurist",
+  "my_next_move": "Y",
+  "occupation_id": "manicurists-and-pedicurists",
+  "slug": "pedicurist",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-5093.00",
+  "title": "Shampooer",
+  "my_next_move": "Y",
+  "occupation_id": "shampooers",
+  "slug": "shampooer",
+  "reason": "same name as an existing occupation or role: shampooers"
+ },
+ {
+  "code": "39-5094.00",
+  "title": "Aesthetician",
+  "my_next_move": "Y",
+  "occupation_id": "skincare-specialists",
+  "slug": "aesthetician",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "39-5094.00",
+  "title": "Esthetician",
+  "my_next_move": "Y",
+  "occupation_id": "skincare-specialists",
+  "slug": "esthetician",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "39-5094.00",
+  "title": "Skincare Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "skincare-specialists",
+  "slug": "skincare-specialist",
+  "reason": "same name as an existing occupation or role: skincare-specialists"
+ },
+ {
+  "code": "39-6011.00",
+  "title": "Bell Captain",
+  "my_next_move": "Y",
+  "occupation_id": "baggage-porters-and-bellhops",
+  "slug": "bell-captain",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-1022.00, 39-6011.00"
+ },
+ {
+  "code": "39-6011.00",
+  "title": "Bellman",
+  "my_next_move": "Y",
+  "occupation_id": "baggage-porters-and-bellhops",
+  "slug": "bellman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-6011.00, 51-9199.00"
+ },
+ {
+  "code": "39-6011.00",
+  "title": "Skycap",
+  "my_next_move": "Y",
+  "occupation_id": "baggage-porters-and-bellhops",
+  "slug": "skycap",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "39-6011.00",
+  "title": "Valet",
+  "my_next_move": "Y",
+  "occupation_id": "baggage-porters-and-bellhops",
+  "slug": "valet",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-6011.00, 39-9099.00, 53-6021.00"
+ },
+ {
+  "code": "39-6012.00",
+  "title": "Concierge",
+  "my_next_move": "Y",
+  "occupation_id": "concierges",
+  "slug": "concierge",
+  "reason": "same name as an existing occupation or role: concierges"
+ },
+ {
+  "code": "39-6012.00",
+  "title": "Guest Service Agent",
+  "my_next_move": "Y",
+  "occupation_id": "concierges",
+  "slug": "guest-service-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-6012.00, 43-4051.00, 43-4081.00, 43-4181.00"
+ },
+ {
+  "code": "39-7011.00",
+  "title": "Docent",
+  "my_next_move": "Y",
+  "occupation_id": "tour-guides-and-escorts",
+  "slug": "docent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3031.00, 39-7011.00"
+ },
+ {
+  "code": "39-7011.00",
+  "title": "Historical Interpreter",
+  "my_next_move": "Y",
+  "occupation_id": "tour-guides-and-escorts",
+  "slug": "historical-interpreter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3093.00, 39-7011.00"
+ },
+ {
+  "code": "39-7011.00",
+  "title": "Tour Guide",
+  "my_next_move": "Y",
+  "occupation_id": "tour-guides-and-escorts",
+  "slug": "tour-guide",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-7012.00",
+  "title": "Guide",
+  "my_next_move": "Y",
+  "occupation_id": "travel-guides",
+  "slug": "guide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-7011.00, 39-7012.00"
+ },
+ {
+  "code": "39-7012.00",
+  "title": "Tour Escort",
+  "my_next_move": "Y",
+  "occupation_id": "travel-guides",
+  "slug": "tour-escort",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-7011.00, 39-7012.00"
+ },
+ {
+  "code": "39-7012.00",
+  "title": "Travel Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "travel-guides",
+  "slug": "travel-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-7012.00, 41-3041.00"
+ },
+ {
+  "code": "39-9011.00",
+  "title": "Child Care Worker",
+  "my_next_move": "Y",
+  "occupation_id": "childcare-workers",
+  "slug": "child-care-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2011.00, 39-9011.00, 39-9011.01"
+ },
+ {
+  "code": "39-9011.00",
+  "title": "Infant Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "childcare-workers",
+  "slug": "infant-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2011.00, 39-9011.00"
+ },
+ {
+  "code": "39-9011.00",
+  "title": "Toddler Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "childcare-workers",
+  "slug": "toddler-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2011.00, 39-9011.00"
+ },
+ {
+  "code": "39-9011.01",
+  "title": "House Manager",
+  "my_next_move": "Y",
+  "occupation_id": "nannies",
+  "slug": "house-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 39-9011.01"
+ },
+ {
+  "code": "39-9011.01",
+  "title": "Nanny",
+  "my_next_move": "Y",
+  "occupation_id": "nannies",
+  "slug": "nanny",
+  "reason": "same name as an existing occupation or role: nannies"
+ },
+ {
+  "code": "39-9031.00",
+  "title": "Fitness Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "exercise-trainers-and-group-fitness-instructors",
+  "slug": "fitness-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1193.00, 39-9031.00"
+ },
+ {
+  "code": "39-9031.00",
+  "title": "Group Fitness Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "exercise-trainers-and-group-fitness-instructors",
+  "slug": "group-fitness-instructor",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "39-9031.00",
+  "title": "Personal Trainer",
+  "my_next_move": "Y",
+  "occupation_id": "exercise-trainers-and-group-fitness-instructors",
+  "slug": "personal-trainer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-9091.00, 39-9031.00"
+ },
+ {
+  "code": "39-9032.00",
+  "title": "Activity Director",
+  "my_next_move": "Y",
+  "occupation_id": "recreation-workers",
+  "slug": "activity-director",
+  "reason": "spelling variant of another title in this batch: Activities Director"
+ },
+ {
+  "code": "39-9032.00",
+  "title": "Recreation Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "recreation-workers",
+  "slug": "recreation-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9072.00, 39-1014.00, 39-9032.00"
+ },
+ {
+  "code": "39-9041.00",
+  "title": "Resident Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "residential-advisors",
+  "slug": "resident-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1122.00, 39-9041.00"
+ }
+]

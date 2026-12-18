@@ -1,0 +1,38 @@
+{
+  "receipt": "21-company-recruiting-routes",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1def6ef2cf5bacb7b7dbd06b8511decd4e0cfc86",
+  "batch": "review/batches/2026-12-18/21-company-recruiting-routes",
+  "family": "company",
+  "field": "recruiting_routes",
+  "sources": {
+    "startup-route-boost-robotics-1": {
+      "url": "https://www.boostrobotics.ai/",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    }
+  },
+  "source_releases": [
+    "Official site as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer refetched the Boost Robotics homepage and the Gem board (HTTP 200, title 'Boost Robotics Careers'); no vacancy details recorded.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boost-robotics",
+      "record_path": "dataset/records/organizations/companies/boost-robotics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "homepage anchor text 'Careers' -> https://jobs.gem.com/boost-robotics; board <title> 'Boost Robotics Careers'"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

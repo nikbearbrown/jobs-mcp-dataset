@@ -168,8 +168,44 @@
     }
   },
   "relations": [],
-  "aliases": [],
-  "external_ids": [],
+  "aliases": [
+    {
+      "name": "Mortician",
+      "kind": "alternate_title",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 39-4031.00 | Mortician; 39-4031.00 | Undertaker"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "name": "Undertaker",
+      "kind": "alternate_title",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 39-4031.00 | Mortician; 39-4031.00 | Undertaker"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "39-4031.00",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 39-4031.00 | Morticians, Undertakers, and Funeral Arrangers"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -184,7 +220,7 @@
     "facts.qualification_requirements": "not_researched",
     "facts.ratings_ref": "populated",
     "relations": "unknown",
-    "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "aliases": "populated",
+    "external_ids": "populated"
   }
 }

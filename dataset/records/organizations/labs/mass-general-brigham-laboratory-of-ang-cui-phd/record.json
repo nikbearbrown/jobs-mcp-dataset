@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that uses large datasets to understand how the immune system works and to help it fight disease.",
+    "evidence": [
+      {
+        "source_id": "org-home-mass-general-brigham-laboratory-of-ang-cui-phd",
+        "locator": "homepage <meta name=\"description\">"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://sites.harvard.edu/angcui-lab/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-mass-general-brigham-laboratory-of-ang-cui-phd",
+        "locator": "\"Contact\" page \"Lab Director:\" block (hospital), city line \"Boston, MA 02115\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -156,14 +166,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "brigham-and-womens-hospital",
+      "evidence": [
+        {
+          "source_id": "lab-page-mass-general-brigham-laboratory-of-ang-cui-phd",
+          "locator": "contact page: \"Lab Director:\" followed by an address block naming \"Brigham and Women’s Hospital\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Lab's own official website",
+        "method": "Location statement or the lab's own address block on its home, contact, about or team page; hospital recorded as host for hospital-based labs; system record where the lab names only Mass General Brigham"
       }
     },
     "research_areas": {
@@ -182,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
@@ -198,7 +213,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

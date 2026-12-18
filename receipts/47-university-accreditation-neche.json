@@ -1,0 +1,138 @@
+{
+  "receipt": "47-university-accreditation-neche",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "2965a5ebecae310dde8004dcd705f6b786d79352",
+  "batch": "review/batches/2026-12-18/47-university-accreditation-neche",
+  "family": "university",
+  "field": "subtype_details.accreditation",
+  "sources": {
+    "neche-institution-boston-college": {
+      "url": "https://www.neche.org/institutions/boston-college/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-boston-university": {
+      "url": "https://www.neche.org/institutions/boston-university/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-brandeis-university": {
+      "url": "https://www.neche.org/institutions/brandeis-university/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-harvard-university": {
+      "url": "https://www.neche.org/institutions/harvard-university/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-massachusetts-institute-of-technology": {
+      "url": "https://www.neche.org/institutions/massachusetts-institute-of-technology/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-northeastern-university": {
+      "url": "https://www.neche.org/institutions/northeastern-university/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-tufts-university": {
+      "url": "https://www.neche.org/institutions/tufts-university/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    },
+    "neche-institution-university-of-massachusetts-boston": {
+      "url": "https://www.neche.org/institutions/university-of-massachusetts-boston/",
+      "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 06a38c74405d615a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 0ed042a99e3ea639…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 59aca2a9fc0e6d55…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 788fa2b151fe41c2…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b62d3f7d1bad70a3…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 bacef6e31843d1be…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 bb1fa2fa62223065…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f9bec648407b2531…)"
+  ],
+  "review": "Independent reviewer refetched all 8 NECHE pages (HTTP 200, 06:37 UTC), checked identity by website and campus city, found none on NECHE's warning/probation list, and confirmed each IPEDS UNITID maps in DAPIP to active full accreditation by agency 2, New England Commission of Higher Education. Locators replaced with the reviewer's checked text. Convention to write down: this field lists institutional accreditors with full accreditation only (BC also has a 2025 ACME preaccreditation for one nurse-midwifery program, left out). Page hashes in the proposals are not reproducible (Cloudflare token in the HTML).",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/boston-college/: H1 'Boston College' | Accreditation Details: | Initial Accreditation: 1935 | Status: Member | Action on Institutional Status: November 2017 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.bc.edu"
+    },
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/boston-university/: H1 'Boston University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: March 2020 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.bu.edu"
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/brandeis-university/: H1 'Brandeis University' | Accreditation Details: | Initial Accreditation: 1953 | Status: Member | Action on Institutional Status: March 2019 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.brandeis.edu"
+    },
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/harvard-university/: H1 'Harvard University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: April 2018 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.harvard.edu"
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/massachusetts-institute-of-technology/: H1 'Massachusetts Institute of Technology' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: April 2020 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://web.mit.edu"
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/northeastern-university/: H1 'Northeastern University' | Accreditation Details: | Initial Accreditation: 1940 | Status: Member | Action on Institutional Status: March 2019 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.northeastern.edu"
+    },
+    {
+      "record_id": "tufts-university",
+      "record_path": "dataset/records/organizations/universities/tufts-university/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/tufts-university/: H1 'Tufts University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: November 2023 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.tufts.edu"
+    },
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "fields": [
+        "subtype_details.accreditation"
+      ],
+      "locator": "neche.org/institutions/university-of-massachusetts-boston/: H1 'University of Massachusetts Boston' | Accreditation Details: | Initial Accreditation: 1972 | Status: Member | Action on Institutional Status: November 2025 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> https://www.umb.edu"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "boston-college": "neche.org/institutions/boston-college/: H1 'Boston College' | Accreditation Details: | Initial Accreditation: 1935 | Status: Member | Action on Institutional Status: November 2017 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.bc.edu",
+    "boston-university": "neche.org/institutions/boston-university/: H1 'Boston University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: March 2020 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.bu.edu",
+    "brandeis-university": "neche.org/institutions/brandeis-university/: H1 'Brandeis University' | Accreditation Details: | Initial Accreditation: 1953 | Status: Member | Action on Institutional Status: March 2019 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.brandeis.edu",
+    "harvard-university": "neche.org/institutions/harvard-university/: H1 'Harvard University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: April 2018 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.harvard.edu",
+    "mit": "neche.org/institutions/massachusetts-institute-of-technology/: H1 'Massachusetts Institute of Technology' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: April 2020 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://web.mit.edu",
+    "northeastern-university": "neche.org/institutions/northeastern-university/: H1 'Northeastern University' | Accreditation Details: | Initial Accreditation: 1940 | Status: Member | Action on Institutional Status: March 2019 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.northeastern.edu",
+    "tufts-university": "neche.org/institutions/tufts-university/: H1 'Tufts University' | Accreditation Details: | Initial Accreditation: 1929 | Status: Member | Action on Institutional Status: November 2023 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.tufts.edu",
+    "umass-boston": "neche.org/institutions/university-of-massachusetts-boston/: H1 'University of Massachusetts Boston' | Accreditation Details: | Initial Accreditation: 1972 | Status: Member | Action on Institutional Status: November 2025 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> https://www.umb.edu"
+  },
+  "held_before_review": null
+}

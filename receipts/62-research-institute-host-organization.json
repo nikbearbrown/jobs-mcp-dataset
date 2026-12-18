@@ -1,0 +1,129 @@
+{
+  "receipt": "62-research-institute-host-organization",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "72c819cf998d90bfc49153e44f58363f86349d8c",
+  "batch": "review/batches/2026-12-18/62-research-institute-host-organization",
+  "family": "research_institute",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "org-page-harvard-gsd-cgbc-about": {
+      "url": "https://harvardcgbc.org/about/",
+      "reuse": "Host-organization statement only; no other page text."
+    },
+    "org-page-harvard-hbs-ai-institute-about": {
+      "url": "https://aiinstitute.hbs.edu/about-us/",
+      "reuse": "Host-organization statement only; no other page text."
+    },
+    "org-page-hks-belfer-about": {
+      "url": "https://www.belfercenter.org/about-us",
+      "reuse": "Host-organization statement only; no other page text."
+    },
+    "org-page-umass-boston-cgs-location": {
+      "url": "https://www.umb.edu/cgs/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-cpdd-home": {
+      "url": "https://www.umb.edu/cpdd/",
+      "reuse": "Host-organization statement only; no other page text."
+    },
+    "org-page-umass-boston-cpm-location": {
+      "url": "https://www.umb.edu/cpm/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-csp-location": {
+      "url": "https://www.umb.edu/csp/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    },
+    "org-page-umass-boston-cwppp-location": {
+      "url": "https://www.umb.edu/cwppp/",
+      "reuse": "Main location city and state, and host-organization statement only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200)"
+  ],
+  "review": "Independent reviewer refetched every page (curl), confirmed the quoted text, ownership, and that the targets were empty at 977fee5 and 5c1927f; stronger locators used for the HBS AI Institute (Harvard copyright footer) and the five UMass Boston centers (CPM and CWPPP on-page sentences; CGS, CSP, CPDD contact or footer lines). The four umb.edu sources shared with batch 57 are registered once, under batch 57's ids, with a reuse line covering both location and host statement. Holds: IEMI re-proposed separately (its 'Our relationship with Harvard' page says it is housed at Harvard Law School).",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-gsd-cgbc",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gsd-cgbc/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page text: \"As part of the Harvard Graduate School of Design, our Center is pushing the boundaries of architectural research and design\" (link to https://www.gsd.harvard.edu/)"
+    },
+    {
+      "record_id": "harvard-hbs-ai-institute",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hbs-ai-institute/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page title \"About Us | Harvard Business School AI Institute\"; banner \"The Digital Data Design Institute at Harvard is now the Harvard Business School AI Institute.\"; footer \"Copyright © 2026 President and Fellows of Harvard College\""
+    },
+    {
+      "record_id": "hks-belfer",
+      "record_path": "dataset/records/organizations/research-institutes/hks-belfer/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page text: \"The Belfer Center for Science and International Affairs is the hub of Harvard Kennedy School's research, teaching, and training in international security and diplomacy\"; footer \"Copyright © 2026 The President and Fellows of Harvard College\""
+    },
+    {
+      "record_id": "umass-boston-cgs",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cgs/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page title \"Center for Governance & Sustainability - UMass Boston\"; footer \"Copyright © University of Massachusetts Boston\"; listed on https://www.umb.edu/research/centers-institutes/ (link /cgs/)"
+    },
+    {
+      "record_id": "umass-boston-cpdd",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cpdd/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page title \"Center for Peace, Democracy & Development - UMass Boston\"; page notice \"We have moved!\" linking https://sites.google.com/umb.edu/cpdd/home (header 'McCormack School of Policy & Global Studies'); footer \"Copyright © University of Massachusetts Boston\"; listed on https://www.umb.edu/research/centers-institutes/ (link /cpdd/)"
+    },
+    {
+      "record_id": "umass-boston-cpm",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cpm/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page title \"Edward J. Collins, Jr. Center for Public Management - UMass Boston\"; page text \"The Collins Center is one of a dozen core centers and institutes in the John W. McCormack Graduate School of Policy and Global Studies at the University of Massachusetts Boston.\""
+    },
+    {
+      "record_id": "umass-boston-csp",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-csp/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page title \"Center for Social Policy - UMass Boston\"; contact block \"Center for Social Policy University of Massachusetts Boston\"; footer \"Copyright © University of Massachusetts Boston\"; listed on https://www.umb.edu/research/centers-institutes/ (link /csp/)"
+    },
+    {
+      "record_id": "umass-boston-cwppp",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cwppp/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page title \"Center for Women in Politics & Public Policy - UMass Boston\"; page text \"The Center for Women in Politics & Public Policy (CWPPP) at UMass Boston\" ... \"Based in the McCormack School of Policy and Global Studies\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-hbs-ai-institute": "page title \"About Us | Harvard Business School AI Institute\"; footer \"Copyright © 2026 President and Fellows of Harvard College\"",
+    "umass-boston-cpm": "page text: \"The Collins Center is one of a dozen core centers and institutes in the John W. McCormack Graduate School of Policy and Global Studies at the University of Massachusetts Boston.\"",
+    "umass-boston-cwppp": "page text: \"The Center for Women in Politics & Public Policy (CWPPP) at UMass Boston\" ... \"Based in the McCormack School of Policy and Global Studies\"",
+    "umass-boston-cgs": "page title \"Center for Governance & Sustainability - UMass Boston\"; contact block \"University of Massachusetts Boston\"; footer \"Copyright © University of Massachusetts Boston\"",
+    "umass-boston-csp": "page title \"Center for Social Policy - UMass Boston\"; contact block \"Center for Social Policy University of Massachusetts Boston\"; footer \"Copyright © University of Massachusetts Boston\"",
+    "umass-boston-cpdd": "page title \"Center for Peace, Democracy & Development - UMass Boston\"; footer \"Copyright © University of Massachusetts Boston\"; page notes the center moved to https://sites.google.com/umb.edu/cpdd/home (UMass Boston domain)"
+  },
+  "held_before_review": "review/batches/2026-12-18/62-research-institute-host-organization/held.json"
+}

@@ -1,0 +1,90 @@
+{
+  "receipt": "87b-lab-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "3d75f6db1c17f0475d59c75668e538f5f59e2d37",
+  "batch": "review/batches/2026-12-18/87b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-harvard-university-whipple-lab": {
+      "url": "https://www.whipplelab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-laboratory-for-sleep-and-digita": {
+      "url": "https://lsdh.mgh.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-mtl": {
+      "url": "https://www.mtl.mit.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "org-home-mass-general-brigham-allegretti-lab": {
+      "url": "https://www.allegrettilab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-civic-a-i-lab": {
+      "url": "https://civicai.khoury.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:35:16 UTC (HTTP 200; html sha256 6b5174e39c446093…)",
+    "Live page fetched with curl 2026-12-18 10:35:17 UTC (HTTP 200; html sha256 d823ba0a8e1aa368…)",
+    "Live page fetched with curl 2026-12-18 10:35:29 UTC (HTTP 200; html sha256 196080958a88e44e…)",
+    "Live page fetched with curl 2026-12-18 10:35:49 UTC (HTTP 200; html sha256 2008d00cdd4ec2a7…)",
+    "Live page fetched with curl 2026-12-18 10:35:50 UTC (HTTP 200; html sha256 d8dc2ab09e7bd522…)"
+  ],
+  "review": "Five batch 87 lines rejected for wording (a strengthened verb, hospital placement resting on the lab head's affiliation, a missing host in the tag, and long copied runs), re-proposed with the reviewer's exact replacements; the same reviewer refetched all five and accepted them. Three reused lab-loc sources widened in this commit; two new homepage sources.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 5,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-university-whipple-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-whipple-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-allegretti-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-allegretti-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-sleep-and-digital-health/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-mtl",
+      "record_path": "dataset/records/organizations/labs/mit-mtl/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-civic-a-i-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-civic-a-i-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta property=\"og:description\">, complete part only (the tag is cut off)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

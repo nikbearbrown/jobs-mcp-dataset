@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A department that takes a multidisciplinary approach to the health of animals, people and the global ecosystem, with expertise in wildlife, conservation and international medicine and in population health.",
+    "evidence": [
+      {
+        "source_id": "org-home-tufts-vet-idgh",
+        "locator": "homepage <meta name=\"description\">"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://vet.tufts.edu/infectious-disease-global-health",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

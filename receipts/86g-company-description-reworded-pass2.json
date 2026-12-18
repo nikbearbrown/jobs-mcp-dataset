@@ -1,0 +1,51 @@
+{
+  "receipt": "86g-company-description-reworded-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a93ab771e7d5f358f3614b50c6f4665ee886071",
+  "batch": "review/batches/2026-12-18/86g-company-description-reworded-pass2",
+  "family": "company",
+  "field": "description",
+  "sources": {
+    "org-page-phagepro-about": {
+      "url": "https://www.phageproinc.com/who-we-are",
+      "reuse": "Name, link and a short paraphrased self-description (Who We Are page first full paragraph) only; no other page text."
+    },
+    "startup-site-palmr": {
+      "url": "https://palmr.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage main heading and opening paragraph) only; no other source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:41:34 UTC (HTTP 200; html sha256 7a80c71c12fb76ad…)",
+    "Live page fetched with curl 2026-12-18 11:41:43 UTC (HTTP 200; html sha256 b9a52dcab02e91b8…)"
+  ],
+  "review": "Re-proposal of two company descriptions rejected in batch 86e (an aim widened; a side feature described instead of the company), each using that reviewer's exact replacement text and, for one, its corrected locator. A different reviewer refetched both pages (HTTP 200, no challenge page) and accepted both. One reused homepage source widened in this commit; one new About-page source.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "phagepro",
+      "record_path": "dataset/records/organizations/companies/phagepro/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Who We Are page, first full paragraph (no heading above it; after short navigation labels)"
+    },
+    {
+      "record_id": "palmr",
+      "record_path": "dataset/records/organizations/companies/palmr/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph under the main heading (\"Physical AI for everyone\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

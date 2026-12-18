@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An integrated health care system.",
+    "evidence": [
+      {
+        "source_id": "org-home-mass-general-brigham",
+        "locator": "page meta description (name=\"description\" / og:description)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.massgeneralbrigham.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Somerville",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-contact",
+        "locator": "FAQ \"What is the Mass General Brigham main corporate office address and phone number?\" answered \"Mass General Brigham Corporate Headquarters:\" with an address ending \"Somerville, MA 02145\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -44,16 +54,58 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://www.massgeneralbrigham.org/en/about/careers",
+      "scope": "Employer recruiting navigation. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-route-mass-general-brigham-1",
+          "locator": "Page title \"Mass General Brigham Careers\" on the organization's own site (HTTP 200 on 2026-12-18); the system's hospital pages on the same site link \"Careers\" here"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "route_type": "verified_board",
+      "route_url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal",
+      "scope": "Job board linked from the employer careers page. Current vacancies not verified.",
+      "ats_provider": "Workday",
+      "board_key": "massgeneralbrigham/MGBExternal",
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-route-mass-general-brigham-1",
+          "locator": "Link to https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal; board loads in a browser on 2026-12-18 with \"Mass General Brigham\" text (Workday refuses scripted fetches with HTTP 429)"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Mass General Brigham Incorporated",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-terms-of-use",
+        "locator": "Terms of use (Last Updated: June 29, 2020): \"We, Mass General Brigham Incorporated (“Mass General Brigham”) and our affiliates … operate this website\"; also \"Mass General Brigham Incorporated (formerly Partners HealthCare System, Inc.)\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Organization's own website (formal legal-name statement)",
+      "method": "Legal name as the organization itself writes it in a formal statement (privacy notice, terms of use, bequest or advisor language); where the organization publishes its EIN, the IRS Exempt Organizations BMF NAME for that EIN checked as a cross-check; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -185,17 +237,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q7140719",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/04py2rh25: external_ids type wikidata, all [Q7140719]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "recruiting_routes": "populated",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

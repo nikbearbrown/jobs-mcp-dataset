@@ -1,0 +1,35 @@
+{
+  "receipt": "19-degree-program-catalog-url",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1def6ef2cf5bacb7b7dbd06b8511decd4e0cfc86",
+  "batch": "review/batches/2026-12-18/19-degree-program-catalog-url",
+  "family": "degree_program",
+  "field": "facts.catalog_url",
+  "sources": {
+    "mit-six-three": {
+      "url": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Official catalog page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer reopened the official catalog page with its own fetch (copies hashed in reviewer-1419) and confirmed identity, code, units and the exact value.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.mit.edu degree chart titled Computer Science and Engineering (Course 6-3); heading Bachelor of Science in Computer Science and Engineering"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

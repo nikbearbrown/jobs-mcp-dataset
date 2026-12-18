@@ -1,0 +1,18 @@
+[
+  {
+    "record_id": "beth-israel-deaconess-medical-center-kahn-lab",
+    "reason": "Script-only: no paragraph text on the homepage readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-jennifer-brown-lab",
+    "reason": "Script-only: no paragraph text on the homepage readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+    "reason": "Template text: the homepage's research blocks are truncated teasers run together with 'more info' link text; no whole describing paragraph."
+  },
+  {
+    "record_id": "mass-general-brigham-allan-lab",
+    "reason": "Slogan only: the homepage's describing text is a one-line tagline about transforming transplantation; no plain description."
+  }
+]

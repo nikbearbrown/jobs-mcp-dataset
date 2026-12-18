@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that uses zebrafish to study how gene expression shapes blood formation, stem cell development and cancer.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-zon-lab-about",
+        "locator": "Research page, opening paragraph (under the heading \"Research Focus\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.zonlab.org/",
@@ -182,7 +187,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -1,0 +1,9 @@
+{
+  "ms-cert-azure-administrator-associate": {
+    "title": "Microsoft Learn: Microsoft Certified: Azure Administrator Associate",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Credential name, issuer and exam code only; no other page text."
+  }
+}

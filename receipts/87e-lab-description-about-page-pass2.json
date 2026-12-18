@@ -1,0 +1,560 @@
+{
+  "receipt": "87e-lab-description-about-page-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "9b16a5fb580c3daf5dffe42e1ef9e35743ce24a1",
+  "batch": "review/batches/2026-12-18/87e-lab-description-about-page-pass2",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "org-page-beth-israel-deaconess-medical-center-battelli-lab-about": {
+      "url": "https://research.bidmc.org/lorella-battelli/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-beth-israel-deaconess-medical-center-stephenson-lab-about": {
+      "url": "https://research.bidmc.org/kathryn-stephenson/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-andrew-lane-lab-about": {
+      "url": "https://labs.dana-farber.org/lanelab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-bruce-spiegelman-lab-about": {
+      "url": "https://labs.dana-farber.org/spiegelmanlab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-dipanjan-chowdhury-lab-about": {
+      "url": "https://labs.dana-farber.org/chowdhurylab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-eliezer-van-allen-lab-about": {
+      "url": "https://labs.dana-farber.org/vanallenlab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-erin-parry-lab-about": {
+      "url": "https://labs.dana-farber.org/parrylab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-geoffrey-shapiro-lab-about": {
+      "url": "https://labs.dana-farber.org/shapirolab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-kevin-haigis-lab-about": {
+      "url": "https://www.haigislab.org/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-kimberly-stegmaier-lab-about": {
+      "url": "https://labs.dana-farber.org/stegmaierlab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-kornelia-polyak-lab-about": {
+      "url": "https://labs.dana-farber.org/polyaklab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-lew-cantley-lab-about": {
+      "url": "https://labs.dana-farber.org/cantleylab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-mariella-filbin-lab-about": {
+      "url": "https://labs.dana-farber.org/filbinlab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-marios-giannakis-lab-about": {
+      "url": "https://labs.dana-farber.org/giannakislab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-michael-j-eck-lab-about": {
+      "url": "https://labs.dana-farber.org/ecklab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-murakami-lab-about": {
+      "url": "https://dfci-murakami-lab.github.io/research.html",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-nilay-sethi-lab-about": {
+      "url": "https://labs.dana-farber.org/sethilab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-peter-sicinski-lab-about": {
+      "url": "https://labs.dana-farber.org/sicinskilab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-rani-george-lab-about": {
+      "url": "https://labs.dana-farber.org/ranigeorgelab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-scott-armstrong-lab-about": {
+      "url": "https://www.armstronglab.org/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-srinivas-viswanathan-lab-about": {
+      "url": "https://labs.dana-farber.org/viswanathanlab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-william-hahn-lab-about": {
+      "url": "https://labs.dana-farber.org/hahnlab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-xin-gu-lab-about": {
+      "url": "https://labs.dana-farber.org/xingulab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-dana-farber-cancer-institute-zuzana-tothova-lab-about": {
+      "url": "https://labs.dana-farber.org/tothovalab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-gaab-lab-about": {
+      "url": "https://www.gaablab.com/home",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-gsd-just-city-about": {
+      "url": "https://www.designforthejustcity.org/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-university-jacobsen-research-group-about": {
+      "url": "https://jacobsengroup.sites.fas.harvard.edu/research.html",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-university-khalil-lab-about": {
+      "url": "https://khalillab.github.io/research.html",
+      "reuse": "Name, link and a short paraphrased self-description (Research page, fourth paragraph of the introduction) only; no other page text."
+    },
+    "org-page-harvard-university-mason-research-group-about": {
+      "url": "https://www.mason.chemistry.harvard.edu/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-wagers-lab-about": {
+      "url": "https://hscrb.harvard.edu/labs/wagers-lab/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-zon-lab-about": {
+      "url": "https://www.zonlab.org/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-bankova-lab-about": {
+      "url": "https://bankovalab.bwh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-dougan-lab-about": {
+      "url": "https://douganlab.mgh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-gopal-lab-about": {
+      "url": "https://gopal.bwh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-hyman-lab-about": {
+      "url": "https://hymanlab.mgh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-kozberg-lab-about": {
+      "url": "https://www.kozberglab.com/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-laboratory-for-surgical-and-metabolic-research-about": {
+      "url": "https://surgery.bwh.harvard.edu/research-projects/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-lin-lab-about": {
+      "url": "https://ltnr.mgh.harvard.edu/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (Overview page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-mandinova-lab-about": {
+      "url": "https://mandinovalab.com/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 12f8d5aecdc054b8…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 131d043cb7e9224e…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 1f272ad002f1250e…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 2f984bd1657534ba…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 39cec4237bcae6cd…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 5fc757dc98979045…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 6ea35c126bc9f7a9…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 802f5a06ff16f829…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 8df64313029bc763…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 ae275413a4a2eda7…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 b7b3ada10090afd8…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 f8f7aac060800308…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 0ea8a284ef64b498…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 24ace9cab95f2bbb…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 31cf5bb800ba7eb7…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 34720271af9bfc35…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 44e6bd1936531560…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 464cf43b3a8071a8…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 4f3400db2f4ac2f2…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 5876560a2501fcfe…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 6268a4e3562ab96b…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 6eadd7ab78a0d5aa…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 7379fc5320aae2f1…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 7a4c6782c41cc384…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 81beae1884c3c0c4…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 aa5c51bb5d147356…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 b2eee53fa1a0da7d…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 b484559679033961…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 beecb3ac59293262…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 d3297a20bfd3cd4e…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 fcd2cf26905b1ffb…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 4162e236e78b461c…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 6f8dfc81ddb16403…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 add61257346b7650…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 c93d49b0ffeea651…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 cb88735629be4ea6…)",
+    "Live page fetched with curl 2026-12-18 11:08:16 UTC (HTTP 200; html sha256 4291ff159196e7bc…)",
+    "Live page fetched with curl 2026-12-18 11:08:16 UTC (HTTP 200; html sha256 998d36417c97b28d…)",
+    "Live page fetched with curl 2026-12-18 11:08:16 UTC (HTTP 200; html sha256 fae3cf53a3af1e1e…)",
+    "Live page fetched with curl 2026-12-18 11:08:17 UTC (HTTP 200; html sha256 17334651eda7f995…)",
+    "Live page fetched with curl 2026-12-18 11:08:17 UTC (HTTP 200; html sha256 5256c9bd2c88b9ae…)",
+    "Live page fetched with curl 2026-12-18 11:08:17 UTC (HTTP 200; html sha256 d621c0629a251a01…)"
+  ],
+  "review": "Third slice of the 87d method: one-sentence paraphrases of the opening paragraph of each lab's own About, Research or Overview page. Facts only; no people's names, years or promotion; aims kept as aims; hosts named only where the page names one and it fits the record. A separate proposer agent read 146 lab homepages and proposed 42; an independent reviewer refetched all 42 (HTTP 200, no challenge) and accepted 39, with two locators and two source lines corrected to name the paragraph actually used and three optional locator wordings taken; 3 were rejected (a 5-word copied run, an efficacy claim the page does not make, and a split host the record has not decided) and re-proposed with the reviewer's exact text as 87h. 104 held before review.",
+  "counts": {
+    "proposed": 42,
+    "accepted_and_applied": 39,
+    "held_by_reviewer": 3,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center-battelli-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-battelli-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"Battelli Lab - ReVISION\")"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-stephenson-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-stephenson-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Vaccines and Immunotherapies to Improve Global Health\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-andrew-lane-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-lane-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Discovery of New Therapeutic Targets in Leukemia and Other Blood Cancers\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-bruce-spiegelman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-bruce-spiegelman-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-dipanjan-chowdhury-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-dipanjan-chowdhury-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Chowdhury Lab Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-eliezer-van-allen-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-eliezer-van-allen-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research Philosophy in the Van Allen Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-erin-parry-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-erin-parry-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Transformation in Lymphoma\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-geoffrey-shapiro-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-geoffrey-shapiro-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"CDK4/6 in Cancer\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kevin-haigis-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kevin-haigis-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Cancer Biology\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kimberly-stegmaier-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kimberly-stegmaier-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research Program\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kornelia-polyak-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kornelia-polyak-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research at the Polyak Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-lew-cantley-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-lew-cantley-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research at the Cantley Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-mariella-filbin-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-mariella-filbin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Our Philosophy\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-marios-giannakis-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-marios-giannakis-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Determinants of Immunotherapy Response and Resistance in Colorectal Cancer\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-michael-j-eck-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-michael-j-eck-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Our Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-nilay-sethi-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-nilay-sethi-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Sethi Lab Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-peter-sicinski-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-peter-sicinski-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Sicinski Lab Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rani-george-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rani-george-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research at the George Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-scott-armstrong-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-scott-armstrong-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-srinivas-viswanathan-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-srinivas-viswanathan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Overview\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-hahn-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-hahn-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research at the Hahn Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-xin-gu-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-xin-gu-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research at the Gu Lab\")"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-zuzana-tothova-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-zuzana-tothova-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Our Research\")"
+    },
+    {
+      "record_id": "harvard-gaab-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-gaab-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page (/home, same content as the homepage), opening paragraph (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "harvard-gsd-just-city",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-just-city/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"MISSION\")"
+    },
+    {
+      "record_id": "harvard-university-jacobsen-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-jacobsen-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page (research.html), opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-murakami-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-murakami-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page (research.html), opening paragraph (under the heading \"Research\")"
+    },
+    {
+      "record_id": "harvard-university-khalil-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-khalil-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page (research.html), fourth paragraph under the bold heading \"Synthetic Reconstitution of Complex Cellular Behavior\" (the paragraph beginning \"Specifically\")"
+    },
+    {
+      "record_id": "harvard-university-mason-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-mason-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "harvard-wagers-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-wagers-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Our Research\")"
+    },
+    {
+      "record_id": "harvard-zon-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-zon-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research Focus\")"
+    },
+    {
+      "record_id": "mass-general-brigham-bankova-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bankova-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-hyman-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hyman-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research\")"
+    },
+    {
+      "record_id": "mass-general-brigham-kozberg-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kozberg-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Research\")"
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-surgical-and-metabolic-research",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-surgical-and-metabolic-research/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page (research-projects), opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-lin-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-lin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Overview page, opening paragraph (under the heading \"Research Overview\")"
+    },
+    {
+      "record_id": "mass-general-brigham-mandinova-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mandinova-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Our mission\")"
+    },
+    {
+      "record_id": "mass-general-brigham-gopal-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gopal-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-dougan-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-dougan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (no heading above it)"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "dana-farber-cancer-institute-andrew-aguirre-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-aguirre-lab/record.json",
+      "verdict": "rejected",
+      "reason": "Content and host are fine. \"Dana-Farber's Hale Center\" is supported, because the paragraph places the lab at Dana-Farber Cancer Institute, within the Hale Center for Pancreatic Cancer Research; it fits host dana-farber-cancer-institute. But the value copies a 5-word run that is not a name: \"a basic and translational oncology\" (the proposer's copy check missed it). Exact replacement (25 words): \"A basic and translational cancer lab in Dana-Farber's Hale Center for Pancreatic Cancer Research, using genomic, genetic and cell biology methods to seek new therapies.\" The only run over 4 words left is the Hale Center's proper name."
+    },
+    {
+      "record_id": "mass-general-brigham-napadow-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-napadow-lab/record.json",
+      "verdict": "rejected",
+      "reason": "The paragraph under \"Our Research Areas\" says the lab investigates the neural mechanisms of pain, and therapeutic approaches to pain recovery (e.g. integrative medicine), through neuroimaging. The value's \"how therapies such as integrative medicine aid recovery from pain\" states an effect the page does not claim: the page studies these approaches, it does not say they work. Exact replacement (22 words): \"A lab that uses neuroimaging to study how the nervous system produces pain and treatments for pain recovery, such as integrative medicine.\" Longest run 3."
+    },
+    {
+      "record_id": "mass-general-brigham-manguso-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-manguso-lab/record.json",
+      "verdict": "rejected",
+      "reason": "The value is accurate, and the page does say the lab is based at the Broad Institute of MIT and Harvard and at the MGH Cancer Center. Because the record has no host_organization_id, naming no host is not a contradiction. But a split base is a host decision the record has not made, so the description should not settle it. I recommend the same host-free wording as Choudhary. Exact replacement (24 words), from the same paragraph: \"A lab working to improve cancer immunotherapy by studying how tumors escape immune attack and seeking new targets to strengthen immune responses against tumors.\" Longest run 3 (\"working to improve\")."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-gaab-lab": "About Us page (/home, same content as the homepage), opening paragraph (under the heading \"About Us\")",
+    "harvard-university-khalil-lab": "Research page (research.html), fourth paragraph under the bold heading \"Synthetic Reconstitution of Complex Cellular Behavior\" (the paragraph beginning \"Specifically\")",
+    "harvard-university-jacobsen-research-group": "Research page (research.html), opening paragraph (under \"Introduction\")",
+    "mass-general-brigham-bankova-lab": "Research page, opening paragraph (under \"Our Mission\")",
+    "mass-general-brigham-dougan-lab": "Research page, opening paragraph (under \"Our Research\")"
+  },
+  "held_before_review": "review/batches/2026-12-18/87e-lab-description-about-page-pass2/held.json"
+}

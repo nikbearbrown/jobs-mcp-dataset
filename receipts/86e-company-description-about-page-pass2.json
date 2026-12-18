@@ -1,0 +1,118 @@
+{
+  "receipt": "86e-company-description-about-page-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "c98c84df0adabadc4d16358f9d9d17d4fb1deb9a",
+  "batch": "review/batches/2026-12-18/86e-company-description-about-page-pass2",
+  "family": "company",
+  "field": "description",
+  "sources": {
+    "org-page-rise-robotics-hq": {
+      "url": "https://www.riserobotics.com/company",
+      "reuse": "Headquarters city and state, and a short paraphrased self-description (Company page mission paragraph under \"About RISE Robotics.\") only; no street address, phone or other page text."
+    },
+    "org-page-sora-fuel-about": {
+      "url": "https://www.sorafuel.com/company",
+      "reuse": "Name, link and a short paraphrased self-description (Company page About paragraph) only; no other page text."
+    },
+    "org-page-window-therapeutics-about": {
+      "url": "https://windowtx.com/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page mission paragraph) only; no other page text."
+    },
+    "startup-site-kinetic-blocks": {
+      "url": "https://kineticblocks.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage opening paragraph) only; no other source prose."
+    },
+    "startup-site-riibotics": {
+      "url": "https://www.riibotics.io",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage first full paragraph) only; no other source prose."
+    },
+    "startup-site-spacerake": {
+      "url": "https://spacerake.net/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage \"What we do\" paragraph) only; no other source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:41:34 UTC (HTTP 200; html sha256 55748c5dbc7ab1f7…)",
+    "Live page fetched with curl 2026-12-18 11:41:34 UTC (HTTP 200; html sha256 7a80c71c12fb76ad…)",
+    "Live page fetched with curl 2026-12-18 11:41:34 UTC (HTTP 200; html sha256 b6f120f62056933f…)",
+    "Live page fetched with curl 2026-12-18 11:41:34 UTC (HTTP 200; html sha256 cc5b7711ce437c0c…)",
+    "Live page fetched with curl 2026-12-18 11:41:43 UTC (HTTP 200; html sha256 1b49349c1c611e7c…)",
+    "Live page fetched with curl 2026-12-18 11:41:43 UTC (HTTP 200; html sha256 4d24d298caca3068…)",
+    "Live page fetched with curl 2026-12-18 11:41:43 UTC (HTTP 200; html sha256 b9a52dcab02e91b8…)",
+    "Live page fetched with curl 2026-12-18 11:41:44 UTC (HTTP 200; html sha256 4f1ebc63942365ed…)"
+  ],
+  "review": "Second half of the company About-page pass on batch 86/86b holds: one plain sentence of what each company makes or does, from its own About or Company page or a describing homepage paragraph; claimed effects, 'first' and 'pioneering' dropped; aims kept as aims; no regulatory status, names, years or funding. A separate proposer agent proposed 8 of 25; an independent reviewer refetched all 8 (HTTP 200, no challenge page) and accepted 6, confirming the Sora Fuel page is the record's company; two were rejected (an aim widened; a side feature described instead of the company) and are re-proposed with the reviewer's text as 86g. Four reused sources widened in this commit; new About-page sources for the applied lines.",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "spacerake",
+      "record_path": "dataset/records/organizations/companies/spacerake/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph under the heading \"What we do\""
+    },
+    {
+      "record_id": "sora-fuel",
+      "record_path": "dataset/records/organizations/companies/sora-fuel/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Company page, first paragraph under the heading \"About\""
+    },
+    {
+      "record_id": "rise-robotics",
+      "record_path": "dataset/records/organizations/companies/rise-robotics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"About RISE Robotics.\")"
+    },
+    {
+      "record_id": "window-therapeutics",
+      "record_path": "dataset/records/organizations/companies/window-therapeutics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first paragraph under the heading \"Our Mission\""
+    },
+    {
+      "record_id": "riibotics",
+      "record_path": "dataset/records/organizations/companies/riibotics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph (after the short labels \"Autonomous Pallet Truck Solution\" and \"Seamless Pallet Transport\")"
+    },
+    {
+      "record_id": "kinetic-blocks",
+      "record_path": "dataset/records/organizations/companies/kinetic-blocks/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the page's main heading, whose \"first\" claim is not used)"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "phagepro",
+      "record_path": "dataset/records/organizations/companies/phagepro/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched with curl 2026-12-18 11:44:35-38 UTC: HTTP 200, no redirect, no challenge page. Rejected: the value widens the aim. The page's startup develops phage-based solutions \"to reduce the burden of\" antimicrobial resistance; the value says \"aimed at reducing antimicrobial resistance and its burden\", which adds reducing resistance itself. The rest fits the Who We Are page's first full paragraph (preclinical biotech startup; products designed for low- and middle-income countries); location and \"innovative\" are rightly dropped. Exact replacement (same source and locator): \"A preclinical biotechnology startup developing bacteriophage-based products aimed at lessening the burden that antimicrobial resistance places on low-income and middle-income countries.\" Longest copied run: \"and middle income countries\" (4). No names, years, funding, regulatory status or promotion. Field null, empty evidence and not_researched at HEAD af3dcda (a9caee8 plus a lab-host commit that touches none of these records or sources); validates against the record schema in memory."
+    },
+    {
+      "record_id": "palmr",
+      "record_path": "dataset/records/organizations/companies/palmr/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched with curl 2026-12-18 11:44:35-38 UTC: HTTP 200, no redirect, no challenge page. Rejected: wrong scope. The homepage's opening says what the company makes: under the main heading \"Physical AI for everyone\", \"A robot that helps businesses get more done without hiring\" (the page also invites visitors to see the real robot at CES). The paragraph the value uses is a side feature (\"New · Palmr Story\", under \"Palmr, after hours\"), so the value describes the company as a cartoon-making product. Exact replacement: \"A physical AI company developing a robot meant to help businesses get work done without hiring more people.\" (The claimed effect is kept as intent; the price comparison is dropped. Longest copied run: \"done without hiring\", 3.) Locator for the replacement: Homepage, opening paragraph under the main heading (\"Physical AI for everyone\"). Reuse for startup-site-palmr: \"Company operating name, public homepage URL, and a short paraphrased self-description (homepage main heading and opening paragraph) only; no other source prose.\" No names, years, funding, regulatory status or promotion. Field null, empty evidence and not_researched at HEAD af3dcda (a9caee8 plus a lab-host commit that touches none of these records or sources); validates against the record schema in memory."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/86e-company-description-about-page-pass2/held.json"
+}

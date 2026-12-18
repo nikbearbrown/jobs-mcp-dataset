@@ -1,0 +1,44 @@
+{
+  "org-page-harvard-history": {
+    "title": "Harvard University: History",
+    "url": "https://www.harvard.edu/about/history/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Founding or establishment year only; no other page text."
+  },
+  "org-page-mit-about": {
+    "title": "MIT: About MIT",
+    "url": "https://www.mit.edu/about/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Founding or establishment year only; no other page text."
+  },
+  "org-page-tufts-about": {
+    "title": "Tufts University: About",
+    "url": "https://www.tufts.edu/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Founding or establishment year only; no other page text."
+  },
+  "org-page-bc-about": {
+    "title": "Boston College: About",
+    "url": "https://www.bc.edu/bc-web/about.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Founding or establishment year only; no other page text."
+  },
+  "org-page-brandeis-about": {
+    "title": "Brandeis University: About",
+    "url": "https://www.brandeis.edu/about/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Founding or establishment year only; no other page text."
+  },
+  "org-page-umb-history": {
+    "title": "UMass Boston: History of UMass Boston",
+    "url": "https://www.umb.edu/about/history-of-umass-boston/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Founding or establishment year only; no other page text."
+  }
+}

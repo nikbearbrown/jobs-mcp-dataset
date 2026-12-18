@@ -1,0 +1,393 @@
+{
+  "receipt": "31-lab-host-organization-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d2781c1ccdb656a7208b7449664c9c7e2c20ec0b",
+  "batch": "review/batches/2026-12-18/31-lab-host-organization-pass2",
+  "family": "lab",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "lab-page-harvard-government-performance-lab": {
+      "url": "https://govlab.hks.harvard.edu/about-us/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-harvard-university-kahne-research-group": {
+      "url": "https://kahnelab.chemistry.harvard.edu/contact",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-harvard-whited-lab": {
+      "url": "https://www.whitedlab.com/contact.html",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-bar-peled-lab": {
+      "url": "https://www.barpeledlab.org/contact",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-kozberg-lab": {
+      "url": "https://www.kozberglab.com/post-doc",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-laboratory-of-ang-cui-phd": {
+      "url": "https://sites.harvard.edu/angcui-lab/contact/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-langenau-lab": {
+      "url": "https://www.langenaulab.com/contact-us",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-mentzer-lab": {
+      "url": "https://mentzerlab.org/contact.html",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-nehs-neurometabolism-lab": {
+      "url": "https://nehslab.mgh.harvard.edu/contact-us/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-rajagopal-lab": {
+      "url": "https://www.rajagopallab.com/contact",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-tesfaigzi-lab": {
+      "url": "https://tesfaigzi.bwh.harvard.edu/team/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-the-petti-lab": {
+      "url": "https://pettilab.mgh.harvard.edu/homepage/positions/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-tokuda-laboratory": {
+      "url": "https://tokuda-lab.bwh.harvard.edu/about/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-van-galen-lab": {
+      "url": "https://vangalenlab.org/contact.html",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-venkatesh-lab": {
+      "url": "https://venkateshlab.org/contact-us",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-harvard-gsd-just-city": {
+      "url": "https://www.designforthejustcity.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-harvard-hls-a2j": {
+      "url": "https://a2jlab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-bankova-lab": {
+      "url": "https://bankovalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-boyce-lab": {
+      "url": "https://jboycelab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-kahle-lab": {
+      "url": "https://www.kahlelab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-li-lab": {
+      "url": "https://jonathanlilab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-mempel-lab": {
+      "url": "https://mempellab.mgh.harvard.edu/index.php",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-rao-lab": {
+      "url": "https://raolab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-shin-lab": {
+      "url": "https://www.suryonshin.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-solt-laboratory": {
+      "url": "https://www.soltlab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-the-galloway-lab": {
+      "url": "https://labgalloway.wixsite.com/website",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-the-kleinstiver-lab": {
+      "url": "https://www.kleinstiverlab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 028ecb77c990f6c5…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 2d5c55d00929a2ff…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 30ba7044464b7d71…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 36a4481f7154ec8f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 3f8570c74f0b8b03…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 429e117f7a8cd329…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 5119d7afac3ea3dc…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 561ec7464b6a5a9c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 5e4e5ab1320511f8…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 6b87ba2019de0db3…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 6b8fd749bb503264…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 76005ea8962ceb30…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 78029d992c851261…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 81c1a623946aa308…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 8808de1183923908…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 94ca79a8fab8451f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 94e26d89710ed406…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 9bd4a13f2ee95f2a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 b580ff9d79ef8bf9…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 bb4cead5e43b177c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 cb4ee37ec2eebe9b…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 cf6281e46be2ae01…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 de5c6acdb69d0967…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 ecbb7d715d550279…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 ef8b372f04fd8e6a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 faff1237c9386c58…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 fd9d0e5491b5449a…)"
+  ],
+  "review": "Second pass over labs held in batch 22. Independent reviewer refetched all 27 cited pages (HTTP 200) plus 64 more pages on the same sites; none names another host as the lab's location; 27 accepted. Locators trimmed of street numbers and room numbers before applying; three source titles corrected. Host is an organizational relationship, not a legal-employer claim.",
+  "counts": {
+    "proposed": 27,
+    "accepted_and_applied": 27,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-general-brigham-venkatesh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-venkatesh-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Where we are The Venkatesh Lab' … 'Hale Building for Transformative Medicine, Rm 7006' … 'Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "harvard-gsd-just-city",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-just-city/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'The Just City Lab' … 'Harvard Graduate School of Design' … '48 Quincy Street'"
+    },
+    {
+      "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-nehs-neurometabolism-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Massachusetts General Hospital' … '149 13th Street, Room 4140'; members: 'in the Nehs Lab at MGH'"
+    },
+    {
+      "record_id": "mass-general-brigham-tesfaigzi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-tesfaigzi-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "team: 'Pulmonary and Critical Care Medicine' … 'Brigham and Women's Hospital' … '15 Francis Street'; footer 'TESFAIGZI LAB 15 Francis Street'"
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-of-ang-cui-phd",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-of-ang-cui-phd/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Lab Director:' … '75 Francis Street' … 'Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-rajagopal-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rajagopal-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Center for Regenerative Medicine,' … 'Massachusetts General Hospital' … '185 Cambridge St. CPZN 4.240'"
+    },
+    {
+      "record_id": "mass-general-brigham-bar-peled-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bar-peled-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Bar-Peled Lab is part of the Center for Cancer Research at Massachusetts General Hospital and is located in the Charlestown Navy Yard.'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-galloway-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-galloway-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Center for Regenerative Medicine, Massachusetts General Hospital' … '185 Cambridge Street, Boston, MA 02114'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-petti-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-petti-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "positions: 'The Petti Lab at Massachusetts General Hospital is seeking'; home: 'we moved to MGH'"
+    },
+    {
+      "record_id": "mass-general-brigham-solt-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-solt-laboratory/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Laboratory' … 'MGH - Charlestown Navy Yard Campus' … '149 13th Street, Room 4.315'"
+    },
+    {
+      "record_id": "mass-general-brigham-shin-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-shin-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Harvard Medical School Brigham and Women's Hospital' … 'The Shin Lab: Rm. 544, 5th floor, Harvard Institutes of Medicine (HIM) building'"
+    },
+    {
+      "record_id": "mass-general-brigham-bankova-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bankova-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home footer: 'Brigham and Women's Hospital' … 'Div. of Allergy & Immunology' … '60 Fenwood Road'"
+    },
+    {
+      "record_id": "mass-general-brigham-mentzer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mentzer-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Division of Thoracic Surgery' … 'Brigham & Women's Hospital' … '75 Francis Street'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-kleinstiver-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-kleinstiver-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'The Kleinstiver Lab is located in the Center for Genomic Medicine at Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-mempel-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mempel-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'We are situated in the Charlestown Navy Yard Campus of' … 'MGH and you can get here using the MGB shuttle bus'"
+    },
+    {
+      "record_id": "harvard-whited-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-whited-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Department of Stem Cell and Regenerative Biology' … 'Harvard University' … '7 Divinity Avenue'"
+    },
+    {
+      "record_id": "mass-general-brigham-langenau-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-langenau-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'We are located at the Massachusetts General Hospital - Charlestown Navy Yard (CNY) Campus'"
+    },
+    {
+      "record_id": "mass-general-brigham-boyce-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-boyce-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home footer: 'Brigham and Women's Hospital' … 'Division of Allergy and Clinical Immunology' … '60 Fenwood Road'"
+    },
+    {
+      "record_id": "mass-general-brigham-van-galen-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-van-galen-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'The Van Galen Lab started in 2019 at the Hematology Division of the Brigham and Women's Hospital. We are located in the Harvard Institutes of Medicine building.'"
+    },
+    {
+      "record_id": "harvard-hls-a2j",
+      "record_path": "dataset/records/organizations/labs/harvard-hls-a2j/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home footer: 'Access to Justice Lab, Harvard Law School' … '1607 Massachusetts Ave., Cambridge, MA 02138'"
+    },
+    {
+      "record_id": "harvard-university-kahne-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-kahne-research-group/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'Department of Chemistry and Chemical Biology' … 'Harvard University' … '12 Oxford Street'"
+    },
+    {
+      "record_id": "harvard-government-performance-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-government-performance-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "about: 'The Harvard Kennedy School Government Performance Lab (GPL) is an applied research lab based in the School's Taubman Center…'"
+    },
+    {
+      "record_id": "mass-general-brigham-kozberg-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kozberg-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "post-doc: 'join the Kozberg Lab at Massachusetts General Hospital (MGH) and Harvard Medical School'"
+    },
+    {
+      "record_id": "mass-general-brigham-kahle-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kahle-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Massachusetts General Hospital' … 'Wang Ambulatory Care Center' … '15 Parkman Street, Boston, MA 02114'"
+    },
+    {
+      "record_id": "mass-general-brigham-tokuda-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-tokuda-laboratory/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "about: 'Our laboratory is located on the main campus of Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-li-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'The Li laboratory is based at Mass General Brigham (MGB) and affiliated with Harvard Medical School.'; also 'is part of Mass General Brigham'"
+    },
+    {
+      "record_id": "mass-general-brigham-rao-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rao-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Rao Lab' … 'Brigham and Women's Hospital' … 'Hale Building for Transformative Medicine'"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mass-general-brigham-venkatesh-lab": "contact page address block: \"Hale Building for Transformative Medicine\" … \"Brigham and Women's Hospital\"",
+    "mass-general-brigham-nehs-neurometabolism-lab": "contact page address block naming \"Massachusetts General Hospital\" (Charlestown campus)",
+    "mass-general-brigham-tesfaigzi-lab": "team page address block: \"Pulmonary and Critical Care Medicine\" … \"Brigham and Women’s Hospital\"",
+    "mass-general-brigham-laboratory-of-ang-cui-phd": "contact page: \"Lab Director:\" followed by an address block naming \"Brigham and Women’s Hospital\"",
+    "mass-general-brigham-rajagopal-lab": "contact page address block: \"Center for Regenerative Medicine,\" … \"Massachusetts General Hospital\" … \"Richard B. Simches Research Building\"",
+    "mass-general-brigham-the-galloway-lab": "page footer address block: \"Center for Regenerative Medicine, Massachusetts General Hospital\" … \"Richard B. Simches Research Center\"",
+    "mass-general-brigham-solt-laboratory": "homepage address block: \"Laboratory\" … \"MGH - Charlestown Navy Yard Campus\"",
+    "mass-general-brigham-shin-lab": "homepage header: \"Harvard Medical School Brigham and Women's Hospital\" with the lab location line naming the \"Harvard Institutes of Medicine (HIM) building\"",
+    "mass-general-brigham-bankova-lab": "page footer address block: \"Brigham and Women’s Hospital\" … \"Div. of Allergy & Immunology\"",
+    "mass-general-brigham-mentzer-lab": "contact page address block: \"Division of Thoracic Surgery\" … \"Brigham & Women’s Hospital\"",
+    "mass-general-brigham-boyce-lab": "homepage address block: \"Brigham and Women’s Hospital\" … \"Division of Allergy and Clinical Immunology\"",
+    "harvard-gsd-just-city": "page footer: \"The Just City Lab\" … \"Harvard Graduate School of Design\"",
+    "harvard-hls-a2j": "page footer: \"Access to Justice Lab, Harvard Law School\"",
+    "harvard-university-kahne-research-group": "contact page address block: \"Department of Chemistry and Chemical Biology\" … \"Harvard University\"",
+    "harvard-whited-lab": "contact page address block: \"Department of Stem Cell and Regenerative Biology\" … \"Harvard University\"",
+    "mass-general-brigham-kahle-lab": "page footer address block: \"Massachusetts General Hospital\" … \"Wang Ambulatory Care Center\""
+  },
+  "held_before_review": "review/batches/2026-12-18/31-lab-host-organization-pass2/held.json"
+}

@@ -1,0 +1,101 @@
+{
+  "receipt": "50-university-legal-name-irs",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "cf0604ef1617fb444e4f4254009049d5b9aabffc",
+  "batch": "review/batches/2026-12-18/50-university-legal-name-irs",
+  "family": "university",
+  "field": "legal_name",
+  "sources": {
+    "irs-eo-bmf-ma": {
+      "url": "https://www.irs.gov/pub/irs-soi/eo_ma.csv",
+      "reuse": "EIN and organization name only; no care-of names, street addresses or financial fields."
+    },
+    "org-page-boston-college-institutional-profile": {
+      "title": "Boston College Research Administration: Institutional Profile",
+      "url": "https://www.bc.edu/bc-web/research/sites/vice-provost-for-research/research-administration/institutional-profile.html",
+      "source_type": "official_organization_page",
+      "checked_on": "2026-12-18",
+      "reuse": "Legal name only; no address, contacts or other page text."
+    }
+  },
+  "source_releases": [
+    "IRS Exempt Organizations Business Master File extract, Massachusetts (eo_ma.csv), Last-Modified 2026-12-07; file sha256 0770e34095a96625…"
+  ],
+  "review": "Independent reviewer re-downloaded both files (hashes match), confirmed each EIN chain, and found each institution's own legal-name statement (FDP Clearinghouse self-reported profiles; BC and BU research-administration pages; HMS research admin for Harvard; Tufts bylaws Art. I s.1.1). Locators trimmed to EIN and NAME per the source's reuse line. UMass Boston held: its EIN is system-wide and absent from the IRS file. Boston College gets a second evidence item, its own Institutional Profile page ('Legal Name: Trustees of Boston College'), because the IRS row uses the reverse word order; page refetched by the applier 2026-12-18 (sha256 matches the reviewer's). ipeds-hd2024 reuse line now names the EIN join key.",
+  "counts": {
+    "proposed": 7,
+    "accepted_and_applied": 7,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 164924 | INSTNM Boston College | EIN 042103545; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 042103545 | NAME BOSTON COLLEGE TRUSTEES"
+    },
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 164988 | INSTNM Boston University | EIN 042103547; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 042103547 | NAME TRUSTEES OF BOSTON UNIVERSITY"
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 165015 | INSTNM Brandeis University | EIN 042103552; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 042103552 | NAME BRANDEIS UNIVERSITY"
+    },
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 166027 | INSTNM Harvard University | EIN 042103580; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 042103580 | NAME PRESIDENT AND FELLOWS OF HARVARD COLLEGE"
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 166683 | INSTNM Massachusetts Institute of Technology | EIN 042103594; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 042103594 | NAME MASSACHUSETTS INSTITUTE OF TECHNOLOGY"
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 167358 | INSTNM Northeastern University | EIN 041679980; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 041679980 | NAME NORTHEASTERN UNIVERSITY"
+    },
+    {
+      "record_id": "tufts-university",
+      "record_path": "dataset/records/organizations/universities/tufts-university/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "IPEDS HD2024.csv UNITID 168148 | INSTNM Tufts University | EIN 042103634; eo_ma.csv (sha256 0770e34095a966258ed27c1b29baf863c203e64d3182802a1e4f73112e43d135, Last-Modified 2026-12-07) row EIN 042103634 | NAME TRUSTEES OF TUFTS COLLEGE"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "boston-college": "eo_ma.csv row EIN 042103545 | NAME BOSTON COLLEGE TRUSTEES (IRS word order); EIN from IPEDS HD2024.csv UNITID 164924 (INSTNM Boston College), the UNITID in this record's external_ids",
+    "boston-university": "eo_ma.csv row EIN 042103547 | NAME TRUSTEES OF BOSTON UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 164988 (INSTNM Boston University), the UNITID in this record's external_ids",
+    "brandeis-university": "eo_ma.csv row EIN 042103552 | NAME BRANDEIS UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 165015 (INSTNM Brandeis University), the UNITID in this record's external_ids",
+    "harvard-university": "eo_ma.csv row EIN 042103580 | NAME PRESIDENT AND FELLOWS OF HARVARD COLLEGE; EIN from IPEDS HD2024.csv UNITID 166027 (INSTNM Harvard University), the UNITID in this record's external_ids",
+    "mit": "eo_ma.csv row EIN 042103594 | NAME MASSACHUSETTS INSTITUTE OF TECHNOLOGY; EIN from IPEDS HD2024.csv UNITID 166683 (INSTNM Massachusetts Institute of Technology), the UNITID in this record's external_ids",
+    "northeastern-university": "eo_ma.csv row EIN 041679980 | NAME NORTHEASTERN UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 167358 (INSTNM Northeastern University), the UNITID in this record's external_ids",
+    "tufts-university": "eo_ma.csv row EIN 042103634 | NAME TRUSTEES OF TUFTS COLLEGE; EIN from IPEDS HD2024.csv UNITID 168148 (INSTNM Tufts University), the UNITID in this record's external_ids"
+  },
+  "held_before_review": "review/batches/2026-12-18/50-university-legal-name-irs/held.json"
+}

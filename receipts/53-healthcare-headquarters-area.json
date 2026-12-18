@@ -1,0 +1,121 @@
+{
+  "receipt": "53-healthcare-headquarters-area",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "9f6cc3c10696015c9409939ae00c1d30bf4adc2f",
+  "batch": "review/batches/2026-12-18/53-healthcare-headquarters-area",
+  "family": "healthcare_organization",
+  "field": "headquarters_area",
+  "sources": {
+    "org-home-beth-israel-deaconess-medical-center": {
+      "url": "https://www.bidmc.org/",
+      "reuse": "Name, organization type, link, and main-campus city and state only; no street address, phone or other page text."
+    },
+    "org-home-boston-childrens-hospital": {
+      "url": "https://www.childrenshospital.org/",
+      "reuse": "Name, organization type, link, and main-campus city and state only; no street address, phone or other page text."
+    },
+    "org-home-brigham-and-womens-hospital": {
+      "url": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital",
+      "reuse": "Name, organization type, link, and main-campus city and state only; no street address, phone or other page text."
+    },
+    "org-home-dana-farber-cancer-institute": {
+      "url": "https://www.dana-farber.org/",
+      "reuse": "Name, organization type, link, and main-campus city and state only; no street address, phone or other page text."
+    },
+    "org-home-hebrew-seniorlife": {
+      "url": "https://www.hebrewseniorlife.org/",
+      "reuse": "Name, organization type, link, and main-campus city and state only; no street address, phone or other page text."
+    },
+    "org-page-mass-eye-and-ear-location": {
+      "url": "https://www.massgeneralbrigham.org/en/locations/boston-ma/mass-eye-and-ear-loc0000247014",
+      "reuse": "City and state of the main campus only; no street address, phone or other page text."
+    },
+    "org-page-massachusetts-general-hospital-location": {
+      "url": "https://www.massgeneralbrigham.org/en/locations/boston-ma/massachusetts-general-hospital-loc0000246778",
+      "reuse": "City and state of the main campus only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 167ef4d57090b4c5…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 289dc6fcdbd437dc…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 538e8771f1a4bdd2…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 fb671e56e7bb8179…)",
+    "Live page fetched 2026-12-18 (HTTP 200; read in the built-in browser, rendered DOM)"
+  ],
+  "review": "Independent reviewer refetched every page with curl (old BWH, MGH, MEE domains 301 to MGB about pages linking each hospital's location page), confirmed each target null and not_researched, and cross-checked each record's ROR ID (Boston for all 7). Hebrew SeniorLife: Roslindale is a Boston neighborhood. Locators trimmed to city lines so no street address is republished. Holds: Joslin (reviewer found joslin.org's location page places it inside BIDMC's Shapiro Center, Boston) and Mass General Brigham (corporate HQ is 399 Revolution Drive, Somerville per its contact page, not Boston) are re-proposed separately. Reuse lines of the five reused org-home sources widened to cover main-campus city and state (they said name, type and link only).",
+  "counts": {
+    "proposed": 7,
+    "accepted_and_applied": 7,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/beth-israel-deaconess-medical-center/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://bidmc.org/ (from www.bidmc.org) footer: \"330 Brookline Avenue\" | \"Boston, MA 02215\" | \"© 2026 Beth Israel Deaconess Medical Center\""
+    },
+    {
+      "record_id": "boston-childrens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/boston-childrens-hospital/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.childrenshospital.org/ footer: \"300 Longwood Ave\" | \"Boston, MA 02115\" | \"© 2005 - 2026 Boston Children’s Hospital. All rights reserved.\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute",
+      "record_path": "dataset/records/organizations/healthcare-organizations/dana-farber-cancer-institute/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.dana-farber.org/ footer: \"450 Brookline Avenue, Boston, MA 02215 [phone]\" | \"Copyright © 2026 Dana-Farber Cancer Institute, Inc. All Rights Reserved.\""
+    },
+    {
+      "record_id": "hebrew-seniorlife",
+      "record_path": "dataset/records/organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.hebrewseniorlife.org/ footer: \"© 2026 Hebrew SeniorLife\" | \"1200 Centre Street\" | \"Boston, MA 02131\"; locations carousel: \"Roslindale, MA\" | \"Hebrew Rehabilitation Center-Boston\""
+    },
+    {
+      "record_id": "brigham-and-womens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/brigham-and-womens-hospital/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital (brighamandwomens.org 301s here): \"Brigham and Women’s Hospital is a world-class academic medical center based in Boston and serves patients from New England, ...\"; \"Visit the hospital\" -> /en/locations/boston-ma/brigham-and-womens-hospital-loc0000246983: \"Location Type\" \"Hospital\" \"75 Francis Street\" \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "massachusetts-general-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/massachusetts-general-hospital/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/locations/boston-ma/massachusetts-general-hospital-loc0000246778: \"Massachusetts General Hospital\" | \"Location Type\" \"Hospital\" | \"55 Fruit Street\" | \"Boston, MA 02114\"; linked \"Visit the hospital\" from /en/about/massachusetts-general-hospital (massgeneral.org 301s there)"
+    },
+    {
+      "record_id": "mass-eye-and-ear",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-eye-and-ear/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/locations/boston-ma/mass-eye-and-ear-loc0000247014: \"Mass Eye and Ear\" | \"Location Type\" \"Hospital\" | \"243 Charles Street\" | \"Boston, MA 02114\"; linked \"Visit the hospital\" from /en/about/mass-eye-and-ear (masseyeandear.org 301s there)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "beth-israel-deaconess-medical-center": "homepage footer: \"Boston, MA 02215\" and \"© 2026 Beth Israel Deaconess Medical Center\"",
+    "boston-childrens-hospital": "homepage footer: \"Boston, MA 02115\" and \"© 2005 - 2026 Boston Children’s Hospital\"",
+    "dana-farber-cancer-institute": "homepage footer: \"Boston, MA 02215\" and \"Copyright © 2026 Dana-Farber Cancer Institute, Inc.\"",
+    "hebrew-seniorlife": "homepage footer: \"© 2026 Hebrew SeniorLife\" followed by an address ending \"Boston, MA 02131\"",
+    "massachusetts-general-hospital": "location page \"Massachusetts General Hospital\" (Location Type: Hospital), address ending \"Boston, MA 02114\"; linked as \"Visit the hospital\" from the hospital's about page, to which massgeneral.org redirects",
+    "mass-eye-and-ear": "location page \"Mass Eye and Ear\" (Location Type: Hospital), address ending \"Boston, MA 02114\"; linked as \"Visit the hospital\" from the hospital's about page, to which masseyeandear.org redirects"
+  },
+  "held_before_review": "review/batches/2026-12-18/53-healthcare-headquarters-area/held.json"
+}

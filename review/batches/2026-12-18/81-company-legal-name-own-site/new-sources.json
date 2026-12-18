@@ -1,0 +1,205 @@
+{
+ "org-page-sec-1045810-terms-of-service": {
+  "title": "NVIDIA: Terms of Service",
+  "url": "https://www.nvidia.com/en-us/about-nvidia/terms-of-service/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1048477-terms-of-use": {
+  "title": "BioMarin: Terms of Use",
+  "url": "https://www.biomarin.com/terms-of-use/en-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1056696-privacy-policy": {
+  "title": "Manhattan Associates: Privacy Policy",
+  "url": "https://www.manh.com/privacy-policy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1108524-website-terms-of-service": {
+  "title": "Salesforce: Website Terms of Service",
+  "url": "https://www.salesforce.com/company/legal/sfdc-website-terms-of-service/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1321655-terms-and-conditions": {
+  "title": "Palantir: Terms of Use",
+  "url": "https://www.palantir.com/terms-and-conditions/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1327567-terms-of-use": {
+  "title": "Palo Alto Networks: Terms of Use",
+  "url": "https://www.paloaltonetworks.com/legal-notices/terms-of-use",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1393052-terms-of-service": {
+  "title": "Veeva: Terms of Service",
+  "url": "https://www.veeva.com/terms/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1404655-website-terms-of-use": {
+  "title": "HubSpot: Website Terms of Use",
+  "url": "https://legal.hubspot.com/website-terms-of-use",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1441816-terms-of-use": {
+  "title": "MongoDB: Website Terms of Use",
+  "url": "https://www.mongodb.com/legal/terms-of-use",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1477449-terms-of-service": {
+  "title": "Teladoc Health: Terms of Service",
+  "url": "https://www.teladochealth.com/legal/terms-of-service",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1517413-privacy-policy": {
+  "title": "Fastly: Privacy Policy",
+  "url": "https://www.fastly.com/privacy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1561550-privacy-policy": {
+  "title": "Datadog: Privacy Policy",
+  "url": "https://www.datadoghq.com/legal/privacy/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1713683-company-privacy-policy": {
+  "title": "Zscaler: Company Privacy Policy",
+  "url": "https://www.zscaler.com/privacy-compliance/company-privacy-policy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1734722-privacy-policy": {
+  "title": "UiPath: Privacy Policy",
+  "url": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-2488-privacy-notice": {
+  "title": "AMD: Privacy Notice",
+  "url": "https://www.amd.com/en/legal/privacy.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-51143-privacy-statement": {
+  "title": "IBM: Privacy Statement",
+  "url": "https://www.ibm.com/us-en/privacy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-789019-privacy-statement": {
+  "title": "Microsoft Privacy Statement",
+  "url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-877212-terms-of-use": {
+  "title": "Zebra Technologies: Terms of Use",
+  "url": "https://www.zebra.com/us/en/about-zebra/company-information/legal/terms-of-use.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-883241-privacy-policy": {
+  "title": "Synopsys: Privacy Policy",
+  "url": "https://www.synopsys.com/company/legal/privacy-policy.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-97210-privacy-policy": {
+  "title": "Teradyne: Privacy Policy",
+  "url": "https://www.teradyne.com/privacy-policy/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1024478-privacy-and-cookies-policy": {
+  "title": "Rockwell Automation: Privacy and Cookies Policy",
+  "url": "https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/privacy-and-cookies-policy.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1318605-terms": {
+  "title": "Tesla: Terms",
+  "url": "https://www.tesla.com/legal/terms",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1341439-terms-of-use": {
+  "title": "Oracle Web Sites Terms of Use",
+  "url": "https://www.oracle.com/legal/terms/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1373715-website-terms-of-use": {
+  "title": "ServiceNow: Website terms of use",
+  "url": "https://www.servicenow.com/terms-of-use.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1596532-terms-of-use": {
+  "title": "Arista: Terms of Use",
+  "url": "https://www.arista.com/en/terms-of-use",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-1730168-terms-of-use": {
+  "title": "Broadcom: Terms of Use",
+  "url": "https://www.broadcom.com/company/legal/terms-of-use",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-50863-terms-of-use": {
+  "title": "Intel.com Website Terms of Use",
+  "url": "https://www.intel.com/content/www/us/en/legal/terms-of-use.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-796343-general-terms-of-use": {
+  "title": "Adobe General Terms of Use",
+  "url": "https://www.adobe.com/legal/terms.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ },
+ "org-page-sec-804328-terms-of-use": {
+  "title": "Qualcomm: Terms of Use",
+  "url": "https://www.qualcomm.com/site/terms-of-use",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Legal entity name only; no other terms text."
+ }
+}

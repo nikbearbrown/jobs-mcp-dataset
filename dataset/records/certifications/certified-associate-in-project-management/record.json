@@ -40,45 +40,60 @@
       "review_status": null
     },
     "issuer_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "project-management-institute",
+      "evidence": [
+        {
+          "source_id": "lex-verified-certified-associate-in-project-management",
+          "locator": "CAPM page on pmi.org: breadcrumb \"Home / Certifications / Certified Associate in Project Management (CAPM)®\"; footer \"© 2026 Project Management Institute\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuer's own certification page",
+        "method": "Credential published in the Certifications section of the issuer's own website, whose Terms of Use name the owning entity; reopened by a separate reviewer"
       }
     },
     "renewal": {
       "value": {
-        "value": null,
-        "unit": null
+        "value": 3,
+        "unit": "years"
       },
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "evidence": [
+        {
+          "source_id": "lex-verified-certified-associate-in-project-management",
+          "locator": "Maintaining your CAPM certification: 15 PDUs in each 3-year cycle"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuing organization's official certification page (see evidence)",
+        "method": "Validity or maintenance cycle stated on the issuer page; reopened by a separate reviewer"
       }
     },
     "eligibility": [],
     "cost": {
       "value": {
-        "amount": null,
-        "currency": null,
-        "basis": null,
-        "as_of": null
+        "amount": 300,
+        "currency": "USD",
+        "basis": "Exam fee at full price; PMI member price is 225 USD",
+        "as_of": "2026-12-18"
       },
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "evidence": [
+        {
+          "source_id": "lex-verified-certified-associate-in-project-management",
+          "locator": "Price block: Member price $225; Full price $300"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Issuing organization's official certification page (see evidence)",
+        "method": "Price shown on the issuer page on the as_of date; reopened by a separate reviewer"
       }
     },
     "scope": {
@@ -130,10 +145,10 @@
     "description": "populated",
     "facts.issuer_name": "populated",
     "facts.exam_code": "not_researched",
-    "facts.issuer_organization_id": "not_researched",
-    "facts.renewal": "not_researched",
+    "facts.issuer_organization_id": "populated",
+    "facts.renewal": "populated",
     "facts.eligibility": "not_researched",
-    "facts.cost": "not_researched",
+    "facts.cost": "populated",
     "facts.scope": "not_researched",
     "facts.official_url": "populated",
     "relations": "not_researched",

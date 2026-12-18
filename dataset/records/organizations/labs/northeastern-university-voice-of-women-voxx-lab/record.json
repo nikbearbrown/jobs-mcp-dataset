@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies health acoustics, using the voice as a non-invasive biomarker of physiological and neurological health at all ages.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-voice-of-women-voxx-lab-home",
+        "locator": "Homepage, opening paragraph (no heading above it)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://voxx.sites.northeastern.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -78,14 +78,19 @@
     }
   ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "The Charles Stark Draper Laboratory, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-draper-privacy-policy",
+        "locator": "Privacy Policy (Last updated: August 27, 2024): \"The Charles Stark Draper Laboratory, Inc. (“Draper”) respects the privacy of our customers and visitors\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Organization's own website (formal legal-name statement)",
+      "method": "Legal name as the organization itself writes it in a formal statement (privacy notice, terms of use, bequest or advisor language); where the organization publishes its EIN, the IRS Exempt Organizations BMF NAME for that EIN checked as a cross-check; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -227,6 +232,18 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q2876029",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/04378d909: external_ids type wikidata, all [Q2876029]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
@@ -237,7 +254,7 @@
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

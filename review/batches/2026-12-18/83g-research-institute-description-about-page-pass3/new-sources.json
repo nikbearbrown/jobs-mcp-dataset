@@ -1,0 +1,58 @@
+{
+ "org-page-hks-mrcbg-about": {
+  "title": "Mossavar-Rahmani Center for Business and Government: institute website About page",
+  "url": "https://www.hks.harvard.edu/centers/mrcbg/about-mossavar-rahmani-center-business-and-government",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening (mission) paragraph) only; no other page text."
+ },
+ "org-page-hks-taubman-about": {
+  "title": "Taubman Center for State and Local Government: institute website About Us page",
+  "url": "https://www.hks.harvard.edu/centers/taubman/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page opening (mission) paragraph) only; no other page text."
+ },
+ "org-page-tufts-gdae-about": {
+  "title": "Global Development and Environment Institute: institute website GDAE Overview page",
+  "url": "https://sites.tufts.edu/gdae/gdae-overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (GDAE Overview page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-hitachi-about": {
+  "title": "Hitachi Center for Technology and International Affairs: institute website Mission page",
+  "url": "https://sites.tufts.edu/hitachi/mission/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-css-about": {
+  "title": "Center for Strategic Studies: institute website About page",
+  "url": "https://sites.tufts.edu/css/?page_id=24",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-tufts-feinstein-about": {
+  "title": "Feinstein International Center: institute website About Us page",
+  "url": "https://fic.tufts.edu/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page opening (mission) paragraph) only; no other page text."
+ },
+ "org-page-tufts-leir-about": {
+  "title": "Henry J. Leir Institute for Migration and Human Security: institute website Mission page",
+  "url": "https://sites.tufts.edu/ihs/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+ },
+ "org-page-umass-boston-green-chemistry-home": {
+  "title": "Center for Green Chemistry: institute website homepage",
+  "url": "https://www.umb.edu/greenchemistry/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+ }
+}

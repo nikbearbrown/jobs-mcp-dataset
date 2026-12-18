@@ -1,0 +1,2202 @@
+[
+ {
+  "code": "21-1011.00",
+  "title": "Addictions Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "substance-abuse-and-behavioral-disorder-counselors",
+  "slug": "addictions-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1011.00, 21-1023.00"
+ },
+ {
+  "code": "21-1011.00",
+  "title": "Chemical Dependency Counselor (CD Counselor)",
+  "my_next_move": "Y",
+  "occupation_id": "substance-abuse-and-behavioral-disorder-counselors",
+  "slug": "chemical-dependency-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1011.00, 21-1023.00"
+ },
+ {
+  "code": "21-1011.00",
+  "title": "Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "substance-abuse-and-behavioral-disorder-counselors",
+  "slug": "counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 21-1011.00, 21-1012.00, 21-1014.00, 21-1015.00, 21-1019.00, 21-1023.00, 23-1011.00, 29-2053.00, 41-9099.00"
+ },
+ {
+  "code": "21-1013.00",
+  "title": "LMFT (Licensed Marriage and Family Therapist)",
+  "my_next_move": "Y",
+  "occupation_id": "marriage-and-family-therapists",
+  "slug": "lmft",
+  "reason": "same name as an existing occupation or role: marriage-and-family-therapists"
+ },
+ {
+  "code": "21-1013.00",
+  "title": "Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "marriage-and-family-therapists",
+  "slug": "therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 21-1013.00, 21-1014.00, 21-1023.00, 29-1123.00, 29-1125.00, 29-1129.01, 29-1129.02"
+ },
+ {
+  "code": "21-1014.00",
+  "title": "Clinician",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-counselors",
+  "slug": "clinician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1014.00, 21-1023.00"
+ },
+ {
+  "code": "21-1014.00",
+  "title": "Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-counselors",
+  "slug": "counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 21-1011.00, 21-1012.00, 21-1014.00, 21-1015.00, 21-1019.00, 21-1023.00, 23-1011.00, 29-2053.00, 41-9099.00"
+ },
+ {
+  "code": "21-1014.00",
+  "title": "Mental Health Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-counselors",
+  "slug": "mental-health-counselor",
+  "reason": "same name as an existing occupation or role: mental-health-counselors"
+ },
+ {
+  "code": "21-1014.00",
+  "title": "Mental Health Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-counselors",
+  "slug": "mental-health-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1014.00, 21-1023.00"
+ },
+ {
+  "code": "21-1015.00",
+  "title": "CRC (Certified Rehabilitation Counselor)",
+  "my_next_move": "Y",
+  "occupation_id": "rehabilitation-counselors",
+  "slug": "crc",
+  "reason": "same name as an existing occupation or role: rehabilitation-counselors"
+ },
+ {
+  "code": "21-1015.00",
+  "title": "Job Coach",
+  "my_next_move": "Y",
+  "occupation_id": "rehabilitation-counselors",
+  "slug": "job-coach",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1012.00, 21-1015.00"
+ },
+ {
+  "code": "21-1015.00",
+  "title": "VRC (Vocational Rehabilitation Counselor)",
+  "my_next_move": "Y",
+  "occupation_id": "rehabilitation-counselors",
+  "slug": "vrc",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1012.00, 21-1015.00"
+ },
+ {
+  "code": "21-1021.00",
+  "title": "Case Manager",
+  "my_next_move": "Y",
+  "occupation_id": "child-family-and-school-social-workers",
+  "slug": "case-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9151.00, 19-3033.00, 21-1011.00, 21-1014.00, 21-1019.00, 21-1021.00, 21-1022.00, 21-1023.00, 21-1029.00, 21-1099.00, 29-2099.08, 43-4061.00"
+ },
+ {
+  "code": "21-1022.00",
+  "title": "Clinical Social Worker",
+  "my_next_move": "Y",
+  "occupation_id": "healthcare-social-workers",
+  "slug": "clinical-social-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1022.00, 21-1023.00"
+ },
+ {
+  "code": "21-1022.00",
+  "title": "Medical Social Worker",
+  "my_next_move": "Y",
+  "occupation_id": "healthcare-social-workers",
+  "slug": "medical-social-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1021.00, 21-1022.00"
+ },
+ {
+  "code": "21-1022.00",
+  "title": "Social Worker",
+  "my_next_move": "Y",
+  "occupation_id": "healthcare-social-workers",
+  "slug": "social-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1021.00, 21-1022.00, 21-1023.00, 21-1029.00, 21-1099.00"
+ },
+ {
+  "code": "21-1023.00",
+  "title": "Case Manager",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-and-substance-abuse-social-workers",
+  "slug": "case-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9151.00, 19-3033.00, 21-1011.00, 21-1014.00, 21-1019.00, 21-1021.00, 21-1022.00, 21-1023.00, 21-1029.00, 21-1099.00, 29-2099.08, 43-4061.00"
+ },
+ {
+  "code": "21-1023.00",
+  "title": "Mental Health Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-and-substance-abuse-social-workers",
+  "slug": "mental-health-therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1014.00, 21-1023.00"
+ },
+ {
+  "code": "21-1023.00",
+  "title": "Social Worker",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-and-substance-abuse-social-workers",
+  "slug": "social-worker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1021.00, 21-1022.00, 21-1023.00, 21-1029.00, 21-1099.00"
+ },
+ {
+  "code": "21-1023.00",
+  "title": "Therapist",
+  "my_next_move": "Y",
+  "occupation_id": "mental-health-and-substance-abuse-social-workers",
+  "slug": "therapist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3033.00, 21-1013.00, 21-1014.00, 21-1023.00, 29-1123.00, 29-1125.00, 29-1129.01, 29-1129.02"
+ },
+ {
+  "code": "21-1091.00",
+  "title": "Clinical Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "health-education-specialists",
+  "slug": "clinical-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1071.00, 25-1072.00, 25-1194.00"
+ },
+ {
+  "code": "21-1091.00",
+  "title": "Health Education Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "health-education-specialists",
+  "slug": "health-education-specialist",
+  "reason": "same name as an existing occupation or role: health-education-specialists"
+ },
+ {
+  "code": "21-1092.00",
+  "title": "Correctional Counselor",
+  "my_next_move": "Y",
+  "occupation_id": "probation-officers-and-correctional-treatment-specialists",
+  "slug": "correctional-counselor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1019.00, 21-1092.00"
+ },
+ {
+  "code": "21-1093.00",
+  "title": "Advocate",
+  "my_next_move": "Y",
+  "occupation_id": "social-and-human-service-assistants",
+  "slug": "advocate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1093.00, 23-2099.00"
+ },
+ {
+  "code": "21-1093.00",
+  "title": "Clinical Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "social-and-human-service-assistants",
+  "slug": "clinical-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1093.00, 31-1131.00, 31-1133.00, 31-9092.00"
+ },
+ {
+  "code": "21-2011.00",
+  "title": "Minister",
+  "my_next_move": "Y",
+  "occupation_id": "clergy",
+  "slug": "minister",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "21-2011.00",
+  "title": "Pastor",
+  "my_next_move": "Y",
+  "occupation_id": "clergy",
+  "slug": "pastor",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "21-2011.00",
+  "title": "Priest",
+  "my_next_move": "Y",
+  "occupation_id": "clergy",
+  "slug": "priest",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "21-2011.00",
+  "title": "Rector",
+  "my_next_move": "Y",
+  "occupation_id": "clergy",
+  "slug": "rector",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-2011.00, 21-2021.00"
+ },
+ {
+  "code": "21-2021.00",
+  "title": "Youth Pastor",
+  "my_next_move": "Y",
+  "occupation_id": "directors-religious-activities-and-education",
+  "slug": "youth-pastor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-2011.00, 21-2021.00"
+ },
+ {
+  "code": "23-1011.00",
+  "title": "Attorney",
+  "my_next_move": "Y",
+  "occupation_id": "lawyers",
+  "slug": "attorney",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "23-1011.00",
+  "title": "Counsel",
+  "my_next_move": "Y",
+  "occupation_id": "lawyers",
+  "slug": "counsel",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "23-1011.00",
+  "title": "Lawyer",
+  "my_next_move": "Y",
+  "occupation_id": "lawyers",
+  "slug": "lawyer",
+  "reason": "same name as an existing occupation or role: lawyers"
+ },
+ {
+  "code": "23-1012.00",
+  "title": "Judicial Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "judicial-law-clerks",
+  "slug": "judicial-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 23-1012.00, 43-4031.00"
+ },
+ {
+  "code": "23-1012.00",
+  "title": "Judicial Law Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "judicial-law-clerks",
+  "slug": "judicial-law-clerk",
+  "reason": "same name as an existing occupation or role: judicial-law-clerks"
+ },
+ {
+  "code": "23-1012.00",
+  "title": "Law Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "judicial-law-clerks",
+  "slug": "law-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 23-1012.00, 23-2011.00"
+ },
+ {
+  "code": "23-1021.00",
+  "title": "Administrative Law Judge",
+  "my_next_move": "Y",
+  "occupation_id": "administrative-law-judges-adjudicators-and-hearing-officers",
+  "slug": "administrative-law-judge",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "23-1022.00",
+  "title": "Arbitrator",
+  "my_next_move": "Y",
+  "occupation_id": "arbitrators-mediators-and-conciliators",
+  "slug": "arbitrator",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "23-1022.00",
+  "title": "Mediator",
+  "my_next_move": "Y",
+  "occupation_id": "arbitrators-mediators-and-conciliators",
+  "slug": "mediator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.00, 23-1022.00"
+ },
+ {
+  "code": "23-1023.00",
+  "title": "Judge",
+  "my_next_move": "Y",
+  "occupation_id": "judges-magistrate-judges-and-magistrates",
+  "slug": "judge",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "23-2011.00",
+  "title": "Legal Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "paralegals-and-legal-assistants",
+  "slug": "legal-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 23-1012.00, 23-2011.00"
+ },
+ {
+  "code": "23-2093.00",
+  "title": "Title Examiner",
+  "my_next_move": "Y",
+  "occupation_id": "title-examiners-abstractors-and-searchers",
+  "slug": "title-examiner",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "25-1011.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "business-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1011.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "business-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1021.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "computer-science-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1021.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "computer-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1022.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "mathematical-science-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1022.00",
+  "title": "Mathematics Instructor (Math Instructor)",
+  "my_next_move": "Y",
+  "occupation_id": "mathematical-science-teachers-postsecondary",
+  "slug": "mathematics-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1022.00, 25-2031.00"
+ },
+ {
+  "code": "25-1022.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "mathematical-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1031.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "architecture-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1031.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "architecture-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1031.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "architecture-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1032.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "engineering-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1032.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "engineering-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1032.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "engineering-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1032.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "engineering-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1041.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-sciences-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1041.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-sciences-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1041.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-sciences-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1042.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "biological-science-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1042.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "biological-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1043.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "forestry-and-conservation-science-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1043.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "forestry-and-conservation-science-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1043.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "forestry-and-conservation-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1051.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "atmospheric-earth-marine-and-space-sciences-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1051.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "atmospheric-earth-marine-and-space-sciences-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1051.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "atmospheric-earth-marine-and-space-sciences-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1052.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "chemistry-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1052.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "chemistry-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1053.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-science-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1053.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-science-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1053.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1054.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "physics-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1054.00",
+  "title": "Physics Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "physics-teachers-postsecondary",
+  "slug": "physics-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1054.00, 39-9031.00"
+ },
+ {
+  "code": "25-1054.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "physics-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1061.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "anthropology-and-archeology-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1062.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "area-ethnic-and-cultural-studies-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1062.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "area-ethnic-and-cultural-studies-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1062.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "area-ethnic-and-cultural-studies-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1063.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "economics-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1063.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "economics-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1064.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "geography-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1064.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "geography-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1065.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "political-science-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1065.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "political-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1066.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "psychology-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1066.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "psychology-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1067.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "sociology-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1067.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "sociology-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1071.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "health-specialties-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1071.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "health-specialties-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1071.00",
+  "title": "Clinical Professor",
+  "my_next_move": "Y",
+  "occupation_id": "health-specialties-teachers-postsecondary",
+  "slug": "clinical-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1071.00, 25-1113.00"
+ },
+ {
+  "code": "25-1071.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "health-specialties-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1072.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "nursing-instructors-and-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1072.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "nursing-instructors-and-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1081.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "education-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1081.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "education-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1081.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "education-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1082.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "library-science-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1082.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "library-science-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1082.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "library-science-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1111.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "criminal-justice-and-law-enforcement-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1111.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "criminal-justice-and-law-enforcement-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1111.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "criminal-justice-and-law-enforcement-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1113.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "social-work-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1113.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "social-work-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1121.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "art-drama-and-music-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1123.00",
+  "title": "English Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "english-language-and-literature-teachers-postsecondary",
+  "slug": "english-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1123.00, 25-2031.00, 25-3011.00"
+ },
+ {
+  "code": "25-1123.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "english-language-and-literature-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1123.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "english-language-and-literature-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1124.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "foreign-language-and-literature-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1125.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "history-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1125.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "history-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1126.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "philosophy-and-religion-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1126.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "philosophy-and-religion-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1192.00",
+  "title": "Assistant Professor",
+  "my_next_move": "Y",
+  "occupation_id": "family-and-consumer-sciences-teachers-postsecondary",
+  "slug": "assistant-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1192.00",
+  "title": "Associate Professor",
+  "my_next_move": "Y",
+  "occupation_id": "family-and-consumer-sciences-teachers-postsecondary",
+  "slug": "associate-professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1192.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "family-and-consumer-sciences-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1192.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "family-and-consumer-sciences-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1193.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "recreation-and-fitness-studies-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1193.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "recreation-and-fitness-studies-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-1194.00",
+  "title": "Cosmetology Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-postsecondary",
+  "slug": "cosmetology-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1194.00, 25-2032.00"
+ },
+ {
+  "code": "25-1194.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-postsecondary",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-1194.00",
+  "title": "Professor",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-postsecondary",
+  "slug": "professor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1062.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00"
+ },
+ {
+  "code": "25-2011.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "preschool-teachers-except-special-education",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-2011.00",
+  "title": "Toddler Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "preschool-teachers-except-special-education",
+  "slug": "toddler-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2011.00, 39-9011.00"
+ },
+ {
+  "code": "25-2012.00",
+  "title": "Classroom Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "kindergarten-teachers-except-special-education",
+  "slug": "classroom-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00"
+ },
+ {
+  "code": "25-2012.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "kindergarten-teachers-except-special-education",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-2021.00",
+  "title": "Classroom Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "elementary-school-teachers-except-special-education",
+  "slug": "classroom-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00"
+ },
+ {
+  "code": "25-2021.00",
+  "title": "Elementary School Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "elementary-school-teachers-except-special-education",
+  "slug": "elementary-school-teacher",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "25-2021.00",
+  "title": "Elementary Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "elementary-school-teachers-except-special-education",
+  "slug": "elementary-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2021.00, 25-2056.00"
+ },
+ {
+  "code": "25-2021.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "elementary-school-teachers-except-special-education",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-2022.00",
+  "title": "Language Arts Teacher (LA Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "middle-school-teachers-except-special-and-career-technical-education",
+  "slug": "language-arts-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1123.00, 25-1124.00, 25-2021.00, 25-2022.00, 25-2031.00"
+ },
+ {
+  "code": "25-2022.00",
+  "title": "Math Teacher (Mathematics Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "middle-school-teachers-except-special-and-career-technical-education",
+  "slug": "math-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1022.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-3011.00"
+ },
+ {
+  "code": "25-2022.00",
+  "title": "Science Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "middle-school-teachers-except-special-and-career-technical-education",
+  "slug": "science-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1069.00, 25-1199.00, 25-2022.00, 25-2031.00"
+ },
+ {
+  "code": "25-2022.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "middle-school-teachers-except-special-and-career-technical-education",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-2023.00",
+  "title": "Business Education Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-middle-school",
+  "slug": "business-education-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1194.00, 25-2023.00, 25-2032.00"
+ },
+ {
+  "code": "25-2023.00",
+  "title": "Family and Consumer Sciences Teacher (FACS Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-middle-school",
+  "slug": "family-and-consumer-sciences-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1069.00, 25-1192.00, 25-2022.00, 25-2023.00, 25-2032.00, 25-9021.00"
+ },
+ {
+  "code": "25-2023.00",
+  "title": "Industrial Technology Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-middle-school",
+  "slug": "industrial-technology-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2023.00, 25-2032.00"
+ },
+ {
+  "code": "25-2023.00",
+  "title": "Technology Education Teacher (Tech Ed Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-middle-school",
+  "slug": "technology-education-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2023.00, 25-2032.00, 25-9021.00"
+ },
+ {
+  "code": "25-2031.00",
+  "title": "English Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "secondary-school-teachers-except-special-and-career-technical-education",
+  "slug": "english-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1123.00, 25-2022.00, 25-2031.00, 25-3011.00"
+ },
+ {
+  "code": "25-2031.00",
+  "title": "Math Teacher (Mathematics Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "secondary-school-teachers-except-special-and-career-technical-education",
+  "slug": "math-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1022.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-3011.00"
+ },
+ {
+  "code": "25-2031.00",
+  "title": "Social Studies Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "secondary-school-teachers-except-special-and-career-technical-education",
+  "slug": "social-studies-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2021.00, 25-2022.00, 25-2031.00"
+ },
+ {
+  "code": "25-2031.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "secondary-school-teachers-except-special-and-career-technical-education",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-2032.00",
+  "title": "Family and Consumer Sciences Teacher (FACS Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-secondary-school",
+  "slug": "family-and-consumer-sciences-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1069.00, 25-1192.00, 25-2022.00, 25-2023.00, 25-2032.00, 25-9021.00"
+ },
+ {
+  "code": "25-2032.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-secondary-school",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-2032.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-secondary-school",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-2032.00",
+  "title": "Technology Education Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "career-technical-education-teachers-secondary-school",
+  "slug": "technology-education-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2023.00, 25-2032.00, 25-9021.00"
+ },
+ {
+  "code": "25-2051.00",
+  "title": "Preschool SPED Teacher (Preschool Special Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-preschool",
+  "slug": "preschool-sped-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2059.00, 25-3099.00"
+ },
+ {
+  "code": "25-2051.00",
+  "title": "Special Education Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-preschool",
+  "slug": "special-education-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00, 25-2059.00"
+ },
+ {
+  "code": "25-2055.00",
+  "title": "Deaf Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-kindergarten",
+  "slug": "deaf-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2055.00",
+  "title": "Hearing Impaired Itinerant Teacher (HI Itinerant Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-kindergarten",
+  "slug": "hearing-impaired-itinerant-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00"
+ },
+ {
+  "code": "25-2055.00",
+  "title": "Special Education Resource Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-kindergarten",
+  "slug": "special-education-resource-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2055.00",
+  "title": "SPED Teacher (Special Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-kindergarten",
+  "slug": "sped-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00, 25-2059.00"
+ },
+ {
+  "code": "25-2056.00",
+  "title": "Learning Support Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-elementary-school",
+  "slug": "learning-support-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2056.00",
+  "title": "SPED Resource Teacher (Special Education Resource Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-elementary-school",
+  "slug": "sped-resource-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2056.00",
+  "title": "SPED Teacher (Special Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-elementary-school",
+  "slug": "sped-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00, 25-2059.00"
+ },
+ {
+  "code": "25-2057.00",
+  "title": "Learning Support Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-middle-school",
+  "slug": "learning-support-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2057.00",
+  "title": "MS SPED Teacher (Middle School Special Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-middle-school",
+  "slug": "ms-sped-teacher",
+  "reason": "same name as an existing occupation or role: special-education-teachers-middle-school"
+ },
+ {
+  "code": "25-2057.00",
+  "title": "SPED Resource Teacher (Special Education Resource Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-middle-school",
+  "slug": "sped-resource-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2057.00",
+  "title": "SPED Teacher (Special Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-middle-school",
+  "slug": "sped-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00, 25-2059.00"
+ },
+ {
+  "code": "25-2058.00",
+  "title": "Learning Support Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-secondary-school",
+  "slug": "learning-support-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2058.00",
+  "title": "SPED Resource Teacher (Special Education Resource Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-secondary-school",
+  "slug": "sped-resource-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00"
+ },
+ {
+  "code": "25-2058.00",
+  "title": "SPED Teacher (Special Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "special-education-teachers-secondary-school",
+  "slug": "sped-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00, 25-2059.00"
+ },
+ {
+  "code": "25-2059.01",
+  "title": "APE Teacher (Adapted Physical Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "adapted-physical-education-specialists",
+  "slug": "ape-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2055.00, 25-2056.00, 25-2059.01"
+ },
+ {
+  "code": "25-2059.01",
+  "title": "PE Teacher (Physical Education Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "adapted-physical-education-specialists",
+  "slug": "pe-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1193.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2059.01"
+ },
+ {
+  "code": "25-3011.00",
+  "title": "Adult Basic Education Instructor (ABE Instructor)",
+  "my_next_move": "Y",
+  "occupation_id": "adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors",
+  "slug": "adult-basic-education-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1081.00, 25-3011.00"
+ },
+ {
+  "code": "25-3011.00",
+  "title": "ESL Instructor (English as a Second Language Instructor)",
+  "my_next_move": "Y",
+  "occupation_id": "adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors",
+  "slug": "esl-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1124.00, 25-2022.00, 25-2031.00, 25-3011.00"
+ },
+ {
+  "code": "25-3011.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-3021.00",
+  "title": "Dance Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "self-enrichment-teachers",
+  "slug": "dance-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1121.00, 25-3021.00, 27-2032.00"
+ },
+ {
+  "code": "25-3021.00",
+  "title": "Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "self-enrichment-teachers",
+  "slug": "instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 25-1011.00, 25-1021.00, 25-1022.00, 25-1031.00, 25-1032.00, 25-1041.00, 25-1042.00, 25-1043.00, 25-1051.00, 25-1052.00, 25-1053.00, 25-1054.00, 25-1061.00, 25-1063.00, 25-1064.00, 25-1065.00, 25-1066.00, 25-1067.00, 25-1071.00, 25-1072.00, 25-1081.00, 25-1082.00, 25-1111.00, 25-1113.00, 25-1121.00, 25-1123.00, 25-1124.00, 25-1125.00, 25-1126.00, 25-1192.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2012.00, 25-2032.00, 25-3011.00, 25-3021.00, 25-9043.00"
+ },
+ {
+  "code": "25-3021.00",
+  "title": "Martial Arts Instructor",
+  "my_next_move": "Y",
+  "occupation_id": "self-enrichment-teachers",
+  "slug": "martial-arts-instructor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-3021.00, 27-2022.00, 39-9031.00"
+ },
+ {
+  "code": "25-3021.00",
+  "title": "Teacher",
+  "my_next_move": "Y",
+  "occupation_id": "self-enrichment-teachers",
+  "slug": "teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1011.00, 25-1054.00, 25-1063.00, 25-1066.00, 25-1071.00, 25-1123.00, 25-1124.00, 25-1193.00, 25-1194.00, 25-1199.00, 25-2011.00, 25-2012.00, 25-2021.00, 25-2022.00, 25-2031.00, 25-2032.00, 25-2056.00, 25-2058.00, 25-3011.00, 25-3021.00, 25-3099.00, 25-9021.00"
+ },
+ {
+  "code": "25-3031.00",
+  "title": "Short-Term Sub Teacher (Short-Term Substitute Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "substitute-teachers-short-term",
+  "slug": "short-term-sub-teacher",
+  "reason": "same name as an existing occupation or role: substitute-teachers-short-term"
+ },
+ {
+  "code": "25-3031.00",
+  "title": "Sub (Substitute)",
+  "my_next_move": "Y",
+  "occupation_id": "substitute-teachers-short-term",
+  "slug": "sub",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "25-3031.00",
+  "title": "Sub Teacher (Substitute Teacher)",
+  "my_next_move": "Y",
+  "occupation_id": "substitute-teachers-short-term",
+  "slug": "sub-teacher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-3031.00, 25-3099.00"
+ },
+ {
+  "code": "25-3041.00",
+  "title": "Professional Tutor",
+  "my_next_move": "Y",
+  "occupation_id": "tutors",
+  "slug": "professional-tutor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-3041.00, 25-3099.00"
+ },
+ {
+  "code": "25-3041.00",
+  "title": "Tutor",
+  "my_next_move": "Y",
+  "occupation_id": "tutors",
+  "slug": "tutor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-3041.00, 25-3099.00"
+ },
+ {
+  "code": "25-4011.00",
+  "title": "Archivist",
+  "my_next_move": "Y",
+  "occupation_id": "archivists",
+  "slug": "archivist",
+  "reason": "same name as an existing occupation or role: archivists"
+ },
+ {
+  "code": "25-4011.00",
+  "title": "Records Manager",
+  "my_next_move": "Y",
+  "occupation_id": "archivists",
+  "slug": "records-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.01, 15-1299.03, 25-4011.00"
+ },
+ {
+  "code": "25-4011.00",
+  "title": "Registrar",
+  "my_next_move": "Y",
+  "occupation_id": "archivists",
+  "slug": "registrar",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9033.00, 11-9199.00, 25-4011.00, 43-4031.00, 43-4171.00, 43-4199.00"
+ },
+ {
+  "code": "25-4012.00",
+  "title": "Collections Manager",
+  "my_next_move": "Y",
+  "occupation_id": "curators",
+  "slug": "collections-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3031.00, 25-4012.00, 43-1011.00"
+ },
+ {
+  "code": "25-4012.00",
+  "title": "Curator",
+  "my_next_move": "Y",
+  "occupation_id": "curators",
+  "slug": "curator",
+  "reason": "same name as an existing occupation or role: curators"
+ },
+ {
+  "code": "25-4013.00",
+  "title": "Preparator",
+  "my_next_move": "Y",
+  "occupation_id": "museum-technicians-and-conservators",
+  "slug": "preparator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4012.00, 25-4013.00"
+ },
+ {
+  "code": "25-4031.00",
+  "title": "Library Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "library-technicians",
+  "slug": "library-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4031.00, 43-4121.00"
+ },
+ {
+  "code": "25-4031.00",
+  "title": "Library Associate",
+  "my_next_move": "Y",
+  "occupation_id": "library-technicians",
+  "slug": "library-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4031.00, 43-4121.00"
+ },
+ {
+  "code": "25-4031.00",
+  "title": "Library Technician",
+  "my_next_move": "Y",
+  "occupation_id": "library-technicians",
+  "slug": "library-technician",
+  "reason": "same name as an existing occupation or role: library-technicians"
+ },
+ {
+  "code": "25-9042.00",
+  "title": "Paraeducator",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education",
+  "slug": "paraeducator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-9042.00, 25-9043.00"
+ },
+ {
+  "code": "25-9042.00",
+  "title": "Paraprofessional",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education",
+  "slug": "paraprofessional",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-9042.00, 25-9043.00"
+ },
+ {
+  "code": "25-9042.00",
+  "title": "TA (Teacher Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education",
+  "slug": "ta",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-9042.00, 25-9043.00, 25-9044.00"
+ },
+ {
+  "code": "25-9043.00",
+  "title": "Paraprofessional (Para)",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-special-education",
+  "slug": "paraprofessional",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-9042.00, 25-9043.00"
+ },
+ {
+  "code": "25-9043.00",
+  "title": "SPED Para (Special Education Paraprofessional)",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-special-education",
+  "slug": "sped-para",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2051.00, 25-9043.00"
+ },
+ {
+  "code": "25-9043.00",
+  "title": "SPED TA (Special Education Teacher Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-special-education",
+  "slug": "sped-ta",
+  "reason": "same name as an existing occupation or role: teaching-assistants-special-education"
+ },
+ {
+  "code": "25-9044.00",
+  "title": "Graduate Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-postsecondary",
+  "slug": "graduate-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-4061.00, 25-9044.00"
+ },
+ {
+  "code": "25-9044.00",
+  "title": "Research Assistant (RA)",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-postsecondary",
+  "slug": "research-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 17-1011.00, 17-3029.00, 19-4021.00, 19-4061.00, 19-4099.00, 25-9044.00, 29-2053.00, 31-1121.00, 31-2022.00, 43-9111.00"
+ },
+ {
+  "code": "25-9044.00",
+  "title": "Teaching Assistant (TA)",
+  "my_next_move": "Y",
+  "occupation_id": "teaching-assistants-postsecondary",
+  "slug": "teaching-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-9042.00, 25-9043.00, 25-9044.00"
+ },
+ {
+  "code": "27-1011.00",
+  "title": "Art Director",
+  "my_next_move": "Y",
+  "occupation_id": "art-directors",
+  "slug": "art-director",
+  "reason": "same name as an existing occupation or role: art-directors"
+ },
+ {
+  "code": "27-1011.00",
+  "title": "Creative Director (CD Director)",
+  "my_next_move": "Y",
+  "occupation_id": "art-directors",
+  "slug": "creative-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1011.00, 27-2012.00"
+ },
+ {
+  "code": "27-1011.00",
+  "title": "Creative Services Director",
+  "my_next_move": "Y",
+  "occupation_id": "art-directors",
+  "slug": "creative-services-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2011.00, 27-1011.00"
+ },
+ {
+  "code": "27-1011.00",
+  "title": "Design Director",
+  "my_next_move": "Y",
+  "occupation_id": "art-directors",
+  "slug": "design-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 27-1011.00"
+ },
+ {
+  "code": "27-1012.00",
+  "title": "Artist",
+  "my_next_move": "Y",
+  "occupation_id": "craft-artists",
+  "slug": "artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1012.00, 27-1013.00, 27-1014.00, 27-1024.00, 51-9071.00"
+ },
+ {
+  "code": "27-1012.00",
+  "title": "Glass Artist",
+  "my_next_move": "Y",
+  "occupation_id": "craft-artists",
+  "slug": "glass-artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1012.00, 27-1013.00, 51-9195.04"
+ },
+ {
+  "code": "27-1013.00",
+  "title": "Artist",
+  "my_next_move": "Y",
+  "occupation_id": "fine-artists-including-painters-sculptors-and-illustrators",
+  "slug": "artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1012.00, 27-1013.00, 27-1014.00, 27-1024.00, 51-9071.00"
+ },
+ {
+  "code": "27-1013.00",
+  "title": "Fine Artist",
+  "my_next_move": "Y",
+  "occupation_id": "fine-artists-including-painters-sculptors-and-illustrators",
+  "slug": "fine-artist",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "27-1013.00",
+  "title": "Painter",
+  "my_next_move": "Y",
+  "occupation_id": "fine-artists-including-painters-sculptors-and-illustrators",
+  "slug": "painter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1013.00, 47-2141.00, 51-9123.00, 51-9124.00"
+ },
+ {
+  "code": "27-1014.00",
+  "title": "3D Artist (Three-Dimensional Artist)",
+  "my_next_move": "Y",
+  "occupation_id": "special-effects-artists-and-animators",
+  "slug": "3d-artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 27-1013.00, 27-1014.00"
+ },
+ {
+  "code": "27-1014.00",
+  "title": "Artist",
+  "my_next_move": "Y",
+  "occupation_id": "special-effects-artists-and-animators",
+  "slug": "artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1012.00, 27-1013.00, 27-1014.00, 27-1024.00, 51-9071.00"
+ },
+ {
+  "code": "27-1014.00",
+  "title": "Graphic Artist",
+  "my_next_move": "Y",
+  "occupation_id": "special-effects-artists-and-animators",
+  "slug": "graphic-artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1014.00, 27-1024.00"
+ },
+ {
+  "code": "27-1021.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "commercial-and-industrial-designers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "27-1021.00",
+  "title": "Designer",
+  "my_next_move": "Y",
+  "occupation_id": "commercial-and-industrial-designers",
+  "slug": "designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 17-3012.00, 27-1019.00, 27-1021.00, 27-1022.00, 27-1024.00, 27-1025.00, 27-1027.00, 27-1029.00, 51-6092.00, 51-6099.00"
+ },
+ {
+  "code": "27-1021.00",
+  "title": "Product Designer",
+  "my_next_move": "Y",
+  "occupation_id": "commercial-and-industrial-designers",
+  "slug": "product-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1021.00, 27-1022.00"
+ },
+ {
+  "code": "27-1022.00",
+  "title": "Designer",
+  "my_next_move": "Y",
+  "occupation_id": "fashion-designers",
+  "slug": "designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 17-3012.00, 27-1019.00, 27-1021.00, 27-1022.00, 27-1024.00, 27-1025.00, 27-1027.00, 27-1029.00, 51-6092.00, 51-6099.00"
+ },
+ {
+  "code": "27-1022.00",
+  "title": "Fashion Designer",
+  "my_next_move": "Y",
+  "occupation_id": "fashion-designers",
+  "slug": "fashion-designer",
+  "reason": "same name as an existing occupation or role: fashion-designers"
+ },
+ {
+  "code": "27-1024.00",
+  "title": "Artist",
+  "my_next_move": "Y",
+  "occupation_id": "graphic-designers",
+  "slug": "artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1012.00, 27-1013.00, 27-1014.00, 27-1024.00, 51-9071.00"
+ },
+ {
+  "code": "27-1024.00",
+  "title": "Designer",
+  "my_next_move": "Y",
+  "occupation_id": "graphic-designers",
+  "slug": "designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 17-3012.00, 27-1019.00, 27-1021.00, 27-1022.00, 27-1024.00, 27-1025.00, 27-1027.00, 27-1029.00, 51-6092.00, 51-6099.00"
+ },
+ {
+  "code": "27-1024.00",
+  "title": "Graphic Artist",
+  "my_next_move": "Y",
+  "occupation_id": "graphic-designers",
+  "slug": "graphic-artist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1014.00, 27-1024.00"
+ },
+ {
+  "code": "27-1024.00",
+  "title": "Graphic Designer",
+  "my_next_move": "Y",
+  "occupation_id": "graphic-designers",
+  "slug": "graphic-designer",
+  "reason": "same name as an existing occupation or role: graphic-designers"
+ },
+ {
+  "code": "27-1025.00",
+  "title": "Designer",
+  "my_next_move": "Y",
+  "occupation_id": "interior-designers",
+  "slug": "designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 17-3012.00, 27-1019.00, 27-1021.00, 27-1022.00, 27-1024.00, 27-1025.00, 27-1027.00, 27-1029.00, 51-6092.00, 51-6099.00"
+ },
+ {
+  "code": "27-1025.00",
+  "title": "Interior Designer",
+  "my_next_move": "Y",
+  "occupation_id": "interior-designers",
+  "slug": "interior-designer",
+  "reason": "same name as an existing occupation or role: interior-designers"
+ },
+ {
+  "code": "27-1026.00",
+  "title": "Merchandiser",
+  "my_next_move": "Y",
+  "occupation_id": "merchandise-displayers-and-window-trimmers",
+  "slug": "merchandiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.06, 27-1026.00, 41-9011.00, 43-5071.00"
+ },
+ {
+  "code": "27-1027.00",
+  "title": "Display Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "set-and-exhibit-designers",
+  "slug": "display-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1026.00, 27-1027.00"
+ },
+ {
+  "code": "27-2011.00",
+  "title": "Actress",
+  "my_next_move": "Y",
+  "occupation_id": "actors",
+  "slug": "actress",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-2011.00",
+  "title": "Comedian",
+  "my_next_move": "Y",
+  "occupation_id": "actors",
+  "slug": "comedian",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2011.00, 27-2099.00"
+ },
+ {
+  "code": "27-2012.00",
+  "title": "Artistic Director",
+  "my_next_move": "Y",
+  "occupation_id": "producers-and-directors",
+  "slug": "artistic-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1011.00, 27-2012.00, 27-2012.04, 27-2041.00"
+ },
+ {
+  "code": "27-2012.00",
+  "title": "Director",
+  "my_next_move": "Y",
+  "occupation_id": "producers-and-directors",
+  "slug": "director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2022.00, 27-2012.00"
+ },
+ {
+  "code": "27-2012.00",
+  "title": "Producer",
+  "my_next_move": "Y",
+  "occupation_id": "producers-and-directors",
+  "slug": "producer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2012.00, 27-4014.00"
+ },
+ {
+  "code": "27-2012.03",
+  "title": "News Director",
+  "my_next_move": "Y",
+  "occupation_id": "media-programming-directors",
+  "slug": "news-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2012.03, 27-2012.05"
+ },
+ {
+  "code": "27-2012.03",
+  "title": "Program Director (PD)",
+  "my_next_move": "Y",
+  "occupation_id": "media-programming-directors",
+  "slug": "program-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 21-2021.00, 27-2012.03"
+ },
+ {
+  "code": "27-2012.03",
+  "title": "Program Manager",
+  "my_next_move": "Y",
+  "occupation_id": "media-programming-directors",
+  "slug": "program-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 11-2033.00, 11-9151.00, 11-9199.00, 27-2012.03"
+ },
+ {
+  "code": "27-2012.04",
+  "title": "Artistic Director",
+  "my_next_move": "Y",
+  "occupation_id": "talent-directors",
+  "slug": "artistic-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-1011.00, 27-2012.00, 27-2012.04, 27-2041.00"
+ },
+ {
+  "code": "27-2012.04",
+  "title": "Casting Director",
+  "my_next_move": "Y",
+  "occupation_id": "talent-directors",
+  "slug": "casting-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2012.00, 27-2012.04"
+ },
+ {
+  "code": "27-2012.05",
+  "title": "Production Director",
+  "my_next_move": "Y",
+  "occupation_id": "media-technical-directors-managers",
+  "slug": "production-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2012.00, 27-2012.03, 27-2012.05"
+ },
+ {
+  "code": "27-2012.05",
+  "title": "Production Manager",
+  "my_next_move": "Y",
+  "occupation_id": "media-technical-directors-managers",
+  "slug": "production-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3051.03, 11-3051.06, 27-2012.00, 27-2012.05, 51-1011.00"
+ },
+ {
+  "code": "27-2012.05",
+  "title": "Technical Director",
+  "my_next_move": "Y",
+  "occupation_id": "media-technical-directors-managers",
+  "slug": "technical-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3021.00, 27-2012.05"
+ },
+ {
+  "code": "27-2022.00",
+  "title": "Coach",
+  "my_next_move": "Y",
+  "occupation_id": "coaches-and-scouts",
+  "slug": "coach",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2022.00, 25-2031.00, 27-2022.00"
+ },
+ {
+  "code": "27-2031.00",
+  "title": "Dancer",
+  "my_next_move": "Y",
+  "occupation_id": "dancers",
+  "slug": "dancer",
+  "reason": "same name as an existing occupation or role: dancers"
+ },
+ {
+  "code": "27-2032.00",
+  "title": "Choreographer",
+  "my_next_move": "Y",
+  "occupation_id": "choreographers",
+  "slug": "choreographer",
+  "reason": "same name as an existing occupation or role: choreographers"
+ },
+ {
+  "code": "27-2041.00",
+  "title": "Conductor",
+  "my_next_move": "Y",
+  "occupation_id": "music-directors-and-composers",
+  "slug": "conductor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2041.00, 53-4031.00"
+ },
+ {
+  "code": "27-2042.00",
+  "title": "Singer",
+  "my_next_move": "Y",
+  "occupation_id": "musicians-and-singers",
+  "slug": "singer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2042.00, 51-9199.00"
+ },
+ {
+  "code": "27-2042.00",
+  "title": "Violinist",
+  "my_next_move": "Y",
+  "occupation_id": "musicians-and-singers",
+  "slug": "violinist",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-2091.00",
+  "title": "DJ (Disk Jockey)",
+  "my_next_move": "Y",
+  "occupation_id": "disc-jockeys-except-radio",
+  "slug": "dj",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2091.00, 27-3011.00"
+ },
+ {
+  "code": "27-2091.00",
+  "title": "MC (Master of Ceremonies)",
+  "my_next_move": "Y",
+  "occupation_id": "disc-jockeys-except-radio",
+  "slug": "mc",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-3011.00",
+  "title": "Anchor",
+  "my_next_move": "Y",
+  "occupation_id": "broadcast-announcers-and-radio-disc-jockeys",
+  "slug": "anchor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 27-3023.00, 51-6042.00"
+ },
+ {
+  "code": "27-3011.00",
+  "title": "Announcer",
+  "my_next_move": "Y",
+  "occupation_id": "broadcast-announcers-and-radio-disc-jockeys",
+  "slug": "announcer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2091.00, 27-3011.00"
+ },
+ {
+  "code": "27-3011.00",
+  "title": "DJ (Disc Jockey)",
+  "my_next_move": "Y",
+  "occupation_id": "broadcast-announcers-and-radio-disc-jockeys",
+  "slug": "dj",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2091.00, 27-3011.00"
+ },
+ {
+  "code": "27-3023.00",
+  "title": "Anchor",
+  "my_next_move": "Y",
+  "occupation_id": "news-analysts-reporters-and-journalists",
+  "slug": "anchor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 27-3023.00, 51-6042.00"
+ },
+ {
+  "code": "27-3023.00",
+  "title": "News Anchor",
+  "my_next_move": "Y",
+  "occupation_id": "news-analysts-reporters-and-journalists",
+  "slug": "news-anchor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 27-3023.00"
+ },
+ {
+  "code": "27-3023.00",
+  "title": "Reporter",
+  "my_next_move": "Y",
+  "occupation_id": "news-analysts-reporters-and-journalists",
+  "slug": "reporter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 27-3023.00, 43-4199.00"
+ },
+ {
+  "code": "27-3031.00",
+  "title": "Communications Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "public-relations-specialists",
+  "slug": "communications-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1161.00, 27-3031.00, 43-2011.00, 43-5031.00"
+ },
+ {
+  "code": "27-3031.00",
+  "title": "Public Information Officer",
+  "my_next_move": "Y",
+  "occupation_id": "public-relations-specialists",
+  "slug": "public-information-officer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 21-1091.00, 27-3031.00"
+ },
+ {
+  "code": "27-3031.00",
+  "title": "Public Relations Specialist (PR Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "public-relations-specialists",
+  "slug": "public-relations-specialist",
+  "reason": "same name as an existing occupation or role: public-relations-specialists"
+ },
+ {
+  "code": "27-3042.00",
+  "title": "Grant Writer",
+  "my_next_move": "Y",
+  "occupation_id": "technical-writers",
+  "slug": "grant-writer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1131.00, 13-1199.00, 27-3042.00"
+ },
+ {
+  "code": "27-3043.00",
+  "title": "Author",
+  "my_next_move": "Y",
+  "occupation_id": "writers-and-authors",
+  "slug": "author",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3043.00, 27-3043.05"
+ },
+ {
+  "code": "27-3043.00",
+  "title": "Copywriter",
+  "my_next_move": "Y",
+  "occupation_id": "writers-and-authors",
+  "slug": "copywriter",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-3043.00",
+  "title": "Freelance Writer",
+  "my_next_move": "Y",
+  "occupation_id": "writers-and-authors",
+  "slug": "freelance-writer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3043.00, 27-3043.05"
+ },
+ {
+  "code": "27-3043.00",
+  "title": "Writer",
+  "my_next_move": "Y",
+  "occupation_id": "writers-and-authors",
+  "slug": "writer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3023.00, 27-3043.00, 27-3043.05, 43-9199.00"
+ },
+ {
+  "code": "27-3043.05",
+  "title": "Author",
+  "my_next_move": "Y",
+  "occupation_id": "poets-lyricists-and-creative-writers",
+  "slug": "author",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3043.00, 27-3043.05"
+ },
+ {
+  "code": "27-3043.05",
+  "title": "Freelance Writer",
+  "my_next_move": "Y",
+  "occupation_id": "poets-lyricists-and-creative-writers",
+  "slug": "freelance-writer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3043.00, 27-3043.05"
+ },
+ {
+  "code": "27-3043.05",
+  "title": "Novelist",
+  "my_next_move": "Y",
+  "occupation_id": "poets-lyricists-and-creative-writers",
+  "slug": "novelist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3043.00, 27-3043.05"
+ },
+ {
+  "code": "27-3043.05",
+  "title": "Songwriter",
+  "my_next_move": "Y",
+  "occupation_id": "poets-lyricists-and-creative-writers",
+  "slug": "songwriter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2041.00, 27-2042.00, 27-3043.05"
+ },
+ {
+  "code": "27-3092.00",
+  "title": "Certified Shorthand Reporter (CSR)",
+  "my_next_move": "Y",
+  "occupation_id": "court-reporters-and-simultaneous-captioners",
+  "slug": "certified-shorthand-reporter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3092.00, 43-4051.00, 43-9199.00"
+ },
+ {
+  "code": "27-3092.00",
+  "title": "Court Stenographer",
+  "my_next_move": "Y",
+  "occupation_id": "court-reporters-and-simultaneous-captioners",
+  "slug": "court-stenographer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3092.00, 43-9022.00"
+ },
+ {
+  "code": "27-4011.00",
+  "title": "Audio Visual Specialist (AV Specialist)",
+  "my_next_move": "Y",
+  "occupation_id": "audio-and-video-technicians",
+  "slug": "audio-visual-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3099.00, 27-4011.00"
+ },
+ {
+  "code": "27-4011.00",
+  "title": "AV Tech (Audio Visual Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "audio-and-video-technicians",
+  "slug": "av-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-4011.00, 27-4012.00"
+ },
+ {
+  "code": "27-4011.00",
+  "title": "Media Technician",
+  "my_next_move": "Y",
+  "occupation_id": "audio-and-video-technicians",
+  "slug": "media-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-4011.00, 27-4012.00"
+ },
+ {
+  "code": "27-4011.00",
+  "title": "Operations Technician",
+  "my_next_move": "Y",
+  "occupation_id": "audio-and-video-technicians",
+  "slug": "operations-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.00, 19-4051.00, 27-4011.00, 27-4012.00, 27-4031.00, 49-9099.01, 51-8013.03, 53-7072.00"
+ },
+ {
+  "code": "27-4012.00",
+  "title": "Board Operator",
+  "my_next_move": "Y",
+  "occupation_id": "broadcast-technicians",
+  "slug": "board-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-3011.00, 27-4012.00, 43-2011.00, 43-2021.00, 43-2099.00, 47-5049.00, 51-4035.00, 51-6042.00, 51-6063.00, 51-8012.00, 51-8013.00, 51-8021.00, 51-8092.00, 51-8093.00, 51-8099.01, 51-9021.00, 51-9023.00, 51-9111.00, 51-9161.00, 51-9199.00"
+ },
+ {
+  "code": "27-4012.00",
+  "title": "Control Operator",
+  "my_next_move": "Y",
+  "occupation_id": "broadcast-technicians",
+  "slug": "control-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-4012.00, 27-4031.00, 51-4199.00, 51-8011.00, 51-8012.00, 51-8013.00, 51-8093.00"
+ },
+ {
+  "code": "27-4014.00",
+  "title": "Audio Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "sound-engineering-technicians",
+  "slug": "audio-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-4012.00, 27-4014.00"
+ },
+ {
+  "code": "27-4021.00",
+  "title": "Photographer",
+  "my_next_move": "Y",
+  "occupation_id": "photographers",
+  "slug": "photographer",
+  "reason": "same name as an existing occupation or role: photographers"
+ },
+ {
+  "code": "27-4021.00",
+  "title": "Photojournalist",
+  "my_next_move": "Y",
+  "occupation_id": "photographers",
+  "slug": "photojournalist",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-4031.00",
+  "title": "Camera Operator",
+  "my_next_move": "Y",
+  "occupation_id": "camera-operators-television-video-and-film",
+  "slug": "camera-operator",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "27-4031.00",
+  "title": "Cameraman",
+  "my_next_move": "Y",
+  "occupation_id": "camera-operators-television-video-and-film",
+  "slug": "cameraman",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-4031.00",
+  "title": "Videographer",
+  "my_next_move": "Y",
+  "occupation_id": "camera-operators-television-video-and-film",
+  "slug": "videographer",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "27-4032.00",
+  "title": "Editor",
+  "my_next_move": "Y",
+  "occupation_id": "film-and-video-editors",
+  "slug": "editor",
+  "reason": "same name as an existing occupation or role: editors"
+ }
+]

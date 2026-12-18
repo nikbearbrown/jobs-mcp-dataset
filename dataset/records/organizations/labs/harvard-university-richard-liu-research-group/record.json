@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An organic chemistry research group that aims to address energy, sustainability and health challenges using chemical sensing, computation, device fabrication, spectroscopy and synthesis.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-university-richard-liu-research-group",
+        "locator": "About page (the record's website_url), first and second paragraphs of body text, the first beginning \"We are recruiting\" (under the heading \"Our Research\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.liu-group.org/about-1",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-university-richard-liu-research-group",
+        "locator": "footer \"Contact\" block of the group's own site (department), address line \"Cambridge, MA 02138\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

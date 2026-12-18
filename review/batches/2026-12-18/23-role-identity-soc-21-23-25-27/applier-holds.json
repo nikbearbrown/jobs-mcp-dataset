@@ -1,0 +1,8 @@
+{
+  "narrative-writer": "Reviewer flag: placed only under Technical Writers; a job seeker would usually read 'narrative writer' as creative or grant writing. Hold for a maintainer decision.",
+  "academic-guidance-specialist": "Reviewer flag: placed only under Tutors; the title reads as academic advising or counseling. Hold.",
+  "attorney-general": "Reviewer flag: an elected or appointed office, not a lawyer job a seeker applies to; a role_of link to Lawyers would mislead. Hold.",
+  "golf-professional": "Reviewer flag: placed only under Athletes and Sports Competitors; club golf professionals are mostly instructors and shop managers. Hold.",
+  "community-navigator": "Reviewer flag: very generic title (navigators also work in benefits, housing and courts); placed only under Community Health Workers. Hold.",
+  "floral-clerk": "Reviewer flag: a clerk title placed under Floral Designers; retail sales placement would be as plausible. Hold."
+}

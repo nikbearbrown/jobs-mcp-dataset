@@ -1,0 +1,58 @@
+{
+ "org-page-bc-physics-about": {
+  "title": "Department of Physics: unit website About page",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/about.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-bc-math-about": {
+  "title": "Department of Mathematics: unit website About page",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/math/about.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-hms-dbmi-about": {
+  "title": "Department of Biomedical Informatics (Harvard HMS): unit website About DBMI page",
+  "url": "https://dbmi.hms.harvard.edu/about-dbmi",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About DBMI page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-hms-immunology-about": {
+  "title": "Department of Immunology (Harvard HMS): unit website Welcome page",
+  "url": "https://immunology.hms.harvard.edu/welcome",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Welcome page opening (mission) paragraph) only; no other page text."
+ },
+ "org-page-harvard-gse-about": {
+  "title": "Harvard Graduate School of Education: unit website About page",
+  "url": "https://www.gse.harvard.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening (mission) paragraph) only; no other page text."
+ },
+ "org-page-harvard-gsd-about": {
+  "title": "Harvard Graduate School of Design: unit website About page",
+  "url": "https://www.gsd.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page first full paragraph) only; no other page text."
+ },
+ "org-page-bu-gms-about": {
+  "title": "Graduate Medical Sciences: unit website About page",
+  "url": "https://www.bumc.bu.edu/gms/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-bu-wheelock-about": {
+  "title": "Wheelock College of Education & Human Development: unit website About page",
+  "url": "https://www.bu.edu/wheelock/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ }
+}

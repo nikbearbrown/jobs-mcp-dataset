@@ -1,0 +1,16 @@
+{
+  "org-site-aws-certification": {
+    "title": "AWS Certification",
+    "url": "https://aws.amazon.com/certification/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Organization name and website restated as facts; no page text, logos or media."
+  },
+  "org-site-microsoft-learn-credentials": {
+    "title": "Microsoft Learn: Microsoft Credentials",
+    "url": "https://learn.microsoft.com/en-us/credentials/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Organization name and website restated as facts; no page text, logos or media."
+  }
+}

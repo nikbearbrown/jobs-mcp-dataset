@@ -1,0 +1,22 @@
+[
+ {
+  "record_id": "sec-1326801",
+  "reason": "No formal statement on the record's own host names the registrant as the operator or contracting party. Browser read 2026-12-18 (curl got HTTP 400 on https://www.meta.com/): the meta.com footer reads \"©2026 Meta.\" and its Terms links go to facebook.com (off the record's host). The meta.com privacy page (https://www.meta.com/legal/privacy-policy/, read 10:07:23 UTC) is the \"Supplemental Meta Platforms Technologies Privacy Policy\" and applies to \"Meta Platforms Technologies Products\"; it names \"Meta Platforms, Inc.\" only in a mail-to contact block (street omitted). The page's subject is the Meta Platforms Technologies business, so whether it speaks for the registrant or its subsidiary is not settled; held rather than guessed."
+ },
+ {
+  "record_id": "sec-1652044",
+  "reason": "Bot check: curl to https://abc.xyz/ at 10:01:38 UTC got HTTP 403 with a Cloudflare \"Just a moment...\" challenge page (saved body title \"Just a moment...\"), so the record is held under the stop rule. I did not notice the challenge text in the saved body until after one browser read of the homepage (10:07:55 UTC, no challenge shown there); that read found no own formal statement anyway: the abc.xyz homepage's only legal links are Privacy and Terms on policies.google.com (Google's host, not the record's)."
+ },
+ {
+  "record_id": "sec-1535527",
+  "reason": "The formal statements name a subsidiary, not the registrant (display_name \"CrowdStrike Holdings, Inc.\"). Website Terms of Use (https://www.crowdstrike.com/en-us/legal/website-terms-of-use/, curl HTTP 200): the agreement is with \"CrowdStrike Inc. (“CrowdStrike” “we,” “us” and “our”)\". Global Privacy Notice (https://www.crowdstrike.com/en-us/legal/privacy-notice/, curl HTTP 200): \"CrowdStrike, Inc. and related companies (collectively, “CrowdStrike”)\". Neither page names CrowdStrike Holdings, Inc."
+ },
+ {
+  "record_id": "sec-813672",
+  "reason": "Bot check: curl to cadence.com got HTTP 403 with a Cloudflare \"Just a moment...\" challenge page, so the site is treated as blocked tonight (the batch 79 proposer saw the same). The proposer noticed the challenge text only after one browser read of the site; anything read there is not used and no value is recorded."
+ },
+ {
+  "record_id": "sec-1477333",
+  "reason": "Held by the coordinator before review under tonight's bot-check rule: the batch 79 proposer got a Cloudflare \"Just a moment\" challenge on cloudflare.com (the contact page) at 09:50 UTC, so the cloudflare.com host is treated as blocked for tonight even though this batch's curl fetch of its terms page returned HTTP 200 without a challenge. No value is recorded here."
+ }
+]

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that aims to improve lung cancer treatment, focusing on the molecular basis of why lung cancers with particular genetic changes, such as ALK translocations or EGFR mutations, respond to or resist targeted therapies.",
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-hata-lab-about",
+        "locator": "Research page, second paragraph (after a one-sentence mission statement)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hatalab.mgh.harvard.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-hata-lab",
+        "locator": "footer block headed \"Hata Lab\" followed by \"Contact Us\" and the lab's copyright line, address ending \"Charlestown, MA 02129\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

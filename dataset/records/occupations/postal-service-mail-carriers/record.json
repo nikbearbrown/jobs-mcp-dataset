@@ -168,7 +168,20 @@
   },
   "relations": [],
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "43-5052.00",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 43-5052.00 | Postal Service Mail Carriers"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -184,6 +197,6 @@
     "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

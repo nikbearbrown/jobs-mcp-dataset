@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Dana-Farber Cancer Institute lab that studies autoimmune disease and cancer immunology, drawing on protein engineering and molecular biology.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-mohammad-rashidian-lab-home",
+        "locator": "Homepage, opening paragraph of body text, beginning \"Located at Dana-Farber\" (under the heading \"Protein Engineering for Cancer immunotherapy, Cell Therapy, Imaging, and Chemical Biology\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/rashidianlab/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-dana-farber-cancer-institute-mohammad-rashidian-lab",
+        "locator": "\"Contact the Rashidian Lab\" block headed \"Rashidian Laboratory\", city line \"Boston, MA 02115\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

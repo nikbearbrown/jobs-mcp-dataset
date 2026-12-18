@@ -70,23 +70,35 @@
       }
     },
     "catalog_url": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "https://catalog.mit.edu/subjects/6/",
+      "evidence": [
+        {
+          "source_id": "mit-subject-six",
+          "locator": "Course 6 subject listing: entry \"6.1020 Software Construction\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
     },
     "prerequisites": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": [
+        "mit-6-1010"
+      ],
+      "evidence": [
+        {
+          "source_id": "mit-subject-six",
+          "locator": "Entry \"6.1020 Software Construction\": Prereq: 6.1010"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -126,8 +138,8 @@
     "facts.credits": "populated",
     "facts.catalog_version": "not_researched",
     "facts.syllabus_url": "not_researched",
-    "facts.catalog_url": "not_researched",
-    "facts.prerequisites": "not_researched",
+    "facts.catalog_url": "populated",
+    "facts.prerequisites": "populated",
     "facts.capability_claims": "not_researched",
     "facts.delivery_mode": "not_researched",
     "relations": "populated",

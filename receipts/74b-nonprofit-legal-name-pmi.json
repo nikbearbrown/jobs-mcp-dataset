@@ -1,0 +1,38 @@
+{
+  "receipt": "74b-nonprofit-legal-name-pmi",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a6b58c36d1871fdb4b31747756d4047a444a806",
+  "batch": "review/batches/2026-12-18/74b-nonprofit-legal-name-pmi",
+  "family": "nonprofit",
+  "field": "legal_name",
+  "sources": {
+    "org-page-pmi-terms-of-use": {
+      "url": "https://www.pmi.org/terms",
+      "reuse": "Legal entity name only; no other terms text."
+    }
+  },
+  "source_releases": [
+    "Terms of Use read once in the built-in browser on 2026-12-18 at 09:42 UTC (curl got HTTP 403, a plain refusal)"
+  ],
+  "review": "pmi.org Terms of Use: the site is owned and operated by Project Management Institute, Inc. (2.8), and 'PMI' is defined as that entity (2.5). IRS NAME for EIN 231887442 is PROJECT MANAGEMENT INSTITUTE INC. Reviewer accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "project-management-institute",
+      "record_path": "dataset/records/organizations/nonprofits/project-management-institute/record.json",
+      "fields": [
+        "legal_name"
+      ],
+      "locator": "Terms of Use, definition 2.8: \"The term \\\"Site\\\" refers to the website www.pmi.org, which is owned and operated by Project Management Institute, Inc.\"; definition 2.5: \"The term \\\"PMI\\\" refers to PROJECT MANAGEMENT INSTITUTE, INC.\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

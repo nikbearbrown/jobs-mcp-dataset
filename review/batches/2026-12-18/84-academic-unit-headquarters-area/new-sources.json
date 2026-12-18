@@ -1,0 +1,520 @@
+{
+ "org-page-brandeis-biochemistry-bs-biochem": {
+  "title": "Department of Biochemistry (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/biochemistry/prospective-majors/bs-biochem.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-brandeis-biology-home": {
+  "title": "Department of Biology (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/biology/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-brandeis-chemistry-home": {
+  "title": "Department of Chemistry (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/chemistry/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-brandeis-computer-science-home": {
+  "title": "Department of Computer Science (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/computer-science/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-brandeis-mathematics-undergraduate": {
+  "title": "Department of Mathematics (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/mathematics/undergraduate/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-brandeis-physics-home": {
+  "title": "Martin A. Fisher School of Physics (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/physics/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-brandeis-psychology-home": {
+  "title": "Department of Psychology (Brandeis University): unit web page",
+  "url": "https://www.brandeis.edu/psychology/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-anatneuro-home": {
+  "title": "Department of Anatomy & Neurobiology (Boston University): unit web page",
+  "url": "https://www.bumc.bu.edu/anatneuro/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-astronomy-home": {
+  "title": "Department of Astronomy (Boston University): unit web page",
+  "url": "https://www.bu.edu/astronomy/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-biochemcellbio-home": {
+  "title": "Department of Biochemistry & Cell Biology (Boston University): unit web page",
+  "url": "https://www.bumc.bu.edu/biochemcellbio/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-camed-home": {
+  "title": "Chobanian & Avedisian School of Medicine (Boston University): unit web page",
+  "url": "https://www.bumc.bu.edu/camed/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-cas-home": {
+  "title": "College of Arts & Sciences (Boston University): unit web page",
+  "url": "https://www.bu.edu/cas/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-dental-home": {
+  "title": "Henry M. Goldman School of Dental Medicine (Boston University): unit web page",
+  "url": "https://www.bu.edu/dental/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-eng-home": {
+  "title": "College of Engineering (Boston University): unit web page",
+  "url": "https://www.bu.edu/eng/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-gms-home": {
+  "title": "Graduate Medical Sciences (Boston University): unit web page",
+  "url": "https://www.bumc.bu.edu/gms/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-pardee-home": {
+  "title": "Frederick S. Pardee School of Global Studies (Boston University): unit web page",
+  "url": "https://www.bu.edu/pardeeschool/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-ppb-home": {
+  "title": "Department of Pharmacology, Physiology & Biophysics (Boston University): unit web page",
+  "url": "https://www.bumc.bu.edu/ppb/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-sph-home": {
+  "title": "School of Public Health (Boston University): unit web page",
+  "url": "https://www.bu.edu/sph/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-wheelock-home": {
+  "title": "Wheelock College of Education & Human Development (Boston University): unit web page",
+  "url": "https://www.bu.edu/wheelock/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-dana-farber-cancer-immunology-virology-home": {
+  "title": "Department of Cancer Immunology and Virology (Dana-Farber Cancer Institute): unit web page",
+  "url": "https://www.dana-farber.org/research/departments-centers/cancer-immunology-virology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-gse-home": {
+  "title": "Harvard Graduate School of Education (Harvard University): unit web page",
+  "url": "https://www.gse.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-am-unit-page": {
+  "title": "Accounting and Management Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/accounting-and-management",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-bgie-unit-page": {
+  "title": "Business, Government and the International Economy Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/business-government-and-the-international-economy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-em-unit-page": {
+  "title": "Entrepreneurial Management Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/entrepreneurial-management",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-finance-unit-page": {
+  "title": "Finance Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/finance",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-gm-unit-page": {
+  "title": "General Management Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/general-management",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-marketing-unit-page": {
+  "title": "Marketing Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/marketing",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-nom-unit-page": {
+  "title": "Negotiation, Organizations and Markets Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/negotiation-organization-and-markets",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-ob-unit-page": {
+  "title": "Organizational Behavior Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/organizational-behavior",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-strategy-unit-page": {
+  "title": "Strategy Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/strategy",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-tom-unit-page": {
+  "title": "Technology and Operations Management Unit (Harvard HBS) (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/faculty/academic-units/technology-and-operations-management",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hbs-home": {
+  "title": "Harvard Business School (Harvard University): unit web page",
+  "url": "https://www.hbs.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hms-dbmi-home": {
+  "title": "Department of Biomedical Informatics (Harvard HMS) (Harvard University): unit web page",
+  "url": "https://dbmi.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hms-genetics-home": {
+  "title": "Department of Genetics (Harvard HMS) (Harvard University): unit web page",
+  "url": "https://genetics.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hms-immunology-home": {
+  "title": "Department of Immunology (Harvard HMS) (Harvard University): unit web page",
+  "url": "https://immunology.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-radcliffe-home": {
+  "title": "Harvard Radcliffe Institute (Harvard University): unit web page",
+  "url": "https://www.radcliffe.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-aeroastro-home": {
+  "title": "Department of Aeronautics and Astronautics (MIT): unit web page",
+  "url": "https://aeroastro.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-anthropology-home": {
+  "title": "Anthropology (MIT): unit web page",
+  "url": "https://anthropology.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-bcs-home": {
+  "title": "MIT Brain and Cognitive Sciences (MIT): unit web page",
+  "url": "https://bcs.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-cee-home": {
+  "title": "Department of Civil and Environmental Engineering (MIT): unit web page",
+  "url": "https://cee.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-cmsw-home": {
+  "title": "Comparative Media Studies/Writing (MIT): unit web page",
+  "url": "https://cmsw.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-dmse-home": {
+  "title": "MIT Materials Science and Engineering (MIT): unit web page",
+  "url": "https://dmse.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-eaps-home": {
+  "title": "Department of Earth, Atmospheric and Planetary Sciences (MIT): unit web page",
+  "url": "https://eaps.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-eecs-home": {
+  "title": "MIT EECS (MIT): unit web page",
+  "url": "https://www.eecs.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-literature-home": {
+  "title": "Literature (MIT): unit web page",
+  "url": "https://lit.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-meche-home": {
+  "title": "MIT Mechanical Engineering (MIT): unit web page",
+  "url": "https://meche.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-mta-home": {
+  "title": "Music and Theater Arts (MIT): unit web page",
+  "url": "https://mta.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-philosophy-home": {
+  "title": "Philosophy (MIT): unit web page",
+  "url": "https://philosophy.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-polisci-home": {
+  "title": "Department of Political Science (MIT): unit web page",
+  "url": "https://polisci.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-sap-home": {
+  "title": "School of Architecture and Planning (MIT): unit web page",
+  "url": "https://sap.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-school-of-science-home": {
+  "title": "School of Science (MIT): unit web page",
+  "url": "https://science.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-shass-home": {
+  "title": "School of Humanities, Arts, and Social Sciences (MIT): unit web page",
+  "url": "https://shass.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-sloan-home": {
+  "title": "MIT Sloan School of Management (MIT): unit web page",
+  "url": "https://mitsloan.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-sts-home": {
+  "title": "Science, Technology, and Society (STS) (MIT): unit web page",
+  "url": "https://sts-program.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-applied-psych-home": {
+  "title": "Department of Applied Psychology (Northeastern University): unit web page",
+  "url": "https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/applied-psychology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-pt-home": {
+  "title": "Department of Physical Therapy, Movement, and Rehabilitation Sciences (Northeastern University): unit web page",
+  "url": "https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-public-health-home": {
+  "title": "Department of Public Health and Health Sciences (Northeastern University): unit web page",
+  "url": "https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/public-health-and-health-sciences/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-anthropology-home": {
+  "title": "Department of Anthropology (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/anthropology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-as-home": {
+  "title": "School of Arts and Sciences (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-biology-home": {
+  "title": "Department of Biology (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/biology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-chemistry-home": {
+  "title": "Department of Chemistry (Tufts University): unit web page",
+  "url": "https://chem.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-commhealth-home": {
+  "title": "Department of Community Health (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/commhealth",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-dental-home": {
+  "title": "School of Dental Medicine (Tufts University): unit web page",
+  "url": "https://dental.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-economics-home": {
+  "title": "Department of Economics (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/economics",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-ecs-home": {
+  "title": "Department of Earth and Climate Sciences (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/ecs/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-epcshd-home": {
+  "title": "Eliot-Pearson Department of Child Study and Human Development (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/epcshd/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-friedman-home": {
+  "title": "Friedman School of Nutrition Science and Policy (Tufts University): unit web page",
+  "url": "https://nutrition.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-gsbs-home": {
+  "title": "Graduate School of Biomedical Sciences (Tufts University): unit web page",
+  "url": "https://gsbs.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-math-home": {
+  "title": "Department of Mathematics (Tufts University): unit web page",
+  "url": "https://math.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-polisci-home": {
+  "title": "Department of Political Science (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/politicalscience",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-psychology-home": {
+  "title": "Department of Psychology (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/psychology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-sociology-home": {
+  "title": "Department of Sociology (Tufts University): unit web page",
+  "url": "https://as.tufts.edu/sociology",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-tufts-tisch-home": {
+  "title": "Tisch College of Civic Life (Tufts University): unit web page",
+  "url": "https://tischcollege.tufts.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-umass-boston-computer-science-home": {
+  "title": "Department of Computer Science (UMass Boston): unit web page",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/computer-science/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ }
+}

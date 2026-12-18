@@ -1,0 +1,26 @@
+[
+  {
+    "record_id": "beth-israel-deaconess-medical-center",
+    "reason": "No legal-name statement with a corporate form found on BIDMC’s own pages. Copyright line: \"© 2026 Beth Israel Deaconess Medical Center\" (no Inc). Website terms say \"BIDMC is part of Beth Israel Lahey Health, Inc.\" (the parent, not BIDMC). The BILH-wide privacy-notice PDF on bidmc.org names no entity. EIN from BIDMC’s own price-transparency page: the machine-readable file is 042103881_beth-israel-deaconess-medical-center_standardcharges.json (its header gives only hospital_name \"Beth Israel Deaconess Medical Center\"). IRS eo_ma.csv EIN 042103881 NAME BETH ISRAEL DEACONESS MEDICAL CENTER INC. The IRS leg is there but BIDMC’s own rendering of the corporate name (with or without \", Inc.\") is not; BILH legacy-site downloads are behind forms and were not used. Lead: a BIDMC page or document that states its corporate name."
+  },
+  {
+    "record_id": "joslin-diabetes-center",
+    "reason": "No legal-name statement with a corporate form found on joslin.org. Copyright line: \"© 2026 Joslin Diabetes Center\". Website terms say \"Joslin Diabetes Center is part of Beth Israel Lahey Health, Inc.\" (the parent). The only EIN seen is on the parent system’s giving site (https://giving.bilh.org/joslindiabetescenter/ways-to-give/): \"Joslin Diabetes Center (EIN 04-2203836)\". IRS eo_ma.csv EIN 042203836 NAME JOSLIN DIABETES CENTER INC. Joslin’s own rendering of the corporate name is not stated, and the EIN page belongs to the parent’s site. Lead: a Joslin page or document stating its corporate name."
+  },
+  {
+    "record_id": "massachusetts-general-hospital",
+    "reason": "Two names, so held. MGH’s own site (massgeneral.org redirects to massgeneralbrigham.org) names the hospital entity as \"The General Hospital Corporation d/b/a Massachusetts General Hospital\" (Organized Health Care Arrangement notice) and \"The General Hospital Corporation, D/B/A Massachusetts General Hospital\" (HIPAA notice page). MGB’s price-transparency page gives MGH’s EIN in the file name 042697983_Massachusetts-General-Hospital_StandardCharges.zip, but IRS eo_ma.csv lists EIN 042697983 under NAME MASS GENERAL BRIGHAM INCORPORATED, the parent system’s name. The IRS leg therefore does not confirm The General Hospital Corporation, and a parent’s name is not the hospital’s. Candidate for a reviewer with a state source: The General Hospital Corporation."
+  },
+  {
+    "record_id": "brigham-and-womens-hospital",
+    "reason": "Held: the hospital’s own pages differ and the IRS shows the parent’s name. The Organized Health Care Arrangement notice lists \"The Brigham and Women’s Hospital, Inc.\"; the HIPAA notice page lists \"Brigham and Women’s Hospital, Inc.\" (no \"The\"). MGB’s price-transparency page gives BWH’s EIN in the file name 042312909_Brigham-and-Womens-Hospital_StandardCharges.zip; IRS eo_ma.csv lists EIN 042312909 under NAME MASS GENERAL BRIGHAM INCORPORATED (the parent system). Needs a state source to settle the leading \"The\" and an EIN-tied name for the hospital corporation."
+  },
+  {
+    "record_id": "mass-eye-and-ear",
+    "reason": "Held: IRS shows the parent’s name. The OHCA notice and the HIPAA notice page on massgeneralbrigham.org (Mass Eye and Ear’s site) both list \"Massachusetts Eye and Ear Infirmary\". MGB’s price-transparency page gives its EIN in the file name 042103591_Massachusetts-Eye-and-Ear_StandardCharges.zip; IRS eo_ma.csv lists EIN 042103591 under NAME MASS GENERAL BRIGHAM INCORPORATED (the parent system). The IRS leg does not confirm the hospital’s own name. No IRS row with \"INFIRMARY\" or \"EYE AND EAR\" in NAME exists in the file. Candidate for a reviewer with a state source: Massachusetts Eye and Ear Infirmary."
+  },
+  {
+    "record_id": "massrobotics",
+    "reason": "No legal-name statement or EIN found on massrobotics.org. Pages read: homepage (copyright \"© 2026 MassRobotics\"), about-us (\"formed as a non-profit\" in 2015), join, sponsors, 5-year impact report page; /privacy-policy/ and /terms-of-use/ return 404 and the page sitemap lists no legal, privacy or donation page. An IRS name search finds EIN 471919574 NAME MASSROBOTICS INC, but MassRobotics states no EIN or corporate name, so there is no own-page leg."
+  }
+]

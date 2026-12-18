@@ -161,14 +161,19 @@
   },
   "subtype_details": {
     "government_level": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "federal",
+      "evidence": [
+        {
+          "source_id": "bls-contact-page",
+          "locator": "site banner: \"An official website of the United States government\" and \"United States Department of Labor\" above \"U.S. BUREAU OF LABOR STATISTICS\""
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "U.S. Bureau of Labor Statistics website (U.S. government site banner)",
+        "method": "Level word matching the dataset's existing usage ('state' for the MA PE board)"
       }
     },
     "statutory_mandate": {
@@ -200,6 +205,18 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q2928428",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/03z2d7y96: external_ids type wikidata, all [Q2928428]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
@@ -220,7 +237,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.government_level": "not_researched",
+    "subtype_details.government_level": "populated",
     "subtype_details.statutory_mandate": "not_researched",
     "aliases": "not_researched",
     "external_ids": "populated"

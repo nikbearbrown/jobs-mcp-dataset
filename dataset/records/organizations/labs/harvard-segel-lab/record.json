@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab in Harvard's Department of Stem Cell and Regenerative Biology that studies what limits the lifespan of mammals.",
+    "evidence": [
+      {
+        "source_id": "lab-site-harvard-segel-lab",
+        "locator": "homepage <meta name=\"description\"> (on the landing page https://segel.group/, reached by redirect from the cited URL)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.segel.group/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-site-harvard-segel-lab",
+        "locator": "footer line naming the lab and its Harvard department, ending \"Cambridge, MA, USA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -156,14 +166,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "harvard-university",
+      "evidence": [
+        {
+          "source_id": "lab-site-harvard-segel-lab",
+          "locator": "page text: \"Segel Lab, Department of Stem Cell and Regenerative Biology, Harvard\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Lab's own official website (the record's website_url)",
+        "method": "Lab site title or text placing the lab at the host; second page (contact/team) read where the title was the only evidence; hospital recorded as host for hospital-based labs, matching existing records"
       }
     },
     "research_areas": {
@@ -182,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
@@ -198,7 +213,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

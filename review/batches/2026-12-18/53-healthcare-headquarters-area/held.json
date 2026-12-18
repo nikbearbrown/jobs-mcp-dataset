@@ -1,0 +1,10 @@
+[
+ {
+  "record_id": "joslin-diabetes-center",
+  "reason": "joslin.org homepage footer shows \"330 Brookline Avenue Boston, MA 02215\", the same address as BIDMC (shared Beth Israel Lahey Health template?); Joslin's own campus address (One Joslin Place) not confirmed tonight."
+ },
+ {
+  "record_id": "mass-general-brigham",
+  "reason": "No headquarters city found on massgeneralbrigham.org about pages read tonight; footer gives the legal name \"Mass General Brigham Incorporated\" (lead for legal_name)."
+ }
+]

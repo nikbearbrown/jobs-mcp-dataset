@@ -1,0 +1,65 @@
+{
+  "org-site-sec-50863": {
+    "title": "INTEL CORP: official website",
+    "url": "https://www.intel.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-796343": {
+    "title": "ADOBE INC.: official website",
+    "url": "https://www.adobe.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-813672": {
+    "title": "CADENCE DESIGN SYSTEMS INC: official website",
+    "url": "https://www.cadence.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-1318605": {
+    "title": "Tesla, Inc.: official website",
+    "url": "https://www.tesla.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-1341439": {
+    "title": "ORACLE CORP: official website",
+    "url": "https://www.oracle.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-1652044": {
+    "title": "Alphabet Inc.: official website",
+    "url": "https://abc.xyz/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-1024478": {
+    "title": "ROCKWELL AUTOMATION, INC: official website",
+    "url": "https://www.rockwellautomation.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-1373715": {
+    "title": "ServiceNow, Inc.: official website",
+    "url": "https://www.servicenow.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  },
+  "org-site-sec-1326801": {
+    "title": "Meta Platforms, Inc.: official website",
+    "url": "https://www.meta.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Homepage URL and the company name shown in its footer, title or structured data only; no other page text."
+  }
+}
