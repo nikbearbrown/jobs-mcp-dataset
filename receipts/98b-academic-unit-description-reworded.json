@@ -1,0 +1,52 @@
+{
+  "receipt": "98b-academic-unit-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "79460d943f060db4172adf27e9c45879e92f92c3",
+  "batch": "review/batches/2026-12-18/98b-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-harvard-hbs-about": {
+      "url": "https://www.hbs.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Harvard Business School\") only; no other page text."
+    },
+    "org-page-tufts-vet-about": {
+      "url": "https://vet.tufts.edu/welcome",
+      "reuse": "Name, link and a short paraphrased self-description (Welcome page, paragraph beginning \"Cummings School of\") only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 18:35:55 UTC (HTTP 200; html sha256 afbe3ffb616e5fda…)",
+    "Live page fetched with curl 2026-12-18 18:36:14 UTC (HTTP 200; html sha256 51c91d96839eff52…)"
+  ],
+  "review": "Two batch 98 academic-unit descriptions rejected for wording (a claim of influence; a commitment stated as fact), re-proposed with that reviewer's sentences and accepted by a second, different reviewer who refetched both pages.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-hbs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "https://www.hbs.edu/about (curl 2026-12-18 18:57 UTC, HTTP 200, no redirect, generic browser UA; html sha256 8ad1d18c460d9438…, differs from the proposal's because the page is rendered per request, paragraph text unchanged): <main>, div.hbs-split-topper__subtitle <p> beginning \"Harvard Business School was founded\", directly after the visually hidden <h1>About</h1> and the title \"A Global Community of Learners\"; text matches"
+    },
+    {
+      "record_id": "tufts-vet",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "https://vet.tufts.edu/welcome (curl 2026-12-18 18:57 UTC, HTTP 200, no redirect, generic browser UA; html sha256 51c91d96839eff52…, same as the proposal's): div.text__body, first <p> under <h2>Healing animals. Helping humans. Changing lives.</h2> (second <p> of the main content, after the dean's testimonial quote), beginning \"Cummings School of Veterinary Medicine at Tufts University\"; text matches"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/98b-academic-unit-description-reworded/held.json"
+}

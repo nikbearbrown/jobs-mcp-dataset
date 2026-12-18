@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A business school, founded to educate general managers for large organizations, that is now a global learning community working to benefit society.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-hbs-about",
+        "locator": "About page, opening paragraph of body text (the first under the heading \"About\"), beginning \"Harvard Business School\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.hbs.edu/",
@@ -216,7 +221,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

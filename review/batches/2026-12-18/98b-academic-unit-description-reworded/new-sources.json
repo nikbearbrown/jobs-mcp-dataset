@@ -1,0 +1,16 @@
+{
+ "org-page-harvard-hbs-about": {
+  "title": "Harvard Business School: About page",
+  "url": "https://www.hbs.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Harvard Business School\") only; no other page text."
+ },
+ "org-page-tufts-vet-about": {
+  "title": "Cummings School of Veterinary Medicine (Tufts University): Welcome page",
+  "url": "https://vet.tufts.edu/welcome",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Welcome page, paragraph beginning \"Cummings School of\") only; no other page text."
+ }
+}
