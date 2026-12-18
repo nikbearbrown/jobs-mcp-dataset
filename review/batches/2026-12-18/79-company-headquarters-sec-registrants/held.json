@@ -1,0 +1,58 @@
+[
+  {
+    "record_id": "sec-1024478",
+    "reason": "Rockwell Automation. No usable headquarters statement. curl got HTTP 403 (Akamai 'Access Denied') for /en-us/company/about-us.html (09:54:10 UTC) and /en-us/company/about-us/contact-us.html (09:57:24 UTC); both read once in the built-in browser (09:57:04 and 09:57:39 UTC). The about page's only headquarters wording is an image alt text, \"exterior of Rockwell Automation Milwaukee headquarters building\", with no state; the contact page names no headquarters and no schema.org address was present. Wikidata (lead only) says Milwaukee. Needs a page that states the headquarters city and state in text."
+  },
+  {
+    "record_id": "sec-1045810",
+    "reason": "NVIDIA. The contact page (https://www.nvidia.com/en-us/contact/, HTTP 200, sha256 5796b0fdf294dda6…) labels its Santa Clara, CA address only \"NVIDIA Corporate\", not headquarters; the about and corporate-timeline pages name no headquarters. The investor contact page (investor.nvidia.com/ir-resources/contact-ir/) returned a Cloudflare \"Just a moment\" challenge to curl at 09:52:18 UTC, so per the brief I stopped reading for this record. Value is very likely Santa Clara, California, but the wording found is not headquarters wording."
+  },
+  {
+    "record_id": "sec-1056696",
+    "reason": "Manhattan Associates. The contact page (HTTP 200, sha256 bed4ef91ab83c321…) and office-locations page (HTTP 200, sha256 f601f6acc18194e5…) give an Atlanta, GA address for \"Manhattan Associates, Inc.\" but neither labels it headquarters; Atlanta is listed alphabetically among other offices. No headquarters or principal-executive-offices wording found. Note for a later pass: if an HQ page is found, check whether the address is inside Atlanta's municipal limits or is only an Atlanta postal address."
+  },
+  {
+    "record_id": "sec-1326801",
+    "reason": "Meta Platforms. curl got HTTP 400 for about.meta.com/company-info/ and www.meta.com/about/; read once in the built-in browser at 09:58:19 UTC (about.meta.com/company-info/ redirected to https://www.meta.com/about/company-info/). The page text has no headquarters wording, no Menlo Park mention and no schema.org address. Needs another official page (e.g. an investor-relations contact page) that names the headquarters."
+  },
+  {
+    "record_id": "sec-1341439",
+    "reason": "Oracle. Headquarters is in transition. The newsroom release \"Oracle Celebrates Groundbreaking on Future Global Headquarters in Nashville\" (https://www.oracle.com/news/announcement/oracle-celebrates-groundbreaking-on-future-global-headquarters-in-nashville-2026-11-10/, HTTP 200, sha256 92d946e79b6ce1b8…) speaks of a \"future global headquarters\" in Nashville with dateline \"Austin, Texas and Nashville, Tennessee\", but no page read (contact, global contacts, corporate, news) states where the current headquarters is. investor.oracle.com returned a Cloudflare \"Just a moment\" challenge to curl (HTTP 403, 09:56:00 UTC), so per the brief I stopped reading for this record. Hold until a page states the current HQ or the move completes."
+  },
+  {
+    "record_id": "sec-1404655",
+    "reason": "HubSpot. The company's own pages disagree. The contact page (https://www.hubspot.com/company/contact, HTTP 200, sha256 6df6562e55b2adb8…) labels a Cambridge, MA 02141 address \"Global Headquarters\"; the our-story page (https://www.hubspot.com/our-story, HTTP 200, sha256 7157100194c0d039…) lists \"Global Headquarters\" as \"Boston, MA, USA\". Cambridge and Boston are separate municipalities. ir.hubspot.com returned a Cloudflare \"Attention Required! … you have been blocked\" page to curl at 09:53:31 UTC, so I stopped reading for this record. The contact page's street-level block is the more specific statement (Cambridge), but the conflict needs a maintainer decision."
+  },
+  {
+    "record_id": "sec-1477333",
+    "reason": "Cloudflare. Evidence exists but a bot check was hit, so held per the brief. https://www.cloudflare.com/about-overview/ (HTTP 200 at 09:50:33 UTC, sha256 71d64fc5390d9d61…) has an office card \"San Francisco (HQ)\" whose detail panel gives a San Francisco, CA address. The next request, https://www.cloudflare.com/contact/, redirected to /plans/enterprise/contact/ and returned a Cloudflare \"Just a moment\" challenge (HTTP 403, 09:50:34 UTC). If the maintainer rules that a challenge on a different page does not taint evidence already read, this record can be proposed as San Francisco, California, US from the about-overview page."
+  },
+  {
+    "record_id": "sec-1535527",
+    "reason": "CrowdStrike. No headquarters wording found. https://www.crowdstrike.com/en-us/about-us/ (HTTP 200, sha256 fe10721a54b3acbf…) and /en-us/contact-us/ (HTTP 200, sha256 53a6b8f410bf66a3…) mention no headquarters and no Austin address; ir.crowdstrike.com (curl HTTP 403 Akamai, read once in the built-in browser at 09:58:34 UTC) names no headquarters either. Wikidata (lead only) says Austin."
+  },
+  {
+    "record_id": "sec-1652044",
+    "reason": "Alphabet. https://abc.xyz/investor/ returned a Cloudflare \"Just a moment\" challenge to curl at 09:54:12 UTC, so per the brief I did not read further. No evidence collected."
+  },
+  {
+    "record_id": "sec-1730168",
+    "reason": "Broadcom. www.broadcom.com/company/contact and /company/about-us return HTTP 200 script shells with no page text in the HTML (not a refusal, so no browser read). investors.broadcom.com (curl HTTP 403 Akamai, read once in the built-in browser at 09:58:44 UTC) names no headquarters and has no schema.org address. Wikidata (lead only) says Palo Alto."
+  },
+  {
+    "record_id": "sec-51143",
+    "reason": "IBM. https://www.ibm.com/contact (redirected to https://www.ibm.com/contact/global, HTTP 200, sha256 9feda78664f77ce6…) gives \"Corporate address\" with an Armonk, New York address. Two problems: the wording is \"Corporate address\", not headquarters, and Armonk is a postal place name rather than a municipality (Wikidata, as a lead only, places it in the town of North Castle). Same postal-place-versus-municipality question that holds Boston College and Commonwealth Fusion Systems (Devens)."
+  },
+  {
+    "record_id": "sec-804328",
+    "reason": "Qualcomm. www.qualcomm.com/company (and /company/locations, which resolves to it) is a script-rendered app whose HTML holds no page text or address. investor.qualcomm.com returned a Cloudflare \"Just a moment\" challenge to curl at 09:54:46 UTC, so per the brief I stopped reading for this record."
+  },
+  {
+    "record_id": "sec-813672",
+    "reason": "Cadence. https://www.cadence.com/en_US/home/company/contact-us.html returned a Cloudflare \"Just a moment\" challenge to curl at 09:54:09 UTC, so per the brief I did not read further. No evidence collected."
+  },
+  {
+    "record_id": "sec-877212",
+    "reason": "Zebra Technologies. The about and contact pages (HTTP 200, sha256 0a53e7c9829503c0… and 934b26b01df8b8cb…) name no headquarters city; the only headquarters wording is an image alt text about a photo taken \"at Zebra's corporate headquarters\", with no place. investors.zebra.com returned a Cloudflare \"Just a moment\" challenge to curl at 09:54:48 UTC, so per the brief I stopped reading for this record. Wikidata (lead only) says Lincolnshire, Illinois."
+  }
+]

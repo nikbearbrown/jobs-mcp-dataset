@@ -1,0 +1,35 @@
+{
+  "receipt": "08-license-renewal",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d19d7e80072402741e3608b278d3a279ef557a90",
+  "batch": "review/batches/2026-12-18/08-license-renewal",
+  "family": "license",
+  "field": "facts.renewal",
+  "sources": {
+    "ma-pe-renewal": {
+      "url": "https://www.mass.gov/how-to/renew-your-professional-engineer-or-land-surveyor-license",
+      "reuse": "Public government page; renewal period restated as a fact."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Separate reviewer agent reopened each issuer or regulator page on 2026-12-18 (curl for AWS and Microsoft; built-in browser, read only, for PMI and mass.gov) and confirmed value, unit, identity and field status. Details: review/batches/2026-12-18/credentials-review-notes.md. 1 accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "massachusetts-professional-engineer",
+      "record_path": "dataset/records/licenses/massachusetts-professional-engineer/record.json",
+      "fields": [
+        "facts.renewal"
+      ],
+      "locator": "'Fees' section: licenses expire every two years on June 30 of even years; renewal fee for all engineer types $150."
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Boston center for the treatment and research of adult and pediatric cancer.",
+    "evidence": [
+      {
+        "source_id": "org-home-dana-farber-cancer-institute",
+        "locator": "page meta description (name=\"description\" / og:description)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.dana-farber.org/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-home-dana-farber-cancer-institute",
+        "locator": "homepage footer: \"Boston, MA 02215\" and \"Copyright © 2026 Dana-Farber Cancer Institute, Inc.\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -65,14 +75,19 @@
     }
   ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Dana-Farber Cancer Institute, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-advisors",
+        "locator": "Resources for advisors: \"Legal organization name: Dana-Farber Cancer Institute, Inc.\" and \"Federal tax ID number: 04-2263040\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Organization's own website (formal legal-name statement)",
+      "method": "Legal name as the organization itself writes it in a formal statement (privacy notice, terms of use, bequest or advisor language); where the organization publishes its EIN, the IRS Exempt Organizations BMF NAME for that EIN checked as a cross-check; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -204,17 +219,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q1159198",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/02jzgtq86: external_ids type wikidata, all [Q1159198]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

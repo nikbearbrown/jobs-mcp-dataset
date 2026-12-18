@@ -1,0 +1,58 @@
+[
+  {
+    "record_id": "bc-clough",
+    "reason": "The About page opens with a director's welcome and benefactor notes; no plain description of the center."
+  },
+  {
+    "record_id": "bc-corcoran",
+    "reason": "No same-site About, Overview or Mission link on the homepage (only Events and Resources)."
+  },
+  {
+    "record_id": "bc-wealth-philanthropy",
+    "reason": "No same-site About, Overview or Mission link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "boston-fed-neppc",
+    "reason": "The homepage's About link goes only to the parent organization's About page (https://www.bostonfed.org/about-us), not to a unit About page."
+  },
+  {
+    "record_id": "brandeis-gordon-center",
+    "reason": "The homepage's About link goes only to the parent organization's About page (https://www.brandeis.edu/about/index.html), not to a unit About page."
+  },
+  {
+    "record_id": "brandeis-mrsec",
+    "reason": "The homepage's About link goes only to the parent organization's About page (https://www.brandeis.edu/about/index.html), not to a unit About page."
+  },
+  {
+    "record_id": "brandeis-rosenstiel",
+    "reason": "The homepage's About link goes only to the parent organization's About page (https://www.brandeis.edu/about/index.html), not to a unit About page."
+  },
+  {
+    "record_id": "brandeis-swartz",
+    "reason": "The homepage's About link goes only to the parent organization's About page (https://www.brandeis.edu/about/index.html), not to a unit About page."
+  },
+  {
+    "record_id": "brandeis-volen",
+    "reason": "The homepage's About link goes only to the parent organization's About page (https://www.brandeis.edu/about/index.html), not to a unit About page."
+  },
+  {
+    "record_id": "bu-ceid",
+    "reason": "Script-only: the About page's text is counter labels; no readable descriptive paragraph."
+  },
+  {
+    "record_id": "bu-crem",
+    "reason": "Mission slogan: the About page opens with a slogan, then an open-source sharing policy rather than a description."
+  },
+  {
+    "record_id": "harvard-hbs-bigs",
+    "reason": "Promotion: the About page opens with impact claims about empowering leaders; the following paragraphs describe the problem, not the institute."
+  },
+  {
+    "record_id": "harvard-hms-hmni",
+    "reason": "Script-only: the About HMNI page has no readable paragraph beyond a copyright line."
+  },
+  {
+    "record_id": "harvard-hms-primarycare",
+    "reason": "No same-site About, Overview or Mission link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  }
+]

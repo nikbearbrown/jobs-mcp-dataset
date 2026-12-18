@@ -94,12 +94,21 @@
       }
     },
     "evidence_examples": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Level 1 of 7: Attend a popular music concert",
+        "Level 4 of 7: Play a minor part in a local theater play",
+        "Level 7 of 7: Design an exhibit for a major art show"
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Level Scale Anchors.txt: 2.C.7.c | LV anchors 1, 4, 7"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -130,7 +139,7 @@
     "facts.knowing_vs_doing": "not_researched",
     "facts.prerequisites": "not_researched",
     "facts.learning_routes": "not_researched",
-    "facts.evidence_examples": "not_researched",
+    "facts.evidence_examples": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "populated"

@@ -1,0 +1,38 @@
+{
+  "receipt": "88-role-aliases-onet-job-titles",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "265d6642a136ac72c80a126dbba0786c6f259cce",
+  "batch": "review/batches/2026-12-18/88-role-aliases-onet-job-titles",
+  "family": "role",
+  "field": "aliases",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 database, text files (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "The spelled-out title as an alias for one role: O*NET 31.0 Job Titles.txt lists 'UX Engineer (User Experience Engineer)' (short title 'UX Engineer') under 15-1255.00, the occupation the role is linked to by role_of. A scan of all 1,162 roles against Job Titles.txt under their own occupation codes found this the only role title with a parenthetical expansion; an independent reviewer confirmed the row in their own copy of the archive (hash matched), the occupation link and the uniqueness, and accepted it.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "ux-engineer",
+      "record_path": "dataset/records/occupations/web-and-digital-interface-designers/roles/ux-engineer/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 15-1255.00 | UX Engineer (User Experience Engineer) | Short Title \"UX Engineer\" | Source(s) 02"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

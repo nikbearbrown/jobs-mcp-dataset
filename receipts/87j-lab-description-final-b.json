@@ -1,0 +1,228 @@
+{
+  "receipt": "87j-lab-description-final-b",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1105c35a1b163b5b5c8810ac561d49dbff913bb8",
+  "batch": "review/batches/2026-12-18/87j-lab-description-final-b",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-mass-general-brigham-miyamoto-lab": {
+      "url": "https://miyamoto-lab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first full paragraph) only; no street address, room, phone or other page text."
+    },
+    "lab-site-mass-general-brigham-barrett-lab": {
+      "url": "https://barrettlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage first full paragraph); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-medoff-lung-immunology-lab": {
+      "url": "https://medoff-lab.squarespace.com/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage opening paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-page-hks-public-interest-tech-lab-about": {
+      "url": "https://techlab.org/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-bhattacharyya-lab-home": {
+      "url": "https://www.bhattacharyyalab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-elia-lab-home": {
+      "url": "https://elia-lab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-hata-lab-about": {
+      "url": "https://hatalab.mgh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page second paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-henske-lab-home": {
+      "url": "https://henskelab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first full lab-description paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-nehs-neurometabolism-lab-home": {
+      "url": "https://nehslab.mgh.harvard.edu/index/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage research-focus paragraph) only; no other page text."
+    },
+    "org-page-mit-media-lab-future-sketches-home": {
+      "url": "https://www.media.mit.edu/groups/future-sketches/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first text paragraph) only; no other page text."
+    },
+    "org-page-mit-media-lab-molecular-machines-home": {
+      "url": "https://www.media.mit.edu/groups/molecular-machines/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first text paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-barecka-laboratory-about": {
+      "url": "https://bareckalab.sites.northeastern.edu/who-we-are/",
+      "reuse": "Name, link and a short paraphrased self-description ('Who we are' page Mission paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-dmas-research-group-about": {
+      "url": "https://dmas.sites.northeastern.edu/research-2/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-knowledge-discovery-lab-about": {
+      "url": "https://knowledgelab.sites.northeastern.edu/about-the-lab/",
+      "reuse": "Name, link and a short paraphrased self-description (About the Lab page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-vision-laboratory-home": {
+      "url": "https://visionlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first full paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:24:31 UTC (HTTP 200; html sha256 10c49a6ea1dd8a04…)",
+    "Live page fetched with curl 2026-12-18 11:24:31 UTC (HTTP 200; html sha256 186f7c3cc7185b64…)",
+    "Live page fetched with curl 2026-12-18 11:24:31 UTC (HTTP 200; html sha256 36301602cfddba3a…)",
+    "Live page fetched with curl 2026-12-18 11:24:31 UTC (HTTP 200; html sha256 e66300cfebfa95f5…)",
+    "Live page fetched with curl 2026-12-18 11:24:32 UTC (HTTP 200; html sha256 08482ff9e9bb59dd…)",
+    "Live page fetched with curl 2026-12-18 11:24:32 UTC (HTTP 200; html sha256 42df9ded8583a4f8…)",
+    "Live page fetched with curl 2026-12-18 11:24:32 UTC (HTTP 200; html sha256 4b56ab82b47cbd66…)",
+    "Live page fetched with curl 2026-12-18 11:24:33 UTC (HTTP 200; html sha256 9253ab26e88b2d2e…)",
+    "Live page fetched with curl 2026-12-18 11:24:33 UTC (HTTP 200; html sha256 ba1af12545f5e385…)",
+    "Live page fetched with curl 2026-12-18 11:24:33 UTC (HTTP 200; html sha256 e7a14848e3225596…)",
+    "Live page fetched with curl 2026-12-18 11:24:34 UTC (HTTP 200; html sha256 ad0fdced54d2a639…)",
+    "Live page fetched with curl 2026-12-18 11:24:46 UTC (HTTP 200; html sha256 769ba10f36ab1ee0…)",
+    "Live page fetched with curl 2026-12-18 11:24:46 UTC (HTTP 200; html sha256 7d6653cceda1169e…)",
+    "Live page fetched with curl 2026-12-18 11:24:46 UTC (HTTP 200; html sha256 81d2b27ca646ad19…)",
+    "Live page fetched with curl 2026-12-18 11:24:46 UTC (HTTP 200; html sha256 fde43deda75cebd1…)",
+    "Live page fetched with curl 2026-12-18 11:24:47 UTC (HTTP 200; html sha256 3eabf627b5357549…)"
+  ],
+  "review": "Final slice of the 87d method: one-sentence paraphrases of each lab's own homepage or Research page paragraph, with the locator naming the exact paragraph where it is not the first. Facts only; no people's names, years or promotion; aims kept as aims. A separate proposer agent read 36 labs and proposed 16; an independent reviewer refetched all 16 (HTTP 200, no challenge) and accepted 15; one stated an intended effect as fact and was re-proposed with the reviewer's exact text as 87k. Three reused lab sources widened in this commit; 13 new page sources. 20 held before review.",
+  "counts": {
+    "proposed": 16,
+    "accepted_and_applied": 15,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "hks-public-interest-tech-lab",
+      "record_path": "dataset/records/organizations/labs/hks-public-interest-tech-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-hata-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hata-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, second paragraph (after a one-sentence mission statement)"
+    },
+    {
+      "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-nehs-neurometabolism-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, the lab-description paragraph after the \"Research Focus:\" label (under a heading giving the lab head's name and title, which is not quoted here)"
+    },
+    {
+      "record_id": "mit-media-lab-future-sketches",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-future-sketches/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of text under the heading \"Exploring the essence of code as a creative medium\" (after image credit lines)"
+    },
+    {
+      "record_id": "mit-media-lab-molecular-machines",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-molecular-machines/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of text under the heading \"Engineering at the limits of complexity with molecular-scale parts\" (after image credit lines)"
+    },
+    {
+      "record_id": "northeastern-university-vision-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-vision-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph (no heading above it; after a one-line quotation)"
+    },
+    {
+      "record_id": "northeastern-university-barecka-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-barecka-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "'Who we are' page, the paragraph under the \"Mission\" label (after the Core Values section)"
+    },
+    {
+      "record_id": "northeastern-university-dmas-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-dmas-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"Strategies to Access Renewable Polymer Materials for a Circular Future\")"
+    },
+    {
+      "record_id": "northeastern-university-knowledge-discovery-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-knowledge-discovery-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About the Lab page, opening paragraph (under the heading \"Building and nurturing research initiatives in the field of Information Retrieval (IR)\")"
+    },
+    {
+      "record_id": "mass-general-brigham-barrett-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-barrett-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph under the heading \"RESPIRATORY IMMUNOLOGY LAB Linking discovery to respiratory health\" (after the lab head's name-and-title line, which is not quoted here)"
+    },
+    {
+      "record_id": "mass-general-brigham-bhattacharyya-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bhattacharyya-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading \"Overview of research interests\")"
+    },
+    {
+      "record_id": "mass-general-brigham-elia-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-elia-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-henske-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-henske-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph describing the lab (no heading above it; after news links and the lab head's name-and-title line, which is not quoted here)"
+    },
+    {
+      "record_id": "mass-general-brigham-medoff-lung-immunology-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-medoff-lung-immunology-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-miyamoto-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-miyamoto-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first full paragraph under the heading \"welcome\" (after affiliation lines)"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mit-media-lab-viral-communications",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-viral-communications/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://www.media.mit.edu/groups/viral-communications/overview/ 2026-12-18 11:29:23 UTC: HTTP 200, no redirect, no challenge page. Rejected: The page says the systems are 'intended to inspire and encourage to help people create new perspectives and ideas'; the value's 'which help people form new ideas and perspectives' states that intent as fact. The locator names the right paragraph (first text paragraph under the quoted heading, after image credit lines), and the page's own name for the systems is rightly left out. Exact replacement (same locator): \"A lab that builds AI interfaces and systems for exploration, learning and speculation, meant to help people form new ideas and perspectives, with a growing focus on giving people control over how they interact with platforms and algorithms.\" (shared runs of 3+ words: 'giving people control over' (4), 'control over how', 'to help people', 'interfaces and systems'). No people's names or years in the value. Field null and not_researched at HEAD 1105c35."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/87j-lab-description-final-b/held.json"
+}

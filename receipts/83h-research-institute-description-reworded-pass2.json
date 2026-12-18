@@ -1,0 +1,64 @@
+{
+  "receipt": "83h-research-institute-description-reworded-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "c98c84df0adabadc4d16358f9d9d17d4fb1deb9a",
+  "batch": "review/batches/2026-12-18/83h-research-institute-description-reworded-pass2",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-page-bc-rappaport-about": {
+      "url": "https://www.bc.edu/content/bc-web/schools/law/centers/rappaport-center/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+    },
+    "org-page-tufts-hitachi-about": {
+      "url": "https://sites.tufts.edu/hitachi/mission/",
+      "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-leir-about": {
+      "url": "https://sites.tufts.edu/ihs/about/",
+      "reuse": "Name, link and a short paraphrased self-description (Mission page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:35:38 UTC (HTTP 200; html sha256 34f74aa637e68fc0…)",
+    "Live page fetched with curl 2026-12-18 11:35:53 UTC (HTTP 200; html sha256 06eb2cf876ca531b…)",
+    "Live page fetched with curl 2026-12-18 11:35:53 UTC (HTTP 200; html sha256 befe1e8cd69b4b60…)"
+  ],
+  "review": "Re-proposal of three institute descriptions rejected in batches 83f and 83g, each using its reviewer's exact replacement text (one with the reviewer's new locator covering two paragraphs). An independent reviewer refetched all three pages (HTTP 200, no challenge), read the second reviewer's wording fresh, and accepted all three. Three new page sources.",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 3,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-rappaport",
+      "record_path": "dataset/records/organizations/research-institutes/bc-rappaport/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first two paragraphs of body text, beginning \"The mission of\" and \"We accomplish this\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "tufts-hitachi",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-hitachi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Mission page, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "tufts-leir",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-leir/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Mission page (linked as \"Mission\"; its URL ends /about/), opening paragraph (no heading above it)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

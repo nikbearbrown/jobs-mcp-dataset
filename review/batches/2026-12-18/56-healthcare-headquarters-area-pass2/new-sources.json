@@ -1,0 +1,16 @@
+{
+  "org-page-joslin-diabetes-center-location": {
+    "title": "Joslin Diabetes Center: Location & Directions",
+    "url": "https://joslin.org/patients-visitors/location-directions",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Headquarters or main-campus city and state only; no street address, phone or other page text."
+  },
+  "org-page-mass-general-brigham-contact": {
+    "title": "Mass General Brigham: Contact Us",
+    "url": "https://www.massgeneralbrigham.org/en/about/contact-us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Headquarters or main-campus city and state only; no street address, phone or other page text."
+  }
+}

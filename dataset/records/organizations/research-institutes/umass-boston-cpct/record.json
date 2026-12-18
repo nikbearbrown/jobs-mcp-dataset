@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research center whose team works toward understanding the cellular and molecular mechanisms that drive cancer to start and progress, and toward using that knowledge to develop biomarkers and anticancer therapies.",
+    "evidence": [
+      {
+        "source_id": "org-page-umass-boston-cpct-location",
+        "locator": "Homepage, opening paragraph (under the heading \"UMass Boston\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.umb.edu/cpct/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-umass-boston-cpct-location",
+        "locator": "page block headed \"Center for Personalized Cancer Therapy\": \"Boston, MA 02125-3393 USA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

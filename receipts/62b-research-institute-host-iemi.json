@@ -1,0 +1,38 @@
+{
+  "receipt": "62b-research-institute-host-iemi",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "ae9e83d80979653415b9726b25e771af5dc5f0d6",
+  "batch": "review/batches/2026-12-18/62b-research-institute-host-iemi",
+  "family": "research_institute",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "org-page-harvard-hls-iemi-harvard": {
+      "url": "https://endmassincarceration.org/our-relationship-with-harvard/",
+      "reuse": "Host-organization statement only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 d218f2e80864e82e…)"
+  ],
+  "review": "Lead from the batch 62 reviewer. A different reviewer refetched the page (HTTP 200), confirmed the sentence 'The Institute to End Mass Incarceration is housed at Harvard Law School.', that the site is the record's own, that the field was empty, and that the five other HLS institutes, both HLS labs and the harvard-hls unit all point to harvard-university.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-hls-iemi",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-iemi/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "page \"Our Relationship with Harvard University and Harvard Law School\": \"The Institute to End Mass Incarceration is housed at Harvard Law School.\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

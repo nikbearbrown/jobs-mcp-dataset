@@ -1,0 +1,39 @@
+{
+  "receipt": "74-nonprofit-new-record-pmi",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a6b58c36d1871fdb4b31747756d4047a444a806",
+  "batch": "review/batches/2026-12-18/74-nonprofit-new-record-pmi",
+  "family": "nonprofit",
+  "field": "display_name",
+  "sources": {
+    "org-home-project-management-institute": {
+      "url": "https://www.pmi.org/",
+      "reuse": "Organization name and website URL only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Homepage read once in the built-in browser on 2026-12-18 about 04:47 EST (curl got HTTP 403, a plain refusal, not a bot challenge); landed on https://www.pmi.org/"
+  ],
+  "review": "New nonprofit record for the Project Management Institute, issuer of the CAPM certification (lead from batch 37): name and website from its own homepage, read once in a browser because curl got a plain 403. The nonprofit type is supported by the IRS EO BMF (batch 74c: 501(c)(6), parent of group exemption 3735), and the reviewer found pmi.org's own page metadata calls PMI a not-for-profit organization. Headquarters left unresearched (Newtown Square postal-place question). Reviewer accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "project-management-institute",
+      "record_path": "dataset/records/organizations/nonprofits/project-management-institute/record.json",
+      "fields": [
+        "display_name",
+        "website_url"
+      ],
+      "locator": "pmi.org homepage: title \"Home of Project Management | Project Management Institute\"; footer \"© 2026 Project Management Institute\"; canonical https://www.pmi.org/"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

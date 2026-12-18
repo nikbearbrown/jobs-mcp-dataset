@@ -1,0 +1,30 @@
+{
+  "org-route-boston-university-1": {
+    "title": "Boston University official recruiting navigation",
+    "url": "https://www.bu.edu/hr/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "org-route-mit-1": {
+    "title": "Massachusetts Institute of Technology official recruiting navigation",
+    "url": "https://web.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "org-route-northeastern-university-1": {
+    "title": "Northeastern University official recruiting navigation",
+    "url": "https://hr.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  },
+  "org-route-umass-boston-1": {
+    "title": "UMass Boston official recruiting navigation",
+    "url": "https://hr.umb.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+  }
+}

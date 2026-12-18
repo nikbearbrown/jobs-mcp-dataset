@@ -1,0 +1,129 @@
+{
+  "receipt": "83e-research-institute-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1661c082245d9b7f15c1d7f9b0c05178f1e3f790",
+  "batch": "review/batches/2026-12-18/83e-research-institute-description-reworded",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-page-boston-municipal-research-bureau-about": {
+      "url": "https://www.bmrb.org/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-gse-digital-thriving-about": {
+      "url": "https://digitalthriving.gse.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+    },
+    "org-page-lincoln-institute-about": {
+      "url": "https://www.lincolninst.edu/about-lincoln-institute/",
+      "reuse": "Name, link and a short paraphrased self-description (About page \"Who We Are\" and \"Mission\" paragraphs) only; no other page text."
+    },
+    "org-page-mass-taxpayers-foundation-about": {
+      "url": "https://www.masstaxpayers.org/about-mtf",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-ceepr-about": {
+      "url": "https://ceepr.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-cs3-about": {
+      "url": "https://cs3.mit.edu/centers-purpose",
+      "reuse": "Name, link and a short paraphrased self-description (Our Purpose page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-kostas-about": {
+      "url": "https://kostas.northeastern.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-ragon-about": {
+      "url": "https://ragoninstitute.org/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 0303e8fa00bb035a…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 04c3027fab2b5efe…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 43edccb14efd6046…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 6001715788ac4067…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 bfd5f007508a063b…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 d8cc57d9172f354c…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 efcdef02e0570d8e…)",
+    "Live page fetched with curl 2026-12-18 10:55:52 UTC (HTTP 200; html sha256 dd65433ba7fd3f43…)"
+  ],
+  "review": "Eight batch 83d lines rejected (six carried a founding year that belongs in founded_on, two stated an aim as fact), re-proposed with the reviewer's exact replacements and the same sources and locators; the same reviewer refetched all eight (HTTP 200, no challenge) and accepted them. Eight new About-page sources, three with reuse lines naming the paragraphs actually used. The founding years are queued as founded_on leads.",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-municipal-research-bureau",
+      "record_path": "dataset/records/organizations/research-institutes/boston-municipal-research-bureau/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"Overview\" paragraph"
+    },
+    {
+      "record_id": "harvard-gse-digital-thriving",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gse-digital-thriving/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first two paragraphs (\"About\": what the center is, then its mission)"
+    },
+    {
+      "record_id": "mass-taxpayers-foundation",
+      "record_path": "dataset/records/organizations/research-institutes/mass-taxpayers-foundation/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About MTF\")"
+    },
+    {
+      "record_id": "northeastern-kostas",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-kostas/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph"
+    },
+    {
+      "record_id": "lincoln-institute",
+      "record_path": "dataset/records/organizations/research-institutes/lincoln-institute/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"Who We Are\" and \"Mission\" paragraphs"
+    },
+    {
+      "record_id": "mit-cs3",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cs3/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Purpose page (\"Our Purpose\"), opening paragraph"
+    },
+    {
+      "record_id": "mit-ceepr",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ceepr/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"History\" paragraph"
+    },
+    {
+      "record_id": "ragon",
+      "record_path": "dataset/records/organizations/research-institutes/ragon/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About The Ragon Institute\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

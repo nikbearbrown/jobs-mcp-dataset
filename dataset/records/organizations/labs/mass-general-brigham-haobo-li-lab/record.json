@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-haobo-li-lab",
+        "locator": "\"Contact us\" page, \"Lab mailing address:\" block ending \"Boston, 02114 MA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -156,14 +161,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "massachusetts-general-hospital",
+      "evidence": [
+        {
+          "source_id": "lab-site-mass-general-brigham-haobo-li-lab",
+          "locator": "page <title>: \"Haobo Li Lab at MGH and HMS\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Lab's own official website (the record's website_url)",
+        "method": "Lab site title or text placing the lab at the host; second page (contact/team) read where the title was the only evidence; hospital recorded as host for hospital-based labs, matching existing records"
       }
     },
     "research_areas": {
@@ -184,7 +194,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
@@ -198,7 +208,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

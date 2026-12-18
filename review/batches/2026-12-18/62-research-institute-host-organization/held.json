@@ -1,0 +1,14 @@
+[
+ {
+  "record_id": "harvard-hls-iemi",
+  "reason": "Homepage mentions Harvard Law School only in a news headline and the footer names only the institute; /about/ returned 404. No explicit host statement read."
+ },
+ {
+  "record_id": "broad / ragon / whitehead",
+  "reason": "Jointly hosted or independent institutes affiliated with several organizations; host_organization_id holds one value. Not proposed."
+ },
+ {
+  "record_id": "allen-institute-for-ai, boston-fed-neppc, boston-global-forum, boston-municipal-research-bureau, burning-glass-institute, forsyth, lincoln-institute, mass-taxpayers-foundation, massbudget, massinc, nber, pioneer-institute",
+  "reason": "Independent organizations or units of non-university bodies; not looked at for a host in this batch. Left not_researched (unknown is not none)."
+ }
+]

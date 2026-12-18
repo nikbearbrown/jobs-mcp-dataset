@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab doing clinical and translational research on inflammatory bowel disease and Clostridioides difficile infection, led by a gastroenterologist at Brigham and Women's Hospital.",
+    "evidence": [
+      {
+        "source_id": "org-home-mass-general-brigham-allegretti-lab",
+        "locator": "homepage <meta name=\"description\">"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.allegrettilab.com/",
@@ -182,7 +187,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

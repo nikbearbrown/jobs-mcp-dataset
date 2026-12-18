@@ -1,0 +1,9 @@
+{
+  "wikidata-query-service": {
+    "title": "Wikidata, read through the Wikidata Query Service (SPARQL)",
+    "url": "https://query.wikidata.org/",
+    "source_type": "public_registry_snapshot",
+    "checked_on": "2026-12-18",
+    "reuse": "Wikidata CC0. Item IDs, English labels, SEC CIK (P5531) and official website (P856) values only, as identifier crosswalk; each query and its raw result are kept in the batch folder."
+  }
+}

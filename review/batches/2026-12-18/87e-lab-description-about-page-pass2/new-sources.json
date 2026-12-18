@@ -1,0 +1,296 @@
+{
+ "org-page-beth-israel-deaconess-medical-center-battelli-lab-about": {
+  "title": "Battelli Lab: About page",
+  "url": "https://research.bidmc.org/lorella-battelli/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-beth-israel-deaconess-medical-center-stephenson-lab-about": {
+  "title": "Stephenson Lab: Research page",
+  "url": "https://research.bidmc.org/kathryn-stephenson/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-andrew-aguirre-lab-about": {
+  "title": "Andrew Aguirre Lab: Research page",
+  "url": "https://labs.dana-farber.org/aguirrelab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-andrew-lane-lab-about": {
+  "title": "Andrew Lane Lab: Research page",
+  "url": "https://labs.dana-farber.org/lanelab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-bruce-spiegelman-lab-about": {
+  "title": "Bruce Spiegelman Lab: Research page",
+  "url": "https://labs.dana-farber.org/spiegelmanlab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-dipanjan-chowdhury-lab-about": {
+  "title": "Dipanjan Chowdhury Lab: Research page",
+  "url": "https://labs.dana-farber.org/chowdhurylab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-eliezer-van-allen-lab-about": {
+  "title": "Eliezer Van Allen Lab: Research page",
+  "url": "https://labs.dana-farber.org/vanallenlab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-erin-parry-lab-about": {
+  "title": "Erin Parry Lab: Research page",
+  "url": "https://labs.dana-farber.org/parrylab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-geoffrey-shapiro-lab-about": {
+  "title": "Geoffrey Shapiro Lab: Research page",
+  "url": "https://labs.dana-farber.org/shapirolab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-kevin-haigis-lab-about": {
+  "title": "Kevin Haigis Lab: Research page",
+  "url": "https://www.haigislab.org/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-kimberly-stegmaier-lab-about": {
+  "title": "Kimberly Stegmaier Lab: Research page",
+  "url": "https://labs.dana-farber.org/stegmaierlab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-kornelia-polyak-lab-about": {
+  "title": "Kornelia Polyak Lab: Research page",
+  "url": "https://labs.dana-farber.org/polyaklab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-lew-cantley-lab-about": {
+  "title": "Lew Cantley Lab: Research page",
+  "url": "https://labs.dana-farber.org/cantleylab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-mariella-filbin-lab-about": {
+  "title": "Mariella Filbin Lab: Research page",
+  "url": "https://labs.dana-farber.org/filbinlab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-marios-giannakis-lab-about": {
+  "title": "Marios Giannakis Lab: Research page",
+  "url": "https://labs.dana-farber.org/giannakislab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-michael-j-eck-lab-about": {
+  "title": "Michael J. Eck Lab: Research page",
+  "url": "https://labs.dana-farber.org/ecklab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-nilay-sethi-lab-about": {
+  "title": "Nilay Sethi Lab: Research page",
+  "url": "https://labs.dana-farber.org/sethilab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-peter-sicinski-lab-about": {
+  "title": "Peter Sicinski Lab: Research page",
+  "url": "https://labs.dana-farber.org/sicinskilab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-rani-george-lab-about": {
+  "title": "Rani George Lab: Research page",
+  "url": "https://labs.dana-farber.org/ranigeorgelab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-scott-armstrong-lab-about": {
+  "title": "Scott Armstrong Lab: Research page",
+  "url": "https://www.armstronglab.org/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-srinivas-viswanathan-lab-about": {
+  "title": "Srinivas Viswanathan Lab: Research page",
+  "url": "https://labs.dana-farber.org/viswanathanlab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-william-hahn-lab-about": {
+  "title": "William Hahn Lab: Research page",
+  "url": "https://labs.dana-farber.org/hahnlab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-xin-gu-lab-about": {
+  "title": "Xin Gu Lab: Research page",
+  "url": "https://labs.dana-farber.org/xingulab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-zuzana-tothova-lab-about": {
+  "title": "Zuzana Tothova Lab: Research page",
+  "url": "https://labs.dana-farber.org/tothovalab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-gaab-lab-about": {
+  "title": "Gaab Lab: About Us page",
+  "url": "https://www.gaablab.com/home",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-gsd-just-city-about": {
+  "title": "Just City Lab (Harvard GSD): About page",
+  "url": "https://www.designforthejustcity.org/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-university-jacobsen-research-group-about": {
+  "title": "Jacobsen Research Group: Research page",
+  "url": "https://jacobsengroup.sites.fas.harvard.edu/research.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-dana-farber-cancer-institute-murakami-lab-about": {
+  "title": "Murakami Lab: Research page",
+  "url": "https://dfci-murakami-lab.github.io/research.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-university-khalil-lab-about": {
+  "title": "Khalil Lab: Research page",
+  "url": "https://khalillab.github.io/research.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page, fourth paragraph of the introduction) only; no other page text."
+ },
+ "org-page-harvard-university-mason-research-group-about": {
+  "title": "Mason Research Group: Research page",
+  "url": "https://www.mason.chemistry.harvard.edu/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-wagers-lab-about": {
+  "title": "Wagers Lab: Research page",
+  "url": "https://hscrb.harvard.edu/labs/wagers-lab/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-harvard-zon-lab-about": {
+  "title": "Zon Lab: Research page",
+  "url": "https://www.zonlab.org/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-bankova-lab-about": {
+  "title": "Bankova Lab: Research page",
+  "url": "https://bankovalab.bwh.harvard.edu/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-hyman-lab-about": {
+  "title": "Hyman Lab: Research page",
+  "url": "https://hymanlab.mgh.harvard.edu/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-kozberg-lab-about": {
+  "title": "Kozberg Lab: Research page",
+  "url": "https://www.kozberglab.com/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-laboratory-for-surgical-and-metabolic-research-about": {
+  "title": "Laboratory for Surgical and Metabolic Research: Research page",
+  "url": "https://surgery.bwh.harvard.edu/research-projects/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-lin-lab-about": {
+  "title": "Lin Lab: Overview page",
+  "url": "https://ltnr.mgh.harvard.edu/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Overview page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-mandinova-lab-about": {
+  "title": "Mandinova Lab: Research page",
+  "url": "https://mandinovalab.com/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-napadow-lab-about": {
+  "title": "Napadow Lab: Research page",
+  "url": "https://napadowlab.mgh.harvard.edu/research-areas/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-gopal-lab-about": {
+  "title": "Gopal Lab: Research page",
+  "url": "https://gopal.bwh.harvard.edu/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-dougan-lab-about": {
+  "title": "Dougan Lab: Research page",
+  "url": "https://douganlab.mgh.harvard.edu/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-manguso-lab-about": {
+  "title": "Manguso Lab: Research page",
+  "url": "https://www.mangusolab.org/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ }
+}

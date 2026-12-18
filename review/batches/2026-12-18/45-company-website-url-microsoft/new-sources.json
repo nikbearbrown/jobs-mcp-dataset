@@ -1,0 +1,9 @@
+{
+  "org-site-microsoft-investor-relations": {
+    "title": "Microsoft Investor Relations",
+    "url": "https://www.microsoft.com/en-us/investor/default",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Company name, ticker and website URL only; no page text, financial data or media."
+  }
+}

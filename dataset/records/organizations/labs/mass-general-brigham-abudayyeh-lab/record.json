@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that builds programmable biology tools for controlling genomes, transcriptomes and cells, drawing on machine learning, mechanism-inspired design and natural biological systems.",
+    "evidence": [
+      {
+        "source_id": "org-home-mass-general-brigham-abudayyeh-lab",
+        "locator": "page meta description (name=\"description\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.abugootlab.org/",
@@ -182,7 +187,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

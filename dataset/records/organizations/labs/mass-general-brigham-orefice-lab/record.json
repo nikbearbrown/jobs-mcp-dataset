@@ -156,14 +156,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "massachusetts-general-hospital",
+      "evidence": [
+        {
+          "source_id": "lab-site-mass-general-brigham-orefice-lab",
+          "locator": "page text: \"MGH Department of Molecular Biology\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Lab's own official website (the record's website_url)",
+        "method": "Lab site title or text placing the lab at the host; second page (contact/team) read where the title was the only evidence; hospital recorded as host for hospital-based labs, matching existing records"
       }
     },
     "research_areas": {
@@ -198,7 +203,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

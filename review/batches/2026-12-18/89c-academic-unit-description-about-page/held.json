@@ -1,0 +1,258 @@
+[
+ {
+  "record_id": "brandeis-biochemistry",
+  "reason": "Held: the homepage's only About link is Brandeis University's own About page (the parent), not the department's."
+ },
+ {
+  "record_id": "brandeis-biology",
+  "reason": "Held: the homepage's only About link is Brandeis University's own About page (the parent), not the department's."
+ },
+ {
+  "record_id": "brandeis-chemistry",
+  "reason": "Held: the homepage's only About link is Brandeis University's own About page (the parent), not the department's."
+ },
+ {
+  "record_id": "brandeis-computer-science",
+  "reason": "Held: the homepage's only About link is Brandeis University's own About page (the parent), not the department's."
+ },
+ {
+  "record_id": "brandeis-mathematics",
+  "reason": "Held: the homepage's only About link is Brandeis University's own About page (the parent), not the department's."
+ },
+ {
+  "record_id": "brandeis-physics",
+  "reason": "Held: the homepage's only About link is Brandeis University's own About page (the parent), not the department's."
+ },
+ {
+  "record_id": "bu-anatneuro",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "bu-biochemcellbio",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "bu-camed",
+  "reason": "Held: the About page has no opening self-description paragraph in its main text (headings and a slogan only)."
+ },
+ {
+  "record_id": "bu-cds",
+  "reason": "Held: the About page's main text yielded no opening self-description paragraph to a scripted read."
+ },
+ {
+  "record_id": "bu-dental",
+  "reason": "Held: the About page's main text yielded no opening self-description paragraph to a scripted read."
+ },
+ {
+  "record_id": "bu-pardee",
+  "reason": "Held: the About page's opening is a slogan heading with no self-description paragraph found."
+ },
+ {
+  "record_id": "bu-physics",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "bu-ppb",
+  "reason": "Held: the About page's opening paragraph is a generic research mission ('cutting-edge', 'pushing the boundaries'); not attempted further."
+ },
+ {
+  "record_id": "bu-sargent",
+  "reason": "Held: the About Us page's opening text is about staff and inclusion, not what the college teaches or studies."
+ },
+ {
+  "record_id": "bu-sph-biostatistics",
+  "reason": "Held: the page links only to the School of Public Health's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "bu-sph-chs",
+  "reason": "Held: the page links only to the School of Public Health's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "bu-sph-epi",
+  "reason": "Held: the page links only to the School of Public Health's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "bu-sph-globalhealth",
+  "reason": "Held: the page links only to the School of Public Health's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "bu-vim",
+  "reason": "Held: the About page's opening paragraph is a welcome with general claims; the research description is only in the second paragraph. Kept out to stay with the opening-paragraph rule."
+ },
+ {
+  "record_id": "harvard-hbs-am",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-bgie",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-em",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-finance",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-gm",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-nom",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-ob",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-strategy",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hbs-tom",
+  "reason": "Held: the unit page links only to Harvard Business School's About pages (the parent), not the unit's own."
+ },
+ {
+  "record_id": "harvard-hls",
+  "reason": "Held: the About page's opening paragraph is promotional ('genuine excellence', 'unmatched')."
+ },
+ {
+  "record_id": "harvard-hms-cellbio",
+  "reason": "Held: the About Us page opens with department history and people's names, not a self-description."
+ },
+ {
+  "record_id": "harvard-hms-genetics",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "harvard-hms-microbiology",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "Held: the About Us page's main text yielded no self-description paragraph to a scripted read."
+ },
+ {
+  "record_id": "harvard-hms-sysbio",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "mit-aeroastro",
+  "reason": "Held: the About page's main text yielded no self-description paragraph to a scripted read."
+ },
+ {
+  "record_id": "mit-anthropology",
+  "reason": "Held: the About page opens by defining anthropology as a discipline; the unit's own description is only in the second paragraph."
+ },
+ {
+  "record_id": "mit-cee",
+  "reason": "Held: the About page's opening is a slogan heading with no self-description paragraph found."
+ },
+ {
+  "record_id": "mit-dusp",
+  "reason": "Held: the About page's main text yielded no self-description paragraph to a scripted read."
+ },
+ {
+  "record_id": "mit-economics",
+  "reason": "Held: the About page's main text yielded no self-description paragraph to a scripted read."
+ },
+ {
+  "record_id": "mit-history",
+  "reason": "Held: the About page's first paragraphs are a contact note and a journal description, not the unit's self-description."
+ },
+ {
+  "record_id": "mit-mta",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "mit-sap",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "mit-school-of-engineering",
+  "reason": "Held: the About page's opening paragraph is mission and promotional wording ('most transformative discoveries')."
+ },
+ {
+  "record_id": "tufts-anthropology",
+  "reason": "Held: the About page opens by describing anthropology as a discipline, not the department."
+ },
+ {
+  "record_id": "tufts-as",
+  "reason": "Held: the About page's opening is a commitment statement; what the school contains is only in the second paragraph. Not attempted further."
+ },
+ {
+  "record_id": "tufts-commhealth",
+  "reason": "Held: the About page's opening stresses the program's age and small size; what it studies is only sketched. Not attempted further."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "Held: the department page links only to the School of Medicine's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "tufts-engineering",
+  "reason": "Held: the About page's main text yielded no opening self-description paragraph to a scripted read (and the unit was held in batch 84 for two cities)."
+ },
+ {
+  "record_id": "tufts-gsbs",
+  "reason": "Held: the About page's opening paragraph is a diversity statement, not a description of the school."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "Held: the department page links only to the School of Medicine's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "tufts-medicine",
+  "reason": "Not attempted in this batch: the School of Medicine's own About link was found on the homepage but the page was not fetched."
+ },
+ {
+  "record_id": "tufts-neuroscience",
+  "reason": "Held: the department page links only to the School of Medicine's About pages (the parent), not the department's own."
+ },
+ {
+  "record_id": "tufts-sociology",
+  "reason": "Held: the About page's opening describes the 'sociological imagination' in general terms; not attempted further."
+ },
+ {
+  "record_id": "tufts-vet",
+  "reason": "Held: the saved homepage has no link to a same-site About, Overview, Mission or 'Who we are' page for the unit (at most contact, diversity, staff or program-overview pages)."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-biology",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-chemistry",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-computer-science",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-engineering",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-mathematics",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-physics",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ },
+ {
+  "record_id": "umass-boston-school-for-environment",
+  "reason": "Held: the homepage's only About link is UMass Boston's university About page (the parent), not the unit's own."
+ }
+]

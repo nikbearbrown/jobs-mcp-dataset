@@ -1,0 +1,38 @@
+{
+  "receipt": "15-course-new-record",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1def6ef2cf5bacb7b7dbd06b8511decd4e0cfc86",
+  "batch": "review/batches/2026-12-18/15-course-new-record",
+  "family": "course",
+  "field": "display_name",
+  "sources": {
+    "mit-six-three": {
+      "url": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Official catalog page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer reopened the official catalog page with its own fetch (copies hashed in reviewer-1419) and confirmed identity, code, units and the exact value.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-6-1010",
+      "record_path": "dataset/records/courses/mit-6-1010/record.json",
+      "fields": [
+        "display_name",
+        "facts.course_code",
+        "facts.credits",
+        "relations"
+      ],
+      "locator": "6-3 degree chart, Departmental Requirements row 6.1010 Fundamentals of Programming, 12; subjects/6 entry 6.1010, 2-4-6 units"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

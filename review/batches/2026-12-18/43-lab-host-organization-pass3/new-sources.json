@@ -1,0 +1,30 @@
+{
+  "lab-page-mass-general-brigham-sen-lab": {
+    "title": "Sen Lab official website (contact/about page)",
+    "url": "https://senlab.mgh.harvard.edu/contact/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+  },
+  "lab-site-mass-general-brigham-surgical-imaging-and-mechatroni": {
+    "title": "Surgical Imaging and Mechatronics (SIM) Lab official website",
+    "url": "https://simlab.bwh.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+  },
+  "lab-site-mass-general-brigham-medoff-lung-immunology-lab": {
+    "title": "Medoff Lung Immunology Lab official website",
+    "url": "https://medoff-lab.squarespace.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+  },
+  "lab-site-harvard-university-bellono-lab": {
+    "title": "Bellono Lab official website",
+    "url": "https://www.bellonolab.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+  }
+}

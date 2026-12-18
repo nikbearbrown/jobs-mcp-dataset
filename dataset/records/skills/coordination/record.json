@@ -83,12 +83,21 @@
       }
     },
     "evidence_examples": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Level 2 of 7: Schedule appointments for a medical clinic",
+        "Level 4 of 7: Work with others to put a new roof on a house",
+        "Level 6 of 7: Direct a project requiring coordination between multiple subcontractors"
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Level Scale Anchors.txt: 2.B.1.b | LV anchors 2, 4, 6"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -138,7 +147,7 @@
     "facts.techniques": "not_researched",
     "facts.prerequisites": "not_researched",
     "facts.learning_routes": "not_researched",
-    "facts.evidence_examples": "not_researched",
+    "facts.evidence_examples": "populated",
     "facts.agentic_assistance": "not_researched",
     "relations": "unknown",
     "aliases": "not_researched",

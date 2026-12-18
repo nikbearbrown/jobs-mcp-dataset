@@ -1,0 +1,118 @@
+{
+  "receipt": "31d-lab-host-organization-own-pages",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "16d4fe5349e54ea20f100ed1853c7f165fd836ca",
+  "batch": "review/batches/2026-12-18/31d-lab-host-organization-own-pages",
+  "family": "lab",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "lab-loc-harvard-fishman-lab": {
+      "url": "https://hscrb.harvard.edu/labs/fishman-lab/",
+      "reuse": "Lab location city and state, a short paraphrased self-description (page meta description), and the host affiliation from the page title, the lab's contact block and the department footer, restated as an organization ID, only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-whipple-lab": {
+      "url": "https://www.whipplelab.com/",
+      "reuse": "Lab location city and state, a short paraphrased self-description (page meta description), and the host affiliation stated in the meta description and the homepage research statement, restated as an organization ID, only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-laboratory-for-sleep-and-digita": {
+      "url": "https://lsdh.mgh.harvard.edu/",
+      "reuse": "Lab location city and state, a short paraphrased self-description (page meta description), and the host affiliation from the site header above the lab's name, restated as an organization ID, only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-miyamoto-lab": {
+      "url": "https://miyamoto-lab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state, a short paraphrased self-description (homepage first full paragraph), and the host affiliation from the affiliation line under the lab's name, restated as an organization ID, only; no street address, room, phone or other page text."
+    },
+    "org-home-mass-general-brigham-brain-modulation-lab": {
+      "url": "https://www.brainmodulationlab.org/",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and the host affiliation from the homepage about paragraph and page title, restated as an organization ID, only; no other page text."
+    },
+    "org-page-mass-general-brigham-elia-lab-home": {
+      "url": "https://elia-lab.org/",
+      "reuse": "Name, link, a short paraphrased self-description (homepage opening paragraph), and the host affiliation that paragraph states, restated as an organization ID, only; no other page text."
+    },
+    "org-page-mass-general-brigham-surgical-planning-laboratory-spl-about": {
+      "url": "https://spl.harvard.edu/about",
+      "reuse": "Name, link, a short paraphrased self-description (About page opening paragraph), and the host affiliation that paragraph states, restated as an organization ID, only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 186f7c3cc7185b64…)",
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 48b8284a1e695bd1…)",
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 6b5174e39c446093…)",
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 8862d831ef602de6…)",
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 8a553261d82cb57e…)",
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 b5496be87bf101b1…)",
+    "Live page fetched with curl 2026-12-18 11:38:48 UTC (HTTP 200; html sha256 e085b77dbbdc0ded…)"
+  ],
+  "review": "Lab host_organization_id for labs whose own page, read tonight for a description, names the institution the lab belongs to (batch 22/31 method: the host only where a statement about the lab, or the lab's own header, names it; the head's appointment alone does not count; hospital plus HMS records the hospital, as in batch 31). A separate proposer agent proposed 7 of 9; an independent reviewer refetched all 7 (HTTP 200, no bot check), confirmed every quoted phrase, and accepted all 7, giving a tighter locator for one. Seven reused sources widened in this commit to cover the host affiliation restated as an organization ID. One hold (head's workplace only) stands; the other is re-proposed as 31e.",
+  "counts": {
+    "proposed": 7,
+    "accepted_and_applied": 7,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-general-brigham-surgical-planning-laboratory-spl",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-surgical-planning-laboratory-spl/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "About page, opening paragraph, which calls the lab a research laboratory in: \"Department of Radiology of Brigham and Women's Hospital\""
+    },
+    {
+      "record_id": "mass-general-brigham-elia-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-elia-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Homepage, paragraph stating the laboratory is part of the Center for Cancer Research and: \"Department of Radiation Oncology at Massachusetts General Hospital\""
+    },
+    {
+      "record_id": "mass-general-brigham-miyamoto-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-miyamoto-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Homepage, affiliation line under \"Welcome to the Miyamoto Lab\": \"Massachusetts General Hospital and Harvard Medical School\""
+    },
+    {
+      "record_id": "harvard-university-whipple-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-whipple-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Homepage, research statement: \"The Whipple laboratory at Harvard University\""
+    },
+    {
+      "record_id": "mass-general-brigham-brain-modulation-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-brain-modulation-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Homepage, about paragraph: \"re-established at the Massachusetts General Hospital\"; page title also reads \"MGH Neurosurgery\""
+    },
+    {
+      "record_id": "harvard-fishman-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-fishman-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Page title \"Fishman Lab | HSCRB\" on the department's lab page, and the HSCRB footer: \"joint department between: Harvard Faculty of Arts\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-sleep-and-digital-health/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Site header above the lab's name: \"Massachusetts General Hospital · Harvard Medical School\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-fishman-lab": "Lab page titled \"Fishman Lab | HSCRB\"; its contact block names the Sherman Fairchild building, which the page's footer labels \"Harvard University Bauer-Sherman Fairchild Complex\""
+  },
+  "held_before_review": "review/batches/2026-12-18/31d-lab-host-organization-own-pages/held.json"
+}

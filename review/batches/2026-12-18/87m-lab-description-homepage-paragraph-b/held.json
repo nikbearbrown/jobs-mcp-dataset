@@ -1,0 +1,14 @@
+[
+  {
+    "record_id": "mass-general-brigham-hamed-khalili-lab",
+    "reason": "Not proposed: the homepage has only link labels and news announcements naming people and awards; no paragraph says what the lab studies."
+  },
+  {
+    "record_id": "mass-general-brigham-image-guided-neurosurgery-laboratory",
+    "reason": "Not proposed: the homepage HTML has no body text beyond the title and copyright line (likely script-rendered)."
+  },
+  {
+    "record_id": "mass-general-brigham-li-tdr-lab-guoping-li-phd",
+    "reason": "Not proposed: the page (the record's website_url, a Research page) has only focus-area headings, keyword labels and 'Figure slot' template placeholders, with no descriptive paragraph."
+  }
+]

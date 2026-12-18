@@ -1,0 +1,45 @@
+{
+  "receipt": "39-certification-issuer-organization-id",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "e0cbaa4899d708b10531bc5eaf46700c24e1f2b6",
+  "batch": "review/batches/2026-12-18/39-certification-issuer-organization-id",
+  "family": "certification",
+  "field": "facts.issuer_organization_id",
+  "sources": {
+    "org-site-aws-certification": {
+      "url": "https://aws.amazon.com/certification/",
+      "reuse": "Organization name and website restated as facts; no page text, logos or media."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer read every page in the built-in browser (2026-12-18 ~06:24-06:28 UTC), checked identity, IDs, target state and scope, and dry-ran the accepted lines. AWS line accepted; Azure line rejected because its target microsoft duplicates sec-789019 (re-proposed separately).",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "aws-certified-cloud-practitioner",
+      "record_path": "dataset/records/certifications/aws-certified-cloud-practitioner/record.json",
+      "fields": [
+        "facts.issuer_organization_id"
+      ],
+      "locator": "aws.amazon.com/certification/: breadcrumb AWS > Certification; JSON-LD issuedBy 'Amazon Web Services' (https://aws.amazon.com/). Cross-check: aws.amazon.com/certification/certified-cloud-practitioner/ H1 'AWS Certified Cloud Practitioner', JSON-LD issuedBy 'Amazon Web Services'"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "microsoft-certified-azure-solutions-architect-expert",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-solutions-architect-expert/record.json",
+      "verdict": "rejected",
+      "reason": "Microsoft is the right issuer (official_url page learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/, browser 2026-12-18 ~06:26 UTC: H1 'Microsoft Certified: Azure Solutions Architect Expert', footer '© Microsoft 2026'), and the field is null and not_researched as stated. But the proposed value 'microsoft' names the batch 37 record held as a duplicate of sec-789019 ('MICROSOFT CORP'), so it would point at a record that will not be created and the apply script would refuse it. Re-propose issuer_organization_id = sec-789019, with evidence tying Microsoft Learn's issuer to that registrant (for example microsoft.com/en-us/investor 'Microsoft Corp (MSFT)' plus the SEC ticker file entry MSFT -> CIK 0000789019)."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

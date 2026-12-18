@@ -1,0 +1,10 @@
+[
+ {
+  "record_id": "mass-general-brigham-allegretti-lab",
+  "reason": "Held: the page names Brigham and Women's Hospital only as the lab head's workplace ('a gastroenterologist at the Brigham & Women's Hospital'), not as the lab's home; batch 87 rejected the same placement."
+ },
+ {
+  "record_id": "harvard-digital-reskilling-lab",
+  "reason": "Held: the lab page sits on the HBS AI Institute site and the footer names Harvard, but no sentence or lab header names the lab's home; only site chrome. A human read may accept harvard-university via the institute."
+ }
+]

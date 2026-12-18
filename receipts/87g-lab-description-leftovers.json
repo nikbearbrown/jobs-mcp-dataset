@@ -1,0 +1,207 @@
+{
+  "receipt": "87g-lab-description-leftovers",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d6a4f34e345fa5bc81f28833c9e5c25970461fa7",
+  "batch": "review/batches/2026-12-18/87g-lab-description-leftovers",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-site-mass-general-brigham-the-galloway-lab": {
+      "url": "https://labgalloway.wixsite.com/website",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage opening paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-villani-lab": {
+      "url": "https://villani.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage opening paragraph); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "org-page-mit-media-lab-fluid-interfaces-home": {
+      "url": "https://www.media.mit.edu/groups/fluid-interfaces/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-cram-laboratory-home": {
+      "url": "https://cramlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-grabowski-lab-home": {
+      "url": "https://grabowskilab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-lee-parsons-laboratory-home": {
+      "url": "https://lee-parsons.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-lewis-laboratory-about": {
+      "url": "https://lewislab.sites.northeastern.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-makowski-lab-about": {
+      "url": "https://makowski-lab.sites.northeastern.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-sayre-photocatalysis-research-group-home": {
+      "url": "https://sayre.sites.northeastern.edu",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-simbiosys-lab-about": {
+      "url": "https://sites.google.com/view/simbiosyslab/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-sociotechnical-equity-and-agency-lab-about": {
+      "url": "https://sealab.sites.northeastern.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-ubiquitous-computing-for-health-and-well-being-lab-home": {
+      "url": "https://ubiwell.github.io/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-university-voice-of-women-voxx-lab-home": {
+      "url": "https://voxx.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    },
+    "org-page-ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab-home": {
+      "url": "https://ragon.partners.org/musiebiostats/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:08:07 UTC (HTTP 200; html sha256 cb4a91e1696cc39c…)",
+    "Live page fetched with curl 2026-12-18 11:08:08 UTC (HTTP 200; html sha256 63507fad203d125e…)",
+    "Live page fetched with curl 2026-12-18 11:08:11 UTC (HTTP 200; html sha256 4cc44aa506fd7427…)",
+    "Live page fetched with curl 2026-12-18 11:08:12 UTC (HTTP 200; html sha256 b998c51934292dbb…)",
+    "Live page fetched with curl 2026-12-18 11:08:12 UTC (HTTP 200; html sha256 eb22c792f197d056…)",
+    "Live page fetched with curl 2026-12-18 11:08:13 UTC (HTTP 200; html sha256 3aceae19ed94e3ef…)",
+    "Live page fetched with curl 2026-12-18 11:08:14 UTC (HTTP 200; html sha256 2ff4f92eb4c2405e…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 02de3dee95e12577…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 3207bfd93fd4ef1c…)",
+    "Live page fetched with curl 2026-12-18 11:08:15 UTC (HTTP 200; html sha256 55dddca13d8a6378…)",
+    "Live page fetched with curl 2026-12-18 11:08:34 UTC (HTTP 200; html sha256 ac3e7c3f381a9cc0…)",
+    "Live page fetched with curl 2026-12-18 11:08:35 UTC (HTTP 200; html sha256 37a4297fd880d463…)",
+    "Live page fetched with curl 2026-12-18 11:08:36 UTC (HTTP 200; html sha256 1e62561a8295840b…)",
+    "Live page fetched with curl 2026-12-18 11:08:36 UTC (HTTP 200; html sha256 9eb99e6f0eed89a2…)"
+  ],
+  "review": "Fourth slice of the 87d method, from the 87f proposer's leftovers: four labs from pages read but not reworded in 87f, and ten from the lab homepage's own opening paragraph where the site has no About or Research link. Facts only; no people's names, years or promotion; aims kept as aims; two values name the Northeastern college or center the page names, matching host northeastern-university. An independent reviewer refetched all 14 (HTTP 200, no challenge; one redirect to the lab's own domain) and accepted all 14. Two reused lab-site sources widened in this commit; 12 new page sources. 34 held before review.",
+  "counts": {
+    "proposed": 14,
+    "accepted_and_applied": 14,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "northeastern-university-makowski-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-makowski-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (under the heading \"What we do\")"
+    },
+    {
+      "record_id": "northeastern-university-sociotechnical-equity-and-agency-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-sociotechnical-equity-and-agency-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "northeastern-university-lewis-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-lewis-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph (after a one-word \"Research\" label)"
+    },
+    {
+      "record_id": "northeastern-university-simbiosys-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-simbiosys-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, first full paragraph (after a figure and its caption)"
+    },
+    {
+      "record_id": "mass-general-brigham-villani-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-villani-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading \"Overview\")"
+    },
+    {
+      "record_id": "mass-general-brigham-the-galloway-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-galloway-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading \"Identifying essential regulators of tendon and ligament biology.\")"
+    },
+    {
+      "record_id": "mit-media-lab-fluid-interfaces",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-fluid-interfaces/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading \"FLUID INTERFACES\")"
+    },
+    {
+      "record_id": "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ubiquitous-computing-for-health-and-well-being-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading \"UbiWell Lab\"); the URL redirects to https://ubiwell.io/"
+    },
+    {
+      "record_id": "northeastern-university-lee-parsons-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-lee-parsons-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading \"Welcome to the Lee-Parsons Lab!\")"
+    },
+    {
+      "record_id": "northeastern-university-grabowski-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-grabowski-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under a heading that lists the lab's research fields)"
+    },
+    {
+      "record_id": "northeastern-university-sayre-photocatalysis-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-sayre-photocatalysis-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (no heading above it); the URL redirects to https://sayre.sites.northeastern.edu/"
+    },
+    {
+      "record_id": "northeastern-university-voice-of-women-voxx-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-voice-of-women-voxx-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (no heading above it)"
+    },
+    {
+      "record_id": "northeastern-university-cram-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-cram-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph (under the heading on cell migration and mechanotransduction in the C. elegans reproductive system)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/87g-lab-description-leftovers/held.json"
+}

@@ -1,0 +1,38 @@
+{
+  "receipt": "75b-course-description-mit-6-1010",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "2ac5e75897f94aebd7532c14de943c61616a01fe",
+  "batch": "review/batches/2026-12-18/75b-course-description-mit-6-1010",
+  "family": "course",
+  "field": "description",
+  "sources": {
+    "mit-subject-six": {
+      "url": "https://catalog.mit.edu/subjects/6/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Live catalog page fetched 2026-12-18 about 04:35 EST (HTTP 200; html sha256 c50bee9db780b663…); the page does not state its catalog edition"
+  ],
+  "review": "Re-proposal of the batch 75 hold for mit-6-1010 with the reviewer's own wording ('Python basics are among its topics' instead of 'taught in Python'). Reviewer refetched the catalog and accepted it.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-6-1010",
+      "record_path": "dataset/records/courses/mit-6-1010/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Entry \"6.1010 Fundamentals of Programming\": the description paragraph after the units line"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

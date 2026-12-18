@@ -1,0 +1,638 @@
+[
+ {
+  "record_id": "able-innovations",
+  "reason": "Home, about, book-a-demo and careers pages read (HTTP 200): footer says 'Designed and Manufactured in Toronto, Canada'; no headquarters wording on any page."
+ },
+ {
+  "record_id": "activ-surgical",
+  "reason": "Home, about and contact pages read (HTTP 200): no city and no headquarters wording; the about page lists only countries where the product is active."
+ },
+ {
+  "record_id": "active-surfaces",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): footer gives a Woburn, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "adden-energy",
+  "reason": "Home and careers pages read (HTTP 200; no about/contact page linked): footer contact block gives a Waltham, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "addis-energy",
+  "reason": "Home, team, contact and careers pages read (HTTP 200): footer gives a Somerville, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "aeroshield",
+  "reason": "Home, about and contact pages read (HTTP 200): footer says 'Waltham, MA 02453, USA' only; no headquarters wording."
+ },
+ {
+  "record_id": "air-robotics",
+  "reason": "Homepage read (HTTP 200; single-page site, no separate about/contact page): 'AIR Robotics LLC' with business hours and an email only; no city and no headquarters wording."
+ },
+ {
+  "record_id": "airanaculus",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): contact page 'Contact Information' gives a Lowell, Massachusetts street address and the footer says 'Lowell, Massachusetts, United States'; no headquarters wording."
+ },
+ {
+  "record_id": "algorized",
+  "reason": "Home, contact and careers pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "almetra",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): about page shows 'FOUNDED 2022 Berlin, Germany' and location cards for Berlin and Munich; careers says 'Berlin-based'; no headquarters wording."
+ },
+ {
+  "record_id": "amazon-web-services",
+  "reason": "aws.amazon.com home, contact-us, about-aws and our-impact pages read (HTTP 200): no headquarters statement; only AWS Skills Centers in Seattle, Arlington and Cape Town are named."
+ },
+ {
+  "record_id": "amide",
+  "reason": "Home, company, contact and careers pages read (HTTP 200): footer 'Address' gives a Waltham, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "anthology",
+  "reason": "Home, teams and careers pages read (HTTP 200): footer gives a Cambridge, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "ascend-robotics",
+  "reason": "Home, about and contact pages read (HTTP 200): about page says 'Based in Cambridge, Massachusetts' and the footer gives a Cambridge, MA street address; 'based in' without headquarters wording."
+ },
+ {
+  "record_id": "atdev",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): no company city and no headquarters wording (only a press mention of a TV station in Austin)."
+ },
+ {
+  "record_id": "aura-intelligent-systems",
+  "reason": "Home, about and contact pages read (HTTP 200): contact page 'Address' gives a Boston, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "axiomatic-ai",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): about page says the team is 'across Boston, Barcelona, and Toronto'; no headquarters wording."
+ },
+ {
+  "record_id": "black-i-robotics",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home and contact in the built-in browser (the check cleared by itself, no interaction): contact page 'Address' gives a Tyngsborough, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "bloomer-tech",
+  "reason": "Home and about pages read (HTTP 200): footer shows 'BOSTON, MA' only; no headquarters wording."
+ },
+ {
+  "record_id": "boost-robotics",
+  "reason": "Homepage read (HTTP 200; no about/contact page linked): no city and no headquarters wording."
+ },
+ {
+  "record_id": "boston-dynamics",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): no visible headquarters text. 'headquarters'/'hq' appears only in image file names (spot-at-boston-dynamics-headquarters, team-photo-hq); careers lists roles at 'Waltham Office (POST)' and 'Waltham, MA'."
+ },
+ {
+  "record_id": "brecourt-solutions",
+  "reason": "Home, about and contact pages read (HTTP 200): contact page 'Office Locations' lists Libertyville, Illinois; Windsor, Connecticut; Boston, Massachusetts, a plain office list with none marked as headquarters."
+ },
+ {
+  "record_id": "cambridge-terahertz",
+  "reason": "Skipped by instruction: already handled as a conflict in batch 48. Not examined in this batch."
+ },
+ {
+  "record_id": "canvair",
+  "reason": "Homepage read (HTTP 200; no about or contact page linked): no city and no headquarters wording."
+ },
+ {
+  "record_id": "cartesian-systems",
+  "reason": "Home, about-us and careers pages read (HTTP 200): careers mentions 'the heart of Kendall Square, Cambridge'; no headquarters wording."
+ },
+ {
+  "record_id": "cellarray",
+  "reason": "Home, about and contact pages read (HTTP 200): footer gives a Lexington, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "cellino",
+  "reason": "Home and about pages read (HTTP 200): no company city and no headquarters wording found."
+ },
+ {
+  "record_id": "cerulion",
+  "reason": "Homepage read (HTTP 200; no about or contact page linked): no city and no headquarters wording."
+ },
+ {
+  "record_id": "chronospace",
+  "reason": "Homepage read (HTTP 200; no about/contact page linked): no city and no headquarters wording."
+ },
+ {
+  "record_id": "cleo",
+  "reason": "Home and contact pages read (HTTP 200): 'CONTACT US' block gives a Boston MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "cobionix",
+  "reason": "Home, story and contact pages read (HTTP 200): contact 'Address' lists a USA address in Boston, MA and a Canada address in Kitchener, ON; neither marked as headquarters."
+ },
+ {
+  "record_id": "contactile",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home, contact and about in the built-in browser (the check cleared by itself, no interaction): no headquarters wording; the about page's distributor list ends with 'Contactile Rest of World Contact Details' at an address in Eveleigh, NSW, Australia."
+ },
+ {
+  "record_id": "copernic-catalysts",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home and contact in the built-in browser (the check cleared by itself, no interaction): home says the team works 'in our high-throughput catalyst lab in Cambridge, MA USA'; contact page gives only an email; no headquarters wording."
+ },
+ {
+  "record_id": "cor-platform",
+  "reason": "Home and about pages read (HTTP 200; Google Sites page): describes an education platform; no city and no headquarters wording."
+ },
+ {
+  "record_id": "crabi-robotics",
+  "reason": "Home, contact and careers pages read (HTTP 200): contact page 'Location Medford, MA' and footer 'Medford, MA'; no headquarters wording."
+ },
+ {
+  "record_id": "dawn-industries",
+  "reason": "curl returned only a JS shell; read the single-page site in the built-in browser: no city and no headquarters wording."
+ },
+ {
+  "record_id": "dephy",
+  "reason": "Home, about-us and contact pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "droplet-biosciences",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home, about and contact in the built-in browser (the check cleared by itself, no interaction): no city and no headquarters wording. (Batch 48 held this record: Form D 2023 Cambridge.)"
+ },
+ {
+  "record_id": "dusty-robotics",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): about timeline '2018 Founded in Mountain View, CA'; careers 'IN THE LAB · MOUNTAIN VIEW, CA'; no headquarters wording. (Batch 48 also held this record: Form D 2022 Mountain View.)"
+ },
+ {
+  "record_id": "dynocardia",
+  "reason": "Home, about and contact pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "electrified-thermal-solutions",
+  "reason": "Skipped by instruction: already handled as a conflict in batch 48. Not examined in this batch."
+ },
+ {
+  "record_id": "emvolon",
+  "reason": "Home, team and contact pages read (HTTP 200): contact 'Address' gives a Woburn, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "evodenovo",
+  "reason": "Homepage read (HTTP 200; no about or contact page linked): footer gives a Woburn, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "finwave",
+  "reason": "Home, about-us and contact-us pages read (HTTP 200): contact page says it 'operates from two strategic locations: an East Coast office in Waltham, Massachusetts ... and a West Coast office in San Diego, California'; neither marked as headquarters."
+ },
+ {
+  "record_id": "flexxbotics",
+  "reason": "Home, company, contact and careers pages read (HTTP 200): contact page gives a Boston, MA street address and careers lists Boston, MA roles; no headquarters wording."
+ },
+ {
+  "record_id": "foray-bioscience",
+  "reason": "Home, team and contact pages read (HTTP 200): no company city and no headquarters wording (home only cites a news headline about 'Massachusetts-based biotechs')."
+ },
+ {
+  "record_id": "form-energy",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home, about and contact in the built-in browser (the check cleared by itself, no interaction): contact page says 'With facilities and offices in Weirton, WV, the Boston area, and the San Francisco Bay Area' and lists Weirton, WV; Somerville, MA; Berkeley, CA addresses with none marked as headquarters; footer 'CONTACT' gives the Weirton, WV address. (Batch 48 held this record: Form D 2022 Somerville.)"
+ },
+ {
+  "record_id": "foundation-alloy",
+  "reason": "Home and company/about pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "g5-labs",
+  "reason": "Home and careers pages read (HTTP 200): careers says it 'spun out of MIT CSAIL in Cambridge, Massachusetts' with a team 'split between Boston and Silicon Valley'; footer 'Built in Boston & Silicon Valley'; no headquarters wording."
+ },
+ {
+  "record_id": "gaia-ai",
+  "reason": "Homepage read (HTTP 200; /about returned 404; no about/contact page linked): no city and no headquarters wording."
+ },
+ {
+  "record_id": "gelsight",
+  "reason": "Home, about and contact pages read (HTTP 200): footer and contact 'Get in Touch' give a Waltham, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "general-robotics",
+  "reason": "Home, team and legal-notice pages read (HTTP 200): home 'Location' lists three sites (01 Boston, MA in the MassRobotics hub; 02 Paris; 03 Toulouse area) with none marked as headquarters. The legal notice (mentions légales) gives 'Registered office' in Deyme, France and a 'SIRET (head office)' number with RCS Toulouse, but 'head office' labels a registration number, not a city. Lead: Deyme (registered office) if the reviewer accepts legal-notice wording."
+ },
+ {
+  "record_id": "glidance",
+  "reason": "Home and about pages read (HTTP 200): about page lists individual team members' locations only; no company headquarters wording. (Batch 48 held this record: Form D 2023 Seattle.)"
+ },
+ {
+  "record_id": "haply-robotics",
+  "reason": "Home, company, contact and careers pages read (HTTP 200): careers says 'We're an engineering team in Montréal'; no headquarters wording."
+ },
+ {
+  "record_id": "highland-instruments",
+  "reason": "Home and company pages read (HTTP 200): no company city and no headquarters wording found."
+ },
+ {
+  "record_id": "hypervend",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): about page lists 'North America HyperVend, Inc.' at a Boston, MA address and a 'Latin America HyperVend, S.A.' entity; contact gives the Boston address; no headquarters wording."
+ },
+ {
+  "record_id": "idx20",
+  "reason": "Not read: curl got a SiteGround bot-check (HTTP 202) and the built-in browser was shown a CAPTCHA, which was not attempted."
+ },
+ {
+  "record_id": "inndura-therapeutics",
+  "reason": "Home, team and contact pages read (HTTP 200): footer and contact 'Address' give a Cambridge, MA (LabCentral) street address only; no headquarters wording."
+ },
+ {
+  "record_id": "innotech-precision-medicine",
+  "reason": "Home, team, about-us, contact and careers pages read (HTTP 200): footer 'Get In Touch' gives a Natick, MA street address and 'Greater Boston Area'; no headquarters wording."
+ },
+ {
+  "record_id": "kairox-systems",
+  "reason": "Home, contact and careers pages read (HTTP 200): 'San Francisco, California' appears under the contact email on every page; no headquarters wording."
+ },
+ {
+  "record_id": "kano",
+  "reason": "Home, team, contact and careers pages read (HTTP 200): contact page 'Reach out' gives a Cambridge, MA street address; careers roles are in 'WATERTOWN, MA'; team page mentions staff at 'Kano Bio, Germany'; no headquarters wording."
+ },
+ {
+  "record_id": "kernal-biologics",
+  "reason": "Home, about and careers pages read (HTTP 200): footer gives a Boston, MA street address while careers says 'Based in Cambridge, MA'; no headquarters wording, and the two places differ."
+ },
+ {
+  "record_id": "kinetic-blocks",
+  "reason": "Home, team, contact and careers pages read (HTTP 200): team page says 'Based in Boston.'; careers says it 'works from Oslo, Boston and San Francisco'; no headquarters wording."
+ },
+ {
+  "record_id": "koi-biotherapeutics",
+  "reason": "Home and contact pages read (HTTP 200): no company city and no headquarters wording found."
+ },
+ {
+  "record_id": "limax-biosciences",
+  "reason": "Home, about, contact and career pages read (HTTP 200): contact page says it is 'a start-up based in Boston, Massachusetts' and the footer gives 'Boston, MA 02115'; 'based in' without headquarters wording."
+ },
+ {
+  "record_id": "logicboots",
+  "reason": "curl returned only a JS shell; read the single-page site in the built-in browser: contact section lists 'India Office' (Sonipat), 'USA Office' (Boston, MA) and 'France Office' (Paris), none marked as headquarters."
+ },
+ {
+  "record_id": "macrocycle",
+  "reason": "Home and about pages read (HTTP 200): footer gives a Cambridge, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "maglev-aero",
+  "reason": "curl returned only a JS shell; read the single-page site in the built-in browser: no city and no headquarters wording."
+ },
+ {
+  "record_id": "mantel",
+  "reason": "Home, about and careers pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "matrisome-bio",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home, contact and team in the built-in browser (the check cleared by itself, no interaction): contact page gives a Cambridge, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "mente",
+  "reason": "Home, about and contact pages read (HTTP 200): contact page gives a 'Mailing Address:' in Colorado Springs, CO (mailing address only); no headquarters wording."
+ },
+ {
+  "record_id": "modalai",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): about says the team spun out 'to found ModalAI in San Diego', careers says 'We are a San Diego company', contact 'Address' is in San Diego, CA; no headquarters wording."
+ },
+ {
+  "record_id": "nabla-bio",
+  "reason": "Home, team and careers pages read (HTTP 200): home says 'Fully in-person and based in Cambridge, MA'; footer gives a Cambridge, MA street address; no headquarters wording."
+ },
+ {
+  "record_id": "neurobionics",
+  "reason": "Home, about and contact pages read (HTTP 200): footer shows 'CAMBRIDGE, MA' only; no headquarters wording."
+ },
+ {
+  "record_id": "nexterity",
+  "reason": "Home, team, about and contact pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "onyx",
+  "reason": "Home and company pages read (HTTP 200): company page says 'Onyx is based in Cambridge, Boston'; 'based in' without headquarters wording."
+ },
+ {
+  "record_id": "ori",
+  "reason": "Homepage read (HTTP 200; no about or contact page linked): only 'Ori Design Studio Brooklyn, NY'; no headquarters wording."
+ },
+ {
+  "record_id": "osmoses",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home, about and careers in the built-in browser (the check cleared by itself, no interaction): no city and no headquarters wording."
+ },
+ {
+  "record_id": "palmr",
+  "reason": "Home and story pages read (HTTP 200): no company city and no headquarters wording (only a CES booth in Las Vegas)."
+ },
+ {
+  "record_id": "pearl-bio",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): contact 'Address' gives a Cambridge MA street address and careers lists 'Location : Cambridge, MA'; no headquarters wording."
+ },
+ {
+  "record_id": "peke-labs",
+  "reason": "Home and contact pages read (HTTP 200): waitlist and contact form only; no city and no headquarters wording."
+ },
+ {
+  "record_id": "phagepro",
+  "reason": "Home, who-we-are and contact pages read (HTTP 200): who-we-are says 'a preclinical Boston-based biotech startup'; no headquarters wording."
+ },
+ {
+  "record_id": "postera",
+  "reason": "Home, team and about pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "predicta",
+  "reason": "Home, about and contact pages read (HTTP 200): footer and contact give a Somerville, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "prosperous-robotics",
+  "reason": "Home, about, contact and company pages read (HTTP 200): about page names 'Cambridge, Massachusetts' in a founding-story section; no headquarters wording."
+ },
+ {
+  "record_id": "quantivly",
+  "reason": "Not read: curl got a SiteGround bot-check (HTTP 202) and the built-in browser was shown a CAPTCHA, which was not attempted."
+ },
+ {
+  "record_id": "qunett",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): footer gives a Boston, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "ras-labs",
+  "reason": "Home and contact pages read (HTTP 200): contact page gives a 'Mailing Address:' at a Boston, Massachusetts street address (mailing address only); no headquarters wording."
+ },
+ {
+  "record_id": "revimo",
+  "reason": "Homepage read (HTTP 200; no about/contact page linked): page title ends '| Boston, USA' and footer says 'Boston, MA USA'; no headquarters wording."
+ },
+ {
+  "record_id": "revolute-robotics",
+  "reason": "Home, about and contact pages read (HTTP 200): about says it was accepted to 'MassRobotics, out of Boston, MA'; no headquarters wording."
+ },
+ {
+  "record_id": "rhoman-aerospace",
+  "reason": "Home, about and contact pages read (HTTP 200): footer gives a Marina Del Rey, CA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "riibotics",
+  "reason": "Home and contact pages read (HTTP 200): footer gives a Korean business registration number and an email only; no city and no headquarters wording."
+ },
+ {
+  "record_id": "robigo",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): contact gives a Cambridge, MA street address; careers mentions The Engine in Cambridge; no headquarters wording."
+ },
+ {
+  "record_id": "robot-on-rails",
+  "reason": "Home, team, about, contact and careers pages read (HTTP 200): contact 'Location' and footer give a Boston, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "rowbot-systems",
+  "reason": "Home and contact pages read (HTTP 200): no city and no headquarters wording."
+ },
+ {
+  "record_id": "rstream",
+  "reason": "Home, about and contact pages read (HTTP 200): contact 'Address' gives a Somerville, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "sanaheal",
+  "reason": "Not read: curl got a SiteGround bot-check (HTTP 202) and the built-in browser was shown a CAPTCHA, which was not attempted."
+ },
+ {
+  "record_id": "sangtera",
+  "reason": "curl was refused (HTTP 403); read home and careers in the built-in browser: footer gives a Lowell, MA street address only; no headquarters wording."
+ },
+ {
+  "record_id": "scalable-robotics",
+  "reason": "Home, our-company, careers and contact pages read (HTTP 200): no city and no headquarters wording."
+ },
+ {
+  "record_id": "sec-1018724",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1024478",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1035267",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1045810",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1048477",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1056696",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1091587",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1108524",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1318605",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1321655",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1326801",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1327567",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1341439",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1393052",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1404655",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1441816",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1447669",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1477333",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1477449",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1517413",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1535527",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1561550",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1576280",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1582961",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1596532",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1640147",
+  "reason": "Skipped by instruction: already queued as a conflict (Form D Bozeman, MT vs contact page 'Menlo Park (HQ)'). Not examined in this batch."
+ },
+ {
+  "record_id": "sec-1652044",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1713683",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1717115",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1730168",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1734722",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-1932393",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-2488",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-320193",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-51143",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-769397",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-796343",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-804328",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-813672",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-877212",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sec-97210",
+  "reason": "No official website in record: website_url is null, recruiting_routes is empty, and the only source cited is the SEC ticker file. Not fetched."
+ },
+ {
+  "record_id": "sereact",
+  "reason": "Two HQs named on the same site. Contact page (sereact.ai/contact): label 'Headquarters' over 'Stuttgart, Germany' and 'Boston, USA' together. Company page (sereact.ai/company): 'Germany - European HQ' in Stuttgart and 'Boston - North American HQ' in Boston, MA. An unrendered translation key pairs 'Global Headquarters' with Stuttgart, but that label is not shown on the page. Lead: Stuttgart, Baden-Württemberg, DE if the reviewer reads Stuttgart as the global HQ."
+ },
+ {
+  "record_id": "skyline-therapeutics",
+  "reason": "Home, about, contact and join pages read (HTTP 200): contact page lists sites in Shanghai, Hangzhou and 'BOSTON' (a Cambridge, MA address); none marked as headquarters."
+ },
+ {
+  "record_id": "smartdrone",
+  "reason": "Home, about and contact pages read (HTTP 200): the about page meta description says 'Headquartered in Texas' (state only, no city; not in visible text); contact gives a Tyler, TX street address without headquarters wording. Lead: Tyler, Texas."
+ },
+ {
+  "record_id": "sora-fuel",
+  "reason": "Home, company, contact and careers pages read (HTTP 200): no city and no headquarters wording found."
+ },
+ {
+  "record_id": "spacerake",
+  "reason": "Home and press pages read (HTTP 200; no about/contact page linked): footer gives a Watertown, MA street address and a press item is datelined 'Watertown, MA'; no headquarters wording."
+ },
+ {
+  "record_id": "sublime-systems",
+  "reason": "Home, our-team and one press-release page read (HTTP 200): footer 'Address' gives a Somerville, MA street address; team page speaks of 'our home city of Boston'; no headquarters wording."
+ },
+ {
+  "record_id": "tatum-robotics",
+  "reason": "Home, about, contact and Shopify contact-information pages read (HTTP 200): footer gives a Watertown MA street address; the contact-information policy page gives a different MA address; no headquarters wording."
+ },
+ {
+  "record_id": "tennibot",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): footer gives an Auburn, AL street address only; no headquarters wording."
+ },
+ {
+  "record_id": "teradar",
+  "reason": "Home, company, contact and careers pages read (HTTP 200): footer gives a Boston, MA street address; careers locations 'Boston, MA' and 'Boston/Woburn, MA'; no headquarters wording."
+ },
+ {
+  "record_id": "terrestrial-bio",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): footer lists two Woburn, MA street addresses; no headquarters wording."
+ },
+ {
+  "record_id": "thinking-robots",
+  "reason": "Homepage read (HTTP 200; small static site): no city and no headquarters wording."
+ },
+ {
+  "record_id": "untill",
+  "reason": "Not read: curl got a SiteGround bot-check (HTTP 202) and the built-in browser was shown a CAPTCHA, which was not attempted."
+ },
+ {
+  "record_id": "vectorwave",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): no headquarters wording; careers lists a role in 'Greater Boston'."
+ },
+ {
+  "record_id": "venova-technologies",
+  "reason": "Home, team and contact pages read (HTTP 200): 'Visit Us The Engine' with a Cambridge, MA street address; no headquarters wording."
+ },
+ {
+  "record_id": "via-separations",
+  "reason": "curl got a SiteGround bot-check page (HTTP 202); read home, about and contact in the built-in browser (the check cleared by itself, no interaction): footer and contact give 'Via Separations Watertown, MA 02472' only; no headquarters wording."
+ },
+ {
+  "record_id": "volta-labs",
+  "reason": "Home, about, contact and careers pages read (HTTP 200): contact gives 'Volta Labs, Boston' with a Boston, MA street address, 'Our Boston lab and offices.'; no headquarters wording."
+ },
+ {
+  "record_id": "whelix",
+  "reason": "Home, about and careers pages read (HTTP 200): careers roles are 'Boston, MA · On-site'; no headquarters wording."
+ },
+ {
+  "record_id": "window-therapeutics",
+  "reason": "Home, about and contact pages read (HTTP 200): about says 'Founded and based in Boston, MA'; footer gives a Boston, MA address; 'based in' without headquarters wording."
+ },
+ {
+  "record_id": "zulusolar",
+  "reason": "Home and about pages read (HTTP 200): footer gives a Miami, FL street address only; no headquarters wording."
+ }
+]

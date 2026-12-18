@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how hormone receptor-positive breast cancer progresses, spreads and becomes resistant to drugs.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-rinath-jeselsohn-lab-home",
+        "locator": "Homepage, opening paragraph of body text, beginning \"Our team is\" (under the heading \"Welcome to the Jeselsohn Lab\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/jeselsohnlab/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

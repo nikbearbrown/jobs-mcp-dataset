@@ -1,0 +1,52 @@
+{
+  "receipt": "56-healthcare-headquarters-area-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "871f073fdc949bec9353cfb701659e3048825d76",
+  "batch": "review/batches/2026-12-18/56-healthcare-headquarters-area-pass2",
+  "family": "healthcare_organization",
+  "field": "headquarters_area",
+  "sources": {
+    "org-page-joslin-diabetes-center-location": {
+      "url": "https://joslin.org/patients-visitors/location-directions",
+      "reuse": "Headquarters or main-campus city and state only; no street address, phone or other page text."
+    },
+    "org-page-mass-general-brigham-contact": {
+      "url": "https://www.massgeneralbrigham.org/en/about/contact-us",
+      "reuse": "Headquarters or main-campus city and state only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200)"
+  ],
+  "review": "Re-proposal of the two batch 53 holds from leads the batch 53 reviewer found; reviewed by a different reviewer, who refetched both pages (HTTP 200), confirmed both fields empty at 871f073 and no duplicate sources. Mass General Brigham: Somerville from its own 'Corporate Headquarters' FAQ answer; ROR v2.15 says Boston (disagreement recorded in the proposal). Joslin locator shortened to the sentence that carries the city.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "joslin-diabetes-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/joslin-diabetes-center/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://joslin.org/patients-visitors/location-directions | page text: \"Joslin Diabetes Center is located at the Carl J. Shapiro Clinical Center within Beth Israel Deaconess Medical Center\" and \"We are located in Boston’s Longwood Medical and Academic Area\""
+    },
+    {
+      "record_id": "mass-general-brigham",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-general-brigham/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/about/contact-us | FAQ \"What is the Mass General Brigham main corporate office address and phone number?\" answered \"Mass General Brigham Corporate Headquarters:\" with an address ending \"Somerville, MA 02145\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "joslin-diabetes-center": "page text: \"We are located in Boston’s Longwood Medical and Academic Area\" (location page; Joslin is inside BIDMC's Shapiro Clinical Center)"
+  },
+  "held_before_review": null
+}

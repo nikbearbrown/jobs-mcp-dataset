@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company making kitchen automation for food businesses, including OMM, a compact countertop appliance that cooks eggs automatically without a hood.",
+    "evidence": [
+      {
+        "source_id": "startup-site-bridge-appliances",
+        "locator": "page meta description (name=\"description\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bridgeappliances.com/",
@@ -39,12 +44,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Portsmouth",
+      "region": "New Hampshire",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-bridge-appliances-hq",
+        "locator": "contact page, 'Reach Out Today' block: \"Main Office Portsmouth, NH\" (next to \"Test Kitchen Boston, MA\"); repeated below as \"Address: Portsmouth, NH\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -190,9 +200,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "unknown",

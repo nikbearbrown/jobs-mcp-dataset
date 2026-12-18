@@ -1,0 +1,93 @@
+{
+ "org-page-mit-math-about": {
+  "title": "Department of Mathematics: About page",
+  "url": "https://math.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-sts-about": {
+  "title": "Science, Technology, and Society (STS): About Us page",
+  "url": "https://sts-program.mit.edu/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page second paragraph) only; no other page text."
+ },
+ "org-page-mit-sloan-it-about": {
+  "title": "Information Technology Group (MIT Sloan): About Us page",
+  "url": "https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-sloan-ties-about": {
+  "title": "Technological Innovation, Entrepreneurship, and Strategic Management Group (MIT Sloan): About Us page",
+  "url": "https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-sloan-wos-about": {
+  "title": "Work and Organization Studies Group (MIT Sloan): About Us page",
+  "url": "https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-polisci-about": {
+  "title": "Department of Political Science: About page",
+  "url": "https://polisci.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mit-eaps-about": {
+  "title": "Department of Earth, Atmospheric and Planetary Sciences: About page",
+  "url": "https://eaps.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page second paragraph) only; no other page text."
+ },
+ "org-page-mit-school-of-science-about": {
+  "title": "School of Science: About page",
+  "url": "https://science.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, second paragraph under \"About\") only; no other page text."
+ },
+ "org-page-mit-shass-about": {
+  "title": "School of Humanities, Arts, and Social Sciences: About SHASS page",
+  "url": "https://shass.mit.edu/about-the-school/about-shass/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About SHASS page, opening paragraph of the Dean's Welcome) only; no other page text."
+ },
+ "org-page-tufts-dental-about": {
+  "title": "School of Dental Medicine: About page",
+  "url": "https://dental.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+ },
+ "org-page-northeastern-cos-about": {
+  "title": "College of Science: About page",
+  "url": "https://cos.northeastern.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+ },
+ "org-page-northeastern-cssh-about": {
+  "title": "College of Social Sciences and Humanities: About page",
+  "url": "https://cssh.northeastern.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-northeastern-polisci-about": {
+  "title": "Department of Political Science: About page",
+  "url": "https://cssh.northeastern.edu/polisci/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+ }
+}

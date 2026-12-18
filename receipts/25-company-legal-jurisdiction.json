@@ -1,0 +1,187 @@
+{
+  "receipt": "25-company-legal-jurisdiction",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "7427480a44f723471dccfdcd2ea9bf05d3298b94",
+  "batch": "review/batches/2026-12-18/25-company-legal-jurisdiction",
+  "family": "company",
+  "field": "legal_jurisdiction",
+  "sources": {
+    "sec-form-d-2025q1-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip",
+      "reuse": "Named primary-issuer legal name, CIK and jurisdiction of incorporation only. No contacts or funding data."
+    },
+    "sec-form-d-2025q2-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip",
+      "reuse": "Named primary-issuer legal name, CIK and jurisdiction of incorporation only. No contacts or funding data."
+    },
+    "sec-form-d-2025q3-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip",
+      "reuse": "Named primary-issuer legal name, CIK and jurisdiction of incorporation only. No contacts or funding data."
+    },
+    "sec-form-d-2025q4-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q4_d.zip",
+      "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+    },
+    "sec-form-d-2026q1-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2026q1_d.zip",
+      "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+    },
+    "sec-form-d-2026q2-d": {
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q2_d.zip",
+      "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+    },
+    "sec-form-d-2026q3-d": {
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q3_d.zip",
+      "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+    }
+  },
+  "source_releases": [
+    "SEC Form D data set 2025q1 (zip sha256 d98c166e1b7995a2daf0632028825cd3217186299912ae4cdee0e1e3dd7c281c); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2025q2 (zip sha256 ea133398badf32d0abf6ecc92bdcd7db4c6daafd901f007b380dc5fccee64ff2); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2025q3 (zip sha256 18c57a72d6d19b65b51ad55a43c18bfd78aadf88643437fcfca2a279a9f0a26b); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2025q4 (zip sha256 74cd9fc70ef008e5cbd27ffa7fab7c715947d8a712d3a28dcda98790248a0f29); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2026q1 (zip sha256 3d2fb8915fd6c22747b7935f05d1cc66523d2bc1134896d1f03c6f1c16fad9d8); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2026q2 (zip sha256 e7a08365a5600d1e72357687c76cda20075c00e6817008fcd9fa7064a984592a); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2026q3 (zip sha256 03669a23e724645a8bbcad51822cf7f4b27f91c3f2bedac9dcff3c23e68e84bf); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw"
+  ],
+  "review": "Independent reviewer re-copied the 35 quarterly zips from the cluster (hashes match SHA256SUMS), parsed all 480,855 issuer rows with its own code (no person tables opened), and confirmed CIK, accession, filing date, latest-row status and jurisdiction for all 16. as_of is the Form D filing date. Reuse note of existing 2025q1-q3 Form D sources widened to include jurisdiction of incorporation.",
+  "counts": {
+    "proposed": 16,
+    "accepted_and_applied": 16,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "acumino",
+      "record_path": "dataset/records/organizations/companies/acumino/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2026q2_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001963324-26-000005 | IS_PRIMARYISSUER_FLAG YES | CIK 0001963324 | ENTITYNAME Acumino, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 25-JUN-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 4 rows for CIK 0001963324 in 2018q1-2026q3 give DELAWARE, latest 2026-06-25"
+    },
+    {
+      "record_id": "axoft",
+      "record_path": "dataset/records/organizations/companies/axoft/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2026q2_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002014351-26-000003 | IS_PRIMARYISSUER_FLAG YES | CIK 0002014351 | ENTITYNAME AXOFT, INC. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 07-MAY-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 3 rows for CIK 0002014351 in 2018q1-2026q3 give DELAWARE, latest 2026-05-07"
+    },
+    {
+      "record_id": "cambridge-terahertz",
+      "record_path": "dataset/records/organizations/companies/cambridge-terahertz/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002069942-25-000004 | IS_PRIMARYISSUER_FLAG YES | CIK 0002069942 | ENTITYNAME Cambridge Terahertz, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 21-JUL-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 1 rows for CIK 0002069942 in 2018q1-2026q3 give DELAWARE, latest 2025-07-21"
+    },
+    {
+      "record_id": "code-metal",
+      "record_path": "dataset/records/organizations/companies/code-metal/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2026q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002001452-26-000002 | IS_PRIMARYISSUER_FLAG YES | CIK 0002001452 | ENTITYNAME Code Metal, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 13-JUL-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 6 rows for CIK 0002001452 in 2018q1-2026q3 give DELAWARE, latest 2026-07-13"
+    },
+    {
+      "record_id": "electrified-thermal-solutions",
+      "record_path": "dataset/records/organizations/companies/electrified-thermal-solutions/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001936497-25-000001 | IS_PRIMARYISSUER_FLAG YES | CIK 0001936497 | ENTITYNAME Electrified Thermal Solutions, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 13-FEB-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 2 rows for CIK 0001936497 in 2018q1-2026q3 give DELAWARE, latest 2025-02-13"
+    },
+    {
+      "record_id": "kytopen",
+      "record_path": "dataset/records/organizations/companies/kytopen/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0000929638-25-000827 | IS_PRIMARYISSUER_FLAG YES | CIK 0001777277 | ENTITYNAME Kytopen Corp. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 20-FEB-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 5 rows for CIK 0001777277 in 2018q1-2026q3 give DELAWARE, latest 2025-02-20"
+    },
+    {
+      "record_id": "magnendo",
+      "record_path": "dataset/records/organizations/companies/magnendo/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2026q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002026763-26-000003 | IS_PRIMARYISSUER_FLAG YES | CIK 0002026763 | ENTITYNAME Magnendo Corp. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 29-JUL-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 3 rows for CIK 0002026763 in 2018q1-2026q3 give DELAWARE, latest 2026-07-29"
+    },
+    {
+      "record_id": "nanopath",
+      "record_path": "dataset/records/organizations/companies/nanopath/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002054472-25-000002 | IS_PRIMARYISSUER_FLAG YES | CIK 0001940981 | ENTITYNAME Nanopath Inc | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 06-FEB-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 2 rows for CIK 0001940981 in 2018q1-2026q3 give DELAWARE, latest 2025-02-06"
+    },
+    {
+      "record_id": "pison-technology",
+      "record_path": "dataset/records/organizations/companies/pison-technology/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001772585-25-000001 | IS_PRIMARYISSUER_FLAG YES | CIK 0001772585 | ENTITYNAME Pison Technology, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 29-JAN-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 4 rows for CIK 0001772585 in 2018q1-2026q3 give DELAWARE, latest 2025-01-29"
+    },
+    {
+      "record_id": "realtime-robotics",
+      "record_path": "dataset/records/organizations/companies/realtime-robotics/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001771953-25-000002 | IS_PRIMARYISSUER_FLAG YES | CIK 0001771953 | ENTITYNAME Realtime Robotics, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 21-MAR-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 5 rows for CIK 0001771953 in 2018q1-2026q3 give DELAWARE, latest 2025-03-21"
+    },
+    {
+      "record_id": "sec-1373715",
+      "record_path": "dataset/records/organizations/companies/sec-1373715/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001373715-25-000301 | IS_PRIMARYISSUER_FLAG YES | CIK 0001373715 | ENTITYNAME ServiceNow, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 26-SEP-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 1 rows for CIK 0001373715 in 2018q1-2026q3 give DELAWARE, latest 2025-09-26"
+    },
+    {
+      "record_id": "sec-1640147",
+      "record_path": "dataset/records/organizations/companies/sec-1640147/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2026q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001640147-26-000001 | IS_PRIMARYISSUER_FLAG YES | CIK 0001640147 | ENTITYNAME Snowflake Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 17-FEB-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 7 rows for CIK 0001640147 in 2018q1-2026q3 give DELAWARE, latest 2026-02-17"
+    },
+    {
+      "record_id": "sec-50863",
+      "record_path": "dataset/records/organizations/companies/sec-50863/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0000950172-25-000078 | IS_PRIMARYISSUER_FLAG YES | CIK 0000050863 | ENTITYNAME INTEL CORP | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 25-MAR-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 2 rows for CIK 0000050863 in 2018q1-2026q3 give DELAWARE, latest 2025-03-25"
+    },
+    {
+      "record_id": "sec-883241",
+      "record_path": "dataset/records/organizations/companies/sec-883241/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q4_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001193125-25-310760 | IS_PRIMARYISSUER_FLAG YES | CIK 0000883241 | ENTITYNAME SYNOPSYS INC | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 08-DEC-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 1 rows for CIK 0000883241 in 2018q1-2026q3 give DELAWARE, latest 2025-12-08"
+    },
+    {
+      "record_id": "tutor-intelligence",
+      "record_path": "dataset/records/organizations/companies/tutor-intelligence/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q2_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001893758-25-000001 | IS_PRIMARYISSUER_FLAG YES | CIK 0001893758 | ENTITYNAME Tutor Intelligence, Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 14-MAY-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; all 6 rows for CIK 0001893758 in 2018q1-2026q3 give DELAWARE, latest 2025-05-14"
+    },
+    {
+      "record_id": "wibotic",
+      "record_path": "dataset/records/organizations/companies/wibotic/record.json",
+      "fields": [
+        "legal_jurisdiction"
+      ],
+      "locator": "2025q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001644020-25-000004 | IS_PRIMARYISSUER_FLAG YES | CIK 0001644020 | ENTITYNAME WiBotic Inc. | JURISDICTIONOFINC DELAWARE | ENTITYTYPE Corporation; FORMDSUBMISSION.tsv: FILING_DATE 21-AUG-2025 | SUBMISSIONTYPE D/A | TESTORLIVE LIVE; all 9 rows for CIK 0001644020 in 2018q1-2026q3 give DELAWARE, latest 2025-08-21"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "held_before_review": "review/batches/2026-12-18/25-company-legal-jurisdiction/held.json"
+}

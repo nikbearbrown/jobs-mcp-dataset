@@ -1,0 +1,649 @@
+{
+  "receipt": "22-lab-host-organization",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "7427480a44f723471dccfdcd2ea9bf05d3298b94",
+  "batch": "review/batches/2026-12-18/22-lab-host-organization",
+  "family": "lab",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "lab-site-harvard-blair-economics-lab-be-lab": {
+      "url": "https://www.pqblair.net/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-child-centered-ai-lab": {
+      "url": "https://childcenteredai.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-gaab-lab": {
+      "url": "https://www.gaablab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-mckinley-lab": {
+      "url": "https://www.mckinleylab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-segel-lab": {
+      "url": "https://www.segel.group/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-the-people-lab": {
+      "url": "https://www.peoplelab.hks.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-university-lee-research-group": {
+      "url": "https://joonholeegroup.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-university-park-research-group": {
+      "url": "https://hongkunparklab.com",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-university-thompson-lab": {
+      "url": "https://harvardforest.fas.harvard.edu/thompson-lab/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-university-woo-research-group": {
+      "url": "https://www.woolab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-allan-lab": {
+      "url": "https://madsen-allan-lab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-anthony-lab": {
+      "url": "https://rmanthonylab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-barrett-lab": {
+      "url": "https://barrettlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-borges-lab": {
+      "url": "https://borgeslab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-dettmer-lab": {
+      "url": "https://dettmerlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-drug-use-lab": {
+      "url": "https://druguselab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-edlow-lab": {
+      "url": "https://edlowlab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-eichler-lab": {
+      "url": "https://www.eichlerlab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-gazzaniga-lab": {
+      "url": "https://www.gazzanigalab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-genital-tract-biology-research-lab": {
+      "url": "https://fichorovalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-gopal-lab": {
+      "url": "https://gopal.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-haobo-li-lab": {
+      "url": "https://lilab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-hero-lab": {
+      "url": "https://herolab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-hyun-sik-yang-lab": {
+      "url": "https://yanglab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-image-guided-neurosurgery-laboratory": {
+      "url": "https://golbylab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-jia-lab": {
+      "url": "https://jialab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-laboratory-for-bio-micro-devices": {
+      "url": "https://jonaslab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-laboratory-for-neuroimaging-of-coma-and": {
+      "url": "https://www.comarecoverylab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-laboratory-for-surgical-and-metabolic-r": {
+      "url": "https://surgery.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-laidlaw-lab": {
+      "url": "https://laidlawlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-lee-lab": {
+      "url": "https://mol.bio/faculty/176",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-li-tdr-lab-guoping-li-phd": {
+      "url": "https://tdrlab.mgh.harvard.edu/research/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-mandinova-lab": {
+      "url": "https://mandinovalab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-mansour-lab": {
+      "url": "https://mansourlab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-oh-lab": {
+      "url": "https://www.ohlabs.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-orefice-lab": {
+      "url": "https://mol.bio/faculty/2680",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-psychiatry-neuroimaging-laboratory": {
+      "url": "https://pnl.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-rezende-lab": {
+      "url": "https://rezendelab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-sadreyev-lab": {
+      "url": "https://mol.bio/faculty/271",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-serrano-pozo-lab": {
+      "url": "https://www.serranopozolab.org/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-stern-lab": {
+      "url": "https://sternlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-clinical-neuroscience-laboratory-of": {
+      "url": "https://www.cnl-sd.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-dwyer-lab": {
+      "url": "https://dwyerlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-hollenhorst-laboratory": {
+      "url": "https://hollenhorst.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-laboratory-for-emotion-and-social-n": {
+      "url": "https://holtlab.wixsite.com/esnlab",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-vesela-kovacheva-lab": {
+      "url": "https://kovachevalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-villani-lab": {
+      "url": "https://villani.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text or media."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 0468907a5914311d…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 06e79742bae20b48…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 13847e2994bd495b…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 13f2fc908282853a…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 15b801dbca40ddaf…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 27fb18bd31edf9e4…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 29407b2dbe9594b3…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 38ab92c2ee51c3c2…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 3d13ca6570a7d99e…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 400a079b440e9cf0…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 42c2e96023f517c7…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 4a1aef371de3e41a…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 53c6674f6e16dfe2…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 53dbe1d83fb330b2…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 55b7510aa5e34564…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 5659464b3f502a9a…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 5d1346ccc6051e1f…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 5f252224b4acd306…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 63507fad203d125e…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 69125c662bda7229…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 6a18b130ff0e9aa7…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 7285c7dc495a0141…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 72c060240c44e074…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 7c888f5569cdc0b7…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 7ce659ef13882593…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 7f0e8ddf1d5b8ce1…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 8a00e8a06fb936f9…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 8d5f8d0c5d2ea8b1…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 940adb32a1539993…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 946e3ace0eac7323…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 96ae7f719defd3a7…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 9a9156977d7cdc9d…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 9e6a7fe3617c1c39…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 a661e71e9adf7912…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 ad8af6959b84b329…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 b0910beacb7d7c88…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 b2e91bb6aaaeaf61…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 b4edadb00218642a…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 b698ab26fdc53c35…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 bb143424033b6cb4…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 d3448e07edd04ab5…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 d3d9fe8b4f15ed6d…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 d992b01d8116715b…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 e1ba281e353d086c…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 e79a3cb3e0f3d2e0…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 ea9ebf0ff09d40fc…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 f69a31470f881372…)",
+    "Live page fetched 2026-12-18 (HTTP 200, sha256 fc33308f4c61a191…)"
+  ],
+  "review": "Independent reviewer refetched all 48 lab pages plus 32 corroborating pages from the same sites; 47 accepted, 1 conflict (Henske Lab: contact page gives an MGH Navy Yard address, so a single BWH host is not supported). Four locators replaced with reviewer-confirmed, shorter text. Host is an organizational relationship, not a legal-employer claim.",
+  "counts": {
+    "proposed": 48,
+    "accepted_and_applied": 47,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-bio-micro-devices/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Jonas Lab – Laboratory for Bio-Micro Devices at Brigham and Women's Hospital'; team page: PI 'Department of Radiology, Brigham & Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-laidlaw-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laidlaw-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Laidlaw Lab – Brigham and Women's Hospital'; footer: 'Brigham and Women's Hospital Department of Medicine, Division of Allergy and Clinical Immunology'"
+    },
+    {
+      "record_id": "mass-general-brigham-drug-use-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-drug-use-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Drug USE Lab – Brigham and Women's Hospital'; contact: 'Division of Allergy & Clinical Immunology, Hale Building for Transformative Medicine'"
+    },
+    {
+      "record_id": "mass-general-brigham-vesela-kovacheva-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-vesela-kovacheva-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Kovacheva Lab – Brigham and Women's Hospital'; header: '75 Francis St, L1, Boston, MA 02115'"
+    },
+    {
+      "record_id": "mass-general-brigham-image-guided-neurosurgery-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-image-guided-neurosurgery-laboratory/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Golby Lab – Brigham and Women's Hospital'; footer: 'GOLBY LAB Department of Neurosurgery Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-hollenhorst-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-hollenhorst-laboratory/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'The Hollenhorst Laboratory – Brigham and Women's Hospital'; header: 'Division of Hematology, Brigham and Women's Hospital, Harvard Medical School'"
+    },
+    {
+      "record_id": "mass-general-brigham-rezende-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rezende-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Rezende Lab – Brigham and Women's Hospital'; hero text: 'Rezende Laboratory at Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-hyun-sik-yang-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hyun-sik-yang-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'YANG LAB – Brigham and Women's Hospital'; home: clinic 'Hale Building for Transformative Medicine'; lab '65 Landsdowne Street, Cambridge'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-dwyer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-dwyer-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'The Dwyer Lab – Brigham and Women's Hospital'; PI: 'Associate Immunologist | Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-hero-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hero-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'HERO Lab – Brigham and Women's Hospital'; team: 'Department of Obstetrics and Gynecology | Brigham & Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-dettmer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-dettmer-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Dettmer Lab – Brigham and Women's Hospital'; PI block: 'Ann Romney Center for Neurologic Diseases, Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-gopal-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gopal-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Gopal Laboratory – Brigham and Women's Hospital'; address: 'Ann Romney Center for Neurologic Diseases, Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-surgical-and-metabolic-research",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-surgical-and-metabolic-research/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Laboratory for Surgical and Metabolic Research – Brigham and Women's Hospital – Harvard Medical School'; contact: 'Brigham and Women's Hospital – Thorn 1503'"
+    },
+    {
+      "record_id": "mass-general-brigham-jia-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-jia-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Jia Lab – Brigham and Women's Hospital'; contact: 'Urology Research Laboratory, Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-barrett-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-barrett-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Respiratory Immunology Lab – Brigham and Women's Hospital'; contact: 'Department of Medicine, BWH, Hale Building'"
+    },
+    {
+      "record_id": "mass-general-brigham-stern-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-stern-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Stern Laboratory – Brigham and Women's Hospital'; address: 'Hale Building for Transformative Medicine, Lab 10006'"
+    },
+    {
+      "record_id": "mass-general-brigham-genital-tract-biology-research-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-genital-tract-biology-research-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Laboratory of Genital Tract Biology – Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-psychiatry-neuroimaging-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-psychiatry-neuroimaging-laboratory/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "about: 'research laboratory within the Departments of Psychiatry and Radiology, Brigham and Women's Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-borges-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-borges-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Borges Lab at the Center for Transplantation Sciences of the Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'Our team at the Mass General Hospital Lab for NeuroImaging of Coma and Consciousness (NICC)'"
+    },
+    {
+      "record_id": "mass-general-brigham-oh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-oh-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Eugene Oh Lab | MGH Cancer Center'; text: 'Krantz Family Center for Cancer Research (KF-CCR) at Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-haobo-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-haobo-li-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Li Lab @ MGH – Haobo Li Lab at MGH and HMS'; contact: 'Edwards Research Building, Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-villani-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-villani-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Villani Lab at MGH'; contact: 'Charlestown Navy Yard Building 149'"
+    },
+    {
+      "record_id": "mass-general-brigham-mansour-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mansour-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Mansour Lab MGH – Investigating host-pathogen responses'; contact: 'Division of Infectious Disease, Jackson Building'"
+    },
+    {
+      "record_id": "mass-general-brigham-edlow-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-edlow-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'Edlow Lab is located in the heart of Boston at Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: '...broader context of the Innovation Center on Sex Differences in Medicine (ICON-X) at Massachusetts General Hospital'; contact: lab '149 13th St', admin 'Simches Research Center'"
+    },
+    {
+      "record_id": "mass-general-brigham-sadreyev-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-sadreyev-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact block: 'MGH Department of Molecular Biology, Simches Research Center, 185 Cambridge Street'"
+    },
+    {
+      "record_id": "mass-general-brigham-orefice-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-orefice-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact block: 'MGH Department of Molecular Biology, Simches Research Center, 185 Cambridge Street'"
+    },
+    {
+      "record_id": "mass-general-brigham-lee-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-lee-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact block: 'MGH Department of Molecular Biology, Simches Research Center, 185 Cambridge Street'"
+    },
+    {
+      "record_id": "mass-general-brigham-serrano-pozo-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-serrano-pozo-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'within the MassGeneral Institute for Neurodegenerative Disease (MIND) at Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-mandinova-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mandinova-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'We are located at the MGH Cutaneous Biology Research Center'"
+    },
+    {
+      "record_id": "mass-general-brigham-allan-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-allan-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'Our laboratory in the MGH Center for Transplantation Sciences (CTS)'"
+    },
+    {
+      "record_id": "mass-general-brigham-anthony-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-anthony-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Home - Anthony Lab at MGH/HMS'; contact: 'Center for Immunology and Inflammatory Diseases, Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-li-tdr-lab-guoping-li-phd",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-li-tdr-lab-guoping-li-phd/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Guoping Li Lab at MGH & HMS'; header: 'Guoping Li Laboratory MGH · Harvard Medical School'"
+    },
+    {
+      "record_id": "mass-general-brigham-eichler-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-eichler-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'The Eichler Lab is located in the Center for Genomic Medicine at Massachusetts General Hospital'"
+    },
+    {
+      "record_id": "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'located within the Athinoula A. Martinos Center ... campus of MGH'"
+    },
+    {
+      "record_id": "mass-general-brigham-gazzaniga-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gazzaniga-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'The Gazzaniga Lab is part of Massachusetts General Hospital's Molecular Pathology Unit'"
+    },
+    {
+      "record_id": "harvard-child-centered-ai-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-child-centered-ai-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'The Harvard Child-Centered AI Lab, housed at the Harvard Graduate School of Education'"
+    },
+    {
+      "record_id": "harvard-university-woo-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-woo-research-group/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'housed in the Conant Research Labs in the Department of Chemistry and Chemical Biology at Harvard University'"
+    },
+    {
+      "record_id": "harvard-blair-economics-lab-be-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-blair-economics-lab-be-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'an Economics research group based at Harvard University in the Graduate School of Education'"
+    },
+    {
+      "record_id": "harvard-the-people-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-the-people-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'The People Lab - Harvard Kennedy School'; contact: 'The People Lab, Harvard Kennedy School, 79 John F. Kennedy Street'"
+    },
+    {
+      "record_id": "harvard-gaab-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-gaab-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'Our lab at the Harvard Graduate School of Education'"
+    },
+    {
+      "record_id": "harvard-university-thompson-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-thompson-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Thompson Lab - Harvard Forest'; breadcrumb 'Harvard Forest / About / People'"
+    },
+    {
+      "record_id": "harvard-segel-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-segel-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "footer: 'Segel Lab, Department of Stem Cell and Regenerative Biology, Harvard University, Cambridge'"
+    },
+    {
+      "record_id": "harvard-university-park-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-park-research-group/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'Welcome to the Park Research Group at Harvard'; 'located at the Conant Laboratory, 12 Oxford Street'"
+    },
+    {
+      "record_id": "harvard-university-lee-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-lee-research-group/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "text: 'a theoretical and computational chemistry group at Harvard University'"
+    },
+    {
+      "record_id": "harvard-mckinley-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-mckinley-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "title: 'Research | McKinley Lab | Harvard University'; people: 'Assistant Professor, Harvard University'"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mass-general-brigham-henske-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-henske-lab/record.json",
+      "verdict": "conflict",
+      "reason": "Home-page title (the bwh.harvard.edu site tagline) names BWH, but the lab's own contact page gives the lab's address as the MGH Krantz Family Center for Cancer Research at the Navy Yard. Clinical appointments still go through BWH. The lab may have moved or be split across hospitals, so a single BWH host is not supported. Hold; resolve with the PI's current lab location or a typed multi-affiliation."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-child-centered-ai-lab": "page text: \"The Harvard Child‑Centered AI Lab, housed at the Harvard Graduate School of Education\"",
+    "mass-general-brigham-psychiatry-neuroimaging-laboratory": "page text: \"research laboratory within the Departments of Psychiatry and Radiology, Brigham and Women’s Hospital\"",
+    "mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain": "page text: \"Innovation Center on SeX Differences in Medicine (ICON-X) at Massachusetts General Hospital\"",
+    "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience": "page text: \"located within the Athinoula A. Martinos Center for Biomedical Imaging in the Charlestown Navy Yard campus of MGH\""
+  },
+  "held_before_review": "review/batches/2026-12-18/22-lab-host-organization/held.json"
+}

@@ -1,0 +1,38 @@
+{
+  "receipt": "76b-course-prerequisites-mit-6-1903",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5a1852696813cd666f5828c1cb442cd7eddd2a72",
+  "batch": "review/batches/2026-12-18/76b-course-prerequisites-mit-6-1903",
+  "family": "course",
+  "field": "facts.prerequisites",
+  "sources": {
+    "mit-subject-six": {
+      "url": "https://catalog.mit.edu/subjects/6/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Live catalog page fetched 2026-12-18 about 04:35 EST (HTTP 200; html sha256 c50bee9db780b663…); the page does not state its catalog edition"
+  ],
+  "review": "Catalog 'Prereq: 6.100A', a single subject. Reviewer accepted. The other MIT courses' prerequisites use and/or logic (6.1010, 6.1210, 6.1910) or name a non-course requirement (6.1200: Calculus I (GIR)), so they are not set; see the review queue.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-6-1903",
+      "record_path": "dataset/records/courses/mit-6-1903/record.json",
+      "fields": [
+        "facts.prerequisites"
+      ],
+      "locator": "Entry \"6.1903 Introduction to Low-level Programming in C and Assembly\": \"Prereq: 6.100A\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

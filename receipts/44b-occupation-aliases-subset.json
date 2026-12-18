@@ -1,0 +1,70 @@
+{
+  "receipt": "44b-occupation-aliases-subset",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "55fe52ac5701bb2f666ec692bf450d1dc779ee55",
+  "batch": "review/batches/2026-12-18/44b-occupation-aliases-subset",
+  "family": "occupation",
+  "field": "aliases",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 database, text files (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Re-proposal of the aliases the batch 44 reviewer marked fine inside 5 mixed lines (the misleading or duplicate alias in each line stays held). Same reviewer confirmed each line is exactly that subset, the Job Titles.txt row exists under the record's code, the field was still empty and no same-name role exists. Note: batch 30's held role 'nutritionist' must not be revived, as it would duplicate the Nutritionist alias.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 5,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "anthropologists-and-archeologists",
+      "record_path": "dataset/records/occupations/anthropologists-and-archeologists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-3091.00 | Anthropologist"
+    },
+    {
+      "record_id": "dietitians-and-nutritionists",
+      "record_path": "dataset/records/occupations/dietitians-and-nutritionists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-1031.00 | Nutritionist"
+    },
+    {
+      "record_id": "low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists",
+      "record_path": "dataset/records/occupations/low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-1122.01 | Low Vision Therapist"
+    },
+    {
+      "record_id": "hairdressers-hairstylists-and-cosmetologists",
+      "record_path": "dataset/records/occupations/hairdressers-hairstylists-and-cosmetologists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-5012.00 | Hairdresser"
+    },
+    {
+      "record_id": "plumbers-pipefitters-and-steamfitters",
+      "record_path": "dataset/records/occupations/plumbers-pipefitters-and-steamfitters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2152.00 | Plumber"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

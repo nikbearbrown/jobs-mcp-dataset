@@ -1,0 +1,79 @@
+{
+  "receipt": "43-lab-host-organization-pass3",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "442c3560f980cd8f13aa157b47ebf2b3e361429d",
+  "batch": "review/batches/2026-12-18/43-lab-host-organization-pass3",
+  "family": "lab",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "lab-page-mass-general-brigham-sen-lab": {
+      "url": "https://senlab.mgh.harvard.edu/contact/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-harvard-university-bellono-lab": {
+      "url": "https://www.bellonolab.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-medoff-lung-immunology-lab": {
+      "url": "https://medoff-lab.squarespace.com/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-surgical-imaging-and-mechatroni": {
+      "url": "https://simlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 35e8f72729d83f09…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 4e34174f451cb45e…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 df7832ff7ebc5c1a…)",
+    "Live page fetched 2026-12-18 (HTTP 200; text sha256 efd3c784c6af3763…)"
+  ],
+  "review": "Third pass from reviewer leads. Independent reviewer refetched all 4 cited pages (HTTP 200) plus 8 more pages; no joint host; 4 accepted. Bellono locator replaced with the full masthead the reviewer quoted. Host is an organizational relationship, not a legal-employer claim.",
+  "counts": {
+    "proposed": 4,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-general-brigham-sen-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-sen-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "contact: 'The Sen lab is located at the historic Navy Yard campus of MGH in the Charlestown neighborhood of Boston.' … 'MGH Center for Cancer Research' … 'CNY Building 149'"
+    },
+    {
+      "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'The Surgical Imaging and Mechatronics (SIM) Lab at Brigham and Women's Hospital and Harvard Medical School develops technology'; contact: 'Surgical Imaging and Mechatronics (SIM) Lab' … 'Brigham and Women's Hospital' … 'Radiology Building'"
+    },
+    {
+      "record_id": "mass-general-brigham-medoff-lung-immunology-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-medoff-lung-immunology-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home: 'The laboratory is affiliated with the Division of Pulmonary and Critical Care Medicine in the Department of Medicine at MGH'; contact: 'Medoff Lab Charlestown Navy Yard Building 149'"
+    },
+    {
+      "record_id": "harvard-university-bellono-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-bellono-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "home masthead: 'BELLONO LAB' … 'Molecular and Cellular Biology' … 'Harvard University' (the only occurrence on the page)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-university-bellono-lab": "site masthead on every page: \"BELLONO LAB\" / \"Molecular and Cellular Biology\" / \"Harvard University\""
+  },
+  "held_before_review": null
+}

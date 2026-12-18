@@ -1,0 +1,38 @@
+{
+  "receipt": "57c-research-institute-headquarters-cpdd",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "9e844ff72a97f954617a7afa5abb07b52b38bd08",
+  "batch": "review/batches/2026-12-18/57c-research-institute-headquarters-cpdd",
+  "family": "research_institute",
+  "field": "headquarters_area",
+  "sources": {
+    "org-page-umass-boston-cpdd-site": {
+      "url": "https://sites.google.com/umb.edu/cpdd/home",
+      "reuse": "Center name and main location city and state only; no street address, room, phone, email or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200)"
+  ],
+  "review": "Re-proposal of the batch 57 hold for umass-boston-cpdd, from a lead the batch 68 reviewer found. The batch 57 reviewer refetched the center's new site (HTTP 200) and confirmed that its footer holds the center's own 'Loc:' contact block ending 'Boston, MA 02125', not a site-wide template, and that the field was empty. Building, room, street, phone and email are not copied.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "umass-boston-cpdd",
+      "record_path": "dataset/records/organizations/research-institutes/umass-boston-cpdd/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "center site footer contact block beginning \"Loc:\" [building and room omitted] \"Department of Conflict Resolution, Human Security and Global Governance, UMass Boston.\" [street omitted] \"Boston, MA 02125\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

@@ -1,0 +1,572 @@
+[
+ {
+  "record_id": "legislators",
+  "code": "11-1031.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "treasurers-and-controllers",
+  "code": "11-3031.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "geothermal-production-managers",
+  "code": "11-3051.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "biofuels-production-managers",
+  "code": "11-3051.03",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "hydroelectric-production-managers",
+  "code": "11-3051.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "water-resource-specialists",
+  "code": "11-9121.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "fitness-and-wellness-coordinators",
+  "code": "11-9179.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "spa-managers",
+  "code": "11-9179.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "wind-energy-operations-managers",
+  "code": "11-9199.09",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "buyers-and-purchasing-agents-farm-products",
+  "code": "13-1021.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "wholesale-and-retail-buyers-except-farm-products",
+  "code": "13-1022.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "government-property-inspectors-and-investigators",
+  "code": "13-1041.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "coroners",
+  "code": "13-1041.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "customs-brokers",
+  "code": "13-1041.08",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "search-marketing-strategists",
+  "code": "13-1161.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "business-continuity-planners",
+  "code": "13-1199.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "online-merchants",
+  "code": "13-1199.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "appraisers-of-personal-and-business-property",
+  "code": "13-2022.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "fraud-examiners-investigators-and-analysts",
+  "code": "13-2099.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "telecommunications-engineering-specialists",
+  "code": "15-1241.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "geographic-information-systems-technologists-and-technicians",
+  "code": "15-1299.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "penetration-testers",
+  "code": "15-1299.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "information-security-engineers",
+  "code": "15-1299.05",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "digital-forensics-analysts",
+  "code": "15-1299.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "blockchain-engineers",
+  "code": "15-1299.07",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "computer-systems-engineers-architects",
+  "code": "15-1299.08",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "information-technology-project-managers",
+  "code": "15-1299.09",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "human-factors-engineers-and-ergonomists",
+  "code": "17-2112.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "energy-engineers-except-wind-and-solar",
+  "code": "17-2199.03",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "microsystems-engineers",
+  "code": "17-2199.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "robotics-engineers",
+  "code": "17-2199.08",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "robotics-technicians",
+  "code": "17-3024.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "nanotechnology-engineering-technologists-and-technicians",
+  "code": "17-3026.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "automotive-engineering-technicians",
+  "code": "17-3027.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "photonics-technicians",
+  "code": "17-3029.08",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "bioinformatics-scientists",
+  "code": "19-1029.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "molecular-and-cellular-biologists",
+  "code": "19-1029.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "geneticists",
+  "code": "19-1029.03",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "park-naturalists",
+  "code": "19-1031.03",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "environmental-restoration-planners",
+  "code": "19-2041.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "environmental-economists",
+  "code": "19-3011.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "precision-agriculture-technicians",
+  "code": "19-4012.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "nuclear-monitoring-technicians",
+  "code": "19-4051.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "quality-control-analysts",
+  "code": "19-4099.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "substance-abuse-and-behavioral-disorder-counselors",
+  "code": "21-1011.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "special-education-teachers-kindergarten",
+  "code": "25-2055.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "adapted-physical-education-specialists",
+  "code": "25-2059.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education",
+  "code": "25-9042.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "teaching-assistants-special-education",
+  "code": "25-9043.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "teaching-assistants-all-other",
+  "code": "25-9049.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "talent-directors",
+  "code": "27-2012.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "poets-lyricists-and-creative-writers",
+  "code": "27-3043.05",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "anesthesiologist-assistants",
+  "code": "29-1071.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "art-therapists",
+  "code": "29-1129.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "critical-care-nurses",
+  "code": "29-1141.03",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "hospitalists",
+  "code": "29-1229.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "sports-medicine-physicians",
+  "code": "29-1229.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "orthoptists",
+  "code": "29-1299.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "medical-and-clinical-laboratory-technologists",
+  "code": "29-2011.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "cytogenetic-technologists",
+  "code": "29-2011.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "cytotechnologists",
+  "code": "29-2011.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "histotechnologists",
+  "code": "29-2011.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "medical-and-clinical-laboratory-technicians",
+  "code": "29-2012.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "histology-technicians",
+  "code": "29-2012.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "neurodiagnostic-technologists",
+  "code": "29-2099.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "ophthalmic-medical-technologists",
+  "code": "29-2099.05",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "patient-representatives",
+  "code": "29-2099.08",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "midwives",
+  "code": "29-9099.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "home-health-aides",
+  "code": "31-1121.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "personal-care-aides",
+  "code": "31-1122.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "speech-language-pathology-assistants",
+  "code": "31-9099.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "police-identification-and-records-officers",
+  "code": "33-3021.02",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "customs-and-border-protection-officers",
+  "code": "33-3051.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "baristas",
+  "code": "35-3023.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "tour-guides-and-escorts",
+  "code": "39-7011.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "travel-guides",
+  "code": "39-7012.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "solar-sales-representatives-and-assessors",
+  "code": "41-4011.07",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "freight-forwarders",
+  "code": "43-5011.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "solar-thermal-installers-and-technicians",
+  "code": "47-2152.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "energy-auditors",
+  "code": "47-4011.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "construction-and-related-workers-all-other",
+  "code": "47-4099.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "electrical-and-electronic-equipment-assemblers",
+  "code": "51-2022.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "electromechanical-equipment-assemblers",
+  "code": "51-2023.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "assemblers-and-fabricators-all-other",
+  "code": "51-2099.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "biomass-plant-technicians",
+  "code": "51-8013.03",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "hydroelectric-plant-technicians",
+  "code": "51-8013.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "gem-and-diamond-workers",
+  "code": "51-9071.06",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "glass-blowers-molders-benders-and-finishers",
+  "code": "51-9195.04",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "potters-manufacturing",
+  "code": "51-9195.05",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "first-line-supervisors-of-helpers-laborers-and-material-movers-hand",
+  "code": "53-1042.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "recycling-coordinators",
+  "code": "53-1042.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "first-line-supervisors-of-material-moving-machine-and-vehicle-operators",
+  "code": "53-1043.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "first-line-supervisors-of-passenger-attendants",
+  "code": "53-1044.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "first-line-supervisors-of-transportation-workers-all-other",
+  "code": "53-1049.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "aviation-inspectors",
+  "code": "53-6051.01",
+  "reason": "O*NET-specific code; BLS assigns at SOC level and a parent value is not inherited"
+ },
+ {
+  "record_id": "air-crew-officers",
+  "code": "55-1011.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "aircraft-launch-and-recovery-officers",
+  "code": "55-1012.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "armored-assault-vehicle-officers",
+  "code": "55-1013.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "artillery-and-missile-officers",
+  "code": "55-1014.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "command-and-control-center-officers",
+  "code": "55-1015.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "infantry-officers",
+  "code": "55-1016.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "special-forces-officers",
+  "code": "55-1017.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "military-officer-special-and-tactical-operations-leaders-all-other",
+  "code": "55-1019.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "first-line-supervisors-of-air-crew-members",
+  "code": "55-2011.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "first-line-supervisors-of-weapons-specialists-crew-members",
+  "code": "55-2012.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "first-line-supervisors-of-all-other-tactical-operations-specialists",
+  "code": "55-2013.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "air-crew-members",
+  "code": "55-3011.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "aircraft-launch-and-recovery-specialists",
+  "code": "55-3012.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "armored-assault-vehicle-crew-members",
+  "code": "55-3013.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "artillery-and-missile-crew-members",
+  "code": "55-3014.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "command-and-control-center-specialists",
+  "code": "55-3015.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "infantry",
+  "code": "55-3016.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "special-forces",
+  "code": "55-3018.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ },
+ {
+  "record_id": "military-enlisted-tactical-operations-and-air-weapons-specialists-and-crew-members-all-other",
+  "code": "55-3019.00",
+  "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
+ }
+]

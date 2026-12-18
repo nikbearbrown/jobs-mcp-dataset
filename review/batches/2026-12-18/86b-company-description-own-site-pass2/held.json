@@ -1,0 +1,38 @@
+[
+  {
+    "record_id": "algorized",
+    "reason": "Marketing only: the tag is metaphor ('nervous system for Physical AI') plus a latency claim, with no plain statement of the product."
+  },
+  {
+    "record_id": "rstream",
+    "reason": "Marketing only: the tag offers 'smart solutions' for waste and recycling programs without saying what the company makes; only the page title names waste sorting."
+  },
+  {
+    "record_id": "phagepro",
+    "reason": "Not a description of the business: the tag describes the team's commitments, not what the company makes or does."
+  },
+  {
+    "record_id": "cor-platform",
+    "reason": "Too thin: og:description is only a four-word phrase (a remote robotics learning community), and there is no name=\"description\"."
+  },
+  {
+    "record_id": "dawn-industries",
+    "reason": "Slogan only: a one-line claim about making robots easy to deploy in factories, with no product named."
+  },
+  {
+    "record_id": "robigo",
+    "reason": "Slogan only: a five-word tagline about programming biology to grow better food."
+  },
+  {
+    "record_id": "cerulion",
+    "reason": "Not a self-description: the tag is a usage example (running one inspection app on two robots and replaying failures), not what the company is."
+  },
+  {
+    "record_id": "palmr",
+    "reason": "Marketing only: the tag says 'physical AI for everyone' and gives a price comparison and an event booth, with no plain statement of the product."
+  },
+  {
+    "record_id": "kinetic-blocks",
+    "reason": "Not a self-description: the tag is agent-name wordplay and a call to request access; only the page title names a marketplace for robot training data."
+  }
+]

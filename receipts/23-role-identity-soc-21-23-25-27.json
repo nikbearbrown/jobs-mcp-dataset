@@ -1,0 +1,2090 @@
+{
+  "receipt": "23-role-identity-soc-21-23-25-27",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "7427480a44f723471dccfdcd2ea9bf05d3298b94",
+  "batch": "review/batches/2026-12-18/23-role-identity-soc-21-23-25-27",
+  "family": "role",
+  "field": "relations",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 text database (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer reopened O*NET 31.0 (sha256 6883548a…) and checked every row, code, variant under other codes, collisions and placement meaning: 201 accepted (66 with flags), 9 conflict, 3 duplicate. Applier held 6 flagged placements that would mislead a job seeker. Base commit moved to 0e88b6d during review; reviewer re-ran all checks against it.",
+  "counts": {
+    "proposed": 213,
+    "accepted_and_applied": 195,
+    "held_by_reviewer": 12,
+    "held_by_applier": 6
+  },
+  "applied": [
+    {
+      "record_id": "sa-counselor",
+      "record_path": "dataset/records/occupations/substance-abuse-and-behavioral-disorder-counselors/roles/sa-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1011.00 | SA Counselor (Substance Abuse Counselor)"
+    },
+    {
+      "record_id": "academic-advisor",
+      "record_path": "dataset/records/occupations/educational-guidance-and-career-counselors-and-advisors/roles/academic-advisor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1012.00 | Academic Advisor"
+    },
+    {
+      "record_id": "career-counselor",
+      "record_path": "dataset/records/occupations/educational-guidance-and-career-counselors-and-advisors/roles/career-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1012.00 | Career Counselor"
+    },
+    {
+      "record_id": "guidance-counselor",
+      "record_path": "dataset/records/occupations/educational-guidance-and-career-counselors-and-advisors/roles/guidance-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1012.00 | Guidance Counselor"
+    },
+    {
+      "record_id": "school-counselor",
+      "record_path": "dataset/records/occupations/educational-guidance-and-career-counselors-and-advisors/roles/school-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1012.00 | School Counselor"
+    },
+    {
+      "record_id": "family-therapist",
+      "record_path": "dataset/records/occupations/marriage-and-family-therapists/roles/family-therapist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1013.00 | Family Therapist"
+    },
+    {
+      "record_id": "marriage-and-family-counselor",
+      "record_path": "dataset/records/occupations/marriage-and-family-therapists/roles/marriage-and-family-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1013.00 | Marriage and Family Counselor"
+    },
+    {
+      "record_id": "vocational-placement-specialist",
+      "record_path": "dataset/records/occupations/rehabilitation-counselors/roles/vocational-placement-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1015.00 | Vocational Placement Specialist"
+    },
+    {
+      "record_id": "family-protection-specialist",
+      "record_path": "dataset/records/occupations/child-family-and-school-social-workers/roles/family-protection-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1021.00 | Family Protection Specialist"
+    },
+    {
+      "record_id": "family-service-worker",
+      "record_path": "dataset/records/occupations/child-family-and-school-social-workers/roles/family-service-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1021.00 | Family Service Worker"
+    },
+    {
+      "record_id": "school-social-worker",
+      "record_path": "dataset/records/occupations/child-family-and-school-social-workers/roles/school-social-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1021.00 | School Social Worker"
+    },
+    {
+      "record_id": "hospice-social-worker",
+      "record_path": "dataset/records/occupations/healthcare-social-workers/roles/hospice-social-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1022.00 | Hospice Social Worker"
+    },
+    {
+      "record_id": "health-educator",
+      "record_path": "dataset/records/occupations/health-education-specialists/roles/health-educator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1091.00 | Health Educator"
+    },
+    {
+      "record_id": "public-health-educator",
+      "record_path": "dataset/records/occupations/health-education-specialists/roles/public-health-educator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1091.00 | Public Health Educator"
+    },
+    {
+      "record_id": "juvenile-probation-officer",
+      "record_path": "dataset/records/occupations/probation-officers-and-correctional-treatment-specialists/roles/juvenile-probation-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1092.00 | Juvenile Probation Officer"
+    },
+    {
+      "record_id": "parole-officer",
+      "record_path": "dataset/records/occupations/probation-officers-and-correctional-treatment-specialists/roles/parole-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1092.00 | Parole Officer (PO)"
+    },
+    {
+      "record_id": "probation-officer",
+      "record_path": "dataset/records/occupations/probation-officers-and-correctional-treatment-specialists/roles/probation-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1092.00 | Probation Officer"
+    },
+    {
+      "record_id": "social-work-associate",
+      "record_path": "dataset/records/occupations/social-and-human-service-assistants/roles/social-work-associate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1093.00 | Social Work Associate"
+    },
+    {
+      "record_id": "social-worker-assistant",
+      "record_path": "dataset/records/occupations/social-and-human-service-assistants/roles/social-worker-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1093.00 | Social Worker Assistant"
+    },
+    {
+      "record_id": "community-health-outreach-worker",
+      "record_path": "dataset/records/occupations/community-health-workers/roles/community-health-outreach-worker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1094.00 | Community Health Outreach Worker"
+    },
+    {
+      "record_id": "community-health-promoter",
+      "record_path": "dataset/records/occupations/community-health-workers/roles/community-health-promoter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1094.00 | Community Health Promoter"
+    },
+    {
+      "record_id": "community-nutrition-educator",
+      "record_path": "dataset/records/occupations/community-health-workers/roles/community-nutrition-educator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-1094.00 | Community Nutrition Educator"
+    },
+    {
+      "record_id": "children-s-ministries-director",
+      "record_path": "dataset/records/occupations/directors-religious-activities-and-education/roles/children-s-ministries-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-2021.00 | Children's Ministries Director"
+    },
+    {
+      "record_id": "christian-education-director",
+      "record_path": "dataset/records/occupations/directors-religious-activities-and-education/roles/christian-education-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-2021.00 | Christian Education Director"
+    },
+    {
+      "record_id": "religious-education-director",
+      "record_path": "dataset/records/occupations/directors-religious-activities-and-education/roles/religious-education-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 21-2021.00 | Religious Education Director"
+    },
+    {
+      "record_id": "judicial-assistant",
+      "record_path": "dataset/records/occupations/judicial-law-clerks/roles/judicial-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1012.00 | Judicial Assistant"
+    },
+    {
+      "record_id": "administrative-hearings-officer",
+      "record_path": "dataset/records/occupations/administrative-law-judges-adjudicators-and-hearing-officers/roles/administrative-hearings-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1021.00 | Administrative Hearings Officer"
+    },
+    {
+      "record_id": "administrative-judge",
+      "record_path": "dataset/records/occupations/administrative-law-judges-adjudicators-and-hearing-officers/roles/administrative-judge/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1021.00 | Administrative Judge"
+    },
+    {
+      "record_id": "hearings-officer",
+      "record_path": "dataset/records/occupations/administrative-law-judges-adjudicators-and-hearing-officers/roles/hearings-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1021.00 | Hearings Officer"
+    },
+    {
+      "record_id": "alternative-dispute-resolution-coordinator",
+      "record_path": "dataset/records/occupations/arbitrators-mediators-and-conciliators/roles/alternative-dispute-resolution-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1022.00 | Alternative Dispute Resolution Coordinator (ADR Coordinator)"
+    },
+    {
+      "record_id": "labor-arbitrator",
+      "record_path": "dataset/records/occupations/arbitrators-mediators-and-conciliators/roles/labor-arbitrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1022.00 | Labor Arbitrator"
+    },
+    {
+      "record_id": "district-court-judge",
+      "record_path": "dataset/records/occupations/judges-magistrate-judges-and-magistrates/roles/district-court-judge/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1023.00 | District Court Judge"
+    },
+    {
+      "record_id": "magistrate",
+      "record_path": "dataset/records/occupations/judges-magistrate-judges-and-magistrates/roles/magistrate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1023.00 | Magistrate"
+    },
+    {
+      "record_id": "superior-court-judge",
+      "record_path": "dataset/records/occupations/judges-magistrate-judges-and-magistrates/roles/superior-court-judge/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-1023.00 | Superior Court Judge"
+    },
+    {
+      "record_id": "legal-assistant",
+      "record_path": "dataset/records/occupations/paralegals-and-legal-assistants/roles/legal-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-2011.00 | Legal Assistant"
+    },
+    {
+      "record_id": "paralegal",
+      "record_path": "dataset/records/occupations/paralegals-and-legal-assistants/roles/paralegal/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-2011.00 | Paralegal"
+    },
+    {
+      "record_id": "paralegal-specialist",
+      "record_path": "dataset/records/occupations/paralegals-and-legal-assistants/roles/paralegal-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-2011.00 | Paralegal Specialist"
+    },
+    {
+      "record_id": "title-abstractor",
+      "record_path": "dataset/records/occupations/title-examiners-abstractors-and-searchers/roles/title-abstractor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-2093.00 | Title Abstractor"
+    },
+    {
+      "record_id": "title-officer",
+      "record_path": "dataset/records/occupations/title-examiners-abstractors-and-searchers/roles/title-officer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-2093.00 | Title Officer"
+    },
+    {
+      "record_id": "title-searcher",
+      "record_path": "dataset/records/occupations/title-examiners-abstractors-and-searchers/roles/title-searcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 23-2093.00 | Title Searcher"
+    },
+    {
+      "record_id": "business-instructor",
+      "record_path": "dataset/records/occupations/business-teachers-postsecondary/roles/business-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1011.00 | Business Instructor"
+    },
+    {
+      "record_id": "business-professor",
+      "record_path": "dataset/records/occupations/business-teachers-postsecondary/roles/business-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1011.00 | Business Professor"
+    },
+    {
+      "record_id": "computer-information-systems-instructor",
+      "record_path": "dataset/records/occupations/computer-science-teachers-postsecondary/roles/computer-information-systems-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1021.00 | Computer Information Systems Instructor (CIS Instructor)"
+    },
+    {
+      "record_id": "computer-science-professor",
+      "record_path": "dataset/records/occupations/computer-science-teachers-postsecondary/roles/computer-science-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1021.00 | Computer Science Professor"
+    },
+    {
+      "record_id": "mathematics-professor",
+      "record_path": "dataset/records/occupations/mathematical-science-teachers-postsecondary/roles/mathematics-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1022.00 | Mathematics Professor"
+    },
+    {
+      "record_id": "architecture-professor",
+      "record_path": "dataset/records/occupations/architecture-teachers-postsecondary/roles/architecture-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1031.00 | Architecture Professor"
+    },
+    {
+      "record_id": "agriculture-professor",
+      "record_path": "dataset/records/occupations/agricultural-sciences-teachers-postsecondary/roles/agriculture-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1041.00 | Agriculture Professor"
+    },
+    {
+      "record_id": "biology-instructor",
+      "record_path": "dataset/records/occupations/biological-science-teachers-postsecondary/roles/biology-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1042.00 | Biology Instructor"
+    },
+    {
+      "record_id": "biology-professor",
+      "record_path": "dataset/records/occupations/biological-science-teachers-postsecondary/roles/biology-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1042.00 | Biology Professor"
+    },
+    {
+      "record_id": "forestry-professor",
+      "record_path": "dataset/records/occupations/forestry-and-conservation-science-teachers-postsecondary/roles/forestry-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1043.00 | Forestry Professor"
+    },
+    {
+      "record_id": "geology-professor",
+      "record_path": "dataset/records/occupations/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary/roles/geology-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1051.00 | Geology Professor"
+    },
+    {
+      "record_id": "chemistry-instructor",
+      "record_path": "dataset/records/occupations/chemistry-teachers-postsecondary/roles/chemistry-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1052.00 | Chemistry Instructor"
+    },
+    {
+      "record_id": "chemistry-professor",
+      "record_path": "dataset/records/occupations/chemistry-teachers-postsecondary/roles/chemistry-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1052.00 | Chemistry Professor"
+    },
+    {
+      "record_id": "environmental-sciences-professor",
+      "record_path": "dataset/records/occupations/environmental-science-teachers-postsecondary/roles/environmental-sciences-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1053.00 | Environmental Sciences Professor"
+    },
+    {
+      "record_id": "physics-professor",
+      "record_path": "dataset/records/occupations/physics-teachers-postsecondary/roles/physics-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1054.00 | Physics Professor"
+    },
+    {
+      "record_id": "anthropology-lecturer",
+      "record_path": "dataset/records/occupations/anthropology-and-archeology-teachers-postsecondary/roles/anthropology-lecturer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1061.00 | Anthropology Lecturer"
+    },
+    {
+      "record_id": "anthropology-professor",
+      "record_path": "dataset/records/occupations/anthropology-and-archeology-teachers-postsecondary/roles/anthropology-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1061.00 | Anthropology Professor"
+    },
+    {
+      "record_id": "archaeology-professor",
+      "record_path": "dataset/records/occupations/anthropology-and-archeology-teachers-postsecondary/roles/archaeology-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1061.00 | Archaeology Professor"
+    },
+    {
+      "record_id": "women-s-studies-professor",
+      "record_path": "dataset/records/occupations/area-ethnic-and-cultural-studies-teachers-postsecondary/roles/women-s-studies-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1062.00 | Women's Studies Professor"
+    },
+    {
+      "record_id": "economics-instructor",
+      "record_path": "dataset/records/occupations/economics-teachers-postsecondary/roles/economics-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1063.00 | Economics Instructor"
+    },
+    {
+      "record_id": "economics-professor",
+      "record_path": "dataset/records/occupations/economics-teachers-postsecondary/roles/economics-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1063.00 | Economics Professor"
+    },
+    {
+      "record_id": "geography-instructor",
+      "record_path": "dataset/records/occupations/geography-teachers-postsecondary/roles/geography-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1064.00 | Geography Instructor"
+    },
+    {
+      "record_id": "geography-professor",
+      "record_path": "dataset/records/occupations/geography-teachers-postsecondary/roles/geography-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1064.00 | Geography Professor"
+    },
+    {
+      "record_id": "political-science-instructor",
+      "record_path": "dataset/records/occupations/political-science-teachers-postsecondary/roles/political-science-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1065.00 | Political Science Instructor"
+    },
+    {
+      "record_id": "political-science-professor",
+      "record_path": "dataset/records/occupations/political-science-teachers-postsecondary/roles/political-science-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1065.00 | Political Science Professor"
+    },
+    {
+      "record_id": "psychology-instructor",
+      "record_path": "dataset/records/occupations/psychology-teachers-postsecondary/roles/psychology-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1066.00 | Psychology Instructor"
+    },
+    {
+      "record_id": "psychology-professor",
+      "record_path": "dataset/records/occupations/psychology-teachers-postsecondary/roles/psychology-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1066.00 | Psychology Professor"
+    },
+    {
+      "record_id": "sociology-instructor",
+      "record_path": "dataset/records/occupations/sociology-teachers-postsecondary/roles/sociology-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1067.00 | Sociology Instructor"
+    },
+    {
+      "record_id": "sociology-professor",
+      "record_path": "dataset/records/occupations/sociology-teachers-postsecondary/roles/sociology-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1067.00 | Sociology Professor"
+    },
+    {
+      "record_id": "nursing-instructor",
+      "record_path": "dataset/records/occupations/nursing-instructors-and-teachers-postsecondary/roles/nursing-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1072.00 | Nursing Instructor"
+    },
+    {
+      "record_id": "nursing-professor",
+      "record_path": "dataset/records/occupations/nursing-instructors-and-teachers-postsecondary/roles/nursing-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1072.00 | Nursing Professor"
+    },
+    {
+      "record_id": "education-professor",
+      "record_path": "dataset/records/occupations/education-teachers-postsecondary/roles/education-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1081.00 | Education Professor"
+    },
+    {
+      "record_id": "library-science-professor",
+      "record_path": "dataset/records/occupations/library-science-teachers-postsecondary/roles/library-science-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1082.00 | Library Science Professor"
+    },
+    {
+      "record_id": "criminal-justice-professor",
+      "record_path": "dataset/records/occupations/criminal-justice-and-law-enforcement-teachers-postsecondary/roles/criminal-justice-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1111.00 | Criminal Justice Professor"
+    },
+    {
+      "record_id": "clinical-law-professor",
+      "record_path": "dataset/records/occupations/law-teachers-postsecondary/roles/clinical-law-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1112.00 | Clinical Law Professor"
+    },
+    {
+      "record_id": "law-professor",
+      "record_path": "dataset/records/occupations/law-teachers-postsecondary/roles/law-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1112.00 | Law Professor"
+    },
+    {
+      "record_id": "legal-studies-professor",
+      "record_path": "dataset/records/occupations/law-teachers-postsecondary/roles/legal-studies-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1112.00 | Legal Studies Professor"
+    },
+    {
+      "record_id": "legal-writing-professor",
+      "record_path": "dataset/records/occupations/law-teachers-postsecondary/roles/legal-writing-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1112.00 | Legal Writing Professor"
+    },
+    {
+      "record_id": "social-work-professor",
+      "record_path": "dataset/records/occupations/social-work-teachers-postsecondary/roles/social-work-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1113.00 | Social Work Professor"
+    },
+    {
+      "record_id": "art-professor",
+      "record_path": "dataset/records/occupations/art-drama-and-music-teachers-postsecondary/roles/art-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1121.00 | Art Professor"
+    },
+    {
+      "record_id": "music-professor",
+      "record_path": "dataset/records/occupations/art-drama-and-music-teachers-postsecondary/roles/music-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1121.00 | Music Professor"
+    },
+    {
+      "record_id": "theater-professor",
+      "record_path": "dataset/records/occupations/art-drama-and-music-teachers-postsecondary/roles/theater-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1121.00 | Theater Professor"
+    },
+    {
+      "record_id": "communication-instructor",
+      "record_path": "dataset/records/occupations/communications-teachers-postsecondary/roles/communication-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1122.00 | Communication Instructor"
+    },
+    {
+      "record_id": "communication-professor",
+      "record_path": "dataset/records/occupations/communications-teachers-postsecondary/roles/communication-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1122.00 | Communication Professor"
+    },
+    {
+      "record_id": "journalism-professor",
+      "record_path": "dataset/records/occupations/communications-teachers-postsecondary/roles/journalism-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1122.00 | Journalism Professor"
+    },
+    {
+      "record_id": "speech-professor",
+      "record_path": "dataset/records/occupations/communications-teachers-postsecondary/roles/speech-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1122.00 | Speech Professor"
+    },
+    {
+      "record_id": "english-professor",
+      "record_path": "dataset/records/occupations/english-language-and-literature-teachers-postsecondary/roles/english-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1123.00 | English Professor"
+    },
+    {
+      "record_id": "french-professor",
+      "record_path": "dataset/records/occupations/foreign-language-and-literature-teachers-postsecondary/roles/french-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1124.00 | French Professor"
+    },
+    {
+      "record_id": "spanish-instructor",
+      "record_path": "dataset/records/occupations/foreign-language-and-literature-teachers-postsecondary/roles/spanish-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1124.00 | Spanish Instructor"
+    },
+    {
+      "record_id": "spanish-professor",
+      "record_path": "dataset/records/occupations/foreign-language-and-literature-teachers-postsecondary/roles/spanish-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1124.00 | Spanish Professor"
+    },
+    {
+      "record_id": "history-instructor",
+      "record_path": "dataset/records/occupations/history-teachers-postsecondary/roles/history-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1125.00 | History Instructor"
+    },
+    {
+      "record_id": "history-professor",
+      "record_path": "dataset/records/occupations/history-teachers-postsecondary/roles/history-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1125.00 | History Professor"
+    },
+    {
+      "record_id": "philosophy-professor",
+      "record_path": "dataset/records/occupations/philosophy-and-religion-teachers-postsecondary/roles/philosophy-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1126.00 | Philosophy Professor"
+    },
+    {
+      "record_id": "religion-professor",
+      "record_path": "dataset/records/occupations/philosophy-and-religion-teachers-postsecondary/roles/religion-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1126.00 | Religion Professor"
+    },
+    {
+      "record_id": "health-and-physical-education-professor",
+      "record_path": "dataset/records/occupations/recreation-and-fitness-studies-teachers-postsecondary/roles/health-and-physical-education-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1193.00 | Health and Physical Education Professor (HPE Professor)"
+    },
+    {
+      "record_id": "physical-education-professor",
+      "record_path": "dataset/records/occupations/recreation-and-fitness-studies-teachers-postsecondary/roles/physical-education-professor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1193.00 | Physical Education Professor (PE Professor)"
+    },
+    {
+      "record_id": "hvac-r-instructor",
+      "record_path": "dataset/records/occupations/career-technical-education-teachers-postsecondary/roles/hvac-r-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-1194.00 | HVAC-R Instructor (Heating, Ventilation, Air Conditioning, And Refrigeration Instructor)"
+    },
+    {
+      "record_id": "montessori-preschool-teacher",
+      "record_path": "dataset/records/occupations/preschool-teachers-except-special-education/roles/montessori-preschool-teacher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-2011.00 | Montessori Preschool Teacher"
+    },
+    {
+      "record_id": "pre-kindergarten-teacher",
+      "record_path": "dataset/records/occupations/preschool-teachers-except-special-education/roles/pre-kindergarten-teacher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-2011.00 | Pre-Kindergarten Teacher (Pre-K Teacher)"
+    },
+    {
+      "record_id": "bilingual-kindergarten-teacher",
+      "record_path": "dataset/records/occupations/kindergarten-teachers-except-special-education/roles/bilingual-kindergarten-teacher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-2012.00 | Bilingual Kindergarten Teacher"
+    },
+    {
+      "record_id": "hs-sped-teacher",
+      "record_path": "dataset/records/occupations/special-education-teachers-secondary-school/roles/hs-sped-teacher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-2058.00 | HS SPED Teacher (High School Special Education Teacher)"
+    },
+    {
+      "record_id": "ape-consultant",
+      "record_path": "dataset/records/occupations/adapted-physical-education-specialists/roles/ape-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-2059.01 | APE Consultant (Adapted Physical Education Consultant)"
+    },
+    {
+      "record_id": "ged-instructor",
+      "record_path": "dataset/records/occupations/adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors/roles/ged-instructor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-3011.00 | GED Instructor (General Educational Development Instructor)"
+    },
+    {
+      "record_id": "building-sub",
+      "record_path": "dataset/records/occupations/substitute-teachers-short-term/roles/building-sub/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-3031.00 | Building Sub (Building Substitute)"
+    },
+    {
+      "record_id": "academic-coach",
+      "record_path": "dataset/records/occupations/tutors/roles/academic-coach/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-3041.00 | Academic Coach"
+    },
+    {
+      "record_id": "state-archivist",
+      "record_path": "dataset/records/occupations/archivists/roles/state-archivist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4011.00 | State Archivist"
+    },
+    {
+      "record_id": "collections-curator",
+      "record_path": "dataset/records/occupations/curators/roles/collections-curator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4012.00 | Collections Curator"
+    },
+    {
+      "record_id": "museum-curator",
+      "record_path": "dataset/records/occupations/curators/roles/museum-curator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4012.00 | Museum Curator"
+    },
+    {
+      "record_id": "conservator",
+      "record_path": "dataset/records/occupations/museum-technicians-and-conservators/roles/conservator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4013.00 | Conservator"
+    },
+    {
+      "record_id": "objects-conservator",
+      "record_path": "dataset/records/occupations/museum-technicians-and-conservators/roles/objects-conservator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4013.00 | Objects Conservator"
+    },
+    {
+      "record_id": "paintings-conservator",
+      "record_path": "dataset/records/occupations/museum-technicians-and-conservators/roles/paintings-conservator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4013.00 | Paintings Conservator"
+    },
+    {
+      "record_id": "librarian",
+      "record_path": "dataset/records/occupations/librarians-and-media-collections-specialists/roles/librarian/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4022.00 | Librarian"
+    },
+    {
+      "record_id": "reference-librarian",
+      "record_path": "dataset/records/occupations/librarians-and-media-collections-specialists/roles/reference-librarian/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4022.00 | Reference Librarian"
+    },
+    {
+      "record_id": "university-librarian",
+      "record_path": "dataset/records/occupations/librarians-and-media-collections-specialists/roles/university-librarian/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4022.00 | University Librarian"
+    },
+    {
+      "record_id": "library-technical-assistant",
+      "record_path": "dataset/records/occupations/library-technicians/roles/library-technical-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-4031.00 | Library Technical Assistant (LTA)"
+    },
+    {
+      "record_id": "4-h-youth-development-specialist",
+      "record_path": "dataset/records/occupations/farm-and-home-management-educators/roles/4-h-youth-development-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9021.00 | 4-H Youth Development Specialist"
+    },
+    {
+      "record_id": "extension-educator",
+      "record_path": "dataset/records/occupations/farm-and-home-management-educators/roles/extension-educator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9021.00 | Extension Educator"
+    },
+    {
+      "record_id": "family-and-consumer-sciences-extension-agent",
+      "record_path": "dataset/records/occupations/farm-and-home-management-educators/roles/family-and-consumer-sciences-extension-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9021.00 | Family and Consumer Sciences Extension Agent"
+    },
+    {
+      "record_id": "curriculum-and-instruction-director",
+      "record_path": "dataset/records/occupations/instructional-coordinators/roles/curriculum-and-instruction-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9031.00 | Curriculum and Instruction Director"
+    },
+    {
+      "record_id": "curriculum-coordinator",
+      "record_path": "dataset/records/occupations/instructional-coordinators/roles/curriculum-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9031.00 | Curriculum Coordinator"
+    },
+    {
+      "record_id": "instructional-designer",
+      "record_path": "dataset/records/occupations/instructional-coordinators/roles/instructional-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9031.00 | Instructional Designer"
+    },
+    {
+      "record_id": "instructional-technologist",
+      "record_path": "dataset/records/occupations/instructional-coordinators/roles/instructional-technologist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9031.00 | Instructional Technologist"
+    },
+    {
+      "record_id": "instructional-assistant",
+      "record_path": "dataset/records/occupations/teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education/roles/instructional-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9042.00 | Instructional Assistant"
+    },
+    {
+      "record_id": "sped-aide",
+      "record_path": "dataset/records/occupations/teaching-assistants-special-education/roles/sped-aide/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9043.00 | SPED Aide (Special Education Aide)"
+    },
+    {
+      "record_id": "graduate-teaching-assistant",
+      "record_path": "dataset/records/occupations/teaching-assistants-postsecondary/roles/graduate-teaching-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 25-9044.00 | Graduate Teaching Assistant (GTA)"
+    },
+    {
+      "record_id": "fiber-artist",
+      "record_path": "dataset/records/occupations/craft-artists/roles/fiber-artist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1012.00 | Fiber Artist"
+    },
+    {
+      "record_id": "textile-artist",
+      "record_path": "dataset/records/occupations/craft-artists/roles/textile-artist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1012.00 | Textile Artist"
+    },
+    {
+      "record_id": "sculptor",
+      "record_path": "dataset/records/occupations/fine-artists-including-painters-sculptors-and-illustrators/roles/sculptor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1013.00 | Sculptor"
+    },
+    {
+      "record_id": "animator",
+      "record_path": "dataset/records/occupations/special-effects-artists-and-animators/roles/animator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1014.00 | Animator"
+    },
+    {
+      "record_id": "industrial-designer",
+      "record_path": "dataset/records/occupations/commercial-and-industrial-designers/roles/industrial-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1021.00 | Industrial Designer"
+    },
+    {
+      "record_id": "apparel-designer",
+      "record_path": "dataset/records/occupations/fashion-designers/roles/apparel-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1022.00 | Apparel Designer"
+    },
+    {
+      "record_id": "costume-designer",
+      "record_path": "dataset/records/occupations/fashion-designers/roles/costume-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1022.00 | Costume Designer"
+    },
+    {
+      "record_id": "floral-artist",
+      "record_path": "dataset/records/occupations/floral-designers/roles/floral-artist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1023.00 | Floral Artist"
+    },
+    {
+      "record_id": "floral-studio-designer",
+      "record_path": "dataset/records/occupations/floral-designers/roles/floral-studio-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1023.00 | Floral Studio Designer"
+    },
+    {
+      "record_id": "florist",
+      "record_path": "dataset/records/occupations/floral-designers/roles/florist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1023.00 | Florist"
+    },
+    {
+      "record_id": "interior-design-consultant",
+      "record_path": "dataset/records/occupations/interior-designers/roles/interior-design-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1025.00 | Interior Design Consultant"
+    },
+    {
+      "record_id": "interior-design-coordinator",
+      "record_path": "dataset/records/occupations/interior-designers/roles/interior-design-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1025.00 | Interior Design Coordinator"
+    },
+    {
+      "record_id": "display-associate",
+      "record_path": "dataset/records/occupations/merchandise-displayers-and-window-trimmers/roles/display-associate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1026.00 | Display Associate"
+    },
+    {
+      "record_id": "visual-merchandiser",
+      "record_path": "dataset/records/occupations/merchandise-displayers-and-window-trimmers/roles/visual-merchandiser/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1026.00 | Visual Merchandiser (VM)"
+    },
+    {
+      "record_id": "visual-merchandising-specialist",
+      "record_path": "dataset/records/occupations/merchandise-displayers-and-window-trimmers/roles/visual-merchandising-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1026.00 | Visual Merchandising Specialist"
+    },
+    {
+      "record_id": "exhibit-designer",
+      "record_path": "dataset/records/occupations/set-and-exhibit-designers/roles/exhibit-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1027.00 | Exhibit Designer"
+    },
+    {
+      "record_id": "scenic-designer",
+      "record_path": "dataset/records/occupations/set-and-exhibit-designers/roles/scenic-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1027.00 | Scenic Designer"
+    },
+    {
+      "record_id": "set-designer",
+      "record_path": "dataset/records/occupations/set-and-exhibit-designers/roles/set-designer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-1027.00 | Set Designer"
+    },
+    {
+      "record_id": "community-theater-actor",
+      "record_path": "dataset/records/occupations/actors/roles/community-theater-actor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2011.00 | Community Theater Actor"
+    },
+    {
+      "record_id": "voice-actor",
+      "record_path": "dataset/records/occupations/actors/roles/voice-actor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2011.00 | Voice Actor"
+    },
+    {
+      "record_id": "news-producer",
+      "record_path": "dataset/records/occupations/producers-and-directors/roles/news-producer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2012.00 | News Producer"
+    },
+    {
+      "record_id": "casting-agent",
+      "record_path": "dataset/records/occupations/talent-directors/roles/casting-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2012.04 | Casting Agent"
+    },
+    {
+      "record_id": "casting-coordinator",
+      "record_path": "dataset/records/occupations/talent-directors/roles/casting-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2012.04 | Casting Coordinator"
+    },
+    {
+      "record_id": "news-technical-director",
+      "record_path": "dataset/records/occupations/media-technical-directors-managers/roles/news-technical-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2012.05 | News Technical Director"
+    },
+    {
+      "record_id": "baseball-player",
+      "record_path": "dataset/records/occupations/athletes-and-sports-competitors/roles/baseball-player/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2021.00 | Baseball Player"
+    },
+    {
+      "record_id": "hockey-player",
+      "record_path": "dataset/records/occupations/athletes-and-sports-competitors/roles/hockey-player/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2021.00 | Hockey Player"
+    },
+    {
+      "record_id": "race-car-driver",
+      "record_path": "dataset/records/occupations/athletes-and-sports-competitors/roles/race-car-driver/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2021.00 | Race Car Driver"
+    },
+    {
+      "record_id": "basketball-coach",
+      "record_path": "dataset/records/occupations/coaches-and-scouts/roles/basketball-coach/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2022.00 | Basketball Coach"
+    },
+    {
+      "record_id": "football-coach",
+      "record_path": "dataset/records/occupations/coaches-and-scouts/roles/football-coach/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2022.00 | Football Coach"
+    },
+    {
+      "record_id": "track-and-field-coach",
+      "record_path": "dataset/records/occupations/coaches-and-scouts/roles/track-and-field-coach/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2022.00 | Track and Field Coach"
+    },
+    {
+      "record_id": "horse-show-judge",
+      "record_path": "dataset/records/occupations/umpires-referees-and-other-sports-officials/roles/horse-show-judge/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2023.00 | Horse Show Judge"
+    },
+    {
+      "record_id": "major-league-baseball-umpire",
+      "record_path": "dataset/records/occupations/umpires-referees-and-other-sports-officials/roles/major-league-baseball-umpire/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2023.00 | Major League Baseball Umpire (MLB Umpire)"
+    },
+    {
+      "record_id": "referee",
+      "record_path": "dataset/records/occupations/umpires-referees-and-other-sports-officials/roles/referee/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2023.00 | Referee"
+    },
+    {
+      "record_id": "sports-official",
+      "record_path": "dataset/records/occupations/umpires-referees-and-other-sports-officials/roles/sports-official/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2023.00 | Sports Official"
+    },
+    {
+      "record_id": "ballet-dancer",
+      "record_path": "dataset/records/occupations/dancers/roles/ballet-dancer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2031.00 | Ballet Dancer"
+    },
+    {
+      "record_id": "company-dancer",
+      "record_path": "dataset/records/occupations/dancers/roles/company-dancer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2031.00 | Company Dancer"
+    },
+    {
+      "record_id": "soloist-dancer",
+      "record_path": "dataset/records/occupations/dancers/roles/soloist-dancer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2031.00 | Soloist Dancer"
+    },
+    {
+      "record_id": "dance-director",
+      "record_path": "dataset/records/occupations/choreographers/roles/dance-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2032.00 | Dance Director"
+    },
+    {
+      "record_id": "dance-maker",
+      "record_path": "dataset/records/occupations/choreographers/roles/dance-maker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2032.00 | Dance Maker"
+    },
+    {
+      "record_id": "opera-choreographer",
+      "record_path": "dataset/records/occupations/choreographers/roles/opera-choreographer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2032.00 | Opera Choreographer"
+    },
+    {
+      "record_id": "choir-director",
+      "record_path": "dataset/records/occupations/music-directors-and-composers/roles/choir-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2041.00 | Choir Director"
+    },
+    {
+      "record_id": "music-composer",
+      "record_path": "dataset/records/occupations/music-directors-and-composers/roles/music-composer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2041.00 | Music Composer"
+    },
+    {
+      "record_id": "music-director",
+      "record_path": "dataset/records/occupations/music-directors-and-composers/roles/music-director/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2041.00 | Music Director"
+    },
+    {
+      "record_id": "musician",
+      "record_path": "dataset/records/occupations/musicians-and-singers/roles/musician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2042.00 | Musician"
+    },
+    {
+      "record_id": "orchestra-musician",
+      "record_path": "dataset/records/occupations/musicians-and-singers/roles/orchestra-musician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2042.00 | Orchestra Musician"
+    },
+    {
+      "record_id": "mobile-disc-jockey",
+      "record_path": "dataset/records/occupations/disc-jockeys-except-radio/roles/mobile-disc-jockey/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2091.00 | Mobile Disc Jockey (Mobile DJ)"
+    },
+    {
+      "record_id": "wedding-disc-jockey",
+      "record_path": "dataset/records/occupations/disc-jockeys-except-radio/roles/wedding-disc-jockey/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-2091.00 | Wedding Disc Jockey (Wedding DJ)"
+    },
+    {
+      "record_id": "on-air-personality",
+      "record_path": "dataset/records/occupations/broadcast-announcers-and-radio-disc-jockeys/roles/on-air-personality/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3011.00 | On-Air Personality"
+    },
+    {
+      "record_id": "news-reporter",
+      "record_path": "dataset/records/occupations/news-analysts-reporters-and-journalists/roles/news-reporter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3023.00 | News Reporter"
+    },
+    {
+      "record_id": "public-affairs-specialist",
+      "record_path": "dataset/records/occupations/public-relations-specialists/roles/public-affairs-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3031.00 | Public Affairs Specialist"
+    },
+    {
+      "record_id": "features-editor",
+      "record_path": "dataset/records/occupations/editors/roles/features-editor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3041.00 | Features Editor"
+    },
+    {
+      "record_id": "newspaper-copy-editor",
+      "record_path": "dataset/records/occupations/editors/roles/newspaper-copy-editor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3041.00 | Newspaper Copy Editor"
+    },
+    {
+      "record_id": "opinions-page-editor",
+      "record_path": "dataset/records/occupations/editors/roles/opinions-page-editor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3041.00 | Opinions Page Editor"
+    },
+    {
+      "record_id": "sports-editor",
+      "record_path": "dataset/records/occupations/editors/roles/sports-editor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3041.00 | Sports Editor"
+    },
+    {
+      "record_id": "engineering-writer",
+      "record_path": "dataset/records/occupations/technical-writers/roles/engineering-writer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3042.00 | Engineering Writer"
+    },
+    {
+      "record_id": "interpreter",
+      "record_path": "dataset/records/occupations/interpreters-and-translators/roles/interpreter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3091.00 | Interpreter"
+    },
+    {
+      "record_id": "medical-interpreter",
+      "record_path": "dataset/records/occupations/interpreters-and-translators/roles/medical-interpreter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3091.00 | Medical Interpreter"
+    },
+    {
+      "record_id": "sign-language-interpreter",
+      "record_path": "dataset/records/occupations/interpreters-and-translators/roles/sign-language-interpreter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3091.00 | Sign Language Interpreter"
+    },
+    {
+      "record_id": "translator",
+      "record_path": "dataset/records/occupations/interpreters-and-translators/roles/translator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3091.00 | Translator"
+    },
+    {
+      "record_id": "court-reporter",
+      "record_path": "dataset/records/occupations/court-reporters-and-simultaneous-captioners/roles/court-reporter/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-3092.00 | Court Reporter"
+    },
+    {
+      "record_id": "broadcast-engineer",
+      "record_path": "dataset/records/occupations/broadcast-technicians/roles/broadcast-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4012.00 | Broadcast Engineer"
+    },
+    {
+      "record_id": "broadcast-maintenance-engineer",
+      "record_path": "dataset/records/occupations/broadcast-technicians/roles/broadcast-maintenance-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4012.00 | Broadcast Maintenance Engineer"
+    },
+    {
+      "record_id": "mixing-engineer",
+      "record_path": "dataset/records/occupations/sound-engineering-technicians/roles/mixing-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4014.00 | Mixing Engineer"
+    },
+    {
+      "record_id": "recording-engineer",
+      "record_path": "dataset/records/occupations/sound-engineering-technicians/roles/recording-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4014.00 | Recording Engineer"
+    },
+    {
+      "record_id": "sound-engineer",
+      "record_path": "dataset/records/occupations/sound-engineering-technicians/roles/sound-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4014.00 | Sound Engineer"
+    },
+    {
+      "record_id": "commercial-photographer",
+      "record_path": "dataset/records/occupations/photographers/roles/commercial-photographer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4021.00 | Commercial Photographer"
+    },
+    {
+      "record_id": "portrait-photographer",
+      "record_path": "dataset/records/occupations/photographers/roles/portrait-photographer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4021.00 | Portrait Photographer"
+    },
+    {
+      "record_id": "television-news-photographer",
+      "record_path": "dataset/records/occupations/camera-operators-television-video-and-film/roles/television-news-photographer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4031.00 | Television News Photographer"
+    },
+    {
+      "record_id": "film-editor",
+      "record_path": "dataset/records/occupations/film-and-video-editors/roles/film-editor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4032.00 | Film Editor"
+    },
+    {
+      "record_id": "video-editor",
+      "record_path": "dataset/records/occupations/film-and-video-editors/roles/video-editor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 27-4032.00 | Video Editor"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "social-work-associate-professor",
+      "record_path": "dataset/records/occupations/social-work-teachers-postsecondary/roles/social-work-associate-professor/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 25-1113.00, but it is line 82 (social-work-professor, same code) with the academic rank qualifier \"Associate\", which works like the listed qualifier Senior. Keep social-work-professor. The bare rank title \"Associate Professor\" is under 34 codes and was held."
+    },
+    {
+      "record_id": "kinder-teacher",
+      "record_path": "dataset/records/occupations/kindergarten-teachers-except-special-education/roles/kinder-teacher/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 25-2012.00, but \"Kinder\" is a clipped form of \"Kindergarten\" (abbreviation class), so the title is \"Kindergarten Teacher\": the target occupation itself (Kindergarten Teachers, Except Special Education). The proposer held \"Elementary School Teacher\" and \"MS SPED Teacher\" as the same name as their occupations. This belongs as an alias on kindergarten-teachers-except-special-education, not as a new role."
+    },
+    {
+      "record_id": "early-childhood-special-education-teacher",
+      "record_path": "dataset/records/occupations/special-education-teachers-preschool/roles/early-childhood-special-education-teacher/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 25-2051.00, but the variant \"Early Childhood Special Educator\" (Educator = Education Teacher) is listed in Job Titles.txt under 25-2056.00 (Special Education Teachers, Elementary School) as well as 25-2051.00. Early-childhood special education spans preschool and the early grades, so O*NET gives the title two parents."
+    },
+    {
+      "record_id": "early-intervention-teacher",
+      "record_path": "dataset/records/occupations/special-education-teachers-preschool/roles/early-intervention-teacher/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 25-2051.00, but the stem-form variant \"Early Interventionist\" (Intervention/Interventionist; the -ist already names the person) is listed in Job Titles.txt under 21-1021.00, 25-2055.00 and 25-2056.00. \"Early Intervention Specialist\" is also listed under 21-1021.00. O*NET spreads this job over social-work and three special-education codes, so a single preschool link fails closed."
+    },
+    {
+      "record_id": "resource-program-teacher",
+      "record_path": "dataset/records/occupations/special-education-teachers-elementary-school/roles/resource-program-teacher/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 25-2056.00, but the same job appears under other codes without the filler word \"Program\". \"Resource Teacher\" is listed in Job Titles.txt under 25-2021.00 and 25-2058.00. The SPED/Special Education Resource Teacher forms, which the proposer held, are under 25-2051.00, 25-2055.00, 25-2057.00 and 25-2058.00. \"RSP Specialist (Resource Specialist Program Specialist)\" is under 25-2058.00. The title does not imply a school level, so linking it only to elementary special education would mislead."
+    },
+    {
+      "record_id": "adapted-physical-educator",
+      "record_path": "dataset/records/occupations/adapted-physical-education-specialists/roles/adapted-physical-educator/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 25-2059.01, but \"Educator\" is the agent-noun form of \"Education Teacher\" (a stem-form variant). \"Adapted Physical Education Teacher\" is listed in Job Titles.txt under 25-2055.00, and \"APE Teacher (Adapted Physical Education Teacher)\" is listed under 25-2056.00. The proposer held \"APE Teacher\" for these codes. The title is also nearly the occupation's own name (Adapted Physical Education Specialists)."
+    },
+    {
+      "record_id": "library-media-specialist",
+      "record_path": "dataset/records/occupations/librarians-and-media-collections-specialists/roles/library-media-specialist/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 25-4022.00, but \"School Library Media Specialist\" is listed in Job Titles.txt under both 25-4022.00 and 25-4031.00 (Library Technicians), and \"Elementary Library Media Specialist\" is listed under 25-4031.00. Library media specialists work in schools, so \"School\" does not change the job. O*NET splits the title between librarian and library-technician occupations, so a single role_of link would be one-sided."
+    },
+    {
+      "record_id": "extension-agent",
+      "record_path": "dataset/records/occupations/farm-and-home-management-educators/roles/extension-agent/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 25-9021.00, but \"County Extension Agent\" is listed in Job Titles.txt under both 25-9021.00 and 19-4012.00 (Agricultural Technicians). \"County\" only names the employer level, like the listed qualifier \"Corporate\"; the job is the same. O*NET therefore places this title under two codes, so the role is multi-parent and the mapping_basis claim does not hold."
+    },
+    {
+      "record_id": "programming-director",
+      "record_path": "dataset/records/occupations/media-programming-directors/roles/programming-director/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 27-2012.03, but the stem-form variant \"Program Director\" (Program/Programming) is listed in Job Titles.txt under 11-1021.00 (General and Operations Managers) and 21-2021.00 (Directors, Religious Activities and Education). The proposer held \"Program Director (PD)\" for exactly these codes, so the no-other-code claim fails. The title is also generic: it can be read as software programming."
+    },
+    {
+      "record_id": "requirements-analyst",
+      "record_path": "dataset/records/occupations/technical-writers/roles/requirements-analyst/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists, and no variant is listed under another code; the conflict is about meaning. O*NET's only placement is 27-3042.00 (Technical Writers). Requirements-analyst jobs are normally business or systems analysis. O*NET's nearest titles are elsewhere: Software Requirements Engineer under 15-1252.00 and 15-1253.00, Systems Requirements Planner under 15-1299.08, and Business Analyst under 13-1111.00 and 15-2051.01. A role link to Technical Writers would mislead job seekers."
+    },
+    {
+      "record_id": "official-court-reporter",
+      "record_path": "dataset/records/occupations/court-reporters-and-simultaneous-captioners/roles/official-court-reporter/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 27-3092.00, but it is line 201 (court-reporter, same code) with the leading status qualifier \"Official\", which works like the listed qualifiers Licensed and Board Certified. Keep court-reporter, which is the plain and more common title."
+    },
+    {
+      "record_id": "news-editor",
+      "record_path": "dataset/records/occupations/film-and-video-editors/roles/news-editor/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists, and no variant is listed under another code; the conflict is about meaning. O*NET's only placement is 27-4032.00 (Film and Video Editors). In most job postings a news editor plans and edits news copy, which O*NET files under 27-3041.00 Editors (Newspaper Copy Editor, Features Editor, Sports Editor) and 43-9081.00 (News Copy Editor). A single role_of link to Film and Video Editors would mislead most job seekers. The video-editing sense used at TV stations is real but narrower."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "community-navigator",
+      "record_path": "dataset/records/occupations/community-health-workers/roles/community-navigator/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: very generic title (navigators also work in benefits, housing and courts); placed only under Community Health Workers. Hold."
+    },
+    {
+      "record_id": "attorney-general",
+      "record_path": "dataset/records/occupations/lawyers/roles/attorney-general/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: an elected or appointed office, not a lawyer job a seeker applies to; a role_of link to Lawyers would mislead. Hold."
+    },
+    {
+      "record_id": "academic-guidance-specialist",
+      "record_path": "dataset/records/occupations/tutors/roles/academic-guidance-specialist/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: placed only under Tutors; the title reads as academic advising or counseling. Hold."
+    },
+    {
+      "record_id": "floral-clerk",
+      "record_path": "dataset/records/occupations/floral-designers/roles/floral-clerk/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: a clerk title placed under Floral Designers; retail sales placement would be as plausible. Hold."
+    },
+    {
+      "record_id": "golf-professional",
+      "record_path": "dataset/records/occupations/athletes-and-sports-competitors/roles/golf-professional/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: placed only under Athletes and Sports Competitors; club golf professionals are mostly instructors and shop managers. Hold."
+    },
+    {
+      "record_id": "narrative-writer",
+      "record_path": "dataset/records/occupations/technical-writers/roles/narrative-writer/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: placed only under Technical Writers; a job seeker would usually read 'narrative writer' as creative or grant writing. Hold for a maintainer decision."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/23-role-identity-soc-21-23-25-27/held.json"
+}

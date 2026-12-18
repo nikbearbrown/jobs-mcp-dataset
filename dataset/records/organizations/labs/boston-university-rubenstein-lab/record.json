@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that uses epidemiology, aiming to improve the lives of those who have intellectual or developmental disabilities, such as Down syndrome and autism.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-boston-university-rubenstein-lab",
+        "locator": "Homepage, opening paragraph of body text, beginning \"The Rubenstein Lab\" (under the heading \"The Rubenstein Lab\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://sites.bu.edu/rubenstein/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-boston-university-rubenstein-lab",
+        "locator": "home page \"Contact information:\" block, address line ending \"Boston, Massachusetts 02121\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

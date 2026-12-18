@@ -1,0 +1,222 @@
+{
+  "receipt": "79-company-headquarters-sec-registrants",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "05df0580c3f3cd308daec416edbd0f322c4fd5eb",
+  "batch": "review/batches/2026-12-18/79-company-headquarters-sec-registrants",
+  "family": "company",
+  "field": "headquarters_area",
+  "sources": {
+    "org-page-sec-1048477-locations": {
+      "url": "https://www.biomarin.com/contact-us/locations/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1108524-locations": {
+      "url": "https://www.salesforce.com/company/locations/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1321655-contact": {
+      "url": "https://www.palantir.com/contact/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1327567-locations": {
+      "url": "https://www.paloaltonetworks.com/about-us/locations",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1393052-contact": {
+      "url": "https://www.veeva.com/contact-us/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1441816-office-locations": {
+      "url": "https://www.mongodb.com/company/office-locations",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1477449-contact": {
+      "url": "https://www.teladochealth.com/contact",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1517413-contact": {
+      "url": "https://www.fastly.com/contact-us",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1561550-contact": {
+      "url": "https://www.datadoghq.com/about/contact/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1596532-contact": {
+      "url": "https://www.arista.com/en/company/contact-us",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1713683-contact": {
+      "url": "https://www.zscaler.com/company/contact",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-1734722-ir": {
+      "url": "https://ir.uipath.com/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-796343-contact": {
+      "url": "https://www.adobe.com/about-adobe/contact.html",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    },
+    "org-page-sec-97210-contact": {
+      "url": "https://www.teradyne.com/company/contact-teradyne/",
+      "reuse": "Headquarters city, state and country only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 09:50:20 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 4bd426c6bbc84dd5…)",
+    "Live page fetched 2026-12-18 09:50:25 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 02f11fa18c71fa01…)",
+    "Live page fetched 2026-12-18 09:50:35 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 bf9225b3316b2ca1…)",
+    "Live page fetched 2026-12-18 09:50:37 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 6d164df7e3764f50…); requested https://www.fastly.com/contact, which redirected to the cited URL",
+    "Live page fetched 2026-12-18 09:51:43 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 82032e813da2f37c…)",
+    "Live page fetched 2026-12-18 09:52:15 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 5912f6254a2f3e78…); request redirected to https://www.salesforce.com/company/locations/?bc=OTH (tracking parameter added by the site)",
+    "Live page fetched 2026-12-18 09:52:20 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 97f3c454e45b51bd…); requested https://www.paloaltonetworks.com/company/locations, which redirected to the cited URL",
+    "Live page fetched 2026-12-18 09:52:24 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 a0b6e7ca51851724…)",
+    "Live page fetched 2026-12-18 09:52:26 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 3e867adcc83ec6e3…)",
+    "Live page fetched 2026-12-18 09:52:39 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 f38a94763cbd76d0…); requested https://www.teradyne.com/contact-us/, which redirected to the cited URL",
+    "Live page fetched 2026-12-18 09:53:32 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 6a80f218b764871f…)",
+    "Live page fetched 2026-12-18 09:54:14 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 e7899ecdd932e708…)",
+    "Live page fetched 2026-12-18 09:55:22 UTC with curl and a generic browser User-Agent (HTTP 200; html sha256 0e3baf1b10566263…); two earlier curl attempts at 09:51:46 and 09:54:48 UTC got no response (timeout), the third used HTTP/1.1",
+    "Read once in the built-in browser (own new tab, read only, no clicks) at 2026-12-18 09:56:48 UTC, landed URL https://www.tesla.com/giga-texas; curl had been refused (HTTP 403 \"Access Denied\" at 09:56:32 UTC). No CAPTCHA or bot check was shown",
+    "Read once in the built-in browser (own new tab, read only, no clicks) at 2026-12-18 09:57:50 UTC, landed URL https://www.adobe.com/about-adobe/contact.html; curl had been refused (HTTP 403 \"Access Denied\" at 09:54:08 UTC). No CAPTCHA or bot check was shown",
+    "Read once in the built-in browser (own new tab, read only, no clicks) at 2026-12-18 09:57:59 UTC, landed URL https://www.arista.com/en/company/contact-us; curl had been refused (HTTP 406 with an empty body at 09:54:11 UTC). No CAPTCHA or bot check was shown"
+  ],
+  "review": "Headquarters city for SEC-registrant companies that batch 55 held only for lack of a website (websites added by batches 70, 70b, 70c). Each value is from the company's own page labelling the city as its headquarters (about, contact, office-locations or investor pages; Palantir's from the contact page's embedded content data). A separate proposer agent wrote the lines; an independent reviewer refetched every page (three read in a browser after plain refusals), confirmed the headquarters wording, the municipality and the full state names, and accepted 14 of 16. Held: AMD (only a schema.org address, no headquarters wording) and Tesla (the Giga Texas headquarters may lie outside Austin's city limits, the postal-city question). Where Wikidata disagreed (BioMarin, Teladoc, Zscaler, Palantir) the company's own page was followed. 14 more held before review (bot checks, no headquarters wording, a corporate-address label or conflicting pages); see held.json.",
+  "counts": {
+    "proposed": 16,
+    "accepted_and_applied": 14,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "sec-1048477",
+      "record_path": "dataset/records/organizations/companies/sec-1048477/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Locations page (\"Headquarters, Offices & Manufacturing Sites\"), \"Global Headquarters\" block: \"Global Headquarters\" / \"BioMarin Pharmaceutical Inc.\" / [street omitted] / \"San Rafael, CA 94901\"; the same page's United States list repeats \"North America Headquarters\" … \"San Rafael, CA 94901\" and lists Novato, CA separately as \"Manufacturing and U.S. Mailing Address\""
+    },
+    {
+      "record_id": "sec-1108524",
+      "record_path": "dataset/records/organizations/companies/sec-1108524/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Locations page, \"Salesforce Regions and Locations\", first block: \"Worldwide Corporate Headquarters\" / \"Salesforce, Inc.\" / [street omitted] / \"San Francisco, CA 94105\"; other blocks are labelled \"EMEA Regional Headquarters\" (Dublin) and \"APAC Regional Headquarters\" (Sydney)"
+    },
+    {
+      "record_id": "sec-1321655",
+      "record_path": "dataset/records/organizations/companies/sec-1321655/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, office cards by state or country (content data embedded in the page and drawn by script; not in the static HTML text): card with heading \"Florida\" and text \"Aventura (Headquarters)\"; other cards read e.g. \"California\": \"Palo Alto\" and \"Colorado\": \"Denver\", with no headquarters label"
+    },
+    {
+      "record_id": "sec-1327567",
+      "record_path": "dataset/records/organizations/companies/sec-1327567/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Locations page, top block: \"CORPORATE HEADQUARTERS\" / \"Palo Alto Networks\" / [street omitted] / \"Santa Clara, CA 95054\"; the office carousel adds \"Palo Alto Networks new headquarters in Santa Clara, CA enables all Bay Area based employees to be together on a single campus\""
+    },
+    {
+      "record_id": "sec-1393052",
+      "record_path": "dataset/records/organizations/companies/sec-1393052/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, \"North American Locations\": \"Global HQ\" / [street omitted] / \"Pleasanton, CA 94588\"; the site footer on the same page repeats \"Global Headquarters\" / \"Veeva Systems Inc.\" / [street omitted], \"Pleasanton, CA 94588\""
+    },
+    {
+      "record_id": "sec-1441816",
+      "record_path": "dataset/records/organizations/companies/sec-1441816/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Office Locations page: intro \"MongoDB is a global company with US headquarters in New York City and International headquarters in Dublin.\"; first card \"MongoDB Headquarters\" / \"New York City\" / \"New York, USA\" / [street omitted] / \"New York, NY 10019, USA\"; the Dublin card has no headquarters label"
+    },
+    {
+      "record_id": "sec-1477449",
+      "record_path": "dataset/records/organizations/companies/sec-1477449/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, \"Our offices\": \"New York Headquarters\" / \"Teladoc Health, Inc.\" / [street omitted] / \"New York, NY 10017\", followed by the \"Americas\" office list; the site footer on the same page reads \"Headquarters\" / \"Teladoc Health, Inc.\" / [street omitted] / \"New York, NY 10017\""
+    },
+    {
+      "record_id": "sec-1517413",
+      "record_path": "dataset/records/organizations/companies/sec-1517413/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, address block: \"Headquarters:\" / [street omitted] / \"San Francisco, CA 94107\" (followed by a separate \"Mailing Address:\" PO box, also San Francisco); the page's schema.org Organization data gives \"name\": \"Fastly\", \"addressLocality\": \"San Francisco, CA\""
+    },
+    {
+      "record_id": "sec-1561550",
+      "record_path": "dataset/records/organizations/companies/sec-1561550/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, intro: \"As a company with global reach, we’re headquartered in New York City, with offices around the globe.\"; office list: \"Global Headquarters\" / \"New York\" / [street omitted] / \"New York, NY 10018 USA\", followed by \"European Headquarters\" (Paris)"
+    },
+    {
+      "record_id": "sec-1596532",
+      "record_path": "dataset/records/organizations/companies/sec-1596532/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, \"Contact Arista\": \"Corporate Headquarters\" [street omitted], \"Santa Clara, CA 95054\"; the \"Global Office Locations\" list on the same page gives Santa Clara with \"R&D and Headquarters\""
+    },
+    {
+      "record_id": "sec-1713683",
+      "record_path": "dataset/records/organizations/companies/sec-1713683/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, US office list: \"Santa Clara, CA (Worldwide HQ)\" / [street omitted] / \"Santa Clara, CA 95054\"; the page's schema.org Organization data gives \"legalName\":\"Zscaler, Inc.\" with \"addressLocality\":\"Santa Clara\",\"addressRegion\":\"CA\",\"addressCountry\":\"US\""
+    },
+    {
+      "record_id": "sec-1734722",
+      "record_path": "dataset/records/organizations/companies/sec-1734722/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Investor relations home page (ir.uipath.com), \"IR Contacts\": \"Headquarters\" / \"UiPath, Inc.\" / [street omitted] / \"New York, NY 10017\"; the page's schema.org Corporation data gives \"legalName\":\"UiPath, Inc.\" with \"addressLocality\":\"New York, NY\""
+    },
+    {
+      "record_id": "sec-796343",
+      "record_path": "dataset/records/organizations/companies/sec-796343/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, \"Office locations\": \"Corporate headquarters:\" / \"Adobe\" / [street omitted] / \"San Jose, CA 95110-2704\""
+    },
+    {
+      "record_id": "sec-97210",
+      "record_path": "dataset/records/organizations/companies/sec-97210/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page, \"Find Us\": \"Corporate Headquarters\" / [street omitted] / \"North Reading, MA 01864\" / \"USA\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "sec-2488",
+      "record_path": "dataset/records/organizations/companies/sec-2488/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "curl 10:05:18 UTC, HTTP 200, sha256 54bc67768b489929… (differs from the proposer's; the news list changes). The page is titled \"Advanced Micro Devices, Inc. (AMD)\". The schema.org Corporation block is as quoted (\"legalName\":\"Advanced Micro Devices, Inc.\", \"addressLocality\":\"Santa Clara, CA\"). But the page has no headquarters or principal-executive-offices wording, and an unlabelled schema.org address is not enough on its own. It is weaker evidence than IBM's \"Corporate address\" and NVIDIA's \"NVIDIA Corporate\", which this batch held. In batch 55b, schema.org only added a state to an office the site itself called its home. AMD's own IR FAQ (ir.amd.com/contacts-faq/faq, 10:06:01 UTC) uses the word headquarters only for 1969 (\"set up headquarters in Sunnyvale, CA\"). Its contacts page (10:06:00 UTC) gives a Santa Clara address labelled \"AMD Investor Relations\", not headquarters. Santa Clara is very likely right (Wikidata, a lead only, has Santa Clara preferred from 2016-08-01), but it needs an AMD page that says headquarters, or a maintainer rule that a schema.org Organization address counts as headquarters. That rule would also reopen IBM, NVIDIA and Manhattan Associates. Domain, region and municipality are otherwise fine.  Target is all-null and not_researched at HEAD 2fd008a; URL unregistered."
+    },
+    {
+      "record_id": "sec-1318605",
+      "record_path": "dataset/records/organizations/companies/sec-1318605/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "curl 10:05:21 UTC gave HTTP 403, an Akamai \"Access Denied\" page, so I read the page once in my own new tab (tab-7), read only, at 10:07:30 UTC. It landed on the same URL, titled \"Giga Texas | Tesla\", with no challenge text. The top reads \"Gigafactory\" / \"Austin, Texas\" / \"Join Us at Our Global Headquarters\", then the 2,500-acre sentence as quoted. I take this as a fair headquarters statement: it is Tesla's own page, and its heading calls the site its global headquarters. Wikidata, a lead only, also has Austin preferred from 2021-12-01. The blocker is the municipality. Wikidata's Gigafactory Texas item (Q96379480) has P131 Travis County. English Wikipedia (10:07:40 UTC) places it \"in unincorporated Travis County, Texas, just outside of Austin\". Both are leads only. So \"Austin\" here looks like a postal place name, not the municipality: the batch 55 Devens / Chestnut Hill case. Hold it until the maintainer settles the postal-city convention. Under a municipality rule, this site has no city; city null with region Texas might fit, if partial values are allowed.  Target is all-null and not_researched at HEAD 2fd008a; URL unregistered."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/79-company-headquarters-sec-registrants/held.json"
+}

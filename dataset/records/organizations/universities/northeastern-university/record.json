@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 167358 | CITY Boston | STABBR MA | FIPS 25 (Massachusetts)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -49,16 +54,58 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://hr.northeastern.edu/careers/job-listings/",
+      "scope": "Employer recruiting navigation. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-route-northeastern-university-1",
+          "locator": "Link \"Job Listings\" to https://hr.northeastern.edu/careers/job-listings/ (HTTP 200 on 2026-12-18); Northeastern homepage links \"Careers at Northeastern\" to https://hr.northeastern.edu/"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "route_type": "verified_board",
+      "route_url": "https://northeastern.wd1.myworkdayjobs.com/careers",
+      "scope": "Job board linked from the employer careers page. Current vacancies not verified.",
+      "ats_provider": "Workday",
+      "board_key": "northeastern/careers",
+      "link_ownership": "employer",
+      "verified_on": "2026-12-18",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-careers-northeastern-university",
+          "locator": "Link \"External Applicants\" to https://northeastern.wd1.myworkdayjobs.com/careers; board loads in a browser as \"Search for Jobs\" on 2026-12-18 (Workday refuses scripted fetches with HTTP 429)"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Northeastern University",
+    "evidence": [
+      {
+        "source_id": "irs-eo-bmf-ma",
+        "locator": "eo_ma.csv row EIN 041679980 | NAME NORTHEASTERN UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 167358 (INSTNM Northeastern University), the UNITID in this record's external_ids"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-07",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "IRS Exempt Organizations Business Master File (Massachusetts extract), joined by the EIN that IPEDS HD2024 reports for the record's UNITID",
+      "method": "EIN chain UNITID -> EIN -> IRS NAME; value written in the institution's own rendering (casing, word order), confirmed by its own legal-name statement"
     }
   },
   "legal_jurisdiction": {
@@ -85,14 +132,19 @@
     }
   },
   "ownership": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "Private not-for-profit",
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 167358 | CONTROL 2 (Private not-for-profit)"
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "NCES IPEDS HD2024 (2024-25 directory, Release 1, September 2025)",
+      "method": "HD2024 CONTROL code and its dictionary value label for the record's linked UNITID; IPEDS control category, not a legal-entity or listing claim"
     }
   },
   "business_stage": {
@@ -107,14 +159,19 @@
     }
   },
   "founded_on": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
+    "value": "1898",
+    "evidence": [
+      {
+        "source_id": "northeastern-about",
+        "locator": "About Northeastern: \"Founded in 1898\""
+      }
+    ],
+    "review_status": "source_checked",
     "as_of": null,
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "The university's own official about or history page",
+      "method": "Founding, establishment or incorporation year as the institution itself states it; year precision (ISO 8601 YYYY); reopened by a separate reviewer"
     }
   },
   "employee_count": {
@@ -161,25 +218,37 @@
   },
   "subtype_details": {
     "institution_type": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "Private not-for-profit, 4-year or above",
+      "evidence": [
+        {
+          "source_id": "ipeds-hd2024",
+          "locator": "HD2024.csv UNITID 167358 (INSTNM Northeastern University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "NCES IPEDS HD2024 (2024-25 Institutional Characteristics, Release 1, September 2025)",
+        "method": "SECTOR code for the record's own UNITID, written as its HD2024 dictionary value label verbatim (IPEDS control x level; not a Carnegie classification)"
       }
     },
     "accreditation": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": [
+        "New England Commission of Higher Education"
+      ],
+      "evidence": [
+        {
+          "source_id": "neche-institution-northeastern-university",
+          "locator": "neche.org/institutions/northeastern-university/: H1 'Northeastern University' | Accreditation Details: | Initial Accreditation: 1940 | Status: Member | Action on Institutional Status: March 2019 Continued in Accreditation | VISIT INSTITUTION WEBSITE -> http://www.northeastern.edu"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "New England Commission of Higher Education institution directory; cross-checked in US Department of Education DAPIP",
+        "method": "Institutional accreditor with status Member (full accreditation) on the accreditor's own directory page; programmatic accreditations and candidacy or preaccreditation are not included"
       }
     }
   },
@@ -208,28 +277,40 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q37548",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15 record https://ror.org/04t5xt781: external_ids type wikidata, all [Q37548]"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "recruiting_routes": "populated",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",
-    "ownership": "not_researched",
+    "ownership": "populated",
     "business_stage": "not_researched",
-    "founded_on": "not_researched",
+    "founded_on": "populated",
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.institution_type": "not_researched",
-    "subtype_details.accreditation": "not_researched",
+    "subtype_details.institution_type": "populated",
+    "subtype_details.accreditation": "populated",
     "aliases": "not_researched",
     "external_ids": "populated"
   }

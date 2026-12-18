@@ -1,0 +1,58 @@
+{
+  "neche-institution-boston-college": {
+    "title": "NECHE institution directory: Boston College",
+    "url": "https://www.neche.org/institutions/boston-college/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-boston-university": {
+    "title": "NECHE institution directory: Boston University",
+    "url": "https://www.neche.org/institutions/boston-university/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-brandeis-university": {
+    "title": "NECHE institution directory: Brandeis University",
+    "url": "https://www.neche.org/institutions/brandeis-university/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-harvard-university": {
+    "title": "NECHE institution directory: Harvard University",
+    "url": "https://www.neche.org/institutions/harvard-university/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-massachusetts-institute-of-technology": {
+    "title": "NECHE institution directory: Massachusetts Institute of Technology",
+    "url": "https://www.neche.org/institutions/massachusetts-institute-of-technology/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-northeastern-university": {
+    "title": "NECHE institution directory: Northeastern University",
+    "url": "https://www.neche.org/institutions/northeastern-university/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-tufts-university": {
+    "title": "NECHE institution directory: Tufts University",
+    "url": "https://www.neche.org/institutions/tufts-university/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  },
+  "neche-institution-university-of-massachusetts-boston": {
+    "title": "NECHE institution directory: University of Massachusetts Boston",
+    "url": "https://www.neche.org/institutions/university-of-massachusetts-boston/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-18",
+    "reuse": "Accreditor name and accreditation status restated as facts; short field labels quoted in the locator; no contact details, officer names or other page text."
+  }
+}

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An MIT center whose mission is to foster nonpartisan, cross-disciplinary research and education on the challenges governments face both as financial regulators and as financial institutions themselves.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sloan-gcfp-location",
+        "locator": "About Us page, opening paragraph (under the heading \"Mission\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://mitsloan.mit.edu/centers-initiatives/mit-gcfp/welcome",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sloan-gcfp-location",
+        "locator": "About Us page contact line for \"MIT Golub Center for Finance and Policy\" (with the Center's own email): \"… , Cambridge , MA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

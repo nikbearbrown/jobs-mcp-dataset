@@ -1,0 +1,51 @@
+{
+  "receipt": "82b-healthcare-description-bwh-mgh",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "2fd008abd5bc346f84455d72edd3d6a4ad04dad5",
+  "batch": "review/batches/2026-12-18/82b-healthcare-description-bwh-mgh",
+  "family": "healthcare_organization",
+  "field": "description",
+  "sources": {
+    "org-home-brigham-and-womens-hospital": {
+      "url": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital",
+      "reuse": "Name, organization type, link, main-campus city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-home-massachusetts-general-hospital": {
+      "url": "https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital",
+      "reuse": "Name, organization type, link, and a short paraphrased self-description (page meta description) only."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 d5f8fcc8e4b2efc3…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 e83714b0cb2366f7…)"
+  ],
+  "review": "Re-proposal of the two batch 82 lines rejected for wording (a 12-word run copied from the meta text), using the batch 82 reviewer's exact replacement. The same reviewer confirmed both pages still support it and accepted both. Mass General Brigham uses the same meta sentence for both hospitals, so the two descriptions are the same.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "brigham-and-womens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/brigham-and-womens-hospital/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "about page <meta name=\"description\"> and og:description (identical)"
+    },
+    {
+      "record_id": "massachusetts-general-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/massachusetts-general-hospital/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "about page <meta name=\"description\"> and og:description (identical)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

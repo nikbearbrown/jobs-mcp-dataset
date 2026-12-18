@@ -1,0 +1,70 @@
+[
+ {
+  "record_id": "hypervend",
+  "reason": "Held: the About page's opening is promotional mission wording ('revolutionize')."
+ },
+ {
+  "record_id": "kano",
+  "reason": "Held: the homepage's paragraph is a promotional positioning line."
+ },
+ {
+  "record_id": "macrocycle",
+  "reason": "Held: the About page has no paragraph text in its HTML (likely script-rendered)."
+ },
+ {
+  "record_id": "mantel",
+  "reason": "Held: the About page has no paragraph text in its HTML (likely script-rendered)."
+ },
+ {
+  "record_id": "nabla-bio",
+  "reason": "Held: the linked 'Company' page is a team and culture page."
+ },
+ {
+  "record_id": "nanopath",
+  "reason": "Held: the homepage opening is promotional ('deep technological breakthroughs')."
+ },
+ {
+  "record_id": "ori",
+  "reason": "Held: the homepage's first full paragraph found is a cookie notice; not reached further in the time box."
+ },
+ {
+  "record_id": "predicta",
+  "reason": "Held: the About page opens with background on the field, not the company."
+ },
+ {
+  "record_id": "revolute-robotics",
+  "reason": "Held: the About page opens under a 'world's leading' heading with a team paragraph."
+ },
+ {
+  "record_id": "robigo",
+  "reason": "Held: the About page opens with background on microbes and a belief statement."
+ },
+ {
+  "record_id": "rstream",
+  "reason": "Held: the About page opens with a founding year and founders' names; left for a later pass."
+ },
+ {
+  "record_id": "scalable-robotics",
+  "reason": "Held: the About page's opening is a founding idea, not what the company makes."
+ },
+ {
+  "record_id": "sereact",
+  "reason": "Held: the About page's first full paragraph found is a cookie notice; not reached further in the time box."
+ },
+ {
+  "record_id": "tatum-robotics",
+  "reason": "Held: the matched page is about DeafBlind culture, not the company."
+ },
+ {
+  "record_id": "thinking-robots",
+  "reason": "Held: the homepage has no paragraph text in its HTML (likely script-rendered)."
+ },
+ {
+  "record_id": "woho",
+  "reason": "Held: the About page's opening is ambition and promotional wording."
+ },
+ {
+  "record_id": "zulusolar",
+  "reason": "Held: the About page opens with a problem statement and then a claimed effect."
+ }
+]

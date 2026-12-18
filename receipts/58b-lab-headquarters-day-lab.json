@@ -1,0 +1,38 @@
+{
+  "receipt": "58b-lab-headquarters-day-lab",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6bc2bdcc63609530767fad123a10e9428788201c",
+  "batch": "review/batches/2026-12-18/58b-lab-headquarters-day-lab",
+  "family": "lab",
+  "field": "headquarters_area",
+  "sources": {
+    "lab-loc-northeastern-university-day-laboratory-contact": {
+      "url": "https://daylab.northeastern.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, building, room, email or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f5f2fdef7c7f052b…)"
+  ],
+  "review": "Re-cite of batch 58 line 219 (held because the cited page showed only the university footer), using the lab's own contact page, which the batch 58 reviewer found. The same reviewer checked the re-cite, so this review is not fully independent of the lead: it refetched the page (HTTP 200) and confirmed the 'Office Address' line ending 'Boston, MA 02115', that the page is on the lab's own site, and that the field was empty. The html hash in the proposal is from the batch author's own fetch at about 04:31 EST; the reviewer's 04:23 copy has the same bytes.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "northeastern-university-day-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-day-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page, \"CONTACT INFORMATION\", \"Office Address\" line [building and room omitted]: \"Boston, MA 02115\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

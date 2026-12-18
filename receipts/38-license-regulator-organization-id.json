@@ -1,0 +1,38 @@
+{
+  "receipt": "38-license-regulator-organization-id",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "e0cbaa4899d708b10531bc5eaf46700c24e1f2b6",
+  "batch": "review/batches/2026-12-18/38-license-regulator-organization-id",
+  "family": "license",
+  "field": "facts.regulator_organization_id",
+  "sources": {
+    "ma-pe-board": {
+      "url": "https://www.mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer read every page in the built-in browser (2026-12-18 ~06:24-06:28 UTC), checked identity, IDs, target state and scope, and dry-ran the accepted lines. 1 accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "massachusetts-professional-engineer",
+      "record_path": "dataset/records/licenses/massachusetts-professional-engineer/record.json",
+      "fields": [
+        "facts.regulator_organization_id"
+      ],
+      "locator": "mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors: H1 'Board of Registration of Professional Engineers and Land Surveyors'; apply-for-a-PE-or-PLS-license page: 'offered by' Division of Occupational Licensure and Board of Registration of Professional Engineers and Land Surveyors (link to the same /orgs page)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

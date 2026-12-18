@@ -1,0 +1,38 @@
+{
+  "receipt": "89d-academic-unit-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "f62d5836a642f5812ff5a9cb6a8eb752be0f2151",
+  "batch": "review/batches/2026-12-18/89d-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-tufts-epcshd-about": {
+      "url": "https://as.tufts.edu/epcshd/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:00:31 UTC (HTTP 200; html sha256 7d5ea238202aab98…)"
+  ],
+  "review": "One batch 89c line, accepted there but called a slight stretch by its reviewer, held by the coordinator and re-proposed with the reviewer's closer wording; the same reviewer refetched the page and accepted it. One new About-page source.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "tufts-epcshd",
+      "record_path": "dataset/records/organizations/academic-units/tufts-epcshd/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under \"About\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies how HIV's integrase and capsid proteins act during viral replication, with a long-term aim of new drug targets.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-alan-engelman-lab-about",
+        "locator": "Research page, opening paragraph (under the heading \"Engelman Lab Research\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/engelmanlab/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-dana-farber-cancer-institute-alan-engelman-lab",
+        "locator": "\"Contact the Engelman Lab\" page: \"We are located within the Department of Cancer Immunology and Virology at Dana-Farber Cancer Institute\", then a contact block ending \"Boston, MA 02215 USA\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

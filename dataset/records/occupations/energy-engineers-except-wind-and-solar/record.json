@@ -157,8 +157,33 @@
     }
   },
   "relations": [],
-  "aliases": [],
-  "external_ids": [],
+  "aliases": [
+    {
+      "name": "Energy Engineer",
+      "kind": "alternate_title",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 17-2199.03 | Energy Engineer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "17-2199.03",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 17-2199.03 | Energy Engineers, Except Wind and Solar"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -173,7 +198,7 @@
     "facts.qualification_requirements": "not_researched",
     "facts.ratings_ref": "populated",
     "relations": "unknown",
-    "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "aliases": "populated",
+    "external_ids": "populated"
   }
 }

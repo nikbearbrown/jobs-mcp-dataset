@@ -1,0 +1,477 @@
+{
+  "receipt": "89-academic-unit-description-own-site",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "3d6cf0528f0276d82e05f91884463a896911c447",
+  "batch": "review/batches/2026-12-18/89-academic-unit-description-own-site",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-home-bc-carroll": {
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-bc-carroll-bls": {
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/business-law-and-society.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-bc-carroll-mo": {
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/Management-and-Organization.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-bc-economics": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-bc-eesc": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-bc-political-science": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/political-science.html",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-bu-ssw": {
+      "url": "https://www.bu.edu/ssw/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-hsph-iid": {
+      "url": "https://hsph.harvard.edu/department/immunology-infectious-diseases/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-scrb": {
+      "url": "https://hscrb.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mit-sloan-applied-economics": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/applied-economics/about-applied-economics",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mit-sloan-gem": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/global-economics-management/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-bouve": {
+      "url": "https://bouve.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-csd": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/communication-sciences-and-disorders/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-nursing": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-nursing/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-tufts-cs": {
+      "url": "https://engineering.tufts.edu/departments/computer-science",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-tufts-dental-bcts": {
+      "url": "https://dental.tufts.edu/academics-admissions/departments/department-basic-clinical-translational-sciences",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-page-harvard-hsph-biostatistics-home": {
+      "url": "https://hsph.harvard.edu/department/biostatistics/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-epidemiology-home": {
+      "url": "https://hsph.harvard.edu/department/epidemiology/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-ghp-home": {
+      "url": "https://hsph.harvard.edu/department/global-health-population/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-nutrition-home": {
+      "url": "https://hsph.harvard.edu/department/nutrition/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-sbs-home": {
+      "url": "https://hsph.harvard.edu/department/social-behavioral-sciences/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-radcliffe-home": {
+      "url": "https://www.radcliffe.harvard.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-cmsw-home": {
+      "url": "https://cmsw.mit.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-meche-home": {
+      "url": "https://meche.mit.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-philosophy-home": {
+      "url": "https://philosophy.mit.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page og:description tag) only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-sloan-home": {
+      "url": "https://mitsloan.mit.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-applied-psych-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/applied-psychology/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-economics-home": {
+      "url": "https://cssh.northeastern.edu/economics/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-public-health-home": {
+      "url": "https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/public-health-and-health-sciences/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-sccj-home": {
+      "url": "https://cssh.northeastern.edu/sccj/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-socant-home": {
+      "url": "https://cssh.northeastern.edu/socant/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    },
+    "org-page-tufts-friedman-home": {
+      "url": "https://nutrition.tufts.edu/",
+      "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18T05:13:28-0500 (HTTP 200; html sha256 50e21df193acf88d…)",
+    "Live page fetched with curl 2026-12-18T05:13:29-0500 (HTTP 200; html sha256 47048a727ff5c02b…)",
+    "Live page fetched with curl 2026-12-18T05:13:30-0500 (HTTP 200; html sha256 7bb280c7025b92ff…)",
+    "Live page fetched with curl 2026-12-18T05:13:32-0500 (HTTP 200; html sha256 804d6024a90821c7…)",
+    "Live page fetched with curl 2026-12-18T05:13:33-0500 (HTTP 200; html sha256 6443c1c30d5ad4e6…)",
+    "Live page fetched with curl 2026-12-18T05:13:33-0500 (HTTP 200; html sha256 6fac68748fce853f…)",
+    "Live page fetched with curl 2026-12-18T05:13:35-0500 (HTTP 200; html sha256 4e2f05a8c1bb1f51…)",
+    "Live page fetched with curl 2026-12-18T05:13:42-0500 (HTTP 200; html sha256 67a6c2c510800788…)",
+    "Live page fetched with curl 2026-12-18T05:14:19-0500 (HTTP 200; html sha256 ff865965cd662642…)",
+    "Live page fetched with curl 2026-12-18T05:14:54-0500 (HTTP 200; html sha256 18ec79c261cbb1e6…)",
+    "Live page fetched with curl 2026-12-18T05:14:55-0500 (HTTP 200; html sha256 28cc8d913a84ec80…)",
+    "Live page fetched with curl 2026-12-18T05:14:56-0500 (HTTP 200; html sha256 41fa9992324d0224…)",
+    "Live page fetched with curl 2026-12-18T05:14:57-0500 (HTTP 200; html sha256 4a6ddc2e5200ddbe…)",
+    "Live page fetched with curl 2026-12-18T05:14:57-0500 (HTTP 200; html sha256 bb832f815df31d01…)",
+    "Live page fetched with curl 2026-12-18T05:14:59-0500 (HTTP 200; html sha256 ad13ea8c2029211c…)",
+    "Live page fetched with curl 2026-12-18T05:15:00-0500 (HTTP 200; html sha256 3a9a55e7cba158dd…)",
+    "Live page fetched with curl 2026-12-18T05:15:01-0500 (HTTP 200; html sha256 8ea3d9a15fec890b…)",
+    "Live page fetched with curl 2026-12-18T05:15:03-0500 (HTTP 200; html sha256 428509ba9a86abf3…)",
+    "Live page fetched with curl 2026-12-18T05:15:14-0500 (HTTP 200; html sha256 c1e94c2303369ecd…)",
+    "Live page fetched with curl 2026-12-18T05:15:24-0500 (HTTP 200; html sha256 8838b8bc7cf1d7bd…)",
+    "Live page fetched with curl 2026-12-18T05:15:26-0500 (HTTP 200; html sha256 66ab5101ecaa14fc…)",
+    "Live page fetched with curl 2026-12-18T05:15:31-0500 (HTTP 200; html sha256 ee5328a8f075fed3…)",
+    "Live page fetched with curl 2026-12-18T05:15:32-0500 (HTTP 200; html sha256 d6428d51db9d4cd1…)",
+    "Live page fetched with curl 2026-12-18T05:15:34-0500 (HTTP 200; html sha256 accfa63b07486516…)",
+    "Live page fetched with curl 2026-12-18T05:15:36-0500 (HTTP 200; html sha256 343f7b145e117aaf…)",
+    "Live page fetched with curl 2026-12-18T05:15:37-0500 (HTTP 200; html sha256 de0ef916943e95cf…)",
+    "Live page fetched with curl 2026-12-18T05:15:40-0500 (HTTP 200; html sha256 5423078f3e1f8096…)",
+    "Live page fetched with curl 2026-12-18T05:15:43-0500 (HTTP 200; html sha256 b2558ffe8d47d0a7…)",
+    "Live page fetched with curl 2026-12-18T05:15:46-0500 (HTTP 200; html sha256 b2d49637c3f3e651…)",
+    "Live page fetched with curl 2026-12-18T05:15:54-0500 (HTTP 200; html sha256 b8b658249a8948ef…)",
+    "Live page fetched with curl 2026-12-18T05:15:55-0500 (HTTP 200; html sha256 09ea20b032114d39…)",
+    "Live page fetched with curl 2026-12-18T05:15:55-0500 (HTTP 200; html sha256 20160d06032214fa…)",
+    "Live page fetched with curl 2026-12-18T05:16:02-0500 (HTTP 200; html sha256 9684d454302e074d…)",
+    "Live page fetched with curl 2026-12-18T05:16:02-0500 (HTTP 200; html sha256 e96cd79dea5c0a90…)",
+    "Live page fetched with curl 2026-12-18T05:16:08-0500 (HTTP 200; html sha256 9d9d5f9067b58299…)",
+    "Live page fetched with curl 2026-12-18T05:16:09-0500 (HTTP 200; html sha256 a118d750ea050f0a…)",
+    "Live page fetched with curl 2026-12-18T05:16:17-0500 (HTTP 200; html sha256 b77479f78f3958fb…)"
+  ],
+  "review": "One-sentence paraphrases of each academic unit's own homepage description tag (only tags unique to one unit and at least 70 characters, then read one by one), facts only: what the unit teaches or studies and its parent school where the tag says so. A separate proposer agent wrote 37 lines; an independent reviewer refetched all 37 (HTTP 200, no challenge) and accepted 32; 5 were rejected for wording (a program named as the unit, a changed technical term, a year inside a description, a 7-word copied run, a misattributed clause) and re-proposed with the reviewer's exact text as 89b. Reuse lines of 16 reused unit sources widened in this commit; 16 new homepage sources. 165 held before review.",
+  "counts": {
+    "proposed": 37,
+    "accepted_and_applied": 32,
+    "held_by_reviewer": 5,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-carroll-bls",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll-bls/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "bc-carroll-mo",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll-mo/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "bc-carroll",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "bc-economics",
+      "record_path": "dataset/records/organizations/academic-units/bc-economics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "bc-eesc",
+      "record_path": "dataset/records/organizations/academic-units/bc-eesc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "bc-political-science",
+      "record_path": "dataset/records/organizations/academic-units/bc-political-science/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "bu-ssw",
+      "record_path": "dataset/records/organizations/academic-units/bu-ssw/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-biostatistics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-biostatistics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-epidemiology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-epidemiology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-ghp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-ghp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-iid",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-iid/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-nutrition",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-nutrition/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-hsph-sbs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-sbs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-radcliffe",
+      "record_path": "dataset/records/organizations/academic-units/harvard-radcliffe/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-scrb",
+      "record_path": "dataset/records/organizations/academic-units/harvard-scrb/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-cmsw",
+      "record_path": "dataset/records/organizations/academic-units/mit-cmsw/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-meche",
+      "record_path": "dataset/records/organizations/academic-units/mit-meche/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-philosophy",
+      "record_path": "dataset/records/organizations/academic-units/mit-philosophy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta property=\"og:description\">, complete part only (the tag is cut off)"
+    },
+    {
+      "record_id": "mit-sloan-applied-economics",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-applied-economics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-sloan-gem",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-gem/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-sloan",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-applied-psych",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-applied-psych/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-bouve",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-bouve/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-csd",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-csd/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-economics",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-economics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-nursing",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-nursing/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-public-health",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-public-health/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-sccj",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-sccj/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-socant",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-socant/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "tufts-cs",
+      "record_path": "dataset/records/organizations/academic-units/tufts-cs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "tufts-dental-bcts",
+      "record_path": "dataset/records/organizations/academic-units/tufts-dental-bcts/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> (on the landing page https://dental.tufts.edu/academics/departments/basic-clinical-translational-sciences, reached by redirect from the cited URL)"
+    },
+    {
+      "record_id": "tufts-friedman",
+      "record_path": "dataset/records/organizations/academic-units/tufts-friedman/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "bc-engineering",
+      "record_path": "dataset/records/organizations/academic-units/bc-engineering/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://www.bc.edu/content/bc-web/schools/morrissey/departments/engineering.html 2026-12-18 10:54:24 UTC: HTTP 200, no challenge page. Tag name=\"description\" confirmed. Rejected: The tag describes the Human-Centered Engineering program, and the value calls the unit 'an engineering program'; the record is the Department of Engineering. The page shows the program is the department's major (the same page names the Department of Engineering's chair), so a fix that names the program as the department's is fair. Hold the line if the program-to-department link is felt to need more than the department's own homepage tag. Exact replacement (same locator): \"A department offering the Human-Centered Engineering program, which pairs engineering fundamentals with service experiences and project-based learning in a liberal arts setting.\" (shared runs of 3+ words: 'the human centered engineering program', 'project based learning'). Field null and not_researched at HEAD 8eb5392 (3d6cf05..8eb5392 touches no target)."
+    },
+    {
+      "record_id": "brandeis-psychology",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-psychology/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://www.brandeis.edu/psychology/index.html 2026-12-18 10:54:25 UTC: HTTP 200, no challenge page. Tag name=\"description\" confirmed. Rejected: 'whose small classes cover applied as well as basic psychology' joins two separate tag statements: majors study basic and applied areas, and small classes give chances to work with faculty. The tag does not say the small classes cover both. Exact replacement (same locator): \"A Brandeis University psychology department focused on basic scientific research, whose majors cover both the basic and applied sides of the field.\" (shared runs of 3+ words: 'on basic scientific research', 'of the field', 'basic and applied'). Field null and not_researched at HEAD 8eb5392 (3d6cf05..8eb5392 touches no target)."
+    },
+    {
+      "record_id": "harvard-hsph-hpm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-hpm/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://hsph.harvard.edu/department/health-policy-management/ 2026-12-18 10:54:25 UTC: HTTP 200, no challenge page. Tag name=\"description\" confirmed. Rejected: 'health care systems safer, more efficient and' copies 7 words of the tag (not a name); the proposer's count missed it. Exact replacement (same locator): \"A department at the Harvard T.H. Chan School of Public Health that works to improve the safety, efficiency and equity of health care systems.\" (shared runs of 3+ words: 'harvard t h chan school of public health', 'health care systems'). Field null and not_researched at HEAD 8eb5392 (3d6cf05..8eb5392 touches no target)."
+    },
+    {
+      "record_id": "tufts-immunology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-immunology/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://medicine.tufts.edu/about/departments-offices/academic-departments/immunology 2026-12-18 10:54:26 UTC: HTTP 200, no challenge page. Tag name=\"description\" confirmed. Rejected: The aim stays an aim, but 'developing targeted therapies' changes the tag's 'targeted development of novel therapeutics' (focused development) into the term of art 'targeted therapies', and 'centre' should be 'center' (1 of 1,428 existing descriptions uses 'centre'). Exact replacement (same locator): \"A department with basic and translational research programs relevant to human disease, which aims to become a center for research on inflammation and for developing new therapies to treat and prevent immune-mediated diseases.\" (shared runs of 3+ words: 'relevant to human disease', 'immune mediated diseases', 'to become a'). Field null and not_researched at HEAD 8eb5392 (3d6cf05..8eb5392 touches no target)."
+    },
+    {
+      "record_id": "tufts-vet-idgh",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet-idgh/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://vet.tufts.edu/infectious-disease-global-health 2026-12-18 10:54:26 UTC: HTTP 200, no challenge page. Tag name=\"description\" confirmed. Rejected: The founding year should not sit in the description: descriptions carry type, subject, place and parent only (company launch dates were dropped in batch 86), and the record's founded_on is null, so the prose would carry a date the structured field lacks. If wanted, propose founded_on separately from this tag. Exact replacement (same locator): \"A department that takes a multidisciplinary approach to the health of animals, people and the global ecosystem, with expertise in wildlife, conservation and international medicine and in population health.\" (shared runs of 3+ words: 'of animals people and', 'a multidisciplinary approach to'). Field null and not_researched at HEAD 8eb5392 (3d6cf05..8eb5392 touches no target)."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/89-academic-unit-description-own-site/held.json"
+}

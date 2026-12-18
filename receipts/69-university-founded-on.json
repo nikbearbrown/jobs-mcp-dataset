@@ -1,0 +1,113 @@
+{
+  "receipt": "69-university-founded-on",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "9e844ff72a97f954617a7afa5abb07b52b38bd08",
+  "batch": "review/batches/2026-12-18/69-university-founded-on",
+  "family": "university",
+  "field": "founded_on",
+  "sources": {
+    "northeastern-about": {
+      "url": "https://www.northeastern.edu/about/about-northeastern/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    },
+    "org-page-bc-about": {
+      "url": "https://www.bc.edu/bc-web/about.html",
+      "reuse": "Founding or establishment year only; no other page text."
+    },
+    "org-page-brandeis-about": {
+      "url": "https://www.brandeis.edu/about/",
+      "reuse": "Founding or establishment year only; no other page text."
+    },
+    "org-page-harvard-history": {
+      "url": "https://www.harvard.edu/about/history/",
+      "reuse": "Founding or establishment year only; no other page text."
+    },
+    "org-page-mit-about": {
+      "url": "https://www.mit.edu/about/",
+      "reuse": "Founding or establishment year only; no other page text."
+    },
+    "org-page-tufts-about": {
+      "url": "https://www.tufts.edu/about",
+      "reuse": "Founding or establishment year only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 07fe0ae48445f7f5…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 31012edfc6d1ebe9…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 435651435dbb3d3c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 63d197221dcb5575…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 7906cf43493ae869…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 ab929b492b6febcc…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f5c79244d6373a25…)"
+  ],
+  "review": "First founded_on values in the dataset. Independent reviewer refetched all seven pages (HTTP 200, byte-identical) and confirmed each quote and that each page is on the university's own domain. Accepted: Harvard 1636 (year precision is deliberate: October 28, 1636 is an Old Style date), MIT 1861 ('Incorporated 1861'; facts.mit.edu also says founded 1861), Tufts 1852, Boston College 1863, Brandeis 1948, Northeastern 1898. Held: UMass Boston (its page dates the Legislature's act only from paragraph context) and Boston University (its own timeline gives 1839 for its first school and 1869 for its charter, and names neither as the founding). Northeastern's locator was shortened to fit its source's reuse line. Two remarks the batch author wrote from memory were removed from the ambiguity notes.",
+  "counts": {
+    "proposed": 7,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "history page, FAQ \"When was Harvard founded?\": \"On October 28, 1636, Harvard, the first college in the American colonies, was founded.\""
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "About MIT, \"Key Facts\": \"History Incorporated 1861\""
+    },
+    {
+      "record_id": "tufts-university",
+      "record_path": "dataset/records/organizations/universities/tufts-university/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "About Tufts, \"Tufts at a Glance\": \"1852 Year Tufts was established\""
+    },
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "About Boston College: \"Founded in 1863, Boston College was the first institution of higher education to operate in the city of Boston.\"; \"BC Basics\" \"Origin Founded in Boston's South End in 1863.\""
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "About Brandeis, \"Our story\": \"Brandeis was established in 1948 by the American Jewish community…\""
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "About Northeastern: \"Founded in 1898, we're renowned for our experiential learning model…\"; Boston campus: \"Established in 1898, our first campus…\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "verdict": "needs_evidence",
+      "reason": "The quoted text is on the page, but the page never puts a year on the establishment. 1964 is attached to the surge in applications ('In 1964, amid growing political turmoil… applications… inundated colleges'; 'Among the 8,000 applicants UMass in Amherst rejected that year…'). The next sentence, 'To meet the growing need, the Massachusetts Legislature established the University of Massachusetts Boston.', carries no year, and the only explicit year is the opening ('During 1965, the school opened its doors…'). Not found on umb.edu home, About or Facts & Figures, or on massachusetts.edu About or Quick Facts. 1964 is the likely value, and as legal creation it matches how MIT is treated (1861, not 1865). Needs an explicit dated statement, or a maintainer ruling that dating from paragraph context is acceptable. Fetched myself 2026-12-18 (HTTP 200, no redirect; my html sha256 equals the proposer's prefix). Page is on the university's own domain. Field null, no evidence, not_researched at base_commit 9e844ff and again at HEAD 5da8f13 (no university record changed; sources.json gained only a CPDD entry)."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "northeastern-university": "About Northeastern: \"Founded in 1898\""
+  },
+  "held_before_review": "review/batches/2026-12-18/69-university-founded-on/held.json"
+}

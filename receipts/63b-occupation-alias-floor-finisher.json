@@ -1,0 +1,38 @@
+{
+  "receipt": "63b-occupation-alias-floor-finisher",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "ae9e83d80979653415b9726b25e771af5dc5f0d6",
+  "batch": "review/batches/2026-12-18/63b-occupation-alias-floor-finisher",
+  "family": "occupation",
+  "field": "aliases",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 database, text files (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Subset re-proposal of batch 63 line floor-sanders-and-finishers: only 'Floor Finisher', which the batch 63 reviewer marked fine. Same reviewer confirmed the row, current_value [Floor Sander] at HEAD, and no same-name role, occupation or alias. Appended.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "floor-sanders-and-finishers",
+      "record_path": "dataset/records/occupations/floor-sanders-and-finishers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Sample of Reported Titles.txt: 47-2043.00 | Floor Finisher"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

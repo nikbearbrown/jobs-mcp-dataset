@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies why coastal habitats thrive in some places but do poorly or never take hold in others, pairing large-scale monitoring of ecological patterns with focused experiments on their causes.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-kimbro-lab-about",
+        "locator": "Research page, opening statement set as the page heading, and the paragraph under it"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://kimbro.lab.cos.northeastern.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

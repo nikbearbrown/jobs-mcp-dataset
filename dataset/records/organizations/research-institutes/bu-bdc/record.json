@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research center spanning cell and tissue assembly, synthetic, systems and computational biology, and modeling, aimed at new biomedical technologies.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-bdc-about",
+        "locator": "About page, first two paragraphs of body text, beginning \"The Biological Design\" and \"Spanning synthetic biology\" (under the heading \"About\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/kilachandcenter/the-centers/biological-design-center/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

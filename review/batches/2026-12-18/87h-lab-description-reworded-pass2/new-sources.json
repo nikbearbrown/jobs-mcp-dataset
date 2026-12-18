@@ -1,0 +1,23 @@
+{
+ "org-page-dana-farber-cancer-institute-andrew-aguirre-lab-about": {
+  "title": "Andrew Aguirre Lab: Research page",
+  "url": "https://labs.dana-farber.org/aguirrelab/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-napadow-lab-about": {
+  "title": "Napadow Lab: Research page",
+  "url": "https://napadowlab.mgh.harvard.edu/research-areas/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-manguso-lab-about": {
+  "title": "Manguso Lab: Research page",
+  "url": "https://www.mangusolab.org/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ }
+}

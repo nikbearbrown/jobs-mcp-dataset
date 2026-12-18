@@ -1,0 +1,79 @@
+{
+  "receipt": "90b-research-institute-description-later-pass",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "a9caee8b4eb1142f08b93ac10386a0833611b14b",
+  "batch": "review/batches/2026-12-18/90b-research-institute-description-later-pass",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-page-massinc-about": {
+      "url": "https://massinc.org/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page: the paragraph beginning \"We believe public\" and the \"Our Mission\" paragraph) only; no other page text."
+    },
+    "org-page-mit-iwer-about": {
+      "url": "https://mitsloan.mit.edu/institute-work-and-employment-research/about-iwer",
+      "reuse": "Name, link and a short paraphrased self-description (About IWER page second paragraph) only; no other page text."
+    },
+    "org-page-mit-sloan-leadership-location": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/mit-leadership-center/our-impact-mit-leadership-center",
+      "reuse": "Main location city and state, and a short paraphrased self-description (Leadership Center page second paragraph, beginning \"At the MIT Leadership Center\") only; no street address, phone or other page text."
+    },
+    "org-page-northeastern-ssehri-about": {
+      "url": "https://cssh.northeastern.edu/ssehri/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page second to fourth paragraphs) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 4ab7e5e9aa54b515…)",
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 c65f667c658cf019…)",
+    "Live page fetched with curl 2026-12-18 11:43:13 UTC (HTTP 200; html sha256 1b4480066868e649…)",
+    "Live page fetched with curl 2026-12-18 11:43:13 UTC (HTTP 200; html sha256 76bba61ce8cce497…)"
+  ],
+  "review": "Later pass on research-institute descriptions held because the usable text followed a belief statement, a question, a slogan or a sponsor list: one plain sentence from the institute's own About or overview page, facts only, aims kept as aims, hosts only where the page names one. A separate proposer agent proposed all 4; an independent reviewer refetched all 4 (HTTP 200, no bot check; one record URL redirects in one hop to the cited page) and accepted all 4, correcting one locator and its source's reuse line. One reused source widened in this commit.",
+  "counts": {
+    "proposed": 4,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "massinc",
+      "record_path": "dataset/records/organizations/research-institutes/massinc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, first and second paragraphs of body text, the first beginning \"We believe public\""
+    },
+    {
+      "record_id": "mit-iwer",
+      "record_path": "dataset/records/organizations/research-institutes/mit-iwer/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About IWER page (the record's website_url), second paragraph of body text, beginning \"IWER is a\" (under the heading \"Welcome to IWER\")"
+    },
+    {
+      "record_id": "mit-sloan-leadership",
+      "record_path": "dataset/records/organizations/research-institutes/mit-sloan-leadership/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "MIT Leadership Center page reached by redirect from the record's website_url, second paragraph of body text, beginning \"At the MIT\""
+    },
+    {
+      "record_id": "northeastern-ssehri",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-ssehri/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second to fourth paragraphs of body text, the first beginning \"Creating Collaborations between\" (under the heading \"About\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "massinc": "About Us page: the paragraph beginning \"We believe public\" (its list of three divisions) and the paragraph under \"Our Mission\""
+  },
+  "held_before_review": "review/batches/2026-12-18/90b-research-institute-description-later-pass/held.json"
+}

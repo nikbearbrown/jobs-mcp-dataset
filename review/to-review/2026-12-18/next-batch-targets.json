@@ -1,0 +1,1294 @@
+{
+ "_note": "Targets for the next description batches, computed at the end of the 2026-12-18 overnight run. Each is a lead: refetch the page before proposing. Units: batch 89 holds that never got the About-page method (promotional, short, slogan, program-only or welcome tags), excluding four sites that returned HTTP 403. Institutes: research institutes still without a description that batch 83d did not try, excluding six whose sites showed a bot check or refused automated reads tonight. Lab host leads: labs whose host_organization_id is not researched but whose own page, read tonight, names an institution; each needs the page to name it as the lab's host. Later-pass descriptions: lines a proposer found usable but left because the usable sentence is not the page's first, or needs care to strip a slogan or promotion. Later-paragraph labs: labs whose own page text was read tonight and held for content (one project, background, building, mission line); the next batch tries a later paragraph.",
+ "next_batch_89e_academic_units": [
+  {
+   "record_id": "bc-biology",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology.html",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  },
+  {
+   "record_id": "bc-chemistry",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry.html",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  },
+  {
+   "record_id": "bc-computer-science",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  },
+  {
+   "record_id": "bc-math",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/math.html",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  },
+  {
+   "record_id": "bc-physics",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics.html",
+   "batch_89_hold_reason": "Held: the description tag is a welcome line."
+  },
+  {
+   "record_id": "bc-psychology-neuroscience",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience.html",
+   "batch_89_hold_reason": "Held: the description tag is a welcome line."
+  },
+  {
+   "record_id": "bc-sociology",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "bu-bme",
+   "website_url": "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-ece",
+   "website_url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-eng",
+   "website_url": "https://www.bu.edu/eng/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-gms",
+   "website_url": "https://www.bumc.bu.edu/gms/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-me",
+   "website_url": "https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-mse",
+   "website_url": "https://www.bu.edu/eng/academics/departments-and-divisions/materials-science-engineering/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-questrom",
+   "website_url": "https://www.bu.edu/questrom",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-questrom-is",
+   "website_url": "https://www.bu.edu/questrom/faculty/academic-departments/information-systems/",
+   "batch_89_hold_reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+  },
+  {
+   "record_id": "bu-questrom-mo",
+   "website_url": "https://www.bu.edu/questrom/faculty/academic-departments/management-organizations/",
+   "batch_89_hold_reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+  },
+  {
+   "record_id": "bu-questrom-mppl",
+   "website_url": "https://www.bu.edu/questrom/faculty/academic-departments/markets-public-policy-law/",
+   "batch_89_hold_reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+  },
+  {
+   "record_id": "bu-questrom-otm",
+   "website_url": "https://www.bu.edu/questrom/faculty/academic-departments/operations-technology-management/",
+   "batch_89_hold_reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+  },
+  {
+   "record_id": "bu-questrom-si",
+   "website_url": "https://www.bu.edu/questrom/faculty/academic-departments/strategy-innovation/",
+   "batch_89_hold_reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+  },
+  {
+   "record_id": "bu-se",
+   "website_url": "https://www.bu.edu/eng/academics/departments-and-divisions/systems-engineering/",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  },
+  {
+   "record_id": "bu-sph",
+   "website_url": "https://www.bu.edu/sph/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "bu-sph-envhealth",
+   "website_url": "https://www.bu.edu/sph/departments/environmental-health/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "bu-sph-hlpm",
+   "website_url": "https://www.bu.edu/sph/departments/health-law-policy-and-management/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "bu-wheelock",
+   "website_url": "https://www.bu.edu/sed/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "dana-farber-cancer-biology",
+   "website_url": "https://www.dana-farber.org/research/departments-centers/cancer-biology",
+   "batch_89_hold_reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+  },
+  {
+   "record_id": "dana-farber-cancer-immunology-virology",
+   "website_url": "https://www.dana-farber.org/research/departments-centers/cancer-immunology-virology",
+   "batch_89_hold_reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+  },
+  {
+   "record_id": "dana-farber-data-science",
+   "website_url": "https://www.dana-farber.org/research/departments-centers/data-science",
+   "batch_89_hold_reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+  },
+  {
+   "record_id": "harvard-eps",
+   "website_url": "https://eps.harvard.edu/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "harvard-government",
+   "website_url": "https://www.gov.harvard.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "harvard-gsd",
+   "website_url": "https://www.gsd.harvard.edu/",
+   "batch_89_hold_reason": "Held: the description tag is a slogan or mission line."
+  },
+  {
+   "record_id": "harvard-gse",
+   "website_url": "https://www.gse.harvard.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "harvard-hbs",
+   "website_url": "https://www.hbs.edu/",
+   "batch_89_hold_reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+  },
+  {
+   "record_id": "harvard-hbs-marketing",
+   "website_url": "https://www.hbs.edu/faculty/units/marketing/Pages/default.aspx",
+   "batch_89_hold_reason": "Held: the description tag describes marketing as a field, not the unit, and is cut off."
+  },
+  {
+   "record_id": "harvard-hms-dbmi",
+   "website_url": "https://dbmi.hms.harvard.edu/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "harvard-hms-immunology",
+   "website_url": "https://immunology.hms.harvard.edu/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "harvard-hsph-environmental-health",
+   "website_url": "https://hsph.harvard.edu/department/environmental-health/",
+   "batch_89_hold_reason": "Held: the description tag is a slogan or mission line."
+  },
+  {
+   "record_id": "harvard-hsph-molecular-metabolism",
+   "website_url": "https://hsph.harvard.edu/department/molecular-metabolism/",
+   "batch_89_hold_reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+  },
+  {
+   "record_id": "harvard-seas-applied-math",
+   "website_url": "https://seas.harvard.edu/applied-mathematics",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "harvard-seas-applied-physics",
+   "website_url": "https://seas.harvard.edu/applied-physics",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "harvard-seas-bioengineering",
+   "website_url": "https://seas.harvard.edu/bioengineering",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "harvard-seas-cs",
+   "website_url": "https://seas.harvard.edu/computer-science",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "harvard-seas-ece",
+   "website_url": "https://seas.harvard.edu/electrical-computer-engineering",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "harvard-seas-ese",
+   "website_url": "https://seas.harvard.edu/environmental-science-engineering",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "harvard-seas-msme",
+   "website_url": "https://seas.harvard.edu/materials-science-mechanical-engineering",
+   "batch_89_hold_reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+  },
+  {
+   "record_id": "mit-eaps",
+   "website_url": "https://eaps.mit.edu/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "mit-math",
+   "website_url": "https://math.mit.edu/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "mit-polisci",
+   "website_url": "https://polisci.mit.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "mit-school-of-science",
+   "website_url": "https://science.mit.edu",
+   "batch_89_hold_reason": "Held: the description tag is a slogan or mission line."
+  },
+  {
+   "record_id": "mit-shass",
+   "website_url": "https://shass.mit.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "mit-sloan-it",
+   "website_url": "https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "mit-sloan-ties",
+   "website_url": "https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us",
+   "batch_89_hold_reason": "Held: the description tag gives only the group's name."
+  },
+  {
+   "record_id": "mit-sloan-wos",
+   "website_url": "https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "mit-sts",
+   "website_url": "https://sts-program.mit.edu/",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "northeastern-biology",
+   "website_url": "https://cos.northeastern.edu/biology",
+   "batch_89_hold_reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+  },
+  {
+   "record_id": "northeastern-chemistry",
+   "website_url": "https://cos.northeastern.edu/chemistry-chemical-biology/",
+   "batch_89_hold_reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+  },
+  {
+   "record_id": "northeastern-coe",
+   "website_url": "https://coe.northeastern.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "northeastern-cos",
+   "website_url": "https://cos.northeastern.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "northeastern-cssh",
+   "website_url": "https://cssh.northeastern.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "northeastern-dmsb",
+   "website_url": "https://damore-mckim.northeastern.edu/",
+   "batch_89_hold_reason": "Held: the description tag is a slogan or mission line."
+  },
+  {
+   "record_id": "northeastern-khoury",
+   "website_url": "https://www.khoury.northeastern.edu/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "northeastern-mes",
+   "website_url": "https://cos.northeastern.edu/marine-environmental-sciences/",
+   "batch_89_hold_reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+  },
+  {
+   "record_id": "northeastern-pharm-sci",
+   "website_url": "https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-sciences/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "northeastern-physics",
+   "website_url": "https://cos.northeastern.edu/physics/",
+   "batch_89_hold_reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+  },
+  {
+   "record_id": "northeastern-policyschool",
+   "website_url": "https://cssh.northeastern.edu/policyschool/",
+   "batch_89_hold_reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+  },
+  {
+   "record_id": "northeastern-polisci",
+   "website_url": "https://cssh.northeastern.edu/polisci",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  },
+  {
+   "record_id": "northeastern-psychology",
+   "website_url": "https://cos.northeastern.edu/psychology",
+   "batch_89_hold_reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+  },
+  {
+   "record_id": "northeastern-pt",
+   "website_url": "https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/",
+   "batch_89_hold_reason": "Held: the description tag says only that the page gives contact information."
+  },
+  {
+   "record_id": "tufts-bme",
+   "website_url": "https://engineering.tufts.edu/departments/biomedical-engineering",
+   "batch_89_hold_reason": "Held: the description tag describes the discipline or one degree track, not the department."
+  },
+  {
+   "record_id": "tufts-cbe",
+   "website_url": "https://engineering.tufts.edu/departments/chemical-biological-engineering",
+   "batch_89_hold_reason": "Held: the description tag describes the discipline or one degree track, not the department."
+  },
+  {
+   "record_id": "tufts-cee",
+   "website_url": "https://engineering.tufts.edu/departments/civil-environmental-engineering",
+   "batch_89_hold_reason": "Held: the description tag describes the discipline or one degree track, not the department."
+  },
+  {
+   "record_id": "tufts-dental",
+   "website_url": "https://dental.tufts.edu/",
+   "batch_89_hold_reason": "Held: the description tag is a welcome line."
+  },
+  {
+   "record_id": "tufts-ece",
+   "website_url": "https://engineering.tufts.edu/departments/electrical-computer-engineering",
+   "batch_89_hold_reason": "Held: the description tag describes the discipline or one degree track, not the department."
+  },
+  {
+   "record_id": "tufts-me",
+   "website_url": "https://engineering.tufts.edu/departments/mechanical-engineering",
+   "batch_89_hold_reason": "Held: the description tag describes the discipline or one degree track, not the department."
+  },
+  {
+   "record_id": "tufts-phcm",
+   "website_url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/public-health-community-medicine",
+   "batch_89_hold_reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+  },
+  {
+   "record_id": "tufts-vet-cp",
+   "website_url": "https://vet.tufts.edu/comparative-pathobiology",
+   "batch_89_hold_reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+  }
+ ],
+ "then_83f_research_institutes": [
+  {
+   "record_id": "bc-boisi",
+   "website_url": "https://www.bc.edu/content/bc-web/centers/boisi-center.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-center-on-aging-work",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/ssw/sites/center-on-aging-and-work.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-chrij",
+   "website_url": "https://www.bc.edu/content/bc-web/centers/chrij.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-clough",
+   "website_url": "https://www.bc.edu/content/bc-web/centers/clough.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-corcoran",
+   "website_url": "https://www.bc.edu/corcorancenter",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-early-childhood-policy",
+   "website_url": "https://www.bc.edu/content/bc-web/sites/center-child-family-policy.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-isr",
+   "website_url": "https://www.bc.edu/content/bc-web/research/sites/institute-for-scientific-research.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-rappaport",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/law/centers/rappaport-center.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-schiller",
+   "website_url": "https://www.bc.edu/content/bc-web/centers/schiller-institute.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-wealth-philanthropy",
+   "website_url": "https://www.bc.edu/content/bc-web/centers/center-on-wealth-and-philanthropy.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bc-weston-observatory",
+   "website_url": "https://www.bc.edu/content/bc-web/schools/mcas/sites/weston-observatory.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "boston-fed-neppc",
+   "website_url": "https://www.bostonfed.org/about-the-boston-fed/business-areas/new-england-public-policy-center.aspx",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "brandeis-crown",
+   "website_url": "https://www.brandeis.edu/crown/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "brandeis-gordon-center",
+   "website_url": "https://www.brandeis.edu/politics/gordon-center/index.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "brandeis-mrsec",
+   "website_url": "https://www.brandeis.edu/mrsec/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "brandeis-rosenstiel",
+   "website_url": "https://www.brandeis.edu/rosenstiel/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "brandeis-swartz",
+   "website_url": "https://www.brandeis.edu/volen/swartz-center/index.html",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "brandeis-volen",
+   "website_url": "https://www.brandeis.edu/volen/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-bdc",
+   "website_url": "https://www.bu.edu/kilachandcenter/the-centers/biological-design-center/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-ceid",
+   "website_url": "https://www.bu.edu/ceid/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-cfd",
+   "website_url": "https://www.bu.edu/cfd/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-cise",
+   "website_url": "https://www.bu.edu/cise/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-crem",
+   "website_url": "https://crem.bu.edu/",
+   "last_hold": "Not a self-description: the description tags are auto-generated from page text (menu labels and a news paragraph). The only descriptive part is the center's name with its hosts.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "bu-ctsi",
+   "website_url": "https://www.bu.edu/ctsi/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-gdp",
+   "website_url": "https://www.bu.edu/gdp",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-igs",
+   "website_url": "https://www.bu.edu/igs/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-mechanobiology",
+   "website_url": "https://www.bu.edu/mechanobiology/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-neurophotonics",
+   "website_url": "https://www.bu.edu/neurophotonics/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "bu-photonics",
+   "website_url": "https://www.bu.edu/photonics/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "harvard-gsd-cgbc",
+   "website_url": "https://harvardcgbc.org/",
+   "last_hold": "Not a self-description: there is no name=\"description\", and og:description is press and event listing text.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "harvard-hbs-bigs",
+   "website_url": "https://www.hbs.edu/bigs",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "harvard-hls-petrie-flom",
+   "website_url": "https://petrieflom.law.harvard.edu/",
+   "last_hold": "Not a self-description: the description tags are auto-generated from event and scholarship listings on the homepage.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "harvard-hms-hmni",
+   "website_url": "https://neuro.hms.harvard.edu/centers-and-initiatives/about-hmni",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "harvard-hms-primarycare",
+   "website_url": "https://primarycare.hms.harvard.edu/",
+   "last_hold": "Not this institute's page and a bot-check stub: https://primarycare.hms.harvard.edu/ redirects to an HMS MD-program curriculum page, which returned only an Incapsula script stub with no content.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "hks-carr-ryan",
+   "website_url": "https://www.hks.harvard.edu/centers/carr-ryan",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "hks-cid",
+   "website_url": "https://www.hks.harvard.edu/centers/cid",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "hks-mrcbg",
+   "website_url": "https://www.hks.harvard.edu/centers/mrcbg",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "hks-taubman",
+   "website_url": "https://www.hks.harvard.edu/centers/taubman",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "hks-wiener",
+   "website_url": "https://www.hks.harvard.edu/centers/wiener",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "massinc",
+   "website_url": "https://massinc.org/",
+   "last_hold": "Not a self-description: the description tags are feed text from affiliated publications.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "mgh-cgm",
+   "website_url": "https://cgm.massgeneral.org/",
+   "last_hold": "Not a self-description: the description tags are page text about a disease-research paradigm, not about the center.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "mgh-research-institute",
+   "website_url": "https://research.massgeneralbrigham.org/",
+   "last_hold": "Not this institute's text: the site is a Mass General Brigham research and education page, and its description tags are a news headline.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "mit-iwer",
+   "website_url": "https://mitsloan.mit.edu/institute-work-and-employment-research/about-iwer",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "mit-kuo-sharper",
+   "website_url": "https://mitsloan.mit.edu/ksc",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "mit-sloan-climate-policy",
+   "website_url": "https://mitsloan.mit.edu/centers-initiatives/climate-policy-center/welcome",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "mit-sloan-gcfp",
+   "website_url": "https://mitsloan.mit.edu/centers-initiatives/mit-gcfp/welcome",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "mit-sloan-leadership",
+   "website_url": "https://mitsloan.mit.edu/centers-initiatives/mit-leadership-center/welcome",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "northeastern-barnett",
+   "website_url": "https://cos.northeastern.edu/barnett/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "northeastern-dukakis",
+   "website_url": "https://cssh.northeastern.edu/dukakiscenter/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "northeastern-ssehri",
+   "website_url": "https://cssh.northeastern.edu/ssehri/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "pioneer-institute",
+   "website_url": "https://pioneerinstitute.org/",
+   "last_hold": "Not a self-description: there is no name=\"description\", and og:description promotes a publication.",
+   "last_hold_batch": "83"
+  },
+  {
+   "record_id": "tufts-cierp",
+   "website_url": "https://sites.tufts.edu/cierp/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-cilg",
+   "website_url": "https://sites.tufts.edu/cilg/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-conservation-medicine",
+   "website_url": "https://vet.tufts.edu/center-conservation-medicine",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-css",
+   "website_url": "https://sites.tufts.edu/css/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-feinstein",
+   "website_url": "https://fic.tufts.edu",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-gdae",
+   "website_url": "https://sites.tufts.edu/gdae/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-hitachi",
+   "website_url": "https://sites.tufts.edu/hitachi/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-ibgc",
+   "website_url": "https://sites.tufts.edu/ibgc/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "tufts-leir",
+   "website_url": "https://sites.tufts.edu/ihs/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-cgs",
+   "website_url": "https://www.umb.edu/cgs/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-cpct",
+   "website_url": "https://www.umb.edu/cpct/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-cpdd",
+   "website_url": "https://sites.google.com/umb.edu/cpdd/home",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-cpm",
+   "website_url": "https://www.umb.edu/cpm/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-csp",
+   "website_url": "https://www.umb.edu/csp/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-csr",
+   "website_url": "https://www.umb.edu/csr/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-cwppp",
+   "website_url": "https://www.umb.edu/cwppp/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-gaston",
+   "website_url": "https://www.umb.edu/gaston-institute/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-gerontology",
+   "website_url": "https://www.umb.edu/gerontologyinstitute/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  },
+  {
+   "record_id": "umass-boston-green-chemistry",
+   "website_url": "https://www.umb.edu/greenchemistry/",
+   "last_hold": "",
+   "last_hold_batch": ""
+  }
+ ],
+ "then_lab_host_leads": [
+  {
+   "record_id": "mass-general-brigham-surgical-planning-laboratory-spl",
+   "candidate_host": "brigham-and-womens-hospital",
+   "basis": "Batch 87f reviewer: the lab's own Research page places it in Brigham and Women's Hospital's Department of Radiology."
+  },
+  {
+   "record_id": "mass-general-brigham-elia-lab",
+   "candidate_host": "massachusetts-general-hospital",
+   "basis": "Batch 87j reviewer: the lab's own homepage paragraph says it is part of Massachusetts General Hospital."
+  },
+  {
+   "record_id": "mass-general-brigham-miyamoto-lab",
+   "candidate_host": "massachusetts-general-hospital",
+   "basis": "Batch 87j reviewer: the lab's homepage affiliation line names Massachusetts General Hospital."
+  },
+  {
+   "record_id": "harvard-university-whipple-lab",
+   "candidate_host": "harvard-university",
+   "basis": "Its description (paraphrased from its own page tonight) names this institution. Check that the page names it as the lab's host, not only as the lab head's employer: batch 87 rejected hospital placement that rested only on the head's affiliation."
+  },
+  {
+   "record_id": "mass-general-brigham-brain-modulation-lab",
+   "candidate_host": "massachusetts-general-hospital",
+   "basis": "Its description (paraphrased from its own page tonight) names this institution. Check that the page names it as the lab's host, not only as the lab head's employer: batch 87 rejected hospital placement that rested only on the head's affiliation."
+  },
+  {
+   "record_id": "harvard-digital-reskilling-lab",
+   "candidate_host": "harvard-university",
+   "basis": "Its description (paraphrased from its own page tonight) names this institution. Check that the page names it as the lab's host, not only as the lab head's employer: batch 87 rejected hospital placement that rested only on the head's affiliation."
+  },
+  {
+   "record_id": "mass-general-brigham-allegretti-lab",
+   "candidate_host": "brigham-and-womens-hospital",
+   "basis": "Its description (paraphrased from its own page tonight) names this institution. Check that the page names it as the lab's host, not only as the lab head's employer: batch 87 rejected hospital placement that rested only on the head's affiliation."
+  },
+  {
+   "record_id": "harvard-fishman-lab",
+   "candidate_host": "harvard-university",
+   "basis": "Its description (paraphrased from its own page tonight) names this institution. Check that the page names it as the lab's host, not only as the lab head's employer: batch 87 rejected hospital placement that rested only on the head's affiliation."
+  },
+  {
+   "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+   "candidate_host": "massachusetts-general-hospital",
+   "basis": "Its description (paraphrased from its own page tonight) names this institution. Check that the page names it as the lab's host, not only as the lab head's employer: batch 87 rejected hospital placement that rested only on the head's affiliation."
+  }
+ ],
+ "later_pass_descriptions": [
+  {
+   "record_id": "harvard-ramanathan-lab",
+   "organization_type": "lab",
+   "website_url": "https://hscrb.harvard.edu/labs/ramanathan-lab/",
+   "held_in": "87i-lab-description-final-a",
+   "reason": "Not proposed: the homepage's first paragraph is donation-button script text and the second describes the lab head's research by name; the linked page is about training. Left for a later pass."
+  },
+  {
+   "record_id": "mass-general-brigham-biotranslation-laboratory",
+   "organization_type": "lab",
+   "website_url": "https://www.thejoshilab.com/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held for a later pass: the lab sentence sits mid-paragraph after field background."
+  },
+  {
+   "record_id": "mass-general-brigham-butovsky-lab",
+   "organization_type": "lab",
+   "website_url": "https://butovskylab.bwh.harvard.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held for a later pass: the homepage opening leads with promotional claims."
+  },
+  {
+   "record_id": "mass-general-brigham-gerber-lab",
+   "organization_type": "lab",
+   "website_url": "https://gerber.bwh.harvard.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held for a later pass: the homepage's description is a quoted mission statement."
+  },
+  {
+   "record_id": "mass-general-brigham-laidlaw-lab",
+   "organization_type": "lab",
+   "website_url": "https://laidlawlab.bwh.harvard.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held for a later pass: the homepage opens with mission wording."
+  },
+  {
+   "record_id": "massinc",
+   "organization_type": "research_institute",
+   "website_url": "https://massinc.org/",
+   "held_in": "83g-research-institute-description-about-page-pass3",
+   "reason": "Held: the About page opens with a belief statement and a list of divisions; left for a later pass."
+  },
+  {
+   "record_id": "mit-iwer",
+   "organization_type": "research_institute",
+   "website_url": "https://mitsloan.mit.edu/institute-work-and-employment-research/about-iwer",
+   "held_in": "83g-research-institute-description-about-page-pass3",
+   "reason": "Held: the About page opens with a question, not a description; left for a later pass."
+  },
+  {
+   "record_id": "mit-sloan-leadership",
+   "organization_type": "research_institute",
+   "website_url": "https://mitsloan.mit.edu/centers-initiatives/mit-leadership-center/welcome",
+   "held_in": "83g-research-institute-description-about-page-pass3",
+   "reason": "Held for a later pass: the usable sentence follows a slogan line and mixes in promotional wording."
+  },
+  {
+   "record_id": "northeastern-ssehri",
+   "organization_type": "research_institute",
+   "website_url": "https://cssh.northeastern.edu/ssehri/",
+   "held_in": "83g-research-institute-description-about-page-pass3",
+   "reason": "Held: the About page's opening names sponsors and then a list; left for a later pass."
+  }
+ ],
+ "next_lab_later_paragraph": [
+  {
+   "record_id": "dana-farber-cancer-institute-alec-kimmelman-lab",
+   "website_url": "https://www.thekimmelmanlab.org/",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: host conflict. Batch 58 found the lab's site placing it at NYU Langone, while its tag names Dana-Farber; settle the host first."
+  },
+  {
+   "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+   "website_url": "https://beroukhimlab.org/",
+   "held_in": "87l-lab-description-homepage-paragraph",
+   "reason": "Template text: the homepage's research blocks are truncated teasers run together with 'more info' link text; no whole describing paragraph."
+  },
+  {
+   "record_id": "harvard-university-woo-research-group",
+   "website_url": "https://www.woolab.org/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the homepage opens with field background, not the lab."
+  },
+  {
+   "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+   "website_url": "https://topo.chemistry.harvard.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the About page's opening is about lab culture and mentoring, not what the lab studies."
+  },
+  {
+   "record_id": "mass-general-brigham-diaz-cuadros-lab",
+   "website_url": "https://mol.bio/faculty/3217",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: HTTP 521 on fetch; not retried."
+  },
+  {
+   "record_id": "mass-general-brigham-drug-use-lab",
+   "website_url": "https://druguselab.bwh.harvard.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the homepage opens with one project's background questions."
+  },
+  {
+   "record_id": "mass-general-brigham-feany-lab",
+   "website_url": "https://feany-lab.bwh.harvard.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the Research page opens with field background; the lab's own approach comes later."
+  },
+  {
+   "record_id": "mass-general-brigham-gazzaniga-lab",
+   "website_url": "https://www.gazzanigalab.org/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the homepage's first full paragraphs are news items with people's names."
+  },
+  {
+   "record_id": "mass-general-brigham-hamed-khalili-lab",
+   "website_url": "https://www.hkhalili.com/",
+   "held_in": "87m-lab-description-homepage-paragraph-b",
+   "reason": "Not proposed: the homepage has only link labels and news announcements naming people and awards; no paragraph says what the lab studies."
+  },
+  {
+   "record_id": "mass-general-brigham-kean-lab",
+   "website_url": "https://www.ctsilab.com/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the Research page opens with general immunology background under a quotation heading."
+  },
+  {
+   "record_id": "mass-general-brigham-kim-lab",
+   "website_url": "https://kimlab.mit.edu/",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: the tag describes a lab in MIT's Department of Biology, while the record id ties it to Mass General Brigham; settle the host first."
+  },
+  {
+   "record_id": "mass-general-brigham-morris-lab",
+   "website_url": "https://morrislab.io/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the Research page opens with field background."
+  },
+  {
+   "record_id": "mass-general-brigham-neural-prosthetic-lab",
+   "website_url": "https://friedlab.mgh.harvard.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research Projects page opens with one project's background."
+  },
+  {
+   "record_id": "mass-general-brigham-neurorehabilitation-lab",
+   "website_url": "https://www.neurorehablab.org/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the About page's first paragraphs are staff biographies."
+  },
+  {
+   "record_id": "mass-general-brigham-orefice-lab",
+   "website_url": "https://mol.bio/faculty/2680",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: HTTP 521 on fetch; not retried."
+  },
+  {
+   "record_id": "mass-general-brigham-ruvkun-lab",
+   "website_url": "https://mol.bio/faculty/268",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: HTTP 521 on fetch; not retried."
+  },
+  {
+   "record_id": "mass-general-brigham-sampson-lab-for-kidney-genomics",
+   "website_url": "https://www.sampsonlab.org/",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: the tag places the lab at Boston Children's Hospital, while the record id ties it to Mass General Brigham; settle the host first."
+  },
+  {
+   "record_id": "mass-general-brigham-serrano-pozo-lab",
+   "website_url": "https://www.serranopozolab.org/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one project."
+  },
+  {
+   "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+   "website_url": "https://raychaudhurilab.broadinstitute.org/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the About page's text is placeholder (lorem ipsum)."
+  },
+  {
+   "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+   "website_url": "https://simlab.bwh.harvard.edu/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opens with one project."
+  },
+  {
+   "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+   "website_url": "https://www.drcrlab.com/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the Research page opens with one line of study."
+  },
+  {
+   "record_id": "mass-general-brigham-the-petti-lab",
+   "website_url": "https://pettilab.mgh.harvard.edu/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage's opening block is an affiliation and address block."
+  },
+  {
+   "record_id": "mass-general-brigham-the-wei-lab",
+   "website_url": "https://kevinweilab.com/",
+   "held_in": "87-lab-description-own-site",
+   "reason": "Held: HTTP 000 on fetch; not retried."
+  },
+  {
+   "record_id": "mass-general-brigham-walt-lab",
+   "website_url": "https://waltlab.bwh.harvard.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the linked page is about the lab head."
+  },
+  {
+   "record_id": "mit-chakraborty-lab",
+   "website_url": "https://chakrabortygroup.mit.edu/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the Research page's opening only says the work spans the physical and life sciences; too vague."
+  },
+  {
+   "record_id": "mit-d-lab",
+   "website_url": "https://d-lab.mit.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the matched About paragraph lists programs rather than describing the lab."
+  },
+  {
+   "record_id": "mit-lincoln-lab",
+   "website_url": "https://www.ll.mit.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the matched About link is the Technology Transfer Office page, not the laboratory as a whole."
+  },
+  {
+   "record_id": "mit-media-lab-biomechatronics",
+   "website_url": "https://www.media.mit.edu/groups/biomechatronics/overview/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opening is historical background, not the lab."
+  },
+  {
+   "record_id": "mit-media-lab-city-science",
+   "website_url": "https://www.media.mit.edu/groups/city-science/overview/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opens with one theme."
+  },
+  {
+   "record_id": "mit-media-lab-critical-matter",
+   "website_url": "https://www.media.mit.edu/groups/critical-matter/overview/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opening is vision wording rather than what the group studies."
+  },
+  {
+   "record_id": "mit-media-lab-lifelong-kindergarten",
+   "website_url": "https://www.media.mit.edu/groups/lifelong-kindergarten/overview/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opening is mainly promotional wording."
+  },
+  {
+   "record_id": "mit-media-lab-sculpting-evolution",
+   "website_url": "https://www.media.mit.edu/groups/sculpting-evolution/overview/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opens with the field in general."
+  },
+  {
+   "record_id": "mit-sloan-behavioral-lab",
+   "website_url": "https://mitsloan.mit.edu/centers-initiatives/behavioral-research-lab/about",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opening is history and funding with years."
+  },
+  {
+   "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+   "website_url": "https://altinyavuzarslanlab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one project area."
+  },
+  {
+   "record_id": "northeastern-university-aramaki-lab",
+   "website_url": "https://aramakilab.sites.northeastern.edu/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opening is a first-person welcome about the lab head."
+  },
+  {
+   "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+   "website_url": "https://neu-autonomy.github.io/lab_website/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the Research page opens with one project area."
+  },
+  {
+   "record_id": "northeastern-university-biointeractive-design-laboratory",
+   "website_url": "https://biointeractive.lab.northeastern.edu",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the About page's opening describes the building and biosafety level, not what the lab studies."
+  },
+  {
+   "record_id": "northeastern-university-booth-lab",
+   "website_url": "https://boothlab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one project."
+  },
+  {
+   "record_id": "northeastern-university-bowen-laboratory",
+   "website_url": "https://jb2032.wixsite.com/bowenlab",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the linked page is an 'About me' page about the lab head."
+  },
+  {
+   "record_id": "northeastern-university-copos-laboratory",
+   "website_url": "https://calinacopos.github.io/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the linked About page is about the lab head."
+  },
+  {
+   "record_id": "northeastern-university-dai-lab",
+   "website_url": "https://dai-lab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page's opening is template placeholder text."
+  },
+  {
+   "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+   "website_url": "https://brenhouse.lab.northeastern.edu/about/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opening is the lab head's biography."
+  },
+  {
+   "record_id": "northeastern-university-earth-surface-systems-lab",
+   "website_url": "https://web.northeastern.edu/munoz",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with current projects and collaborators' names."
+  },
+  {
+   "record_id": "northeastern-university-geisinger-laboratory",
+   "website_url": "https://geisingerlab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one project area."
+  },
+  {
+   "record_id": "northeastern-university-generative-ai-research-group",
+   "website_url": "https://genairesearch.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page's opening is a one-line generic goal."
+  },
+  {
+   "record_id": "northeastern-university-ionescu-laboratory",
+   "website_url": "https://ionesculab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with background biology, not the lab."
+  },
+  {
+   "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+   "website_url": "https://qlab.sites.northeastern.edu/",
+   "held_in": "87j-lab-description-final-b",
+   "reason": "Held: the Research page opens with one research headline and field background."
+  },
+  {
+   "record_id": "northeastern-university-language-and-mind-lab",
+   "website_url": "https://web.northeastern.edu/berentlab/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the linked page is about one question (innateness), not the lab."
+  },
+  {
+   "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+   "website_url": "https://lopez.sites.northeastern.edu/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opens with one project."
+  },
+  {
+   "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+   "website_url": "https://www.remygatins.com",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the linked page is an 'About me' page about the lab head."
+  },
+  {
+   "record_id": "northeastern-university-mig-lab",
+   "website_url": "https://miglab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page's opening is generic promotion."
+  },
+  {
+   "record_id": "northeastern-university-mind-lab-music-imaging-and-neural-dynamics",
+   "website_url": "https://mindlab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with a media item."
+  },
+  {
+   "record_id": "northeastern-university-neurai-lab",
+   "website_url": "https://neurai.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page's opening is mainly promotional wording."
+  },
+  {
+   "record_id": "northeastern-university-ondrechen-research-group",
+   "website_url": "https://theorg.sites.northeastern.edu",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the Research page opens with one current project."
+  },
+  {
+   "record_id": "northeastern-university-peltier-research-group",
+   "website_url": "https://peltierlab.sites.northeastern.edu",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with the field's general problem."
+  },
+  {
+   "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+   "website_url": "https://fiete.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one topic described in general terms."
+  },
+  {
+   "record_id": "northeastern-university-ries-lab",
+   "website_url": "https://rieslab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one project and collaborators' names."
+  },
+  {
+   "record_id": "northeastern-university-sherbo-laboratory",
+   "website_url": "https://rebeccasherbo.wixsite.com/sherbo-lab",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page opens with one project."
+  },
+  {
+   "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+   "website_url": "https://www.gabrielamgarcia.com/join-the-lab",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the paragraph is under a 'Ph.D. Students' heading and lists topics for applicants."
+  },
+  {
+   "record_id": "northeastern-university-synergetic-media-learning-lab",
+   "website_url": "https://fulab.sites.northeastern.edu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the Research page's text is about one dataset project."
+  },
+  {
+   "record_id": "northeastern-university-the-northeastern-university-systems-security-lab",
+   "website_url": "https://seclab.nu/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the About page opens with the field in general."
+  },
+  {
+   "record_id": "northeastern-university-venkatachalam-lab",
+   "website_url": "https://www.venkatachalamlab.org/",
+   "held_in": "87g-lab-description-leftovers",
+   "reason": "Held: the homepage opens with the field in general."
+  },
+  {
+   "record_id": "umass-boston-ssl",
+   "website_url": "https://www.umb.edu/ssl/",
+   "held_in": "87f-lab-description-about-page-pass3",
+   "reason": "Held: the matched page is about one collaborative project."
+  }
+ ]
+}

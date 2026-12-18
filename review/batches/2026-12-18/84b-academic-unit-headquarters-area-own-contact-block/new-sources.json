@@ -1,0 +1,212 @@
+{
+ "org-page-bu-questrom-home": {
+  "title": "Questrom School of Business (Boston University): unit web page",
+  "url": "https://www.bu.edu/questrom/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-sargent-home": {
+  "title": "Sargent College of Health & Rehabilitation Sciences (Boston University): unit web page",
+  "url": "https://www.bu.edu/sargent/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-bu-vim-home": {
+  "title": "Department of Virology, Immunology & Microbiology (Boston University): unit web page",
+  "url": "https://www.bumc.bu.edu/virol-immunol-microbio/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-eps-home": {
+  "title": "Harvard Earth and Planetary Sciences (Harvard University): unit web page",
+  "url": "https://eps.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hls-home": {
+  "title": "Harvard Law School (Harvard University): unit web page",
+  "url": "https://hls.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hms-ghsm-home": {
+  "title": "Department of Global Health and Social Medicine (Harvard HMS) (Harvard University): unit web page",
+  "url": "https://ghsm.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hms-hcp-home": {
+  "title": "Department of Health Care Policy (Harvard HMS) (Harvard University): unit web page",
+  "url": "https://hcp.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hms-neurobiology-home": {
+  "title": "Department of Neurobiology (Harvard HMS) (Harvard University): unit web page",
+  "url": "https://neuro.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-biostatistics-home": {
+  "title": "Department of Biostatistics (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/biostatistics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-environmental-health-home": {
+  "title": "Department of Environmental Health (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/environmental-health/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-epidemiology-home": {
+  "title": "Department of Epidemiology (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/epidemiology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-ghp-home": {
+  "title": "Department of Global Health and Population (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/global-health-population/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-hpm-home": {
+  "title": "Department of Health Policy and Management (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/health-policy-management/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-nutrition-home": {
+  "title": "Department of Nutrition (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/nutrition/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-harvard-hsph-sbs-home": {
+  "title": "Department of Social and Behavioral Sciences (Harvard HSPH) (Harvard University): unit web page",
+  "url": "https://hsph.harvard.edu/department/social-behavioral-sciences/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-biology-home": {
+  "title": "MIT Biology (MIT): unit web page",
+  "url": "https://biology.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-economics-home": {
+  "title": "Department of Economics (MIT): unit web page",
+  "url": "https://economics.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-history-home": {
+  "title": "History (MIT): unit web page",
+  "url": "https://history.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-math-home": {
+  "title": "Department of Mathematics (MIT): unit web page",
+  "url": "https://math.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-mit-school-of-engineering-home": {
+  "title": "School of Engineering (MIT): unit web page",
+  "url": "https://engineering.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-biology-home": {
+  "title": "Department of Biology (Northeastern University): unit web page",
+  "url": "https://cos.northeastern.edu/biology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-chemistry-home": {
+  "title": "Department of Chemistry and Chemical Biology (Northeastern University): unit web page",
+  "url": "https://cos.northeastern.edu/chemistry-chemical-biology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-cssh-home": {
+  "title": "College of Social Sciences and Humanities (Northeastern University): unit web page",
+  "url": "https://cssh.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-economics-home": {
+  "title": "Department of Economics (Northeastern University): unit web page",
+  "url": "https://cssh.northeastern.edu/economics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-physics-home": {
+  "title": "Department of Physics (Northeastern University): unit web page",
+  "url": "https://cos.northeastern.edu/physics/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-policyschool-home": {
+  "title": "School of Public Policy and Urban Affairs (Northeastern University): unit web page",
+  "url": "https://cssh.northeastern.edu/policyschool/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-polisci-home": {
+  "title": "Department of Political Science (Northeastern University): unit web page",
+  "url": "https://cssh.northeastern.edu/polisci/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-psychology-home": {
+  "title": "Department of Psychology (Northeastern University): unit web page",
+  "url": "https://cos.northeastern.edu/psychology/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-sccj-home": {
+  "title": "School of Criminology and Criminal Justice (Northeastern University): unit web page",
+  "url": "https://cssh.northeastern.edu/sccj/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ },
+ "org-page-northeastern-socant-home": {
+  "title": "Department of Sociology and Anthropology (Northeastern University): unit web page",
+  "url": "https://cssh.northeastern.edu/socant/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+ }
+}

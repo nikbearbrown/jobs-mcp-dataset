@@ -1,0 +1,197 @@
+{
+  "receipt": "89f-academic-unit-description-about-page-pass3",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "724295fde7690c8957a84d2bdadc9908a6790ca8",
+  "batch": "review/batches/2026-12-18/89f-academic-unit-description-about-page-pass3",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-mit-eaps-about": {
+      "url": "https://eaps.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page second paragraph) only; no other page text."
+    },
+    "org-page-mit-math-about": {
+      "url": "https://math.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-polisci-about": {
+      "url": "https://polisci.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-school-of-science-about": {
+      "url": "https://science.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, second paragraph under \"About\") only; no other page text."
+    },
+    "org-page-mit-shass-about": {
+      "url": "https://shass.mit.edu/about-the-school/about-shass/",
+      "reuse": "Name, link and a short paraphrased self-description (About SHASS page, opening paragraph of the Dean's Welcome) only; no other page text."
+    },
+    "org-page-mit-sloan-it-about": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-sloan-ties-about": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-sloan-wos-about": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-sts-about": {
+      "url": "https://sts-program.mit.edu/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page second paragraph) only; no other page text."
+    },
+    "org-page-northeastern-cos-about": {
+      "url": "https://cos.northeastern.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+    },
+    "org-page-northeastern-cssh-about": {
+      "url": "https://cssh.northeastern.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-polisci-about": {
+      "url": "https://cssh.northeastern.edu/polisci/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+    },
+    "org-page-tufts-dental-about": {
+      "url": "https://dental.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 0937338599b81da4…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 123462f2ddd15a75…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 2e1934bd2620fdf6…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 678f5cf598911b21…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 7f160f40d88f8abf…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 86c18b0964475402…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 875fd8a27ccf213b…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 94634dc3366676f0…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 be62d1b49d20ece1…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 cb79a014900a0da3…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 edc9618d53ca7d70…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 f67cb50f2a73aaa2…)",
+    "Live page fetched with curl 2026-12-18 11:32:26 UTC (HTTP 200; html sha256 f7782fe186375404…)"
+  ],
+  "review": "Academic-unit descriptions from each unit's own About page for the second half of batch 89's untried holds, using a later factual paragraph where the opening one was promotional or historical (each named in the locator). Facts only; no rankings, years, names or promotion; aims kept as aims; parents named only where the page names them and matching the record's host. A separate proposer agent read 37 units and proposed 13; an independent reviewer refetched all 13 (HTTP 200, no challenge) and accepted all 13, correcting two paragraph positions in locators and their source reuse lines. 13 new page sources. 24 held before review, 19 of them because the unit links only to its parent's About page.",
+  "counts": {
+    "proposed": 13,
+    "accepted_and_applied": 13,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-math",
+      "record_path": "dataset/records/organizations/academic-units/mit-math/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"The Mathematics Department\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "mit-sts",
+      "record_path": "dataset/records/organizations/academic-units/mit-sts/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, second paragraph of body text, beginning \"The community of\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "mit-sloan-it",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-it/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text, beginning \"The MIT Sloan\" (under the heading \"About the Information Technology Group\")"
+    },
+    {
+      "record_id": "mit-sloan-ties",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-ties/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text, beginning \"MIT Sloan's Technological\" (under the heading \"Technological Innovation, Entrepreneurship, and Strategic Management\")"
+    },
+    {
+      "record_id": "mit-sloan-wos",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-wos/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text, beginning \"The Work and\""
+    },
+    {
+      "record_id": "mit-polisci",
+      "record_path": "dataset/records/organizations/academic-units/mit-polisci/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"The Department of\" (under the heading \"About MIT Political Science\")"
+    },
+    {
+      "record_id": "mit-eaps",
+      "record_path": "dataset/records/organizations/academic-units/mit-eaps/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text, beginning \"EAPS is a\" (under the heading \"Welcome to EAPS @MIT\")"
+    },
+    {
+      "record_id": "mit-school-of-science",
+      "record_path": "dataset/records/organizations/academic-units/mit-school-of-science/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph under the heading \"About\", beginning \"Research in the\""
+    },
+    {
+      "record_id": "mit-shass",
+      "record_path": "dataset/records/organizations/academic-units/mit-shass/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About SHASS page, opening paragraph under the heading \"Welcome to SHASS\" (in the Dean's Welcome section), beginning \"The research in\""
+    },
+    {
+      "record_id": "tufts-dental",
+      "record_path": "dataset/records/organizations/academic-units/tufts-dental/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, third paragraph of body text, beginning \"At TUSDM, learning\" (under the heading \"Excellence in Education\")"
+    },
+    {
+      "record_id": "northeastern-cos",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-cos/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, third paragraph of body text, beginning \"Our Biology, Chemistry\" (under the heading \"Science moves through connection. So do we.\")"
+    },
+    {
+      "record_id": "northeastern-cssh",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-cssh/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text, beginning \"The College of\" (under the heading \"About\")"
+    },
+    {
+      "record_id": "northeastern-polisci",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-polisci/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, third paragraph of body text, beginning \"We offer students\" (under the heading \"About\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mit-school-of-science": "About page, second paragraph under the heading \"About\", beginning \"Research in the\"",
+    "mit-shass": "About SHASS page, opening paragraph under the heading \"Welcome to SHASS\" (in the Dean's Welcome section), beginning \"The research in\""
+  },
+  "held_before_review": "review/batches/2026-12-18/89f-academic-unit-description-about-page-pass3/held.json"
+}

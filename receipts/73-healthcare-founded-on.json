@@ -1,0 +1,64 @@
+{
+  "receipt": "73-healthcare-founded-on",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6b5cb577b802ac3af562320cc7a33069e8b9fb5b",
+  "batch": "review/batches/2026-12-18/73-healthcare-founded-on",
+  "family": "healthcare_organization",
+  "field": "founded_on",
+  "sources": {
+    "org-home-mass-eye-and-ear": {
+      "url": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear",
+      "reuse": "Name, organization type, link, and founding year only; no other page text."
+    },
+    "org-page-hebrew-seniorlife-heritage": {
+      "url": "https://www.hebrewseniorlife.org/about-us/our-mission-and-heritage",
+      "reuse": "Founding or establishment year only; no other page text, names or media."
+    },
+    "org-page-massachusetts-general-hospital-history": {
+      "url": "https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital/history",
+      "reuse": "Founding or establishment year only; no other page text, names or media."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 9d2cc0a04b007d1f…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b3213eac266a01c1…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b8a05749261a927d…)"
+  ],
+  "review": "Founding years for three healthcare organizations from their own pages (or their system's page about them). An independent reviewer refetched every page (byte-identical to the proposer's copies) and accepted 3 of 3: Mass Eye and Ear 1824 ('founded in 1824'; the history page's 1827 incorporation of the infirmary is noted), Massachusetts General Hospital 1811 (charter of incorporation; the page gives no founding year and dates the opening 1821), Hebrew SeniorLife 1903 ('year established'). Six held for mergers, renamings or no stated year (see held.json). The reuse line of org-home-mass-eye-and-ear was widened to the founding year in this commit.",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 3,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-eye-and-ear",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-eye-and-ear/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear (HTTP 200, no redirect, fetched 2026-12-18), statement card in the facts section: \"Mass Eye and Ear, founded in 1824, is an international center for treatment and research and a teaching hospital of Harvard Medical School.\" Cross-checks: /en/about/mass-eye-and-ear/history timeline \"1824\" entry ([founders named] found the Boston Eye Infirmary), \"1827\" entry \"Massachusetts Charitable Eye and Ear Infirmary is incorporated.\", and intro \"In 2024, we celebrated our 200th year\"; /en/about \"Since 1824, Mass Eye and Ear has been an international center…\""
+    },
+    {
+      "record_id": "massachusetts-general-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/massachusetts-general-hospital/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital/history (HTTP 200, no redirect, fetched 2026-12-18), \"A Narrative History of Mass General\", third paragraph: \"In 1811 the Massachusetts legislature granted a charter for the incorporation of Massachusetts General Hospital and fundraising proceeded\"; fourth paragraph gives the opening: \"The original building, The Bulfinch, opened its doors on September 3, 1821\""
+    },
+    {
+      "record_id": "hebrew-seniorlife",
+      "record_path": "dataset/records/organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+      "fields": [
+        "founded_on"
+      ],
+      "locator": "https://www.hebrewseniorlife.org/about-us/our-mission-and-heritage (HTTP 200, no redirect, fetched 2026-12-18), section heading \"Hebrew SeniorLife at a Glance\" (proof-points block), first item: stat \"1903\" with label \"year established\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/73-healthcare-founded-on/held.json"
+}

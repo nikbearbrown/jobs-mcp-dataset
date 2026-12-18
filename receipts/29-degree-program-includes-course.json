@@ -1,0 +1,70 @@
+{
+  "receipt": "29-degree-program-includes-course",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "cab77a1c32d453a8fd1b2dcd6cf9441009692995",
+  "batch": "review/batches/2026-12-18/29-degree-program-includes-course",
+  "family": "degree_program",
+  "field": "relations",
+  "sources": {
+    "mit-six-three": {
+      "url": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "MIT Course 6-3 degree chart as displayed on 2026-12-18 (no edition year shown on the page)"
+  ],
+  "review": "Independent reviewer refetched the 6-3 degree chart, subjects/6 and subjects/18 (HTTP 200, hashes in mit-6-3-courses-review-notes.md), confirmed each number, title, unit total and required (non-alternative) row, and dry-ran 28 then 29 in a scratch copy. Only required subjects are linked; alternatives are not.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 5,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "relations"
+      ],
+      "locator": "6-3 degree chart, Departmental Program table, Computer Science Requirements: row 6.1010 Fundamentals of Programming | 12 (follows the indented 'Select 12 units of the following' options; next row 6.1020)"
+    },
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "relations"
+      ],
+      "locator": "6-3 degree chart, Departmental Program table, Computer Science Requirements: row 6.1200[J] Mathematics for Computer Science | 12"
+    },
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "relations"
+      ],
+      "locator": "6-3 degree chart, Departmental Program table, Computer Science Requirements: row 6.1210 Introduction to Algorithms | 12"
+    },
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "relations"
+      ],
+      "locator": "6-3 degree chart, Departmental Program table, Computer Science Requirements: row 6.1903 Introduction to Low-level Programming in C and Assembly | 6"
+    },
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "relations"
+      ],
+      "locator": "6-3 degree chart, Departmental Program table, Computer Science Requirements: row 6.1910 Computation Structures | 12"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

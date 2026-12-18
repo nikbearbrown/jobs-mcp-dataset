@@ -25,18 +25,28 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.datadoghq.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1561550",
+        "locator": "site footer: \"© Datadog 2026\"; reached from Wikidata Q16248637, whose SEC CIK (P5531) 0001561550 matches this record and whose official website (P856) is https://www.datadoghq.com/"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "New York",
+      "region": "New York",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1561550-contact",
+        "locator": "Contact page, intro: \"As a company with global reach, we’re headquartered in New York City, with offices around the globe.\"; office list: \"Global Headquarters\" / \"New York\" / [street omitted] / \"New York, NY 10018 USA\", followed by \"European Headquarters\" (Paris)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -46,14 +56,19 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Datadog, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1561550-privacy-policy",
+        "locator": "Datadog: Privacy Policy: \"Unless otherwise stated in a supplemental notice, Datadog, Inc. is the data controller of your personal information.\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Company's own website (formal legal-name statement)",
+      "method": "Legal name as the company itself writes it in a formal statement (terms of use, privacy statement or legal notice) on its own site; the SEC conformed registrant name in the record's display_name checked as a cross-check, ignoring case, punctuation, a state suffix and the CORP and INC abbreviations; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -191,17 +206,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q16248637",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q16248637 (English label \"Datadog\") has SEC CIK (P5531) \"0001561550\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
-    "headquarters_area": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

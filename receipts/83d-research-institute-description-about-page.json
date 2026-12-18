@@ -1,0 +1,345 @@
+{
+  "receipt": "83d-research-institute-description-about-page",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "8eb5392a1b0bd5a727eb4c62eb518d877fb53140",
+  "batch": "review/batches/2026-12-18/83d-research-institute-description-about-page",
+  "family": "research_institute",
+  "field": "description",
+  "sources": {
+    "org-page-forsyth-about": {
+      "url": "https://forsyth.org/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-hls-clp-about": {
+      "url": "https://clp.law.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page \"Mission\" paragraph) only; no other page text."
+    },
+    "org-page-harvard-hls-iglp-about": {
+      "url": "https://iglp.law.harvard.edu/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-hms-bioethics-about": {
+      "url": "https://bioethics.hms.harvard.edu/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-hks-ash-about": {
+      "url": "https://ash.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mgh-wellman-about": {
+      "url": "https://wellman.massgeneral.org/about_us",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page, \"Who We Are\" opening two paragraphs) only; no other page text."
+    },
+    "org-page-mit-cbmm-about": {
+      "url": "https://cbmm.mit.edu/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-ccse-about": {
+      "url": "https://cse.mit.edu/about-ccse/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-cctr-about": {
+      "url": "https://cctr.mit.edu/who-we-are",
+      "reuse": "Name, link and a short paraphrased self-description (Who We Are page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-cis-about": {
+      "url": "https://cis.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page \"About\" and \"Programs & Priorities\" paragraphs) only; no other page text."
+    },
+    "org-page-mit-cre-about": {
+      "url": "https://cre.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-dcm-about": {
+      "url": "https://comp-med.mit.edu/about-division-comparative-medicine",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-mit-edgerton-about": {
+      "url": "https://edgerton.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+    },
+    "org-page-mit-imes-about": {
+      "url": "https://imes.mit.edu/about-imes",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+    },
+    "org-page-mit-orc-about": {
+      "url": "https://orc.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening two paragraphs) only; no other page text."
+    },
+    "org-page-mit-ssrc-about": {
+      "url": "https://ssrc.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-northeastern-cyber-about": {
+      "url": "https://cyber.northeastern.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-cspa-about": {
+      "url": "https://cspa.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-tufts-hnrca-about": {
+      "url": "https://hnrca.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page \"About the Center\" paragraph) only; no other page text."
+    },
+    "org-page-wyss-about": {
+      "url": "https://wyss.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph and \"Our Mission\" paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 01e75e8c0d5df311…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 0303e8fa00bb035a…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 04a15ecb608b1e63…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 04c3027fab2b5efe…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 0f3f6cef8963bf08…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 3f522eb9b35dc1b1…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 40d5763bb59e6fc5…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 43edccb14efd6046…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 6001715788ac4067…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 653ad3908d277886…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 6607ee01dec85017…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 6ce015a5314b90f7…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 85740db9238ad5e2…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 8fcf701b93ca7ff3…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 957225c6388b36ce…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 a191482023a127f9…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 a7f9c5ab62048332…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 ae1413f620354f67…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 b06bd4342f17c0ff…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 bfd5f007508a063b…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 c3892f3e40580157…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 d1d88ef252c9ddd2…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 d390b14c06f55dc8…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 d8cc57d9172f354c…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 db09699018cd4edd…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 efcdef02e0570d8e…)",
+    "Live page fetched with curl 2026-12-18 10:55:51 UTC (HTTP 200; html sha256 f91395d2dab091b1…)",
+    "Live page fetched with curl 2026-12-18 10:55:52 UTC (HTTP 200; html sha256 dd65433ba7fd3f43…)"
+  ],
+  "review": "One-sentence paraphrases of the opening self-description paragraph of each research institute's own About, Mission or Who We Are page, for institutes whose homepage had no usable description tag (batch 83 holds). Facts only: kind of unit, subject, and host where the page names one. A separate proposer agent wrote 28 lines; an independent reviewer refetched all 28 (HTTP 200, no challenge, same host as the record website) and accepted 20, two with corrected locators; 8 were rejected (six carried a founding year that belongs in founded_on, two stated an aim as fact) and re-proposed with the reviewer's exact text as 83e. Source reuse lines name the page and paragraphs used, per the reviewer. 20 held before review, including mit-cisr, whose About page says it ceased operations (queued).",
+  "counts": {
+    "proposed": 28,
+    "accepted_and_applied": 20,
+    "held_by_reviewer": 8,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-cbmm",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cbmm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About\")"
+    },
+    {
+      "record_id": "mit-edgerton",
+      "record_path": "dataset/records/organizations/research-institutes/mit-edgerton/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening two paragraphs (under \"Expanding hands-on learning at MIT and beyond\")"
+    },
+    {
+      "record_id": "mit-cre",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cre/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph"
+    },
+    {
+      "record_id": "mit-dcm",
+      "record_path": "dataset/records/organizations/research-institutes/mit-dcm/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About The Division of Comparative Medicine\")"
+    },
+    {
+      "record_id": "hks-ash",
+      "record_path": "dataset/records/organizations/research-institutes/hks-ash/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (mission statement)"
+    },
+    {
+      "record_id": "mit-ccse",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ccse/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About CCSE\")"
+    },
+    {
+      "record_id": "mit-cctr",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cctr/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "\"Who We Are\" page, opening paragraph"
+    },
+    {
+      "record_id": "mit-cis",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cis/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"About\" opening paragraph and \"Programs & Priorities\" paragraph"
+    },
+    {
+      "record_id": "harvard-hls-clp",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-clp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"Mission\" paragraph"
+    },
+    {
+      "record_id": "mit-ssrc",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ssrc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph"
+    },
+    {
+      "record_id": "mgh-wellman",
+      "record_path": "dataset/records/organizations/research-institutes/mgh-wellman/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page (\"Who We Are\"), first two paragraphs"
+    },
+    {
+      "record_id": "mit-orc",
+      "record_path": "dataset/records/organizations/research-institutes/mit-orc/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first two paragraphs (\"About the ORC\")"
+    },
+    {
+      "record_id": "tufts-cspa",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-cspa/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"Mission\" paragraph"
+    },
+    {
+      "record_id": "forsyth",
+      "record_path": "dataset/records/organizations/research-institutes/forsyth/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph"
+    },
+    {
+      "record_id": "harvard-hms-bioethics",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hms-bioethics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"The Center for Bioethics\", mission sentence)"
+    },
+    {
+      "record_id": "northeastern-cyber",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-cyber/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About\")"
+    },
+    {
+      "record_id": "wyss",
+      "record_path": "dataset/records/organizations/research-institutes/wyss/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph and \"Our Mission\" paragraph"
+    },
+    {
+      "record_id": "tufts-hnrca",
+      "record_path": "dataset/records/organizations/research-institutes/tufts-hnrca/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, \"About the Center\" paragraph"
+    },
+    {
+      "record_id": "mit-imes",
+      "record_path": "dataset/records/organizations/research-institutes/mit-imes/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first two paragraphs under \"About IMES\""
+    },
+    {
+      "record_id": "harvard-hls-iglp",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-hls-iglp/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (\"About The IGLP\")"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "boston-municipal-research-bureau",
+      "record_path": "dataset/records/organizations/research-institutes/boston-municipal-research-bureau/record.json",
+      "verdict": "rejected",
+      "reason": "Overview paragraph supports the value (research organization; advocates for stability in tax policy, services and public education; \"only local organization of its kind\" correctly dropped), but \"founded in 1932\" is a founding year that belongs in founded_on. Exact replacement: \"A research organization that studies Boston city government and advocates for stability in its tax policy, services and public education.\" Longest copied run 3 words."
+    },
+    {
+      "record_id": "harvard-gse-digital-thriving",
+      "record_path": "dataset/records/organizations/research-institutes/harvard-gse-digital-thriving/record.json",
+      "verdict": "rejected",
+      "reason": "Page supports the center type, Harvard Graduate School of Education and Project Zero, but the second paragraph is a mission statement (\"Our mission is to create ... resources that help people ... thrive\"); the value states the effect as fact (\"that helps people ... thrive\"). Aims stay aims. Exact replacement: \"A Harvard Graduate School of Education center for research and innovation, based at Project Zero, that aims to help people, especially young people, thrive amid technology.\" Longest run 5 is the school name only."
+    },
+    {
+      "record_id": "mass-taxpayers-foundation",
+      "record_path": "dataset/records/organizations/research-institutes/mass-taxpayers-foundation/record.json",
+      "verdict": "rejected",
+      "reason": "\"About MTF\" opening paragraph supports nonpartisan research and analysis of state and local fiscal, tax and economic policy; \"Massachusetts\" for \"the state\"/\"the Commonwealth\" is right (it is in the name). \"Premier\" and the awards correctly dropped. But \"founded in 1932\" belongs in founded_on. Exact replacement: \"A nonpartisan research organization that analyzes tax, fiscal and economic policy at the state and local level in Massachusetts.\" Longest run 3."
+    },
+    {
+      "record_id": "northeastern-kostas",
+      "record_path": "dataset/records/organizations/research-institutes/northeastern-kostas/record.json",
+      "verdict": "rejected",
+      "reason": "Opening paragraph supports a wholly owned, non-profit research institution of Northeastern University focused on national security challenges (host fits northeastern-university; promotional \"innovative, results-driven\" dropped). But \"set up in 2014\" belongs in founded_on. Exact replacement: \"A nonprofit research institution wholly owned by Northeastern University that works on national security problems.\" Longest run 2."
+    },
+    {
+      "record_id": "lincoln-institute",
+      "record_path": "dataset/records/organizations/research-institutes/lincoln-institute/record.json",
+      "verdict": "rejected",
+      "reason": "\"Who We Are\" and \"Mission\" paragraphs support a private operating foundation that researches and recommends nonpartisan approaches to land, organized around use, taxation and stewardship of land. But \"dating to 1946\" is an origin year that belongs in founded_on. Exact replacement: \"A private nonprofit operating foundation that researches land use, taxation and stewardship and recommends nonpartisan approaches to land issues.\" Longest run 4 (\"use taxation and stewardship\", subject terms)."
+    },
+    {
+      "record_id": "mit-cs3",
+      "record_path": "dataset/records/organizations/research-institutes/mit-cs3/record.json",
+      "verdict": "rejected",
+      "reason": "Two problems. \"Launched in 2024\" belongs in founded_on. \"The purpose of CS3 is to advance ... sustainability science, and support decision-makers\" is a purpose statement, but the value states it as fact (\"advances ... and supports\"). Exact replacement: \"An MIT School of Science center whose purpose is to advance sustainability science and to support decision-makers in industry, government and civil society.\" Longest run 4 (school name; \"support decision-makers in\" is also 4). Page is same site (cs3.mit.edu, \"Our Purpose\", linked as About Us)."
+    },
+    {
+      "record_id": "mit-ceepr",
+      "record_path": "dataset/records/organizations/research-institutes/mit-ceepr/record.json",
+      "verdict": "rejected",
+      "reason": "\"History\" paragraph supports research on energy and environmental policy at MIT and close cooperation with industry partners. But \"active since 1977\" is a year that belongs in founded_on. Exact replacement: \"An MIT center that studies energy and environmental policy and works closely with industry partners.\" Longest run 4 (subject term)."
+    },
+    {
+      "record_id": "ragon",
+      "record_path": "dataset/records/organizations/research-institutes/ragon/record.json",
+      "verdict": "rejected",
+      "reason": "Opening paragraph supports a collaborative effort of Mass General Brigham, MIT and Harvard whose vision is to harness the immune system to prevent and cure human diseases; \"aims to\" and \"harness immunity\" are faithful. But \"founded in 2009\" belongs in founded_on, and \"run jointly by\" says more than \"collaborative effort of\". Exact replacement: \"A joint institute of Mass General Brigham, MIT and Harvard that aims to harness immunity to prevent and cure disease.\" Longest run is the institute's own name (\"Institute of Mass General Brigham, MIT and Harvard\"); otherwise 4. Host unset; no contradiction."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mit-cis": "About page, \"About\" opening paragraph and \"Programs & Priorities\" paragraph",
+    "mit-imes": "About page, first two paragraphs under \"About IMES\""
+  },
+  "held_before_review": "review/batches/2026-12-18/83d-research-institute-description-about-page/held.json"
+}

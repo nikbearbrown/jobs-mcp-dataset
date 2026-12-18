@@ -1,0 +1,122 @@
+{
+  "receipt": "27-healthcare-recruiting-routes",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "4e1049aec602f124ad97d557bed801bfd6c0e786",
+  "batch": "review/batches/2026-12-18/27-healthcare-recruiting-routes",
+  "family": "healthcare_organization",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-home-beth-israel-deaconess-medical-center": {
+      "url": "https://www.bidmc.org/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-boston-childrens-hospital": {
+      "url": "https://www.childrenshospital.org/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-brigham-and-womens-hospital": {
+      "url": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-hebrew-seniorlife": {
+      "url": "https://www.hebrewseniorlife.org/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-joslin-diabetes-center": {
+      "url": "https://www.joslin.org/",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-mass-eye-and-ear": {
+      "url": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-home-massachusetts-general-hospital": {
+      "url": "https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital",
+      "reuse": "Name, organization type and link only."
+    },
+    "org-route-mass-general-brigham-1": {
+      "url": "https://www.massgeneralbrigham.org/en/about/careers",
+      "reuse": "Public navigation link only; no posting content, headcount, or vacancy evidence."
+    }
+  },
+  "source_releases": [
+    "Official site as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer refetched every linking page and route URL (curl and built-in browser, read only, 2026-12-18 06:08-06:18 UTC); each link is on the organization's own site and each route answers 200 or a normal redirect. Hospital routes are recorded as parent-system routes, not as claims that the page lists that hospital's jobs. No vacancy details recorded.",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/beth-israel-deaconess-medical-center/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.bidmc.org/ (301 -> https://bidmc.org/) anchor 'Careers' href '/careers' -> https://bidmc.org/careers 200, title 'Careers | Beth Israel Deaconess Medical Center' (curl 2026-12-18T06:09:32Z)"
+    },
+    {
+      "record_id": "boston-childrens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/boston-childrens-hospital/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.childrenshospital.org/ anchor 'Career Opportunities' -> https://jobs.bostonchildrens.org/ 200, title 'Boston Children’s Careers' (curl 2026-12-18T06:09:32Z)"
+    },
+    {
+      "record_id": "mass-general-brigham",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-general-brigham/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.massgeneralbrigham.org/en/about/careers 200, title and H1 'Mass General Brigham Careers' (curl 2026-12-18T06:09:33Z); rendered https://www.massgeneralbrigham.org/ link 'Careers' href '/en/about/careers' (browser ~06:13Z)"
+    },
+    {
+      "record_id": "massachusetts-general-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/massachusetts-general-hospital/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.massgeneral.org/ 301 -> https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital 200; anchor 'Careers' href '/en/about/careers' -> https://www.massgeneralbrigham.org/en/about/careers 200 (curl 2026-12-18T06:09:33Z)"
+    },
+    {
+      "record_id": "brigham-and-womens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/brigham-and-womens-hospital/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.brighamandwomens.org/ 301 -> https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital 200; anchor 'Careers' href '/en/about/careers' -> https://www.massgeneralbrigham.org/en/about/careers 200 (curl 2026-12-18T06:09:33Z)"
+    },
+    {
+      "record_id": "mass-eye-and-ear",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-eye-and-ear/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.masseyeandear.org/ 301 -> https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear 200; anchor 'Careers' href '/en/about/careers' -> https://www.massgeneralbrigham.org/en/about/careers 200 (curl 2026-12-18T06:09:33-34Z)"
+    },
+    {
+      "record_id": "hebrew-seniorlife",
+      "record_path": "dataset/records/organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.hebrewseniorlife.org/ anchor 'Careers' href '/about-us/careers-hebrew-seniorlife' -> 200, H1 'Careers at Hebrew SeniorLife' (curl 2026-12-18T06:09:34Z)"
+    },
+    {
+      "record_id": "joslin-diabetes-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/joslin-diabetes-center/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "https://www.joslin.org/ (301 -> https://joslin.org/) anchor 'Careers' href '/careers' -> https://joslin.org/careers 200, title 'Careers | Joslin Diabetes Center' (curl 2026-12-18T06:09:34Z)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/27-healthcare-recruiting-routes/held.json"
+}

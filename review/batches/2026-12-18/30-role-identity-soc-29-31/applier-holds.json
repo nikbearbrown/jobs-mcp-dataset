@@ -1,0 +1,9 @@
+{
+  "hygienist": "Reviewer flag: one-word title also used for industrial hygienists; a role link to Dental Hygienists could mislead. Hold.",
+  "nutritionist": "Reviewer flag: one part of the compound occupation name (Dietitians and Nutritionists); an occupation alias candidate rather than a role.",
+  "bariatric-weight-loss-counselor": "Reviewer flag: weight-loss counselling placed only under Exercise Physiologists; could equally be a dietitian role. Hold.",
+  "histology-lab-manager": "Reviewer flag: a manager title linked to Histotechnologists rather than a management occupation. Hold.",
+  "genetic-services-coordinator": "Reviewer flag: coordinator title linked to Genetic Counselors, implying a certification the holder may not have. Hold.",
+  "hearing-specialist": "Reviewer flag: generic; could be read as an audiologist. Hold.",
+  "sports-medicine-specialist": "Reviewer flag: generic; also describes athletic trainers or physical therapists. Hold."
+}

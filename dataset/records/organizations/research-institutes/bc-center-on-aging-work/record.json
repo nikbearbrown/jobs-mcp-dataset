@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A center that aims to widen opportunity, choice and quality in paid or unpaid work at every age, especially for older adults, through research.",
+    "evidence": [
+      {
+        "source_id": "org-page-bc-center-on-aging-work-about",
+        "locator": "About page, second paragraph of body text, beginning \"To promote opportunity\" (under the heading \"Our Mission\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bc.edu/content/bc-web/schools/ssw/sites/center-on-aging-and-work.html",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

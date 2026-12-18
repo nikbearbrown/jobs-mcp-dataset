@@ -1,0 +1,443 @@
+{
+  "receipt": "11-ability-evidence-examples",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1def6ef2cf5bacb7b7dbd06b8511decd4e0cfc86",
+  "batch": "review/batches/2026-12-18/11-ability-evidence-examples",
+  "family": "ability",
+  "field": "facts.evidence_examples",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 text database (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer re-extracted the pinned O*NET 31.0 archive (sha256 6883548a...) with its own parser and matched every anchor row, level and text exactly. Values are O*NET Level Scale Anchors for the element itself, not an occupation requirement.",
+  "counts": {
+    "proposed": 52,
+    "accepted_and_applied": 52,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "ability-written-comprehension",
+      "record_path": "dataset/records/abilities/ability-written-comprehension/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.a.2 | Written Comprehension | LV 2, 4, 6"
+    },
+    {
+      "record_id": "arm-hand-steadiness",
+      "record_path": "dataset/records/abilities/arm-hand-steadiness/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.a.1 | Arm-Hand Steadiness | LV 2, 4, 6"
+    },
+    {
+      "record_id": "auditory-attention",
+      "record_path": "dataset/records/abilities/auditory-attention/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.b.2 | Auditory Attention | LV 2, 4, 6"
+    },
+    {
+      "record_id": "category-flexibility",
+      "record_path": "dataset/records/abilities/category-flexibility/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.7 | Category Flexibility | LV 2, 3, 6"
+    },
+    {
+      "record_id": "control-precision",
+      "record_path": "dataset/records/abilities/control-precision/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.b.1 | Control Precision | LV 2, 4, 6"
+    },
+    {
+      "record_id": "deductive-reasoning",
+      "record_path": "dataset/records/abilities/deductive-reasoning/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.4 | Deductive Reasoning | LV 2, 5, 6"
+    },
+    {
+      "record_id": "depth-perception",
+      "record_path": "dataset/records/abilities/depth-perception/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.6 | Depth Perception | LV 2, 4, 6"
+    },
+    {
+      "record_id": "dynamic-flexibility",
+      "record_path": "dataset/records/abilities/dynamic-flexibility/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.c.2 | Dynamic Flexibility | LV 2, 5, 6"
+    },
+    {
+      "record_id": "dynamic-strength",
+      "record_path": "dataset/records/abilities/dynamic-strength/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.a.3 | Dynamic Strength | LV 2, 5, 6"
+    },
+    {
+      "record_id": "explosive-strength",
+      "record_path": "dataset/records/abilities/explosive-strength/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.a.2 | Explosive Strength | LV 2, 4, 7"
+    },
+    {
+      "record_id": "extent-flexibility",
+      "record_path": "dataset/records/abilities/extent-flexibility/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.c.1 | Extent Flexibility | LV 2, 4, 6"
+    },
+    {
+      "record_id": "far-vision",
+      "record_path": "dataset/records/abilities/far-vision/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.2 | Far Vision | LV 2, 4, 7"
+    },
+    {
+      "record_id": "finger-dexterity",
+      "record_path": "dataset/records/abilities/finger-dexterity/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.a.3 | Finger Dexterity | LV 2, 4, 6"
+    },
+    {
+      "record_id": "flexibility-of-closure",
+      "record_path": "dataset/records/abilities/flexibility-of-closure/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.e.2 | Flexibility of Closure | LV 2, 4, 6"
+    },
+    {
+      "record_id": "fluency-of-ideas",
+      "record_path": "dataset/records/abilities/fluency-of-ideas/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.1 | Fluency of Ideas | LV 2, 4, 6"
+    },
+    {
+      "record_id": "glare-sensitivity",
+      "record_path": "dataset/records/abilities/glare-sensitivity/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.7 | Glare Sensitivity | LV 2, 5, 6"
+    },
+    {
+      "record_id": "gross-body-coordination",
+      "record_path": "dataset/records/abilities/gross-body-coordination/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.c.3 | Gross Body Coordination | LV 2, 4, 6"
+    },
+    {
+      "record_id": "gross-body-equilibrium",
+      "record_path": "dataset/records/abilities/gross-body-equilibrium/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.c.4 | Gross Body Equilibrium | LV 2, 4, 6"
+    },
+    {
+      "record_id": "hearing-sensitivity",
+      "record_path": "dataset/records/abilities/hearing-sensitivity/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.b.1 | Hearing Sensitivity | LV 2, 4, 6"
+    },
+    {
+      "record_id": "inductive-reasoning",
+      "record_path": "dataset/records/abilities/inductive-reasoning/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.5 | Inductive Reasoning | LV 2, 4, 6"
+    },
+    {
+      "record_id": "information-ordering",
+      "record_path": "dataset/records/abilities/information-ordering/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.6 | Information Ordering | LV 1, 2, 6"
+    },
+    {
+      "record_id": "manual-dexterity",
+      "record_path": "dataset/records/abilities/manual-dexterity/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.a.2 | Manual Dexterity | LV 1, 4, 7"
+    },
+    {
+      "record_id": "mathematical-reasoning",
+      "record_path": "dataset/records/abilities/mathematical-reasoning/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.c.1 | Mathematical Reasoning | LV 1, 4, 6"
+    },
+    {
+      "record_id": "memorization",
+      "record_path": "dataset/records/abilities/memorization/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.d.1 | Memorization | LV 1, 4, 6"
+    },
+    {
+      "record_id": "multilimb-coordination",
+      "record_path": "dataset/records/abilities/multilimb-coordination/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.b.2 | Multilimb Coordination | LV 2, 4, 6"
+    },
+    {
+      "record_id": "near-vision",
+      "record_path": "dataset/records/abilities/near-vision/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.1 | Near Vision | LV 2, 5, 6"
+    },
+    {
+      "record_id": "night-vision",
+      "record_path": "dataset/records/abilities/night-vision/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.4 | Night Vision | LV 2, 4, 6"
+    },
+    {
+      "record_id": "number-facility",
+      "record_path": "dataset/records/abilities/number-facility/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.c.2 | Number Facility | LV 1, 3, 5"
+    },
+    {
+      "record_id": "oral-comprehension",
+      "record_path": "dataset/records/abilities/oral-comprehension/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.a.1 | Oral Comprehension | LV 2, 4, 6"
+    },
+    {
+      "record_id": "oral-expression",
+      "record_path": "dataset/records/abilities/oral-expression/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.a.3 | Oral Expression | LV 2, 4, 6"
+    },
+    {
+      "record_id": "originality",
+      "record_path": "dataset/records/abilities/originality/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.2 | Originality | LV 2, 4, 6"
+    },
+    {
+      "record_id": "perceptual-speed",
+      "record_path": "dataset/records/abilities/perceptual-speed/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.e.3 | Perceptual Speed | LV 2, 4, 6"
+    },
+    {
+      "record_id": "peripheral-vision",
+      "record_path": "dataset/records/abilities/peripheral-vision/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.5 | Peripheral Vision | LV 2, 4, 6"
+    },
+    {
+      "record_id": "problem-sensitivity",
+      "record_path": "dataset/records/abilities/problem-sensitivity/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.b.3 | Problem Sensitivity | LV 2, 4, 6"
+    },
+    {
+      "record_id": "rate-control",
+      "record_path": "dataset/records/abilities/rate-control/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.b.4 | Rate Control | LV 1, 4, 5"
+    },
+    {
+      "record_id": "reaction-time",
+      "record_path": "dataset/records/abilities/reaction-time/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.c.1 | Reaction Time | LV 2, 4, 6"
+    },
+    {
+      "record_id": "response-orientation",
+      "record_path": "dataset/records/abilities/response-orientation/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.b.3 | Response Orientation | LV 2, 4, 7"
+    },
+    {
+      "record_id": "selective-attention",
+      "record_path": "dataset/records/abilities/selective-attention/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.g.1 | Selective Attention | LV 2, 4, 6"
+    },
+    {
+      "record_id": "sound-localization",
+      "record_path": "dataset/records/abilities/sound-localization/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.b.3 | Sound Localization | LV 2, 4, 6"
+    },
+    {
+      "record_id": "spatial-orientation",
+      "record_path": "dataset/records/abilities/spatial-orientation/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.f.1 | Spatial Orientation | LV 2, 3, 6"
+    },
+    {
+      "record_id": "speech-clarity",
+      "record_path": "dataset/records/abilities/speech-clarity/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.b.5 | Speech Clarity | LV 1, 4, 6"
+    },
+    {
+      "record_id": "speech-recognition",
+      "record_path": "dataset/records/abilities/speech-recognition/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.b.4 | Speech Recognition | LV 2, 4, 6"
+    },
+    {
+      "record_id": "speed-of-closure",
+      "record_path": "dataset/records/abilities/speed-of-closure/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.e.1 | Speed of Closure | LV 3, 4, 5"
+    },
+    {
+      "record_id": "speed-of-limb-movement",
+      "record_path": "dataset/records/abilities/speed-of-limb-movement/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.c.3 | Speed of Limb Movement | LV 2, 4, 6"
+    },
+    {
+      "record_id": "stamina",
+      "record_path": "dataset/records/abilities/stamina/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.b.1 | Stamina | LV 1, 4, 6"
+    },
+    {
+      "record_id": "static-strength",
+      "record_path": "dataset/records/abilities/static-strength/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.a.1 | Static Strength | LV 1, 4, 6"
+    },
+    {
+      "record_id": "time-sharing",
+      "record_path": "dataset/records/abilities/time-sharing/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.g.2 | Time Sharing | LV 2, 3, 6"
+    },
+    {
+      "record_id": "trunk-strength",
+      "record_path": "dataset/records/abilities/trunk-strength/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.3.a.4 | Trunk Strength | LV 2, 4, 6"
+    },
+    {
+      "record_id": "visual-color-discrimination",
+      "record_path": "dataset/records/abilities/visual-color-discrimination/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.4.a.3 | Visual Color Discrimination | LV 1, 4, 6"
+    },
+    {
+      "record_id": "visualization",
+      "record_path": "dataset/records/abilities/visualization/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.f.2 | Visualization | LV 2, 4, 6"
+    },
+    {
+      "record_id": "wrist-finger-speed",
+      "record_path": "dataset/records/abilities/wrist-finger-speed/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.2.c.2 | Wrist-Finger Speed | LV 2, 3, 6"
+    },
+    {
+      "record_id": "written-expression",
+      "record_path": "dataset/records/abilities/written-expression/record.json",
+      "fields": [
+        "facts.evidence_examples"
+      ],
+      "locator": "Level Scale Anchors.txt: 1.A.1.a.4 | Written Expression | LV 1, 4, 6"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": "review/batches/2026-12-18/11-ability-evidence-examples/held.json"
+}

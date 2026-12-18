@@ -25,18 +25,28 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.intel.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-50863",
+        "locator": "site footer (read in a browser): \"© Intel Corporation\"; reached from Wikidata Q248, whose SEC CIK (P5531) 0000050863 matches this record and whose official website (P856) is https://www.intel.com"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Santa Clara",
+      "region": "California",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0000950172-25-000078; CIK 0000050863; IS_PRIMARYISSUER_FLAG YES; CITY SANTA CLARA; STATEORCOUNTRY CA (CALIFORNIA); FORMDSUBMISSION.tsv FILING_DATE 25-MAR-2025"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -46,25 +56,35 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Intel Corporation",
+    "evidence": [
+      {
+        "source_id": "org-page-sec-50863-terms-of-use",
+        "locator": "Intel.com Website Terms of Use: \"are provided by Intel Corporation and its affiliates (“Intel”)\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Company's own website (formal legal-name statement)",
+      "method": "Legal name as the company itself writes it in a formal statement (terms of use, privacy statement or legal notice) on its own site; the SEC conformed registrant name in the record's display_name checked as a cross-check, ignoring case, punctuation, a state suffix and the CORP and INC abbreviations; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Delaware",
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0000950172-25-000078; CIK 0000050863; JURISDICTIONOFINC DELAWARE; FORMDSUBMISSION.tsv FILING_DATE 25-MAR-2025"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2025-03-25",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "SEC Form D data sets, ISSUERS.tsv JURISDICTIONOFINC (issuer-reported)",
+      "method": "Latest issuer row for the CIK already linked in external_ids, across 2018q1-2026q3; every row for the CIK agrees; filings older than mid-2024 held"
     }
   },
   "locations": [],
@@ -191,18 +211,30 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q248",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q248 (English label \"Intel\") has SEC CIK (P5531) \"0000050863\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
-    "headquarters_area": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
-    "legal_jurisdiction": "not_researched",
+    "legal_name": "populated",
+    "legal_jurisdiction": "populated",
     "locations": "not_researched",
     "industry": "not_researched",
     "ownership": "not_researched",

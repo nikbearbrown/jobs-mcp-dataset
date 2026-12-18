@@ -35,14 +35,19 @@
       "review_status": "source_checked"
     },
     "vendor_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "sec-320193",
+      "evidence": [
+        {
+          "source_id": "lex-verified-swift-language",
+          "locator": "site footer: \"Copyright © 2026 Apple Inc. All rights reserved. Swift and the Swift logo are trademarks of Apple Inc.\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "Technology's own official site",
+        "method": "Copyright and trademark holder named in the official site footer"
       }
     },
     "lifecycle_status": {
@@ -106,7 +111,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.technology_kind": "populated",
-    "facts.vendor_id": "not_researched",
+    "facts.vendor_id": "populated",
     "facts.lifecycle_status": "not_researched",
     "facts.common_use_cases": "populated",
     "facts.related_skills": "not_researched",

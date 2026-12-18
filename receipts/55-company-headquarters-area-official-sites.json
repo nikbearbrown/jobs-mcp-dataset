@@ -1,0 +1,278 @@
+{
+  "receipt": "55-company-headquarters-area-official-sites",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "55fe52ac5701bb2f666ec692bf450d1dc779ee55",
+  "batch": "review/batches/2026-12-18/55-company-headquarters-area-official-sites",
+  "family": "company",
+  "field": "headquarters_area",
+  "sources": {
+    "org-page-bridge-appliances-hq": {
+      "url": "https://www.bridgeappliances.com/contact",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-craniosense-hq": {
+      "url": "https://www.craniosense.com/contact",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-evoloh-hq": {
+      "url": "https://evoloh.com/about",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-greensight-hq": {
+      "url": "https://www.greensightag.com/about",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-humanoid-hq": {
+      "url": "https://thehumanoid.ai/careers/",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-hyperlight-hq": {
+      "url": "https://hyperlightcorp.com/company",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-isee-hq": {
+      "url": "https://www.isee.ai/contact",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-kraken-robotics-hq": {
+      "url": "https://www.krakenrobotics.com/contact/",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-luminous-hq": {
+      "url": "https://luminousrobotics.com/contact",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-mvp-robotics-hq": {
+      "url": "https://www.mvprobotics.com/who-we-are",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-optigon-hq": {
+      "url": "https://www.optigon.us/about",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-quera-hq": {
+      "url": "https://www.quera.com/contact-us",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-rise-robotics-hq": {
+      "url": "https://www.riserobotics.com/company",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-sec-789019-hq": {
+      "url": "https://www.microsoft.com/en-us/about/office-locations",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-ubiros-hq": {
+      "url": "https://www.ubiros.com/contact/",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-veir-hq": {
+      "url": "https://veir.com/about",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    },
+    "org-page-woho-hq": {
+      "url": "https://www.woho.us/contact",
+      "reuse": "Headquarters city and state only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1a01d6f134f8c21c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 2b22a3db66c4d9a2…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 331864552b980476…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 362c91d8505a2bdf…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 4d24d298caca3068…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 592f428b54af6c4d…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 5a637d012001337c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 5aec1868a291b52b…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 662289c78d4fde50…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 6b75af7745b55cc3…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 783499eb06c2e7d2…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 7ef14d44781792df…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 93b88be70ca4791c…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 ab4266f756756acd…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 b023b27b9244bcc9…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 cdc4cd6e301a47dd…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 ec0297c7c7d93565…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f01949a35f507daa…)",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 f266d8b0afbbc330…)",
+    "Live page fetched 2026-12-18 by the reviewer (HTTP 200)"
+  ],
+  "review": "Company headquarters city from each company's own site (contact, about or footer HQ labels). An independent reviewer refetched every page with curl, confirmed each quote, that each site is the record's own, and that all targets were empty. 18 accepted. Held by reviewer: commonwealth-fusion-systems (Devens is a postal place, not a municipality) and xyz-robotics (open identity question: MA entity vs XYZ Robotics China Inc.). Locators for 7 records trimmed to drop street lines (reviewer's text). Microsoft cited from the About Microsoft office-locations page ('Our headquarters') at the reviewer's suggestion, instead of the newsroom 'Corporate Address'. 'Main Office' read as headquarters where it is the only office listed. Charlestown is a City of Boston neighbourhood, so GreenSight is Boston. Humanoid (London, England) and Kraken (Mount Pearl, Newfoundland and Labrador) set the non-US convention: full subdivision names. Synthium applied separately (55b) because its URL matches two registered sources.",
+  "counts": {
+    "proposed": 20,
+    "accepted_and_applied": 17,
+    "held_by_reviewer": 2,
+    "held_by_applier": 1
+  },
+  "applied": [
+    {
+      "record_id": "bridge-appliances",
+      "record_path": "dataset/records/organizations/companies/bridge-appliances/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.bridgeappliances.com/contact: \"Main Office\" \"Portsmouth, NH\" | \"Test Kitchen\" \"Boston, MA\" (block shown twice); footer \"Address: Portsmouth, NH\""
+    },
+    {
+      "record_id": "craniosense",
+      "record_path": "dataset/records/organizations/companies/craniosense/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.craniosense.com/contact: \"HEADQUARTERS\" \"CranioSense, Inc.\" [street omitted] \"Bedford, MA 01730\" | \"REGIONAL LOCATIONS\" \"Pittsburgh, PA\""
+    },
+    {
+      "record_id": "evoloh",
+      "record_path": "dataset/records/organizations/companies/evoloh/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://evoloh.com/about: \"Headquarters\" \"Santa Clara, California\" \"Our headquarters in Santa Clara, California, is home to EVOLOH’s leadership, research, and engineering teams\"; footer \"Headquarters\" \"Santa Clara, CA\" \"Manufacturing center\" \"Lowell, MA\""
+    },
+    {
+      "record_id": "greensight",
+      "record_path": "dataset/records/organizations/companies/greensight/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.greensightag.com/about: \"Headquarters\" [street omitted] \"Boston, MA 02129\"; /contact: \"GreenSight HQ\" [street omitted] \"Boston, MA 02120\"; /career/career: \"Charlestown, MA (HQ)\""
+    },
+    {
+      "record_id": "humanoid",
+      "record_path": "dataset/records/organizations/companies/humanoid/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://thehumanoid.ai/careers/: \"03\" \"Global Presence\" \"London (HQ), Boston, Vancouver, and San Diego — an international team with the culture to make it feel cohesive.\"; job locations \"UK, London\""
+    },
+    {
+      "record_id": "hyperlight",
+      "record_path": "dataset/records/organizations/companies/hyperlight/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://hyperlightcorp.com/company: \"Headquartered in Cambridge, Massachusetts, HyperLight is dedicated to building the integrated photonics platform of the future\""
+    },
+    {
+      "record_id": "isee",
+      "record_path": "dataset/records/organizations/companies/isee/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.isee.ai/contact: \"Headquarters\" [street omitted] \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "kraken-robotics",
+      "record_path": "dataset/records/organizations/companies/kraken-robotics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.krakenrobotics.com/contact/: \"Our Locations\" \"Americas\" \"Kraken Headquarters\" [street omitted] \"Mount Pearl, NL\" \"Canada\""
+    },
+    {
+      "record_id": "luminous",
+      "record_path": "dataset/records/organizations/companies/luminous/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://luminousrobotics.com/contact: \"Headquarters\" \"Boston, MA, United States\" | \"Australia\" \"Melbourne, VIC, Australia\"; /careers: \"Massachusetts, US\" \"Boston\" \"Headquarters. Engineering, product and the shop where every LUMI is built.\""
+    },
+    {
+      "record_id": "mvp-robotics",
+      "record_path": "dataset/records/organizations/companies/mvp-robotics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.mvprobotics.com/who-we-are: \"MVP Robotics is an independent, privately held small business headquartered in Bradford, Vermont\""
+    },
+    {
+      "record_id": "optigon",
+      "record_path": "dataset/records/organizations/companies/optigon/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.optigon.us/about: \"2021\" \"Optigon founded\" | \"Somerville, MA\" \"HQ at Greentown Labs\""
+    },
+    {
+      "record_id": "quera",
+      "record_path": "dataset/records/organizations/companies/quera/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.quera.com/contact-us: \"Global Headquarters\" \"QuEra Computing, Inc.\" [street omitted] \"Boston, MA 02135,\" \"USA\"; /about meta description: \"... headquartered in Boston.\""
+    },
+    {
+      "record_id": "rise-robotics",
+      "record_path": "dataset/records/organizations/companies/rise-robotics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.riserobotics.com/company: \"2011\" \"Founded\" | \"Somerville\" \"Massachusetts headquarters\""
+    },
+    {
+      "record_id": "sec-789019",
+      "record_path": "dataset/records/organizations/companies/sec-789019/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.microsoft.com/en-us/about/office-locations: \"Our headquarters\" \"Microsoft’s global headquarters are located on 500 acres in Redmond, Washington\"; cited https://news.microsoft.com/facts-about-microsoft/: \"Corporate Address\" \"Microsoft Corporation\" [street omitted] \"Redmond, WA 98052-7329\" \"USA\""
+    },
+    {
+      "record_id": "ubiros",
+      "record_path": "dataset/records/organizations/companies/ubiros/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.ubiros.com/contact/: \"Office\" [street omitted] \"Framingham, MA 01702\" \"Main office location\""
+    },
+    {
+      "record_id": "veir",
+      "record_path": "dataset/records/organizations/companies/veir/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://veir.com/about: \"Founded in 2019 and headquartered in Woburn, Massachusetts.\""
+    },
+    {
+      "record_id": "woho",
+      "record_path": "dataset/records/organizations/companies/woho/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.woho.us/contact: \"HEADQUARTERS\" [street omitted] \"Cambridge, MA\" \"02139 USA\" | \"WOHO LAB\" ... \"Madrid Spain\" | \"WOHO FACTORY\" ... \"Madrid Spain\"; footer \"© 2022 by WoHo Systems, Inc.\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "commonwealth-fusion-systems",
+      "record_path": "dataset/records/organizations/companies/commonwealth-fusion-systems/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "The page is CFS's own site (cfs.energy, the record's website_url host). The quote is accurate: 'CFS has established a campus in Devens, Massachusetts. Our campus ... includes manufacturing facilities, a research facility, and CFS corporate offices'. The site footer gives the company address as 'Devens, MA 01434' (street omitted). So the HQ location is clear and current; it supersedes batch 48's 2021 Form D Cambridge address. The open question is the city value. Devens is a USPS place name and regional enterprise zone, not a municipality; per the proposer's note and your brief it lies in the towns of Ayer, Harvard and Shirley, and I did not independently map which town the campus address falls in. This is the same postal-city-or-municipality question that still holds Boston College in batch 02 (its headquarters_area is still not_researched at HEAD). Accepting 'Devens' would set that convention by default. If the maintainer picks postal city, accept this line as is. If municipality, it needs the town from a parcel or municipal source. Locator has no street, phone or person name. Target at HEAD e31dd31, re-checked at 292e1ee: headquarters_area {city: null, region: null, country_code: null}, evidence [], value_status not_researched; record unchanged since base 55fe52a. Source org-page-commonwealth-fusion-systems-hq: neither the ID nor the URL is registered; official_organization_page fits."
+    },
+    {
+      "record_id": "xyz-robotics",
+      "record_path": "dataset/records/organizations/companies/xyz-robotics/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "The page text is as quoted, on xyzrobotics.com, the record's website_url host. 'US Office' (Suwanee, GA), then 'China Headquarters' with an address ending 'Minhang District, Shanghai 201108', then Germany, UK, Japan and Korea offices. The about page says '2018' 'Headquartered in Shanghai and secured $2 million in seed funding.' The privacy policy names the operator as 'XYZ Robotics China Inc., and its subsidiaries and affiliates'. So for the group behind this website, Shanghai is well supported. But the record's identity is still open. The Dec 17 queue lists XYZ Robotics under 'resolve identity and jurisdiction first' with two candidate entities: 'XYZ ROBOTICS INC.' (MA registry entity 001326207) and 'XYZ Robotics China Inc.'. The record entered through the Boston startup directory as a Boston resident affiliation, and the site lists no Boston office. The candidates are in different places, so headquarters_area depends on which one the record is, unlike GreenSight and QuEra. If the maintainer defines the record as the group operating xyzrobotics.com, accept this line as is (Shanghai, Shanghai, CN). If it is the MA corporation, Shanghai is not that entity's office, and its principal office needs the MA registry (a search form, which I did not use). Locator has no street, phone or person name. Target at HEAD e31dd31, re-checked at 292e1ee: headquarters_area {city: null, region: null, country_code: null}, evidence [], value_status not_researched; record unchanged since base 55fe52a. Source org-page-xyz-robotics-hq: neither the ID nor the URL is registered; official_organization_page fits."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "synthium",
+      "record_path": "dataset/records/organizations/companies/synthium/record.json",
+      "verdict": "accepted",
+      "reason": "Its URL https://www.synthium.xyz/ matches two registered sources (startup-route-synthium-1 and startup-site-synthium); applied separately as batch 55b with source startup-site-synthium after widening that source's reuse line."
+    }
+  ],
+  "locator_overrides": {
+    "craniosense": "https://www.craniosense.com/contact: \"HEADQUARTERS\" \"CranioSense, Inc.\" [street omitted] \"Bedford, MA 01730\" | \"REGIONAL LOCATIONS\" \"Pittsburgh, PA\"",
+    "greensight": "https://www.greensightag.com/about: \"Headquarters\" [street omitted] \"Boston, MA 02129\"; /contact: \"GreenSight HQ\" [street omitted] \"Boston, MA 02120\"; /career/career: \"Charlestown, MA (HQ)\"",
+    "isee": "https://www.isee.ai/contact: \"Headquarters\" [street omitted] \"Cambridge, MA 02139\"",
+    "kraken-robotics": "https://www.krakenrobotics.com/contact/: \"Our Locations\" \"Americas\" \"Kraken Headquarters\" [street omitted] \"Mount Pearl, NL\" \"Canada\"",
+    "quera": "https://www.quera.com/contact-us: \"Global Headquarters\" \"QuEra Computing, Inc.\" [street omitted] \"Boston, MA 02135,\" \"USA\"; /about meta description: \"... headquartered in Boston.\"",
+    "ubiros": "https://www.ubiros.com/contact/: \"Office\" [street omitted] \"Framingham, MA 01702\" \"Main office location\"",
+    "woho": "https://www.woho.us/contact: \"HEADQUARTERS\" [street omitted] \"Cambridge, MA\" \"02139 USA\" | \"WOHO LAB\" ... \"Madrid Spain\" | \"WOHO FACTORY\" ... \"Madrid Spain\"; footer \"© 2022 by WoHo Systems, Inc.\"",
+    "sec-789019": "\"Our headquarters\": \"Microsoft’s global headquarters are located on 500 acres in Redmond, Washington\""
+  },
+  "held_before_review": "review/batches/2026-12-18/55-company-headquarters-area-official-sites/held.json"
+}

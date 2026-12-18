@@ -1,0 +1,40 @@
+{
+  "receipt": "78b-certification-eligibility-az-305",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "5a1852696813cd666f5828c1cb442cd7eddd2a72",
+  "batch": "review/batches/2026-12-18/78b-certification-eligibility-az-305",
+  "family": "certification",
+  "field": "facts.eligibility",
+  "sources": {
+    "lex-verified-microsoft-certified-azure-solutions-architect-expert": {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 about 04:50 EST (HTTP 200; html sha256 f7bc041faefba77e…)"
+  ],
+  "review": "First certification eligibility item in the dataset: Azure Solutions Architect Expert requires the Azure Administrator Associate certification (record added by batch 78), strength 'eligibility' (the issuer's own condition for earning the credential, not a law or an employer rule), authority Microsoft. Reviewer accepted; the locator was reworded so it no longer quotes the whole page sentence.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "microsoft-certified-azure-solutions-architect-expert",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-solutions-architect-expert/record.json",
+      "fields": [
+        "facts.eligibility"
+      ],
+      "locator": "\"Certification prerequisites\" section: the Microsoft Certified: Azure Administrator Associate certification must be earned to become a Microsoft Certified: Azure Solutions Architect Expert; summary line \"Prerequisites: 1 certification\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "microsoft-certified-azure-solutions-architect-expert": "\"Certification prerequisites\" section: the Microsoft Certified: Azure Administrator Associate certification must be earned to become a Microsoft Certified: Azure Solutions Architect Expert; summary line \"Prerequisites: 1 certification\""
+  },
+  "held_before_review": null
+}

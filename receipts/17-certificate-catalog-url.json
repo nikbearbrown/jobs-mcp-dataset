@@ -1,0 +1,35 @@
+{
+  "receipt": "17-certificate-catalog-url",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "1def6ef2cf5bacb7b7dbd06b8511decd4e0cfc86",
+  "batch": "review/batches/2026-12-18/17-certificate-catalog-url",
+  "family": "certificate",
+  "field": "facts.catalog_url",
+  "sources": {
+    "neu-analytics-certificate": {
+      "url": "https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/data-analytics-engineering-graduate-certificate/",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Official catalog page as displayed on 2026-12-18"
+  ],
+  "review": "Independent reviewer reopened the official catalog page with its own fetch (copies hashed in reviewer-1419) and confirmed identity, code, units and the exact value.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "northeastern-data-analytics-engineering",
+      "record_path": "dataset/records/certificates/northeastern-data-analytics-engineering/record.json",
+      "fields": [
+        "facts.catalog_url"
+      ],
+      "locator": "catalog.northeastern.edu page heading Data Analytics Engineering, Graduate Certificate (Boston); page metadata names Boston campus"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

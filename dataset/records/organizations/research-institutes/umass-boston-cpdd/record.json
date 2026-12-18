@@ -20,23 +20,28 @@
     "review_status": null
   },
   "website_url": {
-    "value": "https://www.umb.edu/cpdd/",
+    "value": "https://sites.google.com/umb.edu/cpdd/home",
     "evidence": [
       {
-        "source_id": "research-jobs-targets",
-        "locator": "targets.csv row umass-boston-cpdd: name, category and start_url"
+        "source_id": "org-page-umass-boston-cpdd-home",
+        "locator": "center home page on umb.edu, under the heading \"Building Human Security\": \"We have moved! You can find the new CPDD website here: Center for Peace, Democracy & Development\", the link going to https://sites.google.com/umb.edu/cpdd/home"
       }
     ],
     "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-umass-boston-cpdd-site",
+        "locator": "center site footer contact block beginning \"Loc:\" [building and room omitted] \"Department of Conflict Resolution, Human Security and Global Governance, UMass Boston.\" [street omitted] \"Boston, MA 02125\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -156,14 +161,19 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "umass-boston",
+      "evidence": [
+        {
+          "source_id": "org-page-umass-boston-cpdd-home",
+          "locator": "page title \"Center for Peace, Democracy & Development - UMass Boston\"; footer \"Copyright © University of Massachusetts Boston\"; page notes the center moved to https://sites.google.com/umb.edu/cpdd/home (UMass Boston domain)"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-18",
+        "authority": "The institute's own website (or its section of the host university's site)",
+        "method": "Host set to the university record, following the dataset convention (no research institute or lab points to a school-level record)"
       }
     },
     "research_areas": {
@@ -184,7 +194,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
@@ -198,7 +208,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"

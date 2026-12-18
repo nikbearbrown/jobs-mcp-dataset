@@ -1,0 +1,10 @@
+[
+  {
+    "record_id": "dana-farber-cancer-institute-ramesh-shivdasani-lab",
+    "reason": "Not proposed: the homepage has no readable paragraph, and the Research page opens with a sentence that breaks off into a list and a description of the organs rather than of the lab."
+  },
+  {
+    "record_id": "harvard-ramanathan-lab",
+    "reason": "Not proposed: the homepage's first paragraph is donation-button script text and the second describes the lab head's research by name; the linked page is about training. Left for a later pass."
+  }
+]

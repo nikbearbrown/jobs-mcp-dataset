@@ -1,0 +1,78 @@
+{
+  "receipt": "80b-university-description-ipeds-carnegie-2025",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "05df0580c3f3cd308daec416edbd0f322c4fd5eb",
+  "batch": "review/batches/2026-12-18/80b-university-description-ipeds-carnegie-2025",
+  "family": "university",
+  "field": "description",
+  "sources": {
+    "ipeds-hd2024": {
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "reuse": "Public U.S. government institutional directory (HD2024.csv and its HD2024_Dict.zip data dictionary). Used: UNITID, reviewed name and website; IALIAS (institution name alias), split into separate aliases only where each piece is a whole name, each alias checked by hand; CITY, STABBR and FIPS state for headquarters area; CONTROL and SECTOR codes with their published dictionary value labels; HLOFFER, and CARNEGIERSCH (Carnegie Classification 2025: Research Activity Designation), codes with their published dictionary value labels. Not used: street address, ZIP, telephone, chief administrator name or title, or any other individual contact information. EIN used only as a join key to the IRS exempt-organization file."
+    }
+  },
+  "source_releases": [
+    "IPEDS 2024-25 Institutional Characteristics, HD2024 (zip sha256 d98425c1…8345; dictionary zip sha256 a68c3800…487d)"
+  ],
+  "review": "Short descriptions for six universities built only from three IPEDS HD2024 fields for each record's own UNITID, with their dictionary labels: sector, highest level of offering (HLOFFER 9, Doctor's degree) and the 2025 Carnegie research activity designation (CARNEGIERSCH 1, Research 1: Very High Spending and Doctorate Production). Batch 80 used the 2021 basic classification and was not accepted (out of date for UMass Boston, now R1); the reviewer supplied this wording and accepted all 6 in 80b. The ipeds-hd2024 reuse line was widened to cover HLOFFER and CARNEGIERSCH in this commit.",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "HD2024.csv UNITID 164924 (Boston College): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+    },
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "HD2024.csv UNITID 164988 (Boston University): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "HD2024.csv UNITID 165015 (Brandeis University): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+    },
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "HD2024.csv UNITID 166027 (Harvard University): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+    },
+    {
+      "record_id": "tufts-university",
+      "record_path": "dataset/records/organizations/universities/tufts-university/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "HD2024.csv UNITID 168148 (Tufts University): SECTOR 2, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+    },
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "HD2024.csv UNITID 166638 (University of Massachusetts-Boston): SECTOR 1, HLOFFER 9 (\"Doctor's degree\"), CARNEGIERSCH 1 (\"Research 1: Very High Spending and Doctorate Production\"); labels from the HD2024 dictionary Frequencies sheet"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "record_id": "northeastern-icbh",
+    "reason": "Mission slogan only: the linked About page (https://cbh.northeastern.edu/about-draft/, a 'draft' URL) opens with inspirational mission wording and no statement of what the institute studies."
+  },
+  {
+    "record_id": "northeastern-qmsi",
+    "reason": "No same-site About, Mission or 'Who we are' link found on the homepage."
+  },
+  {
+    "record_id": "tufts-cellag",
+    "reason": "Not about this institute: the About page (https://cellularagriculture.tufts.edu/about) opens by defining cellular agriculture as a field, not the center."
+  },
+  {
+    "record_id": "northeastern-chphr",
+    "reason": "No same-site About, Mission or 'Who we are' link found on the homepage."
+  },
+  {
+    "record_id": "mit-isn",
+    "reason": "Not about this institute: the About page (https://isn.mit.edu/about) opens with an unrelated state grant-program news item."
+  },
+  {
+    "record_id": "mit-cehs",
+    "reason": "No self-description: the About page (https://cehs.mit.edu/about/) shows only an organizational-chart caption."
+  },
+  {
+    "record_id": "northeastern-chew",
+    "reason": "No self-description: the About Us page (https://chew.sites.northeastern.edu/home/about-us/) shows team biographies."
+  },
+  {
+    "record_id": "tufts-fletcher",
+    "reason": "Not about this record: the site is the Fletcher School's own homepage, and its About page describes the school, not its research centers as a group."
+  },
+  {
+    "record_id": "northeastern-ifm",
+    "reason": "No same-site About, Mission or 'Who we are' link found on the homepage."
+  },
+  {
+    "record_id": "mit-cci",
+    "reason": "Vague: the About page (https://cci.mit.edu/about/) opens with a general essay on collective intelligence, not a statement of what the center is."
+  },
+  {
+    "record_id": "mit-lcau",
+    "reason": "Mission wording: the About page opens with aspirational wording about design culture rather than a plain statement of the center's work."
+  },
+  {
+    "record_id": "tufts-epsilon",
+    "reason": "No self-description: the About page (https://epsilon.tufts.edu/about) opens with a donor's quotation."
+  },
+  {
+    "record_id": "harvard-salata",
+    "reason": "Mission statement only: the About page opens with a mission sentence about climate solutions followed by a funding policy; no plain statement of the kind of unit."
+  },
+  {
+    "record_id": "mgh-csb",
+    "reason": "No About page: the homepage's only About link points back to the homepage, and the nearest page is a research-highlights overview."
+  },
+  {
+    "record_id": "mit-scsb",
+    "reason": "No self-description: the 'About us' page under Contact (https://scsb.mit.edu/contact/about-us/) has no paragraph text."
+  },
+  {
+    "record_id": "harvard-hls-olin",
+    "reason": "No same-site About, Mission or 'Who we are' link found on the homepage."
+  },
+  {
+    "record_id": "umass-boston-ai-institute",
+    "reason": "No About page for the institute: the homepage's only About link is about the donor it is named after, a person."
+  },
+  {
+    "record_id": "mit-cisr",
+    "reason": "Status question, not a wording problem: the About page (the record's website_url redirects there) says MIT CISR ceased operations in October 2026. A present-tense description would be wrong; the record's status needs a decision first."
+  },
+  {
+    "record_id": "tufts-icdo",
+    "reason": "No same-site About, Mission or 'Who we are' link found on the homepage."
+  },
+  {
+    "record_id": "boston-global-forum",
+    "reason": "Vague: the About page's opening paragraph is a mission line (a venue for leaders to contribute to 'Remaking the World') without a plain statement of the organization's work."
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "receipt": "74e-nonprofit-registration-id-pmi",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a6b58c36d1871fdb4b31747756d4047a444a806",
+  "batch": "review/batches/2026-12-18/74e-nonprofit-registration-id-pmi",
+  "family": "nonprofit",
+  "field": "subtype_details.registration_id",
+  "sources": {
+    "irs-eo-bmf-pa": {
+      "url": "https://www.irs.gov/pub/irs-soi/eo_pa.csv",
+      "reuse": "EIN, organization name, and subsection, classification, affiliation, group, organization and status codes only, with code meanings from the IRS EO BMF documentation (eo-info.pdf); no care-of names, street addresses, city, ZIP or financial fields."
+    }
+  },
+  "source_releases": [
+    "IRS EO BMF extract eo_pa.csv (Last-Modified 2026-12-07; sha256 c0b6625e…6080ddd); codes read against the IRS EO BMF documentation https://www.irs.gov/pub/foia/ig/tege/eo-info.pdf (January 2026)"
+  ],
+  "review": "EIN 231887442. pmi.org does not publish its EIN, so this rests on the tie described in receipt 74c; the reviewer judged it strong enough, and noted that maintainers who want an EIN only when the organization publishes it should revert this line alone (nothing depends on it). Accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "project-management-institute",
+      "record_path": "dataset/records/organizations/nonprofits/project-management-institute/record.json",
+      "fields": [
+        "subtype_details.registration_id"
+      ],
+      "locator": "eo_pa.csv row EIN 231887442 | NAME PROJECT MANAGEMENT INSTITUTE INC | GROUP 3735 | AFFILIATION 6 (parent, group ruling) | ORGANIZATION 1 (corporation) | SUBSECTION 06 | STATUS 01; NAME matches the legal name in pmi.org Terms of Use 2.8"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

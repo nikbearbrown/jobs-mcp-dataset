@@ -1,0 +1,51 @@
+{
+  "receipt": "86f-company-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d94f9c4649516ba4f7b8faebbb7a62f9546b0099",
+  "batch": "review/batches/2026-12-18/86f-company-description-reworded",
+  "family": "company",
+  "field": "description",
+  "sources": {
+    "org-page-airanaculus-about": {
+      "url": "https://airanaculus.com/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    },
+    "startup-site-adden-energy": {
+      "url": "https://addenenergy.com",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (homepage third paragraph of body text) only; no other source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:39:42 UTC (HTTP 200; html sha256 e6097bf08e135808…)",
+    "Live page fetched with curl 2026-12-18 11:39:52 UTC (HTTP 200; html sha256 2438f2aa38092f0e…)"
+  ],
+  "review": "Re-proposal of two company descriptions rejected in batch 86d for stating a claim or an intended use as fact, each using that reviewer's exact replacement text with the same source and locator. A different reviewer refetched both pages (HTTP 200, no challenge page; one page's hash changed but the cited paragraph did not) and accepted both. One reused homepage source widened in this commit; one new About-page source.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "adden-energy",
+      "record_path": "dataset/records/organizations/companies/adden-energy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text, beginning \"At the heart\" (under the heading \"Dynamic stability\")"
+    },
+    {
+      "record_id": "airanaculus",
+      "record_path": "dataset/records/organizations/companies/airanaculus/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text, beginning \"AiRANACULUS is at\" (under the heading \"About AiRANACULUS\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

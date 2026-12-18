@@ -163,7 +163,20 @@
   },
   "relations": [],
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "13-2099.01",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 13-2099.01 | Financial Quantitative Analysts"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -179,6 +192,6 @@
     "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A fabless chip company using new transistor designs and process technology to get more out of GaN on silicon.",
+    "evidence": [
+      {
+        "source_id": "org-page-finwave-about",
+        "locator": "About Us page, second paragraph of body text, beginning \"Finwave Semiconductor is\" (under the heading \"Our Story\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://finwavesemi.com/",
@@ -209,7 +214,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

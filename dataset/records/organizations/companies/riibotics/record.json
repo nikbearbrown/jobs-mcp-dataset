@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company that makes forklift robots for moving pallets floor to floor in brownfield warehouses.",
+    "evidence": [
+      {
+        "source_id": "startup-site-riibotics",
+        "locator": "Homepage, first full paragraph (after the short labels \"Autonomous Pallet Truck Solution\" and \"Seamless Pallet Transport\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.riibotics.io",
@@ -190,7 +195,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

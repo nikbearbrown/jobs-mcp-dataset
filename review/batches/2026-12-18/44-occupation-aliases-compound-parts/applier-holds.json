@@ -1,0 +1,2 @@
+{"orthotists-and-prosthetists": "Reviewer flag: O*NET lists \"Certified Orthotist (CO)\" and \"Certified Prosthetist (CP)\" under 51-9082.00; role batches 01 and 20 treated status words such as Certified as variants of the same title, so under that rule these bare titles are ambiguous. Held for consistency.",
+ "welders-cutters-solderers-and-brazers": "Reviewer flag: O*NET lists \"Certified Welder\" under 51-4122.00; under the stricter rule used in role batches 01 and 20 (drop status words) the bare title Welder is ambiguous. Held for consistency."}

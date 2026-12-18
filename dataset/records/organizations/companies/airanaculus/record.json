@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company providing algorithms, reference designs and products for intelligent radio-frequency and networking systems, for applications from smart cities to space.",
+    "evidence": [
+      {
+        "source_id": "org-page-airanaculus-about",
+        "locator": "About Us page, opening paragraph of body text, beginning \"AiRANACULUS is at\" (under the heading \"About AiRANACULUS\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://airanaculus.com/",
@@ -209,7 +214,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

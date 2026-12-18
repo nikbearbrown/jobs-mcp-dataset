@@ -1,0 +1,38 @@
+{
+  "receipt": "54-degree-program-cip-code",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "55fe52ac5701bb2f666ec692bf450d1dc779ee55",
+  "batch": "review/batches/2026-12-18/54-degree-program-cip-code",
+  "family": "degree_program",
+  "field": "facts.cip_code",
+  "sources": {
+    "mit-iso-cip-stem-opt-2026-06": {
+      "url": "https://iso.mit.edu/wp-content/uploads/2026/07/2026_0626_MIT_CIP_Code_STEM-OPT-Eligible.pdf",
+      "reuse": "Program-to-CIP-code facts only; no other document text."
+    }
+  },
+  "source_releases": [
+    "PDF dated as of 2026-06-26 (Last-Modified 2026-09-01; file sha256 5f6c3a44086eb886…, 12 pages); read 2026-12-18"
+  ],
+  "review": "Independent reviewer reopened the PDF in the built-in browser (sha256 matches, 12 pages), confirmed the only Course 6 Option 3 row is 110701 'Computer Science and Engineering (Course 6-3)', level U, degree SB; NCES CIP 2020 gives 11.0701 'Computer Science.' unchanged from CIP 2010. Field was still empty.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-computer-science-and-engineering",
+      "record_path": "dataset/records/degree-programs/mit-computer-science-and-engineering/record.json",
+      "fields": [
+        "facts.cip_code"
+      ],
+      "locator": "title \"MIT Academic Programs - STEM OPT Eligible (as of June 26, 2026)\"; page 1 row: Level U | Course 6 | Option 3 | CIP Code 110701 | Long Title \"Computer Science and Engineering (Course 6-3)\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

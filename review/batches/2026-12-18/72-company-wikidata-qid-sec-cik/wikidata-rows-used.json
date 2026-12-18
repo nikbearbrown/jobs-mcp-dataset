@@ -1,0 +1,192 @@
+[
+ {
+  "cik": "0001018724",
+  "item": "Q3884",
+  "label": "Amazon"
+ },
+ {
+  "cik": "0001024478",
+  "item": "Q1529234",
+  "label": "Rockwell Automation"
+ },
+ {
+  "cik": "0001035267",
+  "item": "Q2743863",
+  "label": "Intuitive Surgical"
+ },
+ {
+  "cik": "0001045810",
+  "item": "Q182477",
+  "label": "Nvidia"
+ },
+ {
+  "cik": "0001048477",
+  "item": "Q4914632",
+  "label": "BioMarin Pharmaceutical"
+ },
+ {
+  "cik": "0001056696",
+  "item": "Q3285819",
+  "label": "Manhattan Associates"
+ },
+ {
+  "cik": "0001108524",
+  "item": "Q941127",
+  "label": "Salesforce"
+ },
+ {
+  "cik": "0001318605",
+  "item": "Q478214",
+  "label": "Tesla"
+ },
+ {
+  "cik": "0001321655",
+  "item": "Q2047336",
+  "label": "Palantir Technologies"
+ },
+ {
+  "cik": "0001326801",
+  "item": "Q380",
+  "label": "Meta Platforms"
+ },
+ {
+  "cik": "0001327567",
+  "item": "Q7128508",
+  "label": "Palo Alto Networks"
+ },
+ {
+  "cik": "0001341439",
+  "item": "Q19900",
+  "label": "Oracle Corporation"
+ },
+ {
+  "cik": "0001373715",
+  "item": "Q7455653",
+  "label": "ServiceNow"
+ },
+ {
+  "cik": "0001393052",
+  "item": "Q24204493",
+  "label": "Veeva Systems"
+ },
+ {
+  "cik": "0001404655",
+  "item": "Q5926631",
+  "label": "HubSpot"
+ },
+ {
+  "cik": "0001441816",
+  "item": "Q4546965",
+  "label": "MongoDB Inc."
+ },
+ {
+  "cik": "0001447669",
+  "item": "Q7858039",
+  "label": "Twilio"
+ },
+ {
+  "cik": "0001477333",
+  "item": "Q4778915",
+  "label": "Cloudflare"
+ },
+ {
+  "cik": "0001477449",
+  "item": "Q20715093",
+  "label": "Teladoc"
+ },
+ {
+  "cik": "0001517413",
+  "item": "Q34045622",
+  "label": "Fastly"
+ },
+ {
+  "cik": "0001535527",
+  "item": "Q24890758",
+  "label": "CrowdStrike"
+ },
+ {
+  "cik": "0001561550",
+  "item": "Q16248637",
+  "label": "Datadog"
+ },
+ {
+  "cik": "0001596532",
+  "item": "Q2861324",
+  "label": "Arista Networks"
+ },
+ {
+  "cik": "0001652044",
+  "item": "Q20800404",
+  "label": "Alphabet Inc."
+ },
+ {
+  "cik": "0001713683",
+  "item": "Q8074786",
+  "label": "Zscaler"
+ },
+ {
+  "cik": "0001730168",
+  "item": "Q790060",
+  "label": "Broadcom"
+ },
+ {
+  "cik": "0001734722",
+  "item": "Q55080120",
+  "label": "UiPath"
+ },
+ {
+  "cik": "0000002488",
+  "item": "Q128896",
+  "label": "AMD"
+ },
+ {
+  "cik": "0000320193",
+  "item": "Q312",
+  "label": "Apple Inc."
+ },
+ {
+  "cik": "0000050863",
+  "item": "Q248",
+  "label": "Intel"
+ },
+ {
+  "cik": "0000051143",
+  "item": "Q37156",
+  "label": "IBM"
+ },
+ {
+  "cik": "0000789019",
+  "item": "Q2283",
+  "label": "Microsoft"
+ },
+ {
+  "cik": "0000796343",
+  "item": "Q11463",
+  "label": "Adobe"
+ },
+ {
+  "cik": "0000804328",
+  "item": "Q544847",
+  "label": "Qualcomm"
+ },
+ {
+  "cik": "0000813672",
+  "item": "Q608776",
+  "label": "Cadence Design Systems"
+ },
+ {
+  "cik": "0000877212",
+  "item": "Q2443609",
+  "label": "Zebra Technologies"
+ },
+ {
+  "cik": "0000883241",
+  "item": "Q2303478",
+  "label": "Synopsys"
+ },
+ {
+  "cik": "0000097210",
+  "item": "Q2404292",
+  "label": "Teradyne"
+ }
+]

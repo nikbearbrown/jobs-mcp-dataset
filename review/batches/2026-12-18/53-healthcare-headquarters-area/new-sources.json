@@ -1,0 +1,16 @@
+{
+  "org-page-massachusetts-general-hospital-location": {
+    "title": "Massachusetts General Hospital: location page (Mass General Brigham site)",
+    "url": "https://www.massgeneralbrigham.org/en/locations/boston-ma/massachusetts-general-hospital-loc0000246778",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "City and state of the main campus only; no street address, phone or other page text."
+  },
+  "org-page-mass-eye-and-ear-location": {
+    "title": "Mass Eye and Ear: location page (Mass General Brigham site)",
+    "url": "https://www.massgeneralbrigham.org/en/locations/boston-ma/mass-eye-and-ear-loc0000247014",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "City and state of the main campus only; no street address, phone or other page text."
+  }
+}

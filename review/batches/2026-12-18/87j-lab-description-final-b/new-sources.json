@@ -1,0 +1,93 @@
+{
+ "org-page-hks-public-interest-tech-lab-about": {
+  "title": "Public Interest Tech Lab: lab website About page",
+  "url": "https://techlab.org/about.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-hata-lab-about": {
+  "title": "Hata Lab: lab website Research page",
+  "url": "https://hatalab.mgh.harvard.edu/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page second paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-nehs-neurometabolism-lab-home": {
+  "title": "Nehs Neurometabolism Lab: lab website homepage",
+  "url": "https://nehslab.mgh.harvard.edu/index/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage research-focus paragraph) only; no other page text."
+ },
+ "org-page-mit-media-lab-future-sketches-home": {
+  "title": "Media Lab: Future Sketches: lab website homepage",
+  "url": "https://www.media.mit.edu/groups/future-sketches/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first text paragraph) only; no other page text."
+ },
+ "org-page-mit-media-lab-molecular-machines-home": {
+  "title": "Media Lab: Molecular Machines: lab website homepage",
+  "url": "https://www.media.mit.edu/groups/molecular-machines/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first text paragraph) only; no other page text."
+ },
+ "org-page-mit-media-lab-viral-communications-home": {
+  "title": "Media Lab: Viral Communications: lab website homepage",
+  "url": "https://www.media.mit.edu/groups/viral-communications/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first text paragraph) only; no other page text."
+ },
+ "org-page-northeastern-university-vision-laboratory-home": {
+  "title": "Vision Laboratory: lab website homepage",
+  "url": "https://visionlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first full paragraph) only; no other page text."
+ },
+ "org-page-northeastern-university-barecka-laboratory-about": {
+  "title": "Barecka Laboratory: lab website Who We Are page",
+  "url": "https://bareckalab.sites.northeastern.edu/who-we-are/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description ('Who we are' page Mission paragraph) only; no other page text."
+ },
+ "org-page-northeastern-university-dmas-research-group-about": {
+  "title": "DMAS Research Group: lab website Research page",
+  "url": "https://dmas.sites.northeastern.edu/research-2/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page opening paragraph) only; no other page text."
+ },
+ "org-page-northeastern-university-knowledge-discovery-lab-about": {
+  "title": "Knowledge Discovery Lab: lab website About the Lab page",
+  "url": "https://knowledgelab.sites.northeastern.edu/about-the-lab/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About the Lab page opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-bhattacharyya-lab-home": {
+  "title": "Bhattacharyya Lab: lab website homepage",
+  "url": "https://www.bhattacharyyalab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-elia-lab-home": {
+  "title": "Elia Lab: lab website homepage",
+  "url": "https://elia-lab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage opening paragraph) only; no other page text."
+ },
+ "org-page-mass-general-brigham-henske-lab-home": {
+  "title": "Henske Lab: lab website homepage",
+  "url": "https://henskelab.bwh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first full lab-description paragraph) only; no other page text."
+ }
+}

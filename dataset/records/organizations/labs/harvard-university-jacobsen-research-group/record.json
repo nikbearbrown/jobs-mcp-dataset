@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research group that discovers practical catalytic reactions and analyzes them with mechanistic and computational methods.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-university-jacobsen-research-group-about",
+        "locator": "Research page (research.html), opening paragraph (under \"Introduction\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://jacobsengroup.sites.fas.harvard.edu/",
@@ -182,7 +187,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

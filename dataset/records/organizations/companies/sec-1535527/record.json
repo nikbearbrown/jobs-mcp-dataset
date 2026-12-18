@@ -25,9 +25,14 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.crowdstrike.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1535527",
+        "locator": "homepage schema.org Organization data (@id https://www.crowdstrike.com/#org): name \"CrowdStrike\", url https://www.crowdstrike.com; reached from Wikidata Q24890758, whose SEC CIK (P5531) 0001535527 matches this record and whose official website (P856) is https://www.crowdstrike.com/"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
@@ -191,12 +196,24 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q24890758",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q24890758 (English label \"CrowdStrike\") has SEC CIK (P5531) \"0001535527\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
+    "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",

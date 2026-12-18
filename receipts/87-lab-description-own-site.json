@@ -1,0 +1,859 @@
+{
+  "receipt": "87-lab-description-own-site",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "265d6642a136ac72c80a126dbba0786c6f259cce",
+  "batch": "review/batches/2026-12-18/87-lab-description-own-site",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-beth-israel-deaconess-medical-center-benitez-lab": {
+      "url": "https://research.bidmc.org/bruno-benitez",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-benson-lab": {
+      "url": "https://research.bidmc.org/mark-benson",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-gerszten-lab": {
+      "url": "https://research.bidmc.org/robert-gerszten",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-rutkove-lab": {
+      "url": "https://research.bidmc.org/seward-rutkove",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-saper-lab": {
+      "url": "https://research.bidmc.org/clifford-saper",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-sun-lab": {
+      "url": "https://research.bidmc.org/lijun-sun",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-vanderhorst-lab": {
+      "url": "https://research.bidmc.org/veronica-vanderhorst",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-david-williams-lab": {
+      "url": "https://www.williamslaboratory.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-loren-walensky-lab": {
+      "url": "https://www.walenskylab.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-vijay-sankaran-lab": {
+      "url": "https://www.bloodgenes.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-william-m-shih-lab": {
+      "url": "https://www.shih.hms.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-arlotta-lab": {
+      "url": "https://hscrb.harvard.edu/labs/arlotta-lab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-fishman-lab": {
+      "url": "https://hscrb.harvard.edu/labs/fishman-lab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-government-performance-lab": {
+      "url": "https://govlab.hks.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-lee-lab": {
+      "url": "https://hscrb.harvard.edu/labs/lee-lab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-rubin-lab": {
+      "url": "https://hscrb.harvard.edu/labs/rubin-lab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-hks-growth-lab": {
+      "url": "https://growthlab.cid.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-christiani-lab": {
+      "url": "https://hsph.harvard.edu/research/christiani-lab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-whitehead-institute-for-biomedical-research-sullivan": {
+      "url": "https://sullivanlab.wi.mit.edu",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (page meta description) only; no street address, room, phone or other page text."
+    },
+    "lab-site-harvard-child-centered-ai-lab": {
+      "url": "https://childcenteredai.org/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-mckinley-lab": {
+      "url": "https://www.mckinleylab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-harvard-segel-lab": {
+      "url": "https://www.segel.group/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-university-bellono-lab": {
+      "url": "https://www.bellonolab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    },
+    "lab-site-harvard-university-lee-research-group": {
+      "url": "https://joonholeegroup.com/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-anthony-lab": {
+      "url": "https://rmanthonylab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (page og:description tag); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-boyce-lab": {
+      "url": "https://jboycelab.com/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-oh-lab": {
+      "url": "https://www.ohlabs.org/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-psychiatry-neuroimaging-laboratory": {
+      "url": "https://pnl.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-the-kleinstiver-lab": {
+      "url": "https://www.kleinstiverlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (page meta description); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-home-beth-israel-deaconess-medical-center-kirby-lab": {
+      "url": "https://research.bidmc.org/james-kirby",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-beth-israel-deaconess-medical-center-shahawy-lab": {
+      "url": "https://research.bidmc.org/sarrah-shahawy",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-beth-israel-deaconess-medical-center-tsokos-lab": {
+      "url": "https://research.bidmc.org/george-tsokos",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-digital-reskilling-lab": {
+      "url": "https://aiinstitute.hbs.edu/digital-reskilling",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-gsd-grg": {
+      "url": "https://research.gsd.harvard.edu/grg/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-harvard-gse-creative-computing": {
+      "url": "https://creativecomputing.gse.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-brain-modulation-lab": {
+      "url": "https://www.brainmodulationlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-inspire-lab": {
+      "url": "https://www.inspire-lab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-laboratory-of-ang-cui-phd": {
+      "url": "https://sites.harvard.edu/angcui-lab/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-langenau-lab": {
+      "url": "https://www.langenaulab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab": {
+      "url": "https://www.rolstonlab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-mentzer-lab": {
+      "url": "https://mentzerlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-rajagopal-lab": {
+      "url": "https://www.rajagopallab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-riella-lab": {
+      "url": "https://www.leoriella.com/",
+      "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+    },
+    "org-home-mass-general-brigham-the-manoach-lab": {
+      "url": "https://manoachlab.mgh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-venkatesh-lab": {
+      "url": "https://venkateshlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham-wheeler-lab": {
+      "url": "https://www.thewheelerlab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mit-arch-self-assembly-lab": {
+      "url": "https://selfassemblylab.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+    },
+    "org-home-mit-arch-urban-risk-lab": {
+      "url": "https://urbanrisklab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mit-dusp-data-feminism": {
+      "url": "https://dataplusfeminism.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mit-media-lab": {
+      "url": "https://www.media.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-act-lab": {
+      "url": "https://actlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-helping-hands-lab": {
+      "url": "https://www2.ccs.neu.edu/research/helpinghands/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-net-lab": {
+      "url": "https://www.networkscienceinstitute.org/netlab",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-northeastern-university-public-evaluation-lab-nu-pel": {
+      "url": "https://bouve.northeastern.edu/northeastern-university-public-evaluation-lab/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-slavov-laboratory": {
+      "url": "https://slavovlab.net/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-social-urban-networks-lab": {
+      "url": "https://www.socialurban.net/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-water-resources-ecohydrology-lab": {
+      "url": "https://www.wrelab.science/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-northeastern-university-williams-laboratory-for-single-molecule-biophysics": {
+      "url": "https://williamslab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+    },
+    "org-home-tufts-university-climate-policy-lab": {
+      "url": "https://www.climatepolicylab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-whitehead-institute-for-biomedical-research-page-lab": {
+      "url": "https://www.pagelab.wi.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-id-check-mit-jwafs": {
+      "url": "https://jwafs.mit.edu/",
+      "reuse": "Official organization or campus name, website, main location city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:35:00 UTC (HTTP 200; html sha256 186d3cd70b6ebafd…)",
+    "Live page fetched with curl 2026-12-18 10:35:00 UTC (HTTP 200; html sha256 dab92e6d1f76d532…)",
+    "Live page fetched with curl 2026-12-18 10:35:01 UTC (HTTP 200; html sha256 1d8b392b82204830…)",
+    "Live page fetched with curl 2026-12-18 10:35:01 UTC (HTTP 200; html sha256 d062f56f0333e767…)",
+    "Live page fetched with curl 2026-12-18 10:35:03 UTC (HTTP 200; html sha256 13d379a0b4a6b09f…)",
+    "Live page fetched with curl 2026-12-18 10:35:03 UTC (HTTP 200; html sha256 2fc960ba880b6d2d…)",
+    "Live page fetched with curl 2026-12-18 10:35:03 UTC (HTTP 200; html sha256 b92f0c5e661d4874…)",
+    "Live page fetched with curl 2026-12-18 10:35:03 UTC (HTTP 200; html sha256 efaa50822ea0912d…)",
+    "Live page fetched with curl 2026-12-18 10:35:04 UTC (HTTP 200; html sha256 48f29d615127357f…)",
+    "Live page fetched with curl 2026-12-18 10:35:04 UTC (HTTP 200; html sha256 ae101989481e4674…)",
+    "Live page fetched with curl 2026-12-18 10:35:07 UTC (HTTP 200; html sha256 9664b69fe6c0671d…)",
+    "Live page fetched with curl 2026-12-18 10:35:09 UTC (HTTP 200; html sha256 e0b13048d3ef6ba4…)",
+    "Live page fetched with curl 2026-12-18 10:35:12 UTC (HTTP 200; html sha256 04198b6b1b8e4452…)",
+    "Live page fetched with curl 2026-12-18 10:35:13 UTC (HTTP 200; html sha256 0d093317a224e811…)",
+    "Live page fetched with curl 2026-12-18 10:35:13 UTC (HTTP 200; html sha256 7f0e8ddf1d5b8ce1…)",
+    "Live page fetched with curl 2026-12-18 10:35:13 UTC (HTTP 200; html sha256 8a519c1cd315ea77…)",
+    "Live page fetched with curl 2026-12-18 10:35:13 UTC (HTTP 200; html sha256 a58d47fd9ed822a3…)",
+    "Live page fetched with curl 2026-12-18 10:35:13 UTC (HTTP 200; html sha256 dd53c51e79984cef…)",
+    "Live page fetched with curl 2026-12-18 10:35:14 UTC (HTTP 200; html sha256 1878a7280edd3fd9…)",
+    "Live page fetched with curl 2026-12-18 10:35:14 UTC (HTTP 200; html sha256 849e20a14531d487…)",
+    "Live page fetched with curl 2026-12-18 10:35:14 UTC (HTTP 200; html sha256 d5584b96d24f1588…)",
+    "Live page fetched with curl 2026-12-18 10:35:15 UTC (HTTP 200; html sha256 42600c6a3ad230a1…)",
+    "Live page fetched with curl 2026-12-18 10:35:15 UTC (HTTP 200; html sha256 4ce6da04d065fc90…)",
+    "Live page fetched with curl 2026-12-18 10:35:15 UTC (HTTP 200; html sha256 6a18b130ff0e9aa7…)",
+    "Live page fetched with curl 2026-12-18 10:35:15 UTC (HTTP 200; html sha256 e79a3cb3e0f3d2e0…)",
+    "Live page fetched with curl 2026-12-18 10:35:16 UTC (HTTP 200; html sha256 66eb2d32f039470f…)",
+    "Live page fetched with curl 2026-12-18 10:35:16 UTC (HTTP 200; html sha256 6b5174e39c446093…)",
+    "Live page fetched with curl 2026-12-18 10:35:16 UTC (HTTP 200; html sha256 8d5f8d0c5d2ea8b1…)",
+    "Live page fetched with curl 2026-12-18 10:35:17 UTC (HTTP 200; html sha256 4f78a0e54c47f540…)",
+    "Live page fetched with curl 2026-12-18 10:35:17 UTC (HTTP 200; html sha256 d823ba0a8e1aa368…)",
+    "Live page fetched with curl 2026-12-18 10:35:18 UTC (HTTP 200; html sha256 77f27120969cf0cc…)",
+    "Live page fetched with curl 2026-12-18 10:35:19 UTC (HTTP 200; html sha256 8862d831ef602de6…)",
+    "Live page fetched with curl 2026-12-18 10:35:19 UTC (HTTP 200; html sha256 f2dd4cc72450c911…)",
+    "Live page fetched with curl 2026-12-18 10:35:20 UTC (HTTP 200; html sha256 2d36f674a551e269…)",
+    "Live page fetched with curl 2026-12-18 10:35:27 UTC (HTTP 200; html sha256 ade7daef224e5a3a…)",
+    "Live page fetched with curl 2026-12-18 10:35:29 UTC (HTTP 200; html sha256 00a0e3061bbc1b40…)",
+    "Live page fetched with curl 2026-12-18 10:35:29 UTC (HTTP 200; html sha256 196080958a88e44e…)",
+    "Live page fetched with curl 2026-12-18 10:35:30 UTC (HTTP 200; html sha256 125efb3b959d9937…)",
+    "Live page fetched with curl 2026-12-18 10:35:32 UTC (HTTP 200; html sha256 bf7cfe4a57e6e2fe…)",
+    "Live page fetched with curl 2026-12-18 10:35:33 UTC (HTTP 200; html sha256 c510e613e479b092…)",
+    "Live page fetched with curl 2026-12-18 10:35:35 UTC (HTTP 200; html sha256 5d1346ccc6051e1f…)",
+    "Live page fetched with curl 2026-12-18 10:35:35 UTC (HTTP 200; html sha256 8a00e8a06fb936f9…)",
+    "Live page fetched with curl 2026-12-18 10:35:36 UTC (HTTP 200; html sha256 35c8fc4f28a4ebcf…)",
+    "Live page fetched with curl 2026-12-18 10:35:36 UTC (HTTP 200; html sha256 53cb0a20d914a310…)",
+    "Live page fetched with curl 2026-12-18 10:35:40 UTC (HTTP 200; html sha256 7fd2b72f8f994dff…)",
+    "Live page fetched with curl 2026-12-18 10:35:40 UTC (HTTP 200; html sha256 b9f26c4671c707bf…)",
+    "Live page fetched with curl 2026-12-18 10:35:42 UTC (HTTP 200; html sha256 20984bf55c1460da…)",
+    "Live page fetched with curl 2026-12-18 10:35:43 UTC (HTTP 200; html sha256 136748436a5c78b1…)",
+    "Live page fetched with curl 2026-12-18 10:35:46 UTC (HTTP 200; html sha256 e09fda470cfd3c4d…)",
+    "Live page fetched with curl 2026-12-18 10:35:46 UTC (HTTP 200; html sha256 f1606872bd280995…)",
+    "Live page fetched with curl 2026-12-18 10:35:47 UTC (HTTP 200; html sha256 19a2e1630a83ab97…)",
+    "Live page fetched with curl 2026-12-18 10:35:47 UTC (HTTP 200; html sha256 b8231db19b6183b3…)",
+    "Live page fetched with curl 2026-12-18 10:35:49 UTC (HTTP 200; html sha256 2008d00cdd4ec2a7…)",
+    "Live page fetched with curl 2026-12-18 10:35:49 UTC (HTTP 200; html sha256 6fd1be6fe0bae068…)",
+    "Live page fetched with curl 2026-12-18 10:35:50 UTC (HTTP 200; html sha256 14cbc08314acfbb8…)",
+    "Live page fetched with curl 2026-12-18 10:35:50 UTC (HTTP 200; html sha256 d8dc2ab09e7bd522…)",
+    "Live page fetched with curl 2026-12-18 10:35:53 UTC (HTTP 200; html sha256 a39f1ef5b9281705…)",
+    "Live page fetched with curl 2026-12-18 10:35:55 UTC (HTTP 200; html sha256 600d0d57cc8ceed0…)",
+    "Live page fetched with curl 2026-12-18 10:35:55 UTC (HTTP 200; html sha256 d46be20ee1d1c03c…)",
+    "Live page fetched with curl 2026-12-18 10:35:57 UTC (HTTP 200; html sha256 b72a2e4aac2073f2…)",
+    "Live page fetched with curl 2026-12-18 10:35:57 UTC (HTTP 200; html sha256 f8b4282f16052c3a…)",
+    "Live page fetched with curl 2026-12-18 10:35:58 UTC (HTTP 200; html sha256 0278723d79d5fb30…)",
+    "Live page fetched with curl 2026-12-18 10:35:59 UTC (HTTP 200; html sha256 4bfae3928329e4b0…)",
+    "Live page fetched with curl 2026-12-18 10:35:59 UTC (HTTP 200; html sha256 b4f5a61930ffa28f…)",
+    "Live page fetched with curl 2026-12-18 10:36:00 UTC (HTTP 200; html sha256 9f7f8ee92294f1b1…)",
+    "Live page fetched with curl 2026-12-18 10:36:00 UTC (HTTP 200; html sha256 f4f22de496f5c023…)"
+  ],
+  "review": "One-sentence paraphrases of each lab's own homepage description tag (meta description, or og:description where it is the better or only tag), facts only: what the lab studies and, where the tag says so, its host; promotional wording and people's names dropped. A separate proposer agent fetched all 510 lab homepages and proposed 66 (only tags unique to one lab and at least 70 characters, then read one by one); an independent reviewer refetched all 66 (HTTP 200, no challenge) and accepted 61, with 4 locators noting a cut-off tag; 5 were rejected for wording and re-proposed with the reviewer's exact text as 87b. Reuse lines of 30 reused lab sources widened in this commit; 31 new homepage sources. 444 held before review (275 with no tag, others short, site-default, slogans, news, fetch failures or host conflicts).",
+  "counts": {
+    "proposed": 66,
+    "accepted_and_applied": 61,
+    "held_by_reviewer": 5,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center-benitez-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-benitez-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-benson-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-benson-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-gerszten-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-gerszten-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-kirby-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-kirby-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-rutkove-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-rutkove-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-saper-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-saper-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-shahawy-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-shahawy-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-sun-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-sun-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-tsokos-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-tsokos-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-vanderhorst-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-vanderhorst-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-williams-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-williams-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-loren-walensky-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-loren-walensky-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-vijay-sankaran-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-vijay-sankaran-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-m-shih-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-m-shih-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-arlotta-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-arlotta-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-child-centered-ai-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-child-centered-ai-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-digital-reskilling-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-digital-reskilling-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-fishman-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-fishman-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-government-performance-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-government-performance-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-gsd-grg",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-grg/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-gse-creative-computing",
+      "record_path": "dataset/records/organizations/labs/harvard-gse-creative-computing/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-lee-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-lee-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-mckinley-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-mckinley-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-rubin-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-rubin-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-segel-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-segel-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> (on the landing page https://segel.group/, reached by redirect from the cited URL)"
+    },
+    {
+      "record_id": "harvard-university-bellono-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-bellono-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "harvard-university-lee-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-lee-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "hks-growth-lab",
+      "record_path": "dataset/records/organizations/labs/hks-growth-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> (on the landing page https://growthlab.hks.harvard.edu/, reached by redirect from the cited URL)"
+    },
+    {
+      "record_id": "mass-general-brigham-anthony-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-anthony-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta property=\"og:description\">, first sentence only (the tag is cut off)"
+    },
+    {
+      "record_id": "mass-general-brigham-boyce-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-boyce-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">, first sentence only (the tag is cut off)"
+    },
+    {
+      "record_id": "mass-general-brigham-brain-modulation-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-brain-modulation-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-christiani-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-christiani-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-inspire-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-inspire-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-of-ang-cui-phd",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-of-ang-cui-phd/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-langenau-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-langenau-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-mentzer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mentzer-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-oh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-oh-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-psychiatry-neuroimaging-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-psychiatry-neuroimaging-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-rajagopal-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rajagopal-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-riella-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-riella-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta property=\"og:description\"> on the landing page https://leoriella.com/ (reached by redirect from the cited URL), complete part only (the tag is cut off)"
+    },
+    {
+      "record_id": "mass-general-brigham-the-kleinstiver-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-kleinstiver-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-the-manoach-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-manoach-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-venkatesh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-venkatesh-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mass-general-brigham-wheeler-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-wheeler-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-arch-self-assembly-lab",
+      "record_path": "dataset/records/organizations/labs/mit-arch-self-assembly-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta property=\"og:description\">"
+    },
+    {
+      "record_id": "mit-arch-urban-risk-lab",
+      "record_path": "dataset/records/organizations/labs/mit-arch-urban-risk-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-dusp-data-feminism",
+      "record_path": "dataset/records/organizations/labs/mit-dusp-data-feminism/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-jwafs",
+      "record_path": "dataset/records/organizations/labs/mit-jwafs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "mit-media-lab",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-act-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-act-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-helping-hands-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-helping-hands-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-net-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-net-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-northeastern-university-public-evaluation-lab-nu-pel",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-northeastern-university-public-evaluation-lab-nu-pel/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-slavov-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-slavov-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-social-urban-networks-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-social-urban-networks-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-water-resources-ecohydrology-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-water-resources-ecohydrology-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "northeastern-university-williams-laboratory-for-single-molecule-biophysics",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-williams-laboratory-for-single-molecule-biophysics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta property=\"og:description\">, first sentence and the complete part of the second (the tag is cut off)"
+    },
+    {
+      "record_id": "tufts-university-climate-policy-lab",
+      "record_path": "dataset/records/organizations/labs/tufts-university-climate-policy-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-page-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-page-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-sullivan-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-sullivan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "harvard-university-whipple-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-whipple-lab/record.json",
+      "verdict": "rejected",
+      "reason": "Fetched 2026-12-18 10:42:23 UTC, HTTP 200, no bot check. The name=\"description\" tag is present and is the lab's own self-description, but the value needs a wording change (below). WORDING: the value says the RNAs 'control' gene expression in neurons, where the tag says they 'influence' it. That strengthens the claim. Replacement uses 'affect'. Copying: proposed value: longest copied run 4 words; replacement: longest copied run 4 words. Record host unset; the value names a host taken from the tag that does not contradict it. Exact replacement: \"A Harvard lab that studies what imprinted non-coding RNAs do in the brain and how they affect gene expression in neurons, with computational, cellular and biochemical methods.\" HEAD 265d664: description null, no evidence, value_status not_researched. Source lab-loc-harvard-university-whipple-lab (registered; reuse line to be widened), cited by this line only."
+    },
+    {
+      "record_id": "mass-general-brigham-allegretti-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-allegretti-lab/record.json",
+      "verdict": "rejected",
+      "reason": "Fetched 2026-12-18 10:42:24 UTC, HTTP 200, no bot check. The name=\"description\" tag is present and is the lab's own self-description, but the value needs a wording change (below). WORDING: the tag places the lab head (a gastroenterologist) at Brigham and Women's Hospital, not the lab's work; the value says the lab works at BWH. The record host is unset, so this would be the only placement. Replacement attributes the hospital to the lab head, as the tag does. Copying: proposed value: longest copied run 4 words; replacement: longest copied run 4 words. Record host unset; the value names a host taken from the tag that does not contradict it. Exact replacement: \"A lab doing clinical and translational research on inflammatory bowel disease and Clostridioides difficile infection, led by a gastroenterologist at Brigham and Women's Hospital.\" HEAD 265d664: description null, no evidence, value_status not_researched. Source org-home-mass-general-brigham-allegretti-lab (new entry), cited by this line only."
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-sleep-and-digital-health/record.json",
+      "verdict": "rejected",
+      "reason": "Fetched 2026-12-18 10:42:31 UTC, HTTP 200, no bot check. The name=\"description\" tag is present and is the lab's own self-description, but the value needs a wording change (below). WORDING: the value copies a 6-word subject run (sleep and circadian physiology, cardiovascular function) from the tag's theme list, over the 4-word limit; and the tag places the PI, not the lab, at MGH and HMS (the site is on an MGH subdomain, so the hospital is right, but the replacement attributes it as the tag does). Replacement reorders the list. Copying: proposed value: longest copied run 6 words; replacement: runs over 4 words are only proper names, with linking words or a generic 'lab at' or 'an initiative of the' before them (general hospital and harvard medical school). Record host unset; the value names a host taken from the tag that does not contradict it. Exact replacement: \"A cross-disciplinary research lab, led by a researcher at Massachusetts General Hospital and Harvard Medical School, that studies healthy aging, drawing on cohort studies, cardiovascular function, signal processing, and sleep and circadian physiology.\" HEAD 265d664: description null, no evidence, value_status not_researched. Source lab-loc-mass-general-brigham-laboratory-for-sleep-and-digita (registered; reuse line to be widened), cited by this line only."
+    },
+    {
+      "record_id": "mit-mtl",
+      "record_path": "dataset/records/organizations/labs/mit-mtl/record.json",
+      "verdict": "rejected",
+      "reason": "Fetched 2026-12-18 10:42:45 UTC, HTTP 200, no bot check. The name=\"description\" tag is present and is the lab's own self-description, but the value needs a wording change (below). WORDING: the value calls MTL 'An MIT laboratory', but the tag names no host (the rule is a host only if the tag says so). The record host is mit, so nothing conflicts, but the replacement drops 'MIT'. Copying: proposed value: longest copied run 4 words; replacement: longest copied run 4 words. Record host mit; the value names no host. Exact replacement: \"A laboratory that advances nanoscale science and technology, with applications in communications, computation, energy, health, the environment and transportation.\" HEAD 265d664: description null, no evidence, value_status not_researched. Source lab-loc-mit-mtl (registered; reuse line to be widened), cited by this line only."
+    },
+    {
+      "record_id": "northeastern-university-civic-a-i-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-civic-a-i-lab/record.json",
+      "verdict": "rejected",
+      "reason": "Fetched 2026-12-18 10:42:46 UTC, HTTP 200, no bot check. The og:description tag is present and is the lab's own self-description, but the value needs a wording change (below). WORDING: og:description is cut off; the value correctly uses only the complete part, but copies an 8-word run (with communities, governments, and NGOs to design human-centred). Replacement reorders and rewords it. 'Computer Sciences' is the college's official name (the tag writes 'Computer Science'). Copying: proposed value: longest copied run 7 words; replacement: runs over 4 words are only proper names, with linking words or a generic 'lab at' or 'an initiative of the' before them (in northeastern university's khoury college of computer). Record host northeastern-university; the value names a host taken from the tag that does not contradict it. Exact replacement: \"A research lab in Northeastern University's Khoury College of Computer Sciences that partners with communities, NGOs and governments on designing human-centred systems that use AI.\" HEAD 265d664: description null, no evidence, value_status not_researched. Source org-home-northeastern-university-civic-a-i-lab (new entry), cited by this line only."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mass-general-brigham-anthony-lab": "homepage <meta property=\"og:description\">, first sentence only (the tag is cut off)",
+    "mass-general-brigham-boyce-lab": "homepage <meta name=\"description\">, first sentence only (the tag is cut off)",
+    "mass-general-brigham-riella-lab": "homepage <meta property=\"og:description\"> on the landing page https://leoriella.com/ (reached by redirect from the cited URL), complete part only (the tag is cut off)",
+    "northeastern-university-williams-laboratory-for-single-molecule-biophysics": "homepage <meta property=\"og:description\">, first sentence and the complete part of the second (the tag is cut off)"
+  },
+  "held_before_review": "review/batches/2026-12-18/87-lab-description-own-site/held.json"
+}

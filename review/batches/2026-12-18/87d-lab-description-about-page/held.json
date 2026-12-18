@@ -1,0 +1,1354 @@
+[
+  {
+    "record_id": "beth-israel-deaconess-medical-center-alkalay-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/ron-alkalay/about) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-banks-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/alexander-banks/about) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-battelli-lab",
+    "reason": "Not reworded in the time box; the linked page (https://research.bidmc.org/lorella-battelli/about) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-bernard-lee-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/bernard-lee/about) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-collier-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/ai-ris-collier/about) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-fehnel-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/corey-fehnel/about) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-heng-lab",
+    "reason": "No paragraph text on the linked page (https://research.bidmc.org/janheng/about) readable without scripts."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-kahn-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-lee-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/albert-lee/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-liang-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/patric-liang/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-mantzoros-lab",
+    "reason": "The linked page (https://research.bidmc.org/christos-mantzoros/research) opens with the lab head's career, publication counts or first-person research, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-meissner-lab",
+    "reason": "The linked page (https://research.bidmc.org/torsten-meissner/about) opens with the lab head's career, publication counts or first-person research, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-nazarian-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/ara-nazarian/about) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-parsons-lab",
+    "reason": "The linked page (https://research.bidmc.org/charles-parsons/research) opens with the lab head's career, publication counts or first-person research, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-rosen-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/evan-rosen/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-scammell-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/thomas-scammell/team) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-simon-lab",
+    "reason": "The linked page (https://research.bidmc.org/david-simon/about) opens with the lab head's career, publication counts or first-person research, not a description of the lab."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-snyder-lab",
+    "reason": "No paragraph text on the linked page (https://research.bidmc.org/brian-snyder/news) readable without scripts."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-stephenson-lab",
+    "reason": "Not reworded in the time box; the linked page (https://research.bidmc.org/kathryn-stephenson/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "beth-israel-deaconess-medical-center-tenen-lab",
+    "reason": "Not usable as written: the linked page (https://research.bidmc.org/daniel-tenen/team) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-alysandratos-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "boston-university-bilingual-learning-lab",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/crespolab/our-research/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-diet-quality-and-healthy-aging-lab",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/mckeown/student-opportunities/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-eating-patterns-metabolism-lab",
+    "reason": "The linked page (https://sites.bu.edu/eatingresearch/research/) opens with the lab head's career, publication counts or first-person research, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-fetterman-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "boston-university-gouon-evans-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "boston-university-language-acquisition-visual-attention-lab",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/lavalab/research/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-lex-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "boston-university-rehabilitation-linc-lab",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/linclab/research/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-rubenstein-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "boston-university-sustainable-built-environment-lab-sbl",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/fabian/research/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-vanuytsel-lab",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/vanuytsellab/research/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "boston-university-wilson-lab",
+    "reason": "Not usable as written: the linked page (https://sites.bu.edu/wilsonlab/research/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "bu-neidl",
+    "reason": "Not usable as written: the linked page (https://www.bu.edu/neidl/about-neidl/) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-andrew-aguirre-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/aguirrelab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-andrew-hantel-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/hantellab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-andrew-lane-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/lanelab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-bruce-spiegelman-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/spiegelmanlab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-charlotta-lindvall-lab",
+    "reason": "No paragraph text on the linked page (https://lindvalllab.dana-farber.org/research.html) readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-christina-dieli-conwright-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/dieliconwrightlab/mission) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-david-barbie-lab",
+    "reason": "No paragraph text on the linked page (https://labs.dana-farber.org/barbielab/research) readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-david-liu-lab",
+    "reason": "No paragraph text on the linked page (https://liulab.dana-farber.org/research.html) readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-desiree-azizoddin-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/azizoddinlab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-dipanjan-chowdhury-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/chowdhurylab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-edward-chouchani-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/chouchanilab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-eliezer-van-allen-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/vanallenlab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-eric-fischer-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/fischerlab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-eric-smith-lab",
+    "reason": "The linked page (https://labs.dana-farber.org/ericsmithlab/research) opens with the lab head's career, publication counts or first-person research, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-erin-parry-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/parrylab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-gabriel-griffin-lab",
+    "reason": "No paragraph text on the linked page (https://griffin-lab.dana-farber.org/research.html) readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-geoffrey-shapiro-lab",
+    "reason": "Not reworded in the time box; the linked page (https://labs.dana-farber.org/shapirolab/research) opens with a usable description of the lab's work, so this is a candidate for a later pass."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-giada-bianchi-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/bianchilab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-haribabu-arthanari-lab",
+    "reason": "No paragraph text on the linked page (https://labs.dana-farber.org/artlab/research) readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-himisha-beltran-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/beltranlab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-irene-ghobrial-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-james-decaprio-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/decapriolab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-jennifer-brown-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-jennifer-ligibel-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/ligibellab/current-projects) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-jose-cancelas-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/cancelaslab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-joseph-mancias-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/manciaslab/research) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-judith-agudo-lab",
+    "reason": "Not usable as written: the linked page (https://labs.dana-farber.org/agudolab/people) opens with a single project, a general topic introduction, a member list, a placeholder, a location note or mission wording, not a description of the lab."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-kai-wucherpfennig-lab",
+    "reason": "No paragraph text on the linked page (https://labs.dana-farber.org/t-cells-treating-cancer/research) readable without scripts."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-katherine-janeway-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-kathleen-burns-lab",
+    "reason": "No same-site About, Research or Overview link found on the homepage (fetched 2026-12-18, HTTP 200)."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-kevin-haigis-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-kimberly-stegmaier-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-kira-bona-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-kornelia-polyak-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-lachelle-d-weeks-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-lew-cantley-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-lindsay-frazier-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-margaret-a-shipp-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-mariella-filbin-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-marios-giannakis-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-matthew-davids-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-matthew-meyerson-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-matthew-oser-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-megan-insco-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-michael-j-eck-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-mohammad-rashidian-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-murakami-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-myles-brown-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-nika-danial-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-nilay-sethi-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-pamela-silver-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-peter-sicinski-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-pietro-genovese-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-r-coleman-lindsley-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-ramesh-shivdasani-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rani-george-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-ravindra-uppaluri-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-riaz-gillani-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rinath-jeselsohn-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rizwan-haq-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rizwan-romee-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rosalind-segal-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-ruben-carrasco-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-ryan-collins-genomics-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-sara-buhrlage-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-sarah-hill-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-scott-armstrong-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-srinivas-viswanathan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-srivatsan-raghavan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-stephanie-dougan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-stephen-blacklow-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-suneet-agarwal-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-sylvan-baca-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-toni-k-choueiri-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-wayne-a-marasco-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-william-freed-pastor-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-william-hahn-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-william-kaelin-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-wolpin-nowak-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-xin-gu-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-yana-pikman-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-zuzana-tothova-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-blair-economics-lab-be-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-camargo-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-chen-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-franklin-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-gaab-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-gsd-healthy-places",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-gsd-just-city",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-hls-a2j",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-hls-ylab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-ramanathan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-the-people-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-balskus-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-jacobsen-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-khalil-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-liu-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-mason-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-park-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-richard-liu-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-thompson-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-woo-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-wagers-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-whited-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "harvard-zon-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "hks-public-interest-tech-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-albers-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-allan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-bankova-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-bar-peled-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-barrett-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-bhattacharyya-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-biotranslation-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-bod-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-borges-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-brastianos-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-butovsky-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-cash-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-chitnis-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-cuenca-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-cynthia-morton-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-dettmer-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-dougan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-drug-use-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-edlow-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-eichler-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-elia-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-fanning-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-feany-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-gazzaniga-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-genital-tract-biology-research-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-gerber-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-gopal-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-hamed-khalili-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-haobo-li-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-hata-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-henske-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-hero-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-hwang-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-hyman-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-hyun-sik-yang-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-image-guided-neurosurgery-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-jan-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-jia-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-john-hanna-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-kahle-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-kean-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-kozberg-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-laboratory-for-surgical-and-metabolic-research",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-lai-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-laidlaw-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-li-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-li-tdr-lab-guoping-li-phd",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-lin-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-mandinova-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-manguso-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-mansour-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-medoff-lung-immunology-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-mempel-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-miyamoto-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-morris-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-napadow-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-neural-prosthetic-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-neurorehabilitation-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-ogino-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-ott-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-rahimi-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-rao-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-rezende-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-scott-rodig-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-sen-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-sengupta-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-serrano-pozo-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-shin-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-solt-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-stern-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-stott-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-surgical-planning-laboratory-spl",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-tesfaigzi-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-the-dwyer-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-the-galloway-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-the-hollenhorst-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-the-petti-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-tokuda-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-van-galen-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-vazquez-garcia-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-vesela-kovacheva-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-villani-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-walt-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-wein-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mass-general-brigham-wesemann-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-chakraborty-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-d-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-dusp-civic-data-design",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-dusp-colab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-dusp-political-economy-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-gabrieli-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-ibm-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-jones-lab-at-mit",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-laboratory-for-multiscale-regenerative-technologies",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-lewis-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-lincoln-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-lmp",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-biomechatronics",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-city-science",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-critical-matter",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-fluid-interfaces",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-future-sketches",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-lifelong-kindergarten",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-molecular-machines",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-sculpting-evolution",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-media-lab-viral-communications",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-mrl",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-nrl",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "mit-sloan-behavioral-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-aramaki-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-barecka-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-biointeractive-design-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-booth-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-bowen-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-collaborative-social-systems-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-conceptual-organization-reasoning-and-education-laboratory-core-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-copos-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-cram-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-dai-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-day-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-dmas-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-dong-theoretical-and-computational-chemistry-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-earth-surface-systems-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-ebong-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-geisinger-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-generative-ai-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-grabowski-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-hughes-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-ionescu-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-kar-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-kimbro-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-knowledge-discovery-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-kwon-lab-for-low-vision-and-brain-research",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-laboratory-for-movement-neuroscience",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-language-and-mind-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-lazer-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-lee-parsons-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-lewis-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-makowski-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-mattos-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-mhealth-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-mig-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-mind-lab-music-imaging-and-neural-dynamics",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-name-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-neurai-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-okeke-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-ondrechen-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-peltier-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-physical-activity-brain-behavior-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-plasticity-in-neurodevelopment-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-reality-design-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-reid-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-reproduce-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-ries-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-saavedra-laboratory-of-host-microbe-interactions",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-sayre-photocatalysis-research-group",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-sherbo-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-simbiosys-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-social-development-and-wellbeing-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-sociotechnical-equity-and-agency-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-sustainability-science-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-synergetic-media-learning-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-technology-equity-and-accessibility-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-the-moore-bone-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-the-northeastern-university-systems-security-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-tian-research-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-vahabikashi-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-venkatachalam-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-vision-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-voice-of-women-voxx-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "northeastern-university-weng-laboratory",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "umass-boston-ssl",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "whitehead-institute-for-biomedical-research-jain-lab",
+    "reason": "Not attempted in this batch's time box."
+  },
+  {
+    "record_id": "whitehead-institute-for-biomedical-research-li-lab",
+    "reason": "Not attempted in this batch's time box."
+  }
+]

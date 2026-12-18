@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies how living systems decide by learning to control them, guiding human stem cells into organized tissues and steering neural circuits.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-ramanathan-lab",
+        "locator": "Homepage, the lab description right after the \"Donate to the Ramanathan Lab\" button, beginning \"The Ramanathan Lab studies\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hscrb.harvard.edu/labs/ramanathan-lab/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-ramanathan-lab",
+        "locator": "lab page \"Contact Information\" block (lab-specific, above the department footer): \"Cambridge, MA 02138\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -182,9 +192,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

@@ -1,0 +1,38 @@
+{
+  "receipt": "85b-government-agency-description-ma-pe-board",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "aee2e8873d7e480f6311a08734a78075de75b688",
+  "batch": "review/batches/2026-12-18/85b-government-agency-description-ma-pe-board",
+  "family": "government_agency",
+  "field": "description",
+  "sources": {
+    "ma-pe-board": {
+      "url": "https://www.mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors",
+      "reuse": "Paraphrased factual summary only; no original page text or media."
+    }
+  },
+  "source_releases": [
+    "Live page read in a browser 2026-12-18T10:13:22Z after curl got a plain 403 \"Not allowed\" page (no bot check); landed URL unchanged"
+  ],
+  "review": "One-sentence paraphrase of the Massachusetts PE and land surveyor board's own page introduction, read once in a browser after curl got a plain 403 (no bot check). Batch 85 was rejected for wording only (a clause resting on the breadcrumb alone); 85b uses the reviewer's exact value and was accepted. The ma-pe-board reuse line already allowed a paraphrased factual summary.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "massachusetts-board-of-registration-of-professional-engineers-and-land-surveyors",
+      "record_path": "dataset/records/organizations/government-agencies/massachusetts-board-of-registration-of-professional-engineers-and-land-surveyors/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page introduction and meta description (the board's own summary of its role)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

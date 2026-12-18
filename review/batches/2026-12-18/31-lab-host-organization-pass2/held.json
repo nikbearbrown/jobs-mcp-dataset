@@ -1,0 +1,612 @@
+[
+ {
+  "record_id": "harvard-university-whipple-lab",
+  "url": "https://www.whipplelab.com/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+  "url": "https://cahill.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 0"
+ },
+ {
+  "record_id": "harvard-university-shakhnovich-research-group",
+  "url": "https://shakhnovich.faculty.chemistry.harvard.edu/",
+  "source_institution": "Harvard University",
+  "reason": "Lab website fetch failed (HTTP 403); not checked in a browser. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-neural-prosthetic-lab",
+  "url": "https://friedlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "harvard-university-jacobsen-research-group",
+  "url": "https://jacobsengroup.sites.fas.harvard.edu/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-christiani-lab",
+  "url": "https://hsph.harvard.edu/research/christiani-lab/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "harvard-arlotta-lab",
+  "url": "https://hscrb.harvard.edu/labs/arlotta-lab/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-the-amit-choudhary-lab",
+  "url": "https://choudharylab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "harvard-university-shair-research-lab",
+  "url": "https://sites.harvard.edu/shair-lab",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+  "url": "https://lsdh.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab",
+  "url": "https://liulab.bio/",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-fanning-lab",
+  "url": "https://fanninglab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-lin-lab",
+  "url": "https://ltnr.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Only the PI role (Director of the MGH Neurorecovery Clinic) is stated, not the lab location."
+ },
+ {
+  "record_id": "mass-general-brigham-hata-lab",
+  "url": "https://hatalab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+  "url": "https://www.bennettalzlab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-medoff-lung-immunology-lab",
+  "url": "https://medoff-lab.squarespace.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-mahmood-lab",
+  "url": "https://faisal.ai/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-ott-lab",
+  "url": "https://ottlab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-wesemann-lab",
+  "url": "https://wesemann.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-diaz-cuadros-lab",
+  "url": "https://mol.bio/faculty/3217",
+  "source_institution": "Mass General Brigham",
+  "reason": "Lab website fetch failed (HTTP 521); not checked in a browser. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-sen-lab",
+  "url": "https://senlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-vazquez-garcia-laboratory",
+  "url": "https://ivazquez.github.io/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab",
+  "url": "https://ragon.partners.org/musiebiostats/",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-miyamoto-lab",
+  "url": "https://miyamoto-lab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Only a podcast mention of Mass General Cancer Center."
+ },
+ {
+  "record_id": "harvard-chen-lab",
+  "url": "https://www.insitubiology.org/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-morris-lab",
+  "url": "https://morrislab.io/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-scott-rodig-lab",
+  "url": "https://ciopath.dfci.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-artzi-lab",
+  "url": "https://www.natalieartzi.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-biotranslation-laboratory",
+  "url": "https://www.thejoshilab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-albers-lab",
+  "url": "https://www.alberslab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "harvard-university-balskus-research-group",
+  "url": "https://www.microbialchemist.com/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-brain-modulation-lab",
+  "url": "https://www.brainmodulationlab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "harvard-camargo-lab",
+  "url": "https://camargolab.squarespace.com/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-hamed-khalili-lab",
+  "url": "https://www.hkhalili.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-ogino-lab",
+  "url": "https://oginolab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-kean-lab",
+  "url": "https://www.ctsilab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "harvard-digital-reskilling-lab",
+  "url": "https://aiinstitute.hbs.edu/digital-reskilling",
+  "source_institution": "Harvard",
+  "reason": "Page is on the HBS AI Institute site: host could be harvard-hbs-ai-institute (existing research institute) or harvard-university; needs a decision."
+ },
+ {
+  "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+  "url": "https://topo.chemistry.harvard.edu/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-pourquie-laboratory",
+  "url": "https://pourquielab.github.io/website/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-cash-lab",
+  "url": "https://cashlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-neurorehabilitation-lab",
+  "url": "https://www.neurorehablab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab",
+  "url": "https://www.rolstonlab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-hyman-lab",
+  "url": "https://hymanlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+  "url": "https://raychaudhurilab.broadinstitute.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab",
+  "url": "https://www.ringel-lab.org/",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-bod-lab",
+  "url": "https://bodlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-kim-lab",
+  "url": "https://kimlab.mit.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "harvard-university-aizenberg-research-group",
+  "url": "https://aizenberglab.seas.harvard.edu/",
+  "source_institution": "Harvard University",
+  "reason": "Lab website fetch failed (HTTP 403); not checked in a browser. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "harvard-ramanathan-lab",
+  "url": "https://hscrb.harvard.edu/labs/ramanathan-lab/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-stott-lab",
+  "url": "https://stottlab.massgeneral.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Only a lab member bio names MGH."
+ },
+ {
+  "record_id": "mass-general-brigham-napadow-lab",
+  "url": "https://napadowlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-wein-lab",
+  "url": "https://weinlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-sengupta-lab",
+  "url": "https://www.cetbwh.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-feany-lab",
+  "url": "https://feany-lab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Contact block names both Harvard Medical School and Brigham and Women’s Hospital, with the lab room in the Harvard New Research Building (HMS): school vs hospital host ambiguous."
+ },
+ {
+  "record_id": "mass-general-brigham-inspire-lab",
+  "url": "https://www.inspire-lab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "harvard-zon-lab",
+  "url": "https://www.zonlab.org/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-hwang-lab",
+  "url": "https://whwanglab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-bo-xia-lab",
+  "url": "https://www.boxialab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-john-hanna-lab",
+  "url": "https://hanna.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "harvard-lee-lab",
+  "url": "https://hscrb.harvard.edu/labs/lee-lab/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "harvard-university-khalil-lab",
+  "url": "https://khalillab.github.io/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 1"
+ },
+ {
+  "record_id": "mass-general-brigham-khurana-lab",
+  "url": "https://khuranalab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-ruvkun-lab",
+  "url": "https://mol.bio/faculty/268",
+  "source_institution": "Mass General Brigham",
+  "reason": "Lab website fetch failed (HTTP 521); not checked in a browser. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-elia-lab",
+  "url": "https://elia-lab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pages fetched show no location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-wheeler-lab",
+  "url": "https://www.thewheelerlab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-allegretti-lab",
+  "url": "https://www.allegrettilab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-the-wei-lab",
+  "url": "https://kevinweilab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Lab website fetch failed (HTTP 000); not checked in a browser. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-butovsky-lab",
+  "url": "https://butovskylab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-bhattacharyya-lab",
+  "url": "https://www.bhattacharyyalab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-jan-lab",
+  "url": "https://www.janlabmgh.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "harvard-wagers-lab",
+  "url": "https://hscrb.harvard.edu/labs/wagers-lab/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-lai-lab",
+  "url": "https://www.lai-lab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "harvard-university-bellono-lab",
+  "url": "https://www.bellonolab.com/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab",
+  "url": "https://dang-lab.mgh.harvard.edu/",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-brastianos-lab",
+  "url": "https://brastianoslab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "hks-public-interest-tech-lab",
+  "url": "https://techlab.org/",
+  "source_institution": null,
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "harvard-university-mason-research-group",
+  "url": "https://www.mason.chemistry.harvard.edu/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-rahimi-lab",
+  "url": "https://www.rahimi-lab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-abudayyeh-lab",
+  "url": "https://www.abugootlab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-sampson-lab-for-kidney-genomics",
+  "url": "https://www.sampsonlab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-cuenca-lab",
+  "url": "https://research.childrenshospital.org/research-units/cuenca-lab-research",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab",
+  "url": "https://hswonglab-ri.mit.edu/",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-dougan-lab",
+  "url": "https://douganlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-cynthia-morton-lab",
+  "url": "https://mortonlab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Only the PI’s faculty titles."
+ },
+ {
+  "record_id": "mass-general-brigham-xavier-lab",
+  "url": "https://mol.bio/faculty/343",
+  "source_institution": "Mass General Brigham",
+  "reason": "Lab website fetch failed (HTTP 521); not checked in a browser. (not rechecked in pass 2)"
+ },
+ {
+  "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+  "url": "https://simlab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 1"
+ },
+ {
+  "record_id": "mass-general-brigham-the-manoach-lab",
+  "url": "https://manoachlab.mgh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-walt-lab",
+  "url": "https://waltlab.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-manguso-lab",
+  "url": "https://www.mangusolab.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "mass-general-brigham-surgical-planning-laboratory-spl",
+  "url": "https://spl.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-riella-lab",
+  "url": "https://www.leoriella.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Only a news item about MGH."
+ },
+ {
+  "record_id": "mass-general-brigham-chitnis-lab",
+  "url": "https://www.tanujachitnis-tnrc.org/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "harvard-rubin-lab",
+  "url": "https://hscrb.harvard.edu/labs/rubin-lab/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "harvard-franklin-lab",
+  "url": "https://www.ruthfranklinlab.com/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "harvard-university-richard-liu-research-group",
+  "url": "https://www.liu-group.org/about-1",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 4"
+ },
+ {
+  "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+  "url": "https://www.drcrlab.com/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Only a team member bio and an award."
+ },
+ {
+  "record_id": "mass-general-brigham-gerber-lab",
+  "url": "https://gerber.bwh.harvard.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 3"
+ },
+ {
+  "record_id": "harvard-university-liu-research-group",
+  "url": "https://www.liugroup.us/",
+  "source_institution": "Harvard University",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+  "url": "https://www.neurostat.mit.edu/",
+  "source_institution": "Mass General Brigham",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 2"
+ },
+ {
+  "record_id": "harvard-hbs-lish",
+  "url": "https://aiinstitute.hbs.edu/lish/",
+  "source_institution": null,
+  "reason": "LISH sits in the HBS AI Institute (directions text): institute vs university host needs a decision."
+ },
+ {
+  "record_id": "harvard-fishman-lab",
+  "url": "https://hscrb.harvard.edu/labs/fishman-lab/",
+  "source_institution": "Harvard",
+  "reason": "Pass 2 read the homepage and up to four contact/about/team pages; no unambiguous location statement naming one host (or another institution named in the location text). Pages read: 5"
+ },
+ {
+  "record_id": "mass-general-brigham-henske-lab",
+  "reason": "Reviewer conflict in batch 22: site title says Brigham and Women’s Hospital, contact page gives an MGH Navy Yard address."
+ }
+]

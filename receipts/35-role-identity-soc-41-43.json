@@ -1,0 +1,954 @@
+{
+  "receipt": "35-role-identity-soc-41-43",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "bbf4dcac29c73ad8f5f71c36201035699aba3827",
+  "batch": "review/batches/2026-12-18/35-role-identity-soc-41-43",
+  "family": "role",
+  "field": "relations",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 text database (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer re-copied O*NET 31.0 (sha256 matches) and confirmed every cited row (My Next Move = Y), the target code, no same-title row under any other code, and no id collisions. Not applied: reviewer conflicts and duplicates (other-code variants, meaning conflicts, exact parts of compound occupation names, gendered or rank-word forms) and applier holds for flagged lines whose title is generic, gendered, mixed in meaning, or placed at a misleading level. Checked against occupation aliases from batches 44/44b: no proposed name equals an alias of its occupation.",
+  "counts": {
+    "proposed": 111,
+    "accepted_and_applied": 64,
+    "held_by_reviewer": 23,
+    "held_by_applier": 24
+  },
+  "applied": [
+    {
+      "record_id": "meat-department-manager",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-retail-sales-workers/roles/meat-department-manager/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-1011.00 | Meat Department Manager"
+    },
+    {
+      "record_id": "slot-attendant",
+      "record_path": "dataset/records/occupations/gambling-change-persons-and-booth-cashiers/roles/slot-attendant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-2012.00 | Slot Attendant"
+    },
+    {
+      "record_id": "rental-sales-representative",
+      "record_path": "dataset/records/occupations/counter-and-rental-clerks/roles/rental-sales-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-2021.00 | Rental Sales Representative"
+    },
+    {
+      "record_id": "video-clerk",
+      "record_path": "dataset/records/occupations/counter-and-rental-clerks/roles/video-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-2021.00 | Video Clerk"
+    },
+    {
+      "record_id": "parts-consultant",
+      "record_path": "dataset/records/occupations/parts-salespersons/roles/parts-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-2022.00 | Parts Consultant"
+    },
+    {
+      "record_id": "parts-counterperson",
+      "record_path": "dataset/records/occupations/parts-salespersons/roles/parts-counterperson/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-2022.00 | Parts Counterperson"
+    },
+    {
+      "record_id": "advertising-representative",
+      "record_path": "dataset/records/occupations/advertising-sales-agents/roles/advertising-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-3011.00 | Advertising Representative"
+    },
+    {
+      "record_id": "advertising-sales-representative",
+      "record_path": "dataset/records/occupations/advertising-sales-agents/roles/advertising-sales-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-3011.00 | Advertising Sales Representative (Ad Sales Representative)"
+    },
+    {
+      "record_id": "insurance-broker",
+      "record_path": "dataset/records/occupations/insurance-sales-agents/roles/insurance-broker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-3021.00 | Insurance Broker"
+    },
+    {
+      "record_id": "equity-trader",
+      "record_path": "dataset/records/occupations/securities-commodities-and-financial-services-sales-agents/roles/equity-trader/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-3031.00 | Equity Trader"
+    },
+    {
+      "record_id": "travel-counselor",
+      "record_path": "dataset/records/occupations/travel-agents/roles/travel-counselor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-3041.00 | Travel Counselor"
+    },
+    {
+      "record_id": "solar-sales-consultant",
+      "record_path": "dataset/records/occupations/solar-sales-representatives-and-assessors/roles/solar-sales-consultant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-4011.07 | Solar Sales Consultant"
+    },
+    {
+      "record_id": "in-store-demonstrator",
+      "record_path": "dataset/records/occupations/demonstrators-and-product-promoters/roles/in-store-demonstrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9011.00 | In Store Demonstrator"
+    },
+    {
+      "record_id": "product-demonstrator",
+      "record_path": "dataset/records/occupations/demonstrators-and-product-promoters/roles/product-demonstrator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9011.00 | Product Demonstrator"
+    },
+    {
+      "record_id": "art-model",
+      "record_path": "dataset/records/occupations/models/roles/art-model/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9012.00 | Art Model"
+    },
+    {
+      "record_id": "figure-model",
+      "record_path": "dataset/records/occupations/models/roles/figure-model/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9012.00 | Figure Model"
+    },
+    {
+      "record_id": "managing-broker",
+      "record_path": "dataset/records/occupations/real-estate-brokers/roles/managing-broker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9021.00 | Managing Broker"
+    },
+    {
+      "record_id": "real-estate-agent",
+      "record_path": "dataset/records/occupations/real-estate-sales-agents/roles/real-estate-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9022.00 | Real Estate Agent"
+    },
+    {
+      "record_id": "real-estate-salesperson",
+      "record_path": "dataset/records/occupations/real-estate-sales-agents/roles/real-estate-salesperson/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9022.00 | Real Estate Salesperson"
+    },
+    {
+      "record_id": "realtor-associate",
+      "record_path": "dataset/records/occupations/real-estate-sales-agents/roles/realtor-associate/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9022.00 | Realtor Associate"
+    },
+    {
+      "record_id": "business-development-engineer",
+      "record_path": "dataset/records/occupations/sales-engineers/roles/business-development-engineer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9031.00 | Business Development Engineer"
+    },
+    {
+      "record_id": "telesales-representative",
+      "record_path": "dataset/records/occupations/telemarketers/roles/telesales-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 41-9041.00 | Telesales Representative (Telesales Rep)"
+    },
+    {
+      "record_id": "cbx-operator",
+      "record_path": "dataset/records/occupations/switchboard-operators-including-answering-service/roles/cbx-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-2011.00 | CBX Operator (Computerized Branch Exchange Operator)"
+    },
+    {
+      "record_id": "directory-assistance-operator",
+      "record_path": "dataset/records/occupations/telephone-operators/roles/directory-assistance-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-2021.00 | Directory Assistance Operator (Directory Assistance Op)"
+    },
+    {
+      "record_id": "debt-collector",
+      "record_path": "dataset/records/occupations/bill-and-account-collectors/roles/debt-collector/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3011.00 | Debt Collector"
+    },
+    {
+      "record_id": "billing-coordinator",
+      "record_path": "dataset/records/occupations/billing-and-posting-clerks/roles/billing-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3021.00 | Billing Coordinator"
+    },
+    {
+      "record_id": "pre-audit-clerk",
+      "record_path": "dataset/records/occupations/billing-and-posting-clerks/roles/pre-audit-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3021.00 | Pre Audit Clerk"
+    },
+    {
+      "record_id": "statement-clerk",
+      "record_path": "dataset/records/occupations/billing-and-posting-clerks/roles/statement-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3021.00 | Statement Clerk"
+    },
+    {
+      "record_id": "payroll-assistant",
+      "record_path": "dataset/records/occupations/payroll-and-timekeeping-clerks/roles/payroll-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3051.00 | Payroll Assistant"
+    },
+    {
+      "record_id": "payroll-coordinator",
+      "record_path": "dataset/records/occupations/payroll-and-timekeeping-clerks/roles/payroll-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3051.00 | Payroll Coordinator"
+    },
+    {
+      "record_id": "purchasing-clerk",
+      "record_path": "dataset/records/occupations/procurement-clerks/roles/purchasing-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3061.00 | Purchasing Clerk"
+    },
+    {
+      "record_id": "bank-teller",
+      "record_path": "dataset/records/occupations/tellers/roles/bank-teller/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-3071.00 | Bank Teller"
+    },
+    {
+      "record_id": "trading-assistant",
+      "record_path": "dataset/records/occupations/brokerage-clerks/roles/trading-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4011.00 | Trading Assistant"
+    },
+    {
+      "record_id": "correspondence-coordinator",
+      "record_path": "dataset/records/occupations/correspondence-clerks/roles/correspondence-coordinator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4021.00 | Correspondence Coordinator"
+    },
+    {
+      "record_id": "correspondence-representative",
+      "record_path": "dataset/records/occupations/correspondence-clerks/roles/correspondence-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4021.00 | Correspondence Representative (Correspondence Rep)"
+    },
+    {
+      "record_id": "commercial-credit-reviewer",
+      "record_path": "dataset/records/occupations/credit-authorizers-checkers-and-clerks/roles/commercial-credit-reviewer/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4041.00 | Commercial Credit Reviewer"
+    },
+    {
+      "record_id": "credit-investigator",
+      "record_path": "dataset/records/occupations/credit-authorizers-checkers-and-clerks/roles/credit-investigator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4041.00 | Credit Investigator"
+    },
+    {
+      "record_id": "credit-processor",
+      "record_path": "dataset/records/occupations/credit-authorizers-checkers-and-clerks/roles/credit-processor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4041.00 | Credit Processor"
+    },
+    {
+      "record_id": "social-welfare-examiner",
+      "record_path": "dataset/records/occupations/eligibility-interviewers-government-programs/roles/social-welfare-examiner/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4061.00 | Social Welfare Examiner (SWEX)"
+    },
+    {
+      "record_id": "loan-assistant",
+      "record_path": "dataset/records/occupations/loan-interviewers-and-clerks/roles/loan-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4131.00 | Loan Assistant"
+    },
+    {
+      "record_id": "mortgage-loan-processor",
+      "record_path": "dataset/records/occupations/loan-interviewers-and-clerks/roles/mortgage-loan-processor/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4131.00 | Mortgage Loan Processor"
+    },
+    {
+      "record_id": "new-accounts-representative",
+      "record_path": "dataset/records/occupations/new-accounts-clerks/roles/new-accounts-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4141.00 | New Accounts Representative"
+    },
+    {
+      "record_id": "airport-sales-agent",
+      "record_path": "dataset/records/occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/roles/airport-sales-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4181.00 | Airport Sales Agent"
+    },
+    {
+      "record_id": "reservation-agent",
+      "record_path": "dataset/records/occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/roles/reservation-agent/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4181.00 | Reservation Agent"
+    },
+    {
+      "record_id": "tour-sales-representative",
+      "record_path": "dataset/records/occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/roles/tour-sales-representative/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-4181.00 | Tour Sales Representative"
+    },
+    {
+      "record_id": "drop-shipment-clerk",
+      "record_path": "dataset/records/occupations/cargo-and-freight-agents/roles/drop-shipment-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5011.00 | Drop Shipment Clerk"
+    },
+    {
+      "record_id": "lab-courier",
+      "record_path": "dataset/records/occupations/couriers-and-messengers/roles/lab-courier/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5021.00 | Lab Courier (Laboratory Courier)"
+    },
+    {
+      "record_id": "public-safety-dispatcher",
+      "record_path": "dataset/records/occupations/public-safety-telecommunicators/roles/public-safety-dispatcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5031.00 | Public Safety Dispatcher"
+    },
+    {
+      "record_id": "taxi-dispatcher",
+      "record_path": "dataset/records/occupations/dispatchers-except-police-fire-and-ambulance/roles/taxi-dispatcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5032.00 | Taxi Dispatcher"
+    },
+    {
+      "record_id": "train-dispatcher",
+      "record_path": "dataset/records/occupations/dispatchers-except-police-fire-and-ambulance/roles/train-dispatcher/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5032.00 | Train Dispatcher"
+    },
+    {
+      "record_id": "water-meter-reader",
+      "record_path": "dataset/records/occupations/meter-readers-utilities/roles/water-meter-reader/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5041.00 | Water Meter Reader"
+    },
+    {
+      "record_id": "automation-clerk",
+      "record_path": "dataset/records/occupations/postal-service-mail-sorters-processors-and-processing-machine-operators/roles/automation-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5053.00 | Automation Clerk"
+    },
+    {
+      "record_id": "production-scheduler",
+      "record_path": "dataset/records/occupations/production-planning-and-expediting-clerks/roles/production-scheduler/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5061.00 | Production Scheduler"
+    },
+    {
+      "record_id": "temperature-taker",
+      "record_path": "dataset/records/occupations/weighers-measurers-checkers-and-samplers-recordkeeping/roles/temperature-taker/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-5111.00 | Temperature Taker"
+    },
+    {
+      "record_id": "executive-assistant",
+      "record_path": "dataset/records/occupations/executive-secretaries-and-executive-administrative-assistants/roles/executive-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-6011.00 | Executive Assistant"
+    },
+    {
+      "record_id": "legal-office-support-assistant",
+      "record_path": "dataset/records/occupations/legal-secretaries-and-administrative-assistants/roles/legal-office-support-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-6012.00 | Legal Office Support Assistant"
+    },
+    {
+      "record_id": "legal-practice-assistant",
+      "record_path": "dataset/records/occupations/legal-secretaries-and-administrative-assistants/roles/legal-practice-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-6012.00 | Legal Practice Assistant"
+    },
+    {
+      "record_id": "data-capture-specialist",
+      "record_path": "dataset/records/occupations/data-entry-keyers/roles/data-capture-specialist/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9021.00 | Data Capture Specialist"
+    },
+    {
+      "record_id": "data-entry-clerk",
+      "record_path": "dataset/records/occupations/data-entry-keyers/roles/data-entry-clerk/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9021.00 | Data Entry Clerk"
+    },
+    {
+      "record_id": "data-entry-operator",
+      "record_path": "dataset/records/occupations/data-entry-keyers/roles/data-entry-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9021.00 | Data Entry Operator"
+    },
+    {
+      "record_id": "claims-technician",
+      "record_path": "dataset/records/occupations/insurance-claims-and-policy-processing-clerks/roles/claims-technician/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9041.00 | Claims Technician (Claims Tech)"
+    },
+    {
+      "record_id": "underwriting-assistant",
+      "record_path": "dataset/records/occupations/insurance-claims-and-policy-processing-clerks/roles/underwriting-assistant/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9041.00 | Underwriting Assistant"
+    },
+    {
+      "record_id": "copy-center-operator",
+      "record_path": "dataset/records/occupations/office-machine-operators-except-computer/roles/copy-center-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9071.00 | Copy Center Operator"
+    },
+    {
+      "record_id": "copy-machine-operator",
+      "record_path": "dataset/records/occupations/office-machine-operators-except-computer/roles/copy-machine-operator/record.json",
+      "fields": [
+        "display_name",
+        "facts.mapping_basis",
+        "relations"
+      ],
+      "locator": "Sample of Reported Titles.txt: 43-9071.00 | Copy Machine Operator"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "parts-salesman",
+      "record_path": "dataset/records/occupations/parts-salespersons/roles/parts-salesman/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 41-2022.00, but \"Parts Salesman\" is the gendered form of the occupation's own name (Parts Salespersons); the proposer held \"Parts Salesperson\" as the occupation itself."
+    },
+    {
+      "record_id": "sales-person",
+      "record_path": "dataset/records/occupations/retail-salespersons/roles/sales-person/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 41-2031.00, but the spacing variant \"Salesperson\" is also under 41-2022.00 and 41-4012.00, and the gendered variant \"Salesman\" is under 41-3091.00, 41-4011.07 and 41-4012.00. Generic title with several parents."
+    },
+    {
+      "record_id": "insurance-agent",
+      "record_path": "dataset/records/occupations/insurance-sales-agents/roles/insurance-agent/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 41-3021.00, but \"Independent Insurance Agent\" (status qualifier, like Licensed) is in Job Titles.txt under 13-1031.00. The title is also the occupation (Insurance Sales Agents) without \"Sales\"."
+    },
+    {
+      "record_id": "solar-consultant",
+      "record_path": "dataset/records/occupations/solar-sales-representatives-and-assessors/roles/solar-consultant/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 41-4011.07, but \"Solar Energy Consultant\" (the same title with the redundant \"Energy\") is in Job Titles.txt under 47-4011.01 (Energy Auditors) as well as 41-4011.07. The same job has two parents."
+    },
+    {
+      "record_id": "artist-s-model",
+      "record_path": "dataset/records/occupations/models/roles/artist-s-model/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 41-9012.00, but \"Artist's Model\" is a stem variant of line 25 \"Art Model\" (Art/Artist), same code. Keep art-model."
+    },
+    {
+      "record_id": "product-sales-engineer",
+      "record_path": "dataset/records/occupations/sales-engineers/roles/product-sales-engineer/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 41-9031.00, but \"Product\" adds nothing to \"Sales Engineer\" (sales engineers sell technical products). The bare \"Sales Engineer\", which is also the occupation's own name, is in Job Titles.txt under 41-4011.00 (Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products) as well as 41-9031.00; the proposer held it for that reason. The same job has two parents."
+    },
+    {
+      "record_id": "independent-sales-associate",
+      "record_path": "dataset/records/occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/roles/independent-sales-associate/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 41-9091.00, but \"Independent\" is an employment-status qualifier. Without it, \"Sales Associate\" is under 13-1199.06, 41-2011.00, 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00 and 41-4011.07. The synonym \"Independent Sales Representative\" (held) is under 41-3091.00, 41-4012.00 and 41-9041.00 as well as here. A single door-to-door link would mislead."
+    },
+    {
+      "record_id": "customer-service-manager",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-office-and-administrative-support-workers/roles/customer-service-manager/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row \"43-1011.00 | Customer Service Manager\" (My Next Move = Y) exists and target first-line-supervisors-of-office-and-administrative-support-workers has code 43-1011.00. Meaning. Generic title used for retail, call-centre and department-level managers. O*NET's nearest synonym, \"Customer Service Supervisor\", is under 41-1012.00 as well as 43-1011.00, so the family is already split. A single link to office supervisors would mislead many seekers (as the brief anticipated)."
+    },
+    {
+      "record_id": "411-directory-assistance-operator",
+      "record_path": "dataset/records/occupations/telephone-operators/roles/411-directory-assistance-operator/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 43-2021.00, but \"411\" is the directory-assistance number, so this is line 42 \"Directory Assistance Operator\" restated (same code). Keep directory-assistance-operator."
+    },
+    {
+      "record_id": "billing-clerk",
+      "record_path": "dataset/records/occupations/billing-and-posting-clerks/roles/billing-clerk/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 43-3021.00, but \"Billing Clerk\" is one part of the occupation name \"Billing and Posting Clerks\". Alias candidate."
+    },
+    {
+      "record_id": "casino-cage-cashier",
+      "record_path": "dataset/records/occupations/gambling-cage-workers/roles/casino-cage-cashier/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 43-3041.00, but \"Casino\" only restates the gambling setting: \"Cage Cashier\" is under 41-2011.00 and 41-2012.00 as well as here (the proposer held it), and \"Casino Cashier\" is under 41-2012.00. The same job has several parents."
+    },
+    {
+      "record_id": "payroll-clerk",
+      "record_path": "dataset/records/occupations/payroll-and-timekeeping-clerks/roles/payroll-clerk/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 43-3051.00, but \"Payroll Clerk\" is one part of the occupation name \"Payroll and Timekeeping Clerks\". Alias candidate."
+    },
+    {
+      "record_id": "sales-trader",
+      "record_path": "dataset/records/occupations/brokerage-clerks/roles/sales-trader/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row \"43-4011.00 | Sales Trader\" (My Next Move = Y) exists and target brokerage-clerks has code 43-4011.00. Meaning. A sales trader is a front-office securities trading job. O*NET files 25 distinct trader titles under 41-3031.00 (Securities, Commodities, and Financial Services Sales Agents: \"buy and sell securities\") and no other trader title under clerks, while this one is placed only under Brokerage Clerks, whose description is order writing and record keeping. The link would mislead."
+    },
+    {
+      "record_id": "admissions-representative",
+      "record_path": "dataset/records/occupations/interviewers-except-eligibility-and-loan/roles/admissions-representative/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 43-4111.00, but the stem-form variant \"Admitting Representative (Admitting Rep)\" (Admissions/Admitting) is under 29-2099.08 (Patient Representatives), so the hospital-admissions job has two parents. In colleges the same words mean an admissions counselor (\"Admissions Counselor\" is under 21-1012.00)."
+    },
+    {
+      "record_id": "warehouse-person",
+      "record_path": "dataset/records/occupations/order-clerks/roles/warehouse-person/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 43-4151.00, but the gendered variant \"Warehouseman\" is under 53-7062.00 and 53-7065.00, where \"Warehouse Worker\" also sits. Meaning too: a warehouse person is a material-moving worker, not an order clerk."
+    },
+    {
+      "record_id": "gsa-coordinator",
+      "record_path": "dataset/records/occupations/freight-forwarders/roles/gsa-coordinator/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row \"43-5011.01 | GSA Coordinator (General Services Administration Coordinator)\" (My Next Move = Y) exists and target freight-forwarders has code 43-5011.01. Meaning. O*NET spells it out as General Services Administration Coordinator, the federal agency, whose coordinator jobs are contract-administration roles; nothing in the Freight Forwarders occupation (routing, rates, cargo regulations) ties to that. In air cargo \"GSA\" usually means General Sales Agent. Either the expansion in the display name or the placement would mislead."
+    },
+    {
+      "record_id": "sales-and-service-associate",
+      "record_path": "dataset/records/occupations/postal-service-clerks/roles/sales-and-service-associate/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 43-5051.00, but \"PSE Sales and Services Associate\" (PSE = Postal Support Employee, a non-career status; plural \"Services\") is in Job Titles.txt under 43-5071.00. The same USPS job has two parents. Without \"Postal\" the title also reads as a generic retail job."
+    },
+    {
+      "record_id": "city-letter-carrier",
+      "record_path": "dataset/records/occupations/postal-service-mail-carriers/roles/city-letter-carrier/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 43-5052.00, but \"City Carrier\", the USPS short form of City Letter Carrier, is in Job Titles.txt under 43-5051.00 (Postal Service Clerks) as well as 43-5052.00. The same-code row \"Letter Carrier\" (My Next Move = Y), held by the proposer as a spelling variant of this line, would be the better record."
+    },
+    {
+      "record_id": "receiving-clerk",
+      "record_path": "dataset/records/occupations/shipping-receiving-and-inventory-clerks/roles/receiving-clerk/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 43-5071.00, but \"Receiving Clerk\" is one part of the occupation name \"Shipping, Receiving, and Inventory Clerks\". Alias candidate."
+    },
+    {
+      "record_id": "shipping-clerk",
+      "record_path": "dataset/records/occupations/shipping-receiving-and-inventory-clerks/roles/shipping-clerk/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 43-5071.00, but \"Shipping Clerk\" is one part of the occupation name \"Shipping, Receiving, and Inventory Clerks\". Alias candidate."
+    },
+    {
+      "record_id": "legal-administrative-assistant",
+      "record_path": "dataset/records/occupations/legal-secretaries-and-administrative-assistants/roles/legal-administrative-assistant/record.json",
+      "verdict": "duplicate",
+      "reason": "Exact row exists under 43-6012.00, but \"Legal Administrative Assistant\" is one part of the occupation name \"Legal Secretaries and Administrative Assistants\" (\"Legal\" applies to both nouns). Alias candidate."
+    },
+    {
+      "record_id": "copy-editor",
+      "record_path": "dataset/records/occupations/proofreaders-and-copy-markers/roles/copy-editor/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row \"43-9081.00 | Copy Editor\" (My Next Move = Y) exists and target proofreaders-and-copy-markers has code 43-9081.00. Meaning. 43-9081.00's own description says it \"Excludes workers whose primary duty is editing copy\". Copy editors are editors, and O*NET files \"Newspaper Copy Editor\" under 27-3041.00 Editors (an existing role, newspaper-copy-editor). This placement contradicts the occupation definition."
+    },
+    {
+      "record_id": "news-copy-editor",
+      "record_path": "dataset/records/occupations/proofreaders-and-copy-markers/roles/news-copy-editor/record.json",
+      "verdict": "conflict",
+      "reason": "Exact row exists under 43-9081.00, but \"News Copy Editor\" is a stem variant (News/Newspaper) of \"Newspaper Copy Editor\", which is under 27-3041.00 Editors and is already the existing role newspaper-copy-editor. Also, 43-9081.00 excludes workers whose primary duty is editing copy."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "reservations-supervisor",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-non-retail-sales-workers/roles/reservations-supervisor/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): partial placement; reservation agents and their supervisors are filed under other codes. Hold for a maintainer."
+    },
+    {
+      "record_id": "sales-leader",
+      "record_path": "dataset/records/occupations/first-line-supervisors-of-non-retail-sales-workers/roles/sales-leader/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic; could be a sales manager title. Hold for a maintainer."
+    },
+    {
+      "record_id": "rental-agent",
+      "record_path": "dataset/records/occupations/counter-and-rental-clerks/roles/rental-agent/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): mixed meaning: apartment leasing agents are under 41-9022.00. Hold for a maintainer."
+    },
+    {
+      "record_id": "media-consultant",
+      "record_path": "dataset/records/occupations/advertising-sales-agents/roles/media-consultant/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic; media consultants also work in public relations. Hold for a maintainer."
+    },
+    {
+      "record_id": "destination-specialist",
+      "record_path": "dataset/records/occupations/travel-agents/roles/destination-specialist/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic. Hold for a maintainer."
+    },
+    {
+      "record_id": "national-sales-executive",
+      "record_path": "dataset/records/occupations/sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel/roles/national-sales-executive/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): generic; \"Sales Executive\" can be a manager title. Hold for a maintainer."
+    },
+    {
+      "record_id": "technical-marketing-engineer",
+      "record_path": "dataset/records/occupations/sales-engineers/roles/technical-marketing-engineer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): in tech companies often a product-marketing role (13-1161.00). Hold for a maintainer."
+    },
+    {
+      "record_id": "direct-sales-coach",
+      "record_path": "dataset/records/occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/roles/direct-sales-coach/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): coaching role placed under the worker occupation. Hold for a maintainer."
+    },
+    {
+      "record_id": "door-to-door-sales-trainer",
+      "record_path": "dataset/records/occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/roles/door-to-door-sales-trainer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): training role placed under the worker occupation. Hold for a maintainer."
+    },
+    {
+      "record_id": "dispute-resolution-analyst",
+      "record_path": "dataset/records/occupations/correspondence-clerks/roles/dispute-resolution-analyst/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): could be read as mediation (23-1022.00). Hold for a maintainer."
+    },
+    {
+      "record_id": "town-clerk",
+      "record_path": "dataset/records/occupations/court-municipal-and-license-clerks/roles/town-clerk/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): often an elected or appointed office rather than a clerk job a seeker applies to. Hold for a maintainer."
+    },
+    {
+      "record_id": "eligibility-specialist",
+      "record_path": "dataset/records/occupations/eligibility-interviewers-government-programs/roles/eligibility-specialist/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic; also used in insurance and healthcare billing. Hold for a maintainer."
+    },
+    {
+      "record_id": "air-export-specialist",
+      "record_path": "dataset/records/occupations/cargo-and-freight-agents/roles/air-export-specialist/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): the air-export family is split across freight forwarders and customs brokers; partial placement. Hold for a maintainer."
+    },
+    {
+      "record_id": "logistics-service-representative",
+      "record_path": "dataset/records/occupations/cargo-and-freight-agents/roles/logistics-service-representative/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): generic. Hold for a maintainer."
+    },
+    {
+      "record_id": "communications-officer",
+      "record_path": "dataset/records/occupations/public-safety-telecommunicators/roles/communications-officer/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): mixed meaning: in most sectors the title means a public-relations job. Hold for a maintainer."
+    },
+    {
+      "record_id": "telecommunicator",
+      "record_path": "dataset/records/occupations/public-safety-telecommunicators/roles/telecommunicator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): the bare word could suggest telecommunications work. Hold for a maintainer."
+    },
+    {
+      "record_id": "water-use-inspector",
+      "record_path": "dataset/records/occupations/meter-readers-utilities/roles/water-use-inspector/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): inspector title under meter readers; \"Water Inspector\" is also an occupational-safety title. Hold for a maintainer."
+    },
+    {
+      "record_id": "fluid-operator",
+      "record_path": "dataset/records/occupations/weighers-measurers-checkers-and-samplers-recordkeeping/roles/fluid-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): unclear title; oilfield fluid operators run equipment, while this occupation is clerical. Hold for a maintainer."
+    },
+    {
+      "record_id": "unit-support-representative",
+      "record_path": "dataset/records/occupations/medical-secretaries-and-administrative-assistants/roles/unit-support-representative/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): generic. Hold for a maintainer."
+    },
+    {
+      "record_id": "electronic-console-display-operator",
+      "record_path": "dataset/records/occupations/desktop-publishers/roles/electronic-console-display-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): obscure title; the link to desktop publishing is not evident from the words. Hold for a maintainer."
+    },
+    {
+      "record_id": "office-services-specialist",
+      "record_path": "dataset/records/occupations/office-clerks-general/roles/office-services-specialist/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): very generic. Hold for a maintainer."
+    },
+    {
+      "record_id": "key-operator",
+      "record_path": "dataset/records/occupations/office-machine-operators-except-computer/roles/key-operator/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): may be confused with keying and keypunch operators. Hold for a maintainer."
+    },
+    {
+      "record_id": "actuarial-assistant",
+      "record_path": "dataset/records/occupations/statistical-assistants/roles/actuarial-assistant/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): entry-level actuarial analysts are often called actuarial assistants; a clerk link could mislead. Hold for a maintainer."
+    },
+    {
+      "record_id": "actuarial-technician",
+      "record_path": "dataset/records/occupations/statistical-assistants/roles/actuarial-technician/record.json",
+      "verdict": "accepted",
+      "reason": "Held by applier after review (reviewer flag): same-code pair of actuarial-assistant; a clerk link could mislead. Hold for a maintainer."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/35-role-identity-soc-41-43/held.json"
+}

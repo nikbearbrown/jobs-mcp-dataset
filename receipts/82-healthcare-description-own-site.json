@@ -1,0 +1,131 @@
+{
+  "receipt": "82-healthcare-description-own-site",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "2fd008abd5bc346f84455d72edd3d6a4ad04dad5",
+  "batch": "review/batches/2026-12-18/82-healthcare-description-own-site",
+  "family": "healthcare_organization",
+  "field": "description",
+  "sources": {
+    "org-home-beth-israel-deaconess-medical-center": {
+      "url": "https://www.bidmc.org/",
+      "reuse": "Name, organization type, link, main-campus city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-home-boston-childrens-hospital": {
+      "url": "https://www.childrenshospital.org/",
+      "reuse": "Name, organization type, link, main-campus city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-home-dana-farber-cancer-institute": {
+      "url": "https://www.dana-farber.org/",
+      "reuse": "Name, organization type, link, main-campus city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-home-hebrew-seniorlife": {
+      "url": "https://www.hebrewseniorlife.org/",
+      "reuse": "Name, organization type, link, main-campus city and state, and a short paraphrased self-description (page meta description) only; no street address, phone or other page text."
+    },
+    "org-home-joslin-diabetes-center": {
+      "url": "https://www.joslin.org/",
+      "reuse": "Name, organization type, link, and a short paraphrased self-description (page meta description) only."
+    },
+    "org-home-mass-eye-and-ear": {
+      "url": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear",
+      "reuse": "Name, organization type, link, founding year, and a short paraphrased self-description (page meta description) only; no other page text."
+    },
+    "org-home-mass-general-brigham": {
+      "url": "https://www.massgeneralbrigham.org/",
+      "reuse": "Name, organization type, link, and a short paraphrased self-description (page meta description) only."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 0e79b38d6be8317a…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 13a8fe13ba68084b…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 289dc6fcdbd437dc…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 3f2ca14ee693e0a4…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 b8a05749261a927d…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 d5f8fcc8e4b2efc3…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 e83714b0cb2366f7…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 f54b1625a564085e…)",
+    "Live page fetched 2026-12-18 about 04:38 EST (HTTP 200; html sha256 fb671e56e7bb8179…)"
+  ],
+  "review": "One-sentence paraphrases of each healthcare organization's own homepage meta description, keeping only organization type, services, place and system membership, and dropping promotional wording. An independent reviewer refetched all nine pages (HTTP 200) and accepted 7: each says only what the organization's own summary says. Brigham and Women's and MGH were rejected for wording only (a 12-word run copied from the meta text) and are re-proposed as 82b. Reuse lines of all nine org-home sources widened to a short paraphrased self-description in this commit.",
+  "counts": {
+    "proposed": 9,
+    "accepted_and_applied": 7,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-childrens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/boston-childrens-hospital/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">: complete opening clause only (the tag text is cut off mid-sentence)"
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/beth-israel-deaconess-medical-center/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> and og:description (identical)"
+    },
+    {
+      "record_id": "dana-farber-cancer-institute",
+      "record_path": "dataset/records/organizations/healthcare-organizations/dana-farber-cancer-institute/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">: first sentence, factual parts only"
+    },
+    {
+      "record_id": "hebrew-seniorlife",
+      "record_path": "dataset/records/organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\">"
+    },
+    {
+      "record_id": "joslin-diabetes-center",
+      "record_path": "dataset/records/organizations/healthcare-organizations/joslin-diabetes-center/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> and og:description (identical)"
+    },
+    {
+      "record_id": "mass-eye-and-ear",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-eye-and-ear/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "about page <meta name=\"description\"> and og:description (identical)"
+    },
+    {
+      "record_id": "mass-general-brigham",
+      "record_path": "dataset/records/organizations/healthcare-organizations/mass-general-brigham/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "homepage <meta name=\"description\"> and og:description (identical); page title"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "brigham-and-womens-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/brigham-and-womens-hospital/record.json",
+      "verdict": "rejected",
+      "reason": "curl 2026-12-18 10:05 UTC, HTTP 200; description null, no evidence, not_researched at HEAD 2fd008a. Wording only; the facts are right. https://www.brighamandwomens.org/ redirects to the cited MGB about page. Its name=\"description\" and og:description (identical) call the hospital a world-class academic medical center and a founding member of the MGB integrated health care system, and the visible intro says the same. The value only drops 'world-class' and 'integrated', so it keeps a 12-word run of the tag verbatim ('academic medical center and a founding member of the Mass General Brigham'). That is not the paraphrase the planned reuse line describes. Replacement: 'An academic medical center that helped found the Mass General Brigham health care system.' (longest shared run 4 words)."
+    },
+    {
+      "record_id": "massachusetts-general-hospital",
+      "record_path": "dataset/records/organizations/healthcare-organizations/massachusetts-general-hospital/record.json",
+      "verdict": "rejected",
+      "reason": "curl 2026-12-18 10:05 UTC, HTTP 200; description null, no evidence, not_researched at HEAD 2fd008a. Wording only; the facts are right. https://www.massgeneral.org/ redirects to the cited MGB about page. Its name=\"description\" and og:description (identical) call MGH a world-class academic medical center and a founding member of the MGB integrated health care system, and the visible intro says the same. As with Brigham and Women's, the value keeps a 12-word run of the tag verbatim. Replacement: 'An academic medical center that helped found the Mass General Brigham health care system.' (longest shared run 4 words). It is the same as Brigham and Women's because MGB uses the same sentence for both hospitals."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

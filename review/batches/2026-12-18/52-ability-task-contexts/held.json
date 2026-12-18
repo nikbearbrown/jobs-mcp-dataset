@@ -1,0 +1,10 @@
+[
+ {
+  "record_id": "dynamic-flexibility",
+  "reason": "O*NET 31.0 Abilities to Work Activities.txt has no rows for 1.A.3.c.2; left not_researched (no linkage is not the same as no task context)."
+ },
+ {
+  "record_id": "speed-of-limb-movement",
+  "reason": "O*NET 31.0 Abilities to Work Activities.txt has no rows for 1.A.2.c.3; left not_researched (no linkage is not the same as no task context)."
+ }
+]

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that studies how early language experience shapes how vocabulary is learned and processed in American Sign Language.",
+    "evidence": [
+      {
+        "source_id": "org-page-boston-university-lex-lab-home",
+        "locator": "Homepage, opening paragraph of body text, beginning \"The Lex Lab\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://sites.bu.edu/lexlab/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-loc-boston-university-lex-lab",
+        "locator": "contact page line \"Address:\" ending \"Boston MA 02215\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

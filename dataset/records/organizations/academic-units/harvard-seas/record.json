@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An engineering and applied sciences school at Harvard that has no departments and runs its teaching and research on an interdisciplinary basis, working across engineering and the foundational sciences.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-seas-about",
+        "locator": "About Us page, first full paragraph (under \"About Us\", after a one-line tagline)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://seas.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -1,0 +1,82 @@
+[
+ {
+  "record_id": "harvard-university-woo-research-group",
+  "reason": "Held: the homepage opens with field background, not the lab."
+ },
+ {
+  "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+  "reason": "Held: the About page's opening is about lab culture and mentoring, not what the lab studies."
+ },
+ {
+  "record_id": "mass-general-brigham-bar-peled-lab",
+  "reason": "Held: neither the linked page (if any) nor the homepage has a paragraph of 110+ characters in its HTML; the text is likely rendered by script."
+ },
+ {
+  "record_id": "mass-general-brigham-biotranslation-laboratory",
+  "reason": "Held for a later pass: the lab sentence sits mid-paragraph after field background."
+ },
+ {
+  "record_id": "mass-general-brigham-butovsky-lab",
+  "reason": "Held for a later pass: the homepage opening leads with promotional claims."
+ },
+ {
+  "record_id": "mass-general-brigham-chitnis-lab",
+  "reason": "Held: neither the linked page (if any) nor the homepage has a paragraph of 110+ characters in its HTML; the text is likely rendered by script."
+ },
+ {
+  "record_id": "mass-general-brigham-drug-use-lab",
+  "reason": "Held: the homepage opens with one project's background questions."
+ },
+ {
+  "record_id": "mass-general-brigham-feany-lab",
+  "reason": "Held: the Research page opens with field background; the lab's own approach comes later."
+ },
+ {
+  "record_id": "mass-general-brigham-gazzaniga-lab",
+  "reason": "Held: the homepage's first full paragraphs are news items with people's names."
+ },
+ {
+  "record_id": "mass-general-brigham-gerber-lab",
+  "reason": "Held for a later pass: the homepage's description is a quoted mission statement."
+ },
+ {
+  "record_id": "mass-general-brigham-jan-lab",
+  "reason": "Held: neither the linked page (if any) nor the homepage has a paragraph of 110+ characters in its HTML; the text is likely rendered by script."
+ },
+ {
+  "record_id": "mass-general-brigham-john-hanna-lab",
+  "reason": "Held: the Research page opens with a figure description of the ubiquitin-proteasome system, not the lab."
+ },
+ {
+  "record_id": "mass-general-brigham-kean-lab",
+  "reason": "Held: the Research page opens with general immunology background under a quotation heading."
+ },
+ {
+  "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+  "reason": "Held: neither the linked page (if any) nor the homepage has a paragraph of 110+ characters in its HTML; the text is likely rendered by script."
+ },
+ {
+  "record_id": "mass-general-brigham-lai-lab",
+  "reason": "Held: neither the linked page (if any) nor the homepage has a paragraph of 110+ characters in its HTML; the text is likely rendered by script."
+ },
+ {
+  "record_id": "mass-general-brigham-laidlaw-lab",
+  "reason": "Held for a later pass: the homepage opens with mission wording."
+ },
+ {
+  "record_id": "mass-general-brigham-mansour-lab",
+  "reason": "Held: neither the linked page (if any) nor the homepage has a paragraph of 110+ characters in its HTML; the text is likely rendered by script."
+ },
+ {
+  "record_id": "mass-general-brigham-morris-lab",
+  "reason": "Held: the Research page opens with field background."
+ },
+ {
+  "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+  "reason": "Held: the Research page opens with one line of study."
+ },
+ {
+  "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+  "reason": "Held: the Research page opens with one research headline and field background."
+ }
+]

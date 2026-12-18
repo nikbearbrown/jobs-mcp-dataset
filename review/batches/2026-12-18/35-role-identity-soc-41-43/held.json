@@ -1,0 +1,1426 @@
+[
+ {
+  "code": "41-1011.00",
+  "title": "Department Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-retail-sales-workers",
+  "slug": "department-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 41-1011.00"
+ },
+ {
+  "code": "41-1011.00",
+  "title": "Shift Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-retail-sales-workers",
+  "slug": "shift-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9051.00, 11-9071.00, 11-9199.00, 41-1011.00"
+ },
+ {
+  "code": "41-1011.00",
+  "title": "Store Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-retail-sales-workers",
+  "slug": "store-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 41-1011.00"
+ },
+ {
+  "code": "41-1012.00",
+  "title": "Customer Service Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-non-retail-sales-workers",
+  "slug": "customer-service-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-1012.00, 43-1011.00"
+ },
+ {
+  "code": "41-1012.00",
+  "title": "Sales Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-non-retail-sales-workers",
+  "slug": "sales-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2022.00, 41-1011.00, 41-1012.00"
+ },
+ {
+  "code": "41-2011.00",
+  "title": "Cashier",
+  "my_next_move": "Y",
+  "occupation_id": "cashiers",
+  "slug": "cashier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2012.00, 43-3071.00, 43-9199.00"
+ },
+ {
+  "code": "41-2011.00",
+  "title": "Checker",
+  "my_next_move": "Y",
+  "occupation_id": "cashiers",
+  "slug": "checker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 43-5111.00, 43-9081.00, 51-9061.00"
+ },
+ {
+  "code": "41-2011.00",
+  "title": "Sales Associate",
+  "my_next_move": "Y",
+  "occupation_id": "cashiers",
+  "slug": "sales-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.06, 41-2011.00, 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.07"
+ },
+ {
+  "code": "41-2011.00",
+  "title": "Store Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "cashiers",
+  "slug": "store-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2031.00, 53-7065.00"
+ },
+ {
+  "code": "41-2012.00",
+  "title": "Cage Cashier",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-change-persons-and-booth-cashiers",
+  "slug": "cage-cashier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2012.00, 43-3041.00"
+ },
+ {
+  "code": "41-2012.00",
+  "title": "Cashier",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-change-persons-and-booth-cashiers",
+  "slug": "cashier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2012.00, 43-3071.00, 43-9199.00"
+ },
+ {
+  "code": "41-2012.00",
+  "title": "Change Person",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-change-persons-and-booth-cashiers",
+  "slug": "change-person",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2012.00"
+ },
+ {
+  "code": "41-2021.00",
+  "title": "Counter Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "counter-and-rental-clerks",
+  "slug": "counter-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 41-2021.00, 43-5051.00"
+ },
+ {
+  "code": "41-2022.00",
+  "title": "Parts Salesperson",
+  "my_next_move": "Y",
+  "occupation_id": "parts-salespersons",
+  "slug": "parts-salesperson",
+  "reason": "same name as an existing occupation or role: parts-salespersons"
+ },
+ {
+  "code": "41-2031.00",
+  "title": "Sales Associate",
+  "my_next_move": "Y",
+  "occupation_id": "retail-salespersons",
+  "slug": "sales-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.06, 41-2011.00, 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.07"
+ },
+ {
+  "code": "41-2031.00",
+  "title": "Sales Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "retail-salespersons",
+  "slug": "sales-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2031.00"
+ },
+ {
+  "code": "41-2031.00",
+  "title": "Sales Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "retail-salespersons",
+  "slug": "sales-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4011.07, 41-4012.00"
+ },
+ {
+  "code": "41-3011.00",
+  "title": "Advertising Account Executive",
+  "my_next_move": "Y",
+  "occupation_id": "advertising-sales-agents",
+  "slug": "advertising-account-executive",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2011.00, 41-3011.00"
+ },
+ {
+  "code": "41-3021.00",
+  "title": "Sales Agent",
+  "my_next_move": "Y",
+  "occupation_id": "insurance-sales-agents",
+  "slug": "sales-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3021.00, 41-3091.00"
+ },
+ {
+  "code": "41-3021.00",
+  "title": "Sales Representative",
+  "my_next_move": "Y",
+  "occupation_id": "insurance-sales-agents",
+  "slug": "sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4011.07, 41-4012.00, 41-9091.00"
+ },
+ {
+  "code": "41-3031.00",
+  "title": "Broker",
+  "my_next_move": "Y",
+  "occupation_id": "securities-commodities-and-financial-services-sales-agents",
+  "slug": "broker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.08, 41-3031.00, 41-9021.00"
+ },
+ {
+  "code": "41-3031.00",
+  "title": "Financial Advisor",
+  "my_next_move": "Y",
+  "occupation_id": "securities-commodities-and-financial-services-sales-agents",
+  "slug": "financial-advisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2052.00, 41-3031.00"
+ },
+ {
+  "code": "41-3031.00",
+  "title": "Financial Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "securities-commodities-and-financial-services-sales-agents",
+  "slug": "financial-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2052.00, 41-3031.00"
+ },
+ {
+  "code": "41-3041.00",
+  "title": "Travel Agent",
+  "my_next_move": "Y",
+  "occupation_id": "travel-agents",
+  "slug": "travel-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3041.00, 43-4181.00"
+ },
+ {
+  "code": "41-3041.00",
+  "title": "Travel Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "travel-agents",
+  "slug": "travel-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-7012.00, 41-3041.00"
+ },
+ {
+  "code": "41-3091.00",
+  "title": "Sales Representative (Sales Rep)",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel",
+  "slug": "sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4011.07, 41-4012.00, 41-9091.00"
+ },
+ {
+  "code": "41-4011.00",
+  "title": "Inside Sales Representative",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+  "slug": "inside-sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4012.00, 41-9031.00, 41-9041.00"
+ },
+ {
+  "code": "41-4011.00",
+  "title": "Marketing Representative",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+  "slug": "marketing-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1161.00, 41-4011.00"
+ },
+ {
+  "code": "41-4011.00",
+  "title": "Sales Representative",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+  "slug": "sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4011.07, 41-4012.00, 41-9091.00"
+ },
+ {
+  "code": "41-4011.07",
+  "title": "Energy Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "solar-sales-representatives-and-assessors",
+  "slug": "energy-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-4011.07, 47-4011.01"
+ },
+ {
+  "code": "41-4011.07",
+  "title": "Solar Sales Representative (Solar Sales Rep)",
+  "my_next_move": "Y",
+  "occupation_id": "solar-sales-representatives-and-assessors",
+  "slug": "solar-sales-representative",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "41-4012.00",
+  "title": "Outside Sales Representative",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "slug": "outside-sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4012.00, 41-9031.00"
+ },
+ {
+  "code": "41-4012.00",
+  "title": "Sales Consultant",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "slug": "sales-consultant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4011.07, 41-4012.00"
+ },
+ {
+  "code": "41-4012.00",
+  "title": "Sales Representative (Sales Rep)",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "slug": "sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3021.00, 41-3031.00, 41-3091.00, 41-4011.00, 41-4011.07, 41-4012.00, 41-9091.00"
+ },
+ {
+  "code": "41-4012.00",
+  "title": "Salesman",
+  "my_next_move": "Y",
+  "occupation_id": "sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "slug": "salesman",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2031.00, 41-3091.00, 41-4011.07, 41-4012.00"
+ },
+ {
+  "code": "41-9011.00",
+  "title": "Demonstrator",
+  "my_next_move": "Y",
+  "occupation_id": "demonstrators-and-product-promoters",
+  "slug": "demonstrator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-9021.00, 41-9011.00"
+ },
+ {
+  "code": "41-9011.00",
+  "title": "Merchandiser",
+  "my_next_move": "Y",
+  "occupation_id": "demonstrators-and-product-promoters",
+  "slug": "merchandiser",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.06, 27-1026.00, 41-9011.00, 43-5071.00"
+ },
+ {
+  "code": "41-9012.00",
+  "title": "Model",
+  "my_next_move": "Y",
+  "occupation_id": "models",
+  "slug": "model",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1194.00, 27-1012.00, 41-9012.00, 51-4061.00, 51-9195.00"
+ },
+ {
+  "code": "41-9021.00",
+  "title": "Broker",
+  "my_next_move": "Y",
+  "occupation_id": "real-estate-brokers",
+  "slug": "broker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.08, 41-3031.00, 41-9021.00"
+ },
+ {
+  "code": "41-9021.00",
+  "title": "Broker Associate",
+  "my_next_move": "Y",
+  "occupation_id": "real-estate-brokers",
+  "slug": "broker-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-9021.00, 43-4011.00"
+ },
+ {
+  "code": "41-9021.00",
+  "title": "Realtor",
+  "my_next_move": "Y",
+  "occupation_id": "real-estate-brokers",
+  "slug": "realtor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-9021.00, 41-9022.00"
+ },
+ {
+  "code": "41-9022.00",
+  "title": "Realtor",
+  "my_next_move": "Y",
+  "occupation_id": "real-estate-sales-agents",
+  "slug": "realtor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-9021.00, 41-9022.00"
+ },
+ {
+  "code": "41-9031.00",
+  "title": "Sales Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "sales-engineers",
+  "slug": "sales-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-4011.00, 41-9031.00"
+ },
+ {
+  "code": "41-9041.00",
+  "title": "Telemarketer",
+  "my_next_move": "Y",
+  "occupation_id": "telemarketers",
+  "slug": "telemarketer",
+  "reason": "same name as an existing occupation or role: telemarketers"
+ },
+ {
+  "code": "41-9041.00",
+  "title": "Telephone Sales Representative (TSR)",
+  "my_next_move": "Y",
+  "occupation_id": "telemarketers",
+  "slug": "telephone-sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.00, 41-9041.00"
+ },
+ {
+  "code": "41-9041.00",
+  "title": "Telephone Service Representative (TSR)",
+  "my_next_move": "Y",
+  "occupation_id": "telemarketers",
+  "slug": "telephone-service-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.00, 41-9041.00, 43-2011.00"
+ },
+ {
+  "code": "41-9091.00",
+  "title": "Independent Sales Representative",
+  "my_next_move": "Y",
+  "occupation_id": "door-to-door-sales-workers-news-and-street-vendors-and-related-workers",
+  "slug": "independent-sales-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3091.00, 41-4012.00, 41-9041.00, 41-9091.00"
+ },
+ {
+  "code": "43-1011.00",
+  "title": "Accounting Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-office-and-administrative-support-workers",
+  "slug": "accounting-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-2011.00, 11-2022.00, 11-2033.00, 11-3031.00, 13-2052.00, 41-3031.00, 43-1011.00"
+ },
+ {
+  "code": "43-1011.00",
+  "title": "Customer Service Supervisor",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-office-and-administrative-support-workers",
+  "slug": "customer-service-supervisor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-1012.00, 43-1011.00"
+ },
+ {
+  "code": "43-1011.00",
+  "title": "Office Manager",
+  "my_next_move": "Y",
+  "occupation_id": "first-line-supervisors-of-office-and-administrative-support-workers",
+  "slug": "office-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-1021.00, 43-1011.00"
+ },
+ {
+  "code": "43-2011.00",
+  "title": "Communications Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "switchboard-operators-including-answering-service",
+  "slug": "communications-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1161.00, 27-3031.00, 43-2011.00, 43-5031.00"
+ },
+ {
+  "code": "43-2011.00",
+  "title": "PBX Operator (Private Branch Exchange Operator)",
+  "my_next_move": "Y",
+  "occupation_id": "switchboard-operators-including-answering-service",
+  "slug": "pbx-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-2011.00, 43-2021.00"
+ },
+ {
+  "code": "43-2011.00",
+  "title": "Switchboard Operator (SB Operator)",
+  "my_next_move": "Y",
+  "occupation_id": "switchboard-operators-including-answering-service",
+  "slug": "switchboard-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-2011.00, 43-2021.00, 51-8012.00"
+ },
+ {
+  "code": "43-2021.00",
+  "title": "Phone Operator (Telephone Operator)",
+  "my_next_move": "Y",
+  "occupation_id": "telephone-operators",
+  "slug": "phone-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-2021.00, 43-4171.00"
+ },
+ {
+  "code": "43-2021.00",
+  "title": "TELECOM Op (Telecommunications Operator)",
+  "my_next_move": "Y",
+  "occupation_id": "telephone-operators",
+  "slug": "telecom-op",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.01, 43-2011.00, 43-2021.00, 43-5031.00"
+ },
+ {
+  "code": "43-3011.00",
+  "title": "Collector",
+  "my_next_move": "Y",
+  "occupation_id": "bill-and-account-collectors",
+  "slug": "collector",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2081.00, 41-2011.00, 41-9011.00, 41-9099.00, 43-3011.00, 43-4041.00, 43-5052.00, 53-7081.00, 53-7199.00"
+ },
+ {
+  "code": "43-3011.00",
+  "title": "Patient Access Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "bill-and-account-collectors",
+  "slug": "patient-access-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.08, 43-3011.00"
+ },
+ {
+  "code": "43-3011.00",
+  "title": "Patient Account Representative",
+  "my_next_move": "Y",
+  "occupation_id": "bill-and-account-collectors",
+  "slug": "patient-account-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2099.08, 43-3011.00, 43-3021.00"
+ },
+ {
+  "code": "43-3031.00",
+  "title": "Account Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "bookkeeping-accounting-and-auditing-clerks",
+  "slug": "account-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3021.00, 43-3031.00"
+ },
+ {
+  "code": "43-3031.00",
+  "title": "Accounting Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "bookkeeping-accounting-and-auditing-clerks",
+  "slug": "accounting-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3031.00, 43-3051.00"
+ },
+ {
+  "code": "43-3031.00",
+  "title": "Accounting Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "bookkeeping-accounting-and-auditing-clerks",
+  "slug": "accounting-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3021.00, 43-3031.00"
+ },
+ {
+  "code": "43-3031.00",
+  "title": "Accounts Payables Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "bookkeeping-accounting-and-auditing-clerks",
+  "slug": "accounts-payables-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3021.00, 43-3031.00"
+ },
+ {
+  "code": "43-3041.00",
+  "title": "Cage Cashier",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-cage-workers",
+  "slug": "cage-cashier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2012.00, 43-3041.00"
+ },
+ {
+  "code": "43-3041.00",
+  "title": "Casino Cashier",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-cage-workers",
+  "slug": "casino-cashier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2012.00, 43-3041.00"
+ },
+ {
+  "code": "43-3041.00",
+  "title": "Vault Cashier",
+  "my_next_move": "Y",
+  "occupation_id": "gambling-cage-workers",
+  "slug": "vault-cashier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2012.00, 43-3041.00"
+ },
+ {
+  "code": "43-3051.00",
+  "title": "Payroll Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "payroll-and-timekeeping-clerks",
+  "slug": "payroll-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1141.00, 43-3051.00"
+ },
+ {
+  "code": "43-3061.00",
+  "title": "Buyer",
+  "my_next_move": "Y",
+  "occupation_id": "procurement-clerks",
+  "slug": "buyer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1022.00, 13-1023.00, 41-3031.00, 43-3061.00"
+ },
+ {
+  "code": "43-3061.00",
+  "title": "Procurement Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "procurement-clerks",
+  "slug": "procurement-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1023.00, 13-1081.02, 43-3061.00"
+ },
+ {
+  "code": "43-3061.00",
+  "title": "Purchasing Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "procurement-clerks",
+  "slug": "purchasing-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1021.00, 13-1022.00, 13-1023.00, 43-3061.00"
+ },
+ {
+  "code": "43-3071.00",
+  "title": "Financial Services Representative (FSR)",
+  "my_next_move": "Y",
+  "occupation_id": "tellers",
+  "slug": "financial-services-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3031.00, 43-3071.00, 43-4141.00"
+ },
+ {
+  "code": "43-3071.00",
+  "title": "Member Services Representative",
+  "my_next_move": "Y",
+  "occupation_id": "tellers",
+  "slug": "member-services-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3091.00, 43-3071.00, 43-4051.00, 43-4141.00, 43-4171.00"
+ },
+ {
+  "code": "43-3071.00",
+  "title": "Teller",
+  "my_next_move": "Y",
+  "occupation_id": "tellers",
+  "slug": "teller",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 43-3071.00"
+ },
+ {
+  "code": "43-4011.00",
+  "title": "Registered Sales Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "brokerage-clerks",
+  "slug": "registered-sales-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2022.00, 41-2031.00, 41-9099.00, 43-4011.00"
+ },
+ {
+  "code": "43-4011.00",
+  "title": "Sales Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "brokerage-clerks",
+  "slug": "sales-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-2011.00, 41-2022.00, 41-2031.00, 41-9099.00, 43-4011.00"
+ },
+ {
+  "code": "43-4021.00",
+  "title": "Correspondence Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "correspondence-clerks",
+  "slug": "correspondence-clerk",
+  "reason": "same name as an existing occupation or role: correspondence-clerks"
+ },
+ {
+  "code": "43-4031.00",
+  "title": "City Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "court-municipal-and-license-clerks",
+  "slug": "city-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 23-1012.00, 43-4031.00, 43-4071.00, 43-4171.00, 43-5051.00, 43-9022.00, 43-9061.00"
+ },
+ {
+  "code": "43-4031.00",
+  "title": "Court Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "court-municipal-and-license-clerks",
+  "slug": "court-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 43-4031.00"
+ },
+ {
+  "code": "43-4031.00",
+  "title": "License Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "court-municipal-and-license-clerks",
+  "slug": "license-clerk",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-4041.00",
+  "title": "Credit Representative",
+  "my_next_move": "Y",
+  "occupation_id": "credit-authorizers-checkers-and-clerks",
+  "slug": "credit-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2041.00, 13-2071.00, 43-4041.00"
+ },
+ {
+  "code": "43-4051.00",
+  "title": "Account Representative",
+  "my_next_move": "Y",
+  "occupation_id": "customer-service-representatives",
+  "slug": "account-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3021.00, 41-4012.00, 43-3011.00, 43-3031.00, 43-3071.00, 43-4051.00"
+ },
+ {
+  "code": "43-4051.00",
+  "title": "Customer Service Representative (CSR)",
+  "my_next_move": "Y",
+  "occupation_id": "customer-service-representatives",
+  "slug": "customer-service-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1194.00, 27-3092.00, 43-4041.00, 43-4051.00"
+ },
+ {
+  "code": "43-4051.00",
+  "title": "Customer Service Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "customer-service-representatives",
+  "slug": "customer-service-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4051.00, 43-4141.00"
+ },
+ {
+  "code": "43-4051.00",
+  "title": "Member Services Representative (Member Services Rep)",
+  "my_next_move": "Y",
+  "occupation_id": "customer-service-representatives",
+  "slug": "member-services-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3091.00, 43-3071.00, 43-4051.00, 43-4141.00, 43-4171.00"
+ },
+ {
+  "code": "43-4061.00",
+  "title": "Eligibility Worker",
+  "my_next_move": "Y",
+  "occupation_id": "eligibility-interviewers-government-programs",
+  "slug": "eligibility-worker",
+  "reason": "spelling variant of another title in this batch: Eligibility Specialist"
+ },
+ {
+  "code": "43-4061.00",
+  "title": "Workforce Services Representative (WSR)",
+  "my_next_move": "Y",
+  "occupation_id": "eligibility-interviewers-government-programs",
+  "slug": "workforce-services-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1071.00, 43-4061.00"
+ },
+ {
+  "code": "43-4071.00",
+  "title": "Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "file-clerks",
+  "slug": "clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 23-1012.00, 43-4031.00, 43-4071.00, 43-4171.00, 43-5051.00, 43-9022.00, 43-9061.00"
+ },
+ {
+  "code": "43-4071.00",
+  "title": "File Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "file-clerks",
+  "slug": "file-clerk",
+  "reason": "same name as an existing occupation or role: file-clerks"
+ },
+ {
+  "code": "43-4071.00",
+  "title": "Office Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "file-clerks",
+  "slug": "office-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4071.00, 43-4171.00, 43-6011.00, 43-6014.00, 43-9061.00"
+ },
+ {
+  "code": "43-4071.00",
+  "title": "Records Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "file-clerks",
+  "slug": "records-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4011.00, 43-4071.00, 43-9021.00"
+ },
+ {
+  "code": "43-4081.00",
+  "title": "Front Desk Agent",
+  "my_next_move": "Y",
+  "occupation_id": "hotel-motel-and-resort-desk-clerks",
+  "slug": "front-desk-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-6012.00, 43-4081.00, 43-6013.00"
+ },
+ {
+  "code": "43-4081.00",
+  "title": "Front Desk Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "hotel-motel-and-resort-desk-clerks",
+  "slug": "front-desk-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4081.00, 43-4171.00"
+ },
+ {
+  "code": "43-4081.00",
+  "title": "Guest Service Representative (GSR)",
+  "my_next_move": "Y",
+  "occupation_id": "hotel-motel-and-resort-desk-clerks",
+  "slug": "guest-service-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4081.00, 43-6013.00"
+ },
+ {
+  "code": "43-4081.00",
+  "title": "Guest Services Agent (GSA)",
+  "my_next_move": "Y",
+  "occupation_id": "hotel-motel-and-resort-desk-clerks",
+  "slug": "guest-services-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-6012.00, 43-4051.00, 43-4081.00, 43-4181.00"
+ },
+ {
+  "code": "43-4111.00",
+  "title": "Admissions Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "interviewers-except-eligibility-and-loan",
+  "slug": "admissions-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4071.00, 43-4111.00"
+ },
+ {
+  "code": "43-4111.00",
+  "title": "Interviewer",
+  "my_next_move": "Y",
+  "occupation_id": "interviewers-except-eligibility-and-loan",
+  "slug": "interviewer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 19-3022.00, 43-4061.00, 43-4111.00"
+ },
+ {
+  "code": "43-4111.00",
+  "title": "Registration Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "interviewers-except-eligibility-and-loan",
+  "slug": "registration-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4111.00, 43-4121.00, 43-4171.00"
+ },
+ {
+  "code": "43-4121.00",
+  "title": "Library Aide",
+  "my_next_move": "Y",
+  "occupation_id": "library-assistants-clerical",
+  "slug": "library-aide",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4031.00, 43-4121.00"
+ },
+ {
+  "code": "43-4121.00",
+  "title": "Library Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "library-assistants-clerical",
+  "slug": "library-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4031.00, 43-4121.00"
+ },
+ {
+  "code": "43-4121.00",
+  "title": "Library Circulation Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "library-assistants-clerical",
+  "slug": "library-circulation-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4031.00, 43-4121.00"
+ },
+ {
+  "code": "43-4121.00",
+  "title": "Library Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "library-assistants-clerical",
+  "slug": "library-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-4031.00, 43-4121.00"
+ },
+ {
+  "code": "43-4131.00",
+  "title": "Loan Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "loan-interviewers-and-clerks",
+  "slug": "loan-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2072.00, 43-4131.00"
+ },
+ {
+  "code": "43-4131.00",
+  "title": "Loan Processor",
+  "my_next_move": "Y",
+  "occupation_id": "loan-interviewers-and-clerks",
+  "slug": "loan-processor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4041.00, 43-4131.00"
+ },
+ {
+  "code": "43-4141.00",
+  "title": "Financial Services Representative",
+  "my_next_move": "Y",
+  "occupation_id": "new-accounts-clerks",
+  "slug": "financial-services-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3031.00, 43-3071.00, 43-4141.00"
+ },
+ {
+  "code": "43-4141.00",
+  "title": "Member Service Representative",
+  "my_next_move": "Y",
+  "occupation_id": "new-accounts-clerks",
+  "slug": "member-service-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 41-3091.00, 43-3071.00, 43-4051.00, 43-4141.00, 43-4171.00"
+ },
+ {
+  "code": "43-4141.00",
+  "title": "Personal Banker",
+  "my_next_move": "Y",
+  "occupation_id": "new-accounts-clerks",
+  "slug": "personal-banker",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-2052.00, 41-3031.00, 43-3071.00, 43-4141.00"
+ },
+ {
+  "code": "43-4151.00",
+  "title": "Materials Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "order-clerks",
+  "slug": "materials-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4151.00, 43-5061.00, 43-5111.00"
+ },
+ {
+  "code": "43-4151.00",
+  "title": "Order Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "order-clerks",
+  "slug": "order-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 43-4151.00, 43-5071.00"
+ },
+ {
+  "code": "43-4151.00",
+  "title": "Warehouse Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "order-clerks",
+  "slug": "warehouse-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3061.00, 43-4151.00, 53-7062.00, 53-7065.00"
+ },
+ {
+  "code": "43-4161.00",
+  "title": "Human Resources Administrative Assistant (HR Administrative Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-assistants-except-payroll-and-timekeeping",
+  "slug": "human-resources-administrative-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3051.00, 43-4161.00"
+ },
+ {
+  "code": "43-4161.00",
+  "title": "Human Resources Assistant (HR Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-assistants-except-payroll-and-timekeeping",
+  "slug": "human-resources-assistant",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-4161.00",
+  "title": "Human Resources Associate (HR Associate)",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-assistants-except-payroll-and-timekeeping",
+  "slug": "human-resources-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1071.00, 43-4161.00"
+ },
+ {
+  "code": "43-4161.00",
+  "title": "Personnel Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "human-resources-assistants-except-payroll-and-timekeeping",
+  "slug": "personnel-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3051.00, 43-4161.00"
+ },
+ {
+  "code": "43-4171.00",
+  "title": "Front Desk Receptionist",
+  "my_next_move": "Y",
+  "occupation_id": "receptionists-and-information-clerks",
+  "slug": "front-desk-receptionist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4081.00, 43-4171.00, 43-6013.00"
+ },
+ {
+  "code": "43-4171.00",
+  "title": "Greeter",
+  "my_next_move": "Y",
+  "occupation_id": "receptionists-and-information-clerks",
+  "slug": "greeter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-9031.00, 39-3031.00, 39-4021.00, 39-9099.00, 41-9099.00, 43-4171.00"
+ },
+ {
+  "code": "43-4171.00",
+  "title": "Office Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "receptionists-and-information-clerks",
+  "slug": "office-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4071.00, 43-4171.00, 43-6011.00, 43-6014.00, 43-9061.00"
+ },
+ {
+  "code": "43-4171.00",
+  "title": "Receptionist",
+  "my_next_move": "Y",
+  "occupation_id": "receptionists-and-information-clerks",
+  "slug": "receptionist",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-4181.00",
+  "title": "Reservations Agent",
+  "my_next_move": "Y",
+  "occupation_id": "reservation-and-transportation-ticket-agents-and-travel-clerks",
+  "slug": "reservations-agent",
+  "reason": "spelling variant of another title in this batch: Reservation Agent"
+ },
+ {
+  "code": "43-5011.00",
+  "title": "Logistics Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "cargo-and-freight-agents",
+  "slug": "logistics-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3071.00, 13-1081.00, 43-5011.00"
+ },
+ {
+  "code": "43-5011.01",
+  "title": "Air Export Agent",
+  "my_next_move": "Y",
+  "occupation_id": "freight-forwarders",
+  "slug": "air-export-agent",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.08, 43-5011.01"
+ },
+ {
+  "code": "43-5011.01",
+  "title": "Air Export Coordinator",
+  "my_next_move": "Y",
+  "occupation_id": "freight-forwarders",
+  "slug": "air-export-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5011.00, 43-5011.01"
+ },
+ {
+  "code": "43-5011.01",
+  "title": "Freight Forwarder",
+  "my_next_move": "Y",
+  "occupation_id": "freight-forwarders",
+  "slug": "freight-forwarder",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5011.00, 43-5011.01"
+ },
+ {
+  "code": "43-5021.00",
+  "title": "Courier",
+  "my_next_move": "Y",
+  "occupation_id": "couriers-and-messengers",
+  "slug": "courier",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-5021.00",
+  "title": "Driver",
+  "my_next_move": "Y",
+  "occupation_id": "couriers-and-messengers",
+  "slug": "driver",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-3021.00, 43-5021.00, 45-2099.00, 45-4029.00, 53-3011.00, 53-3031.00, 53-3032.00, 53-3033.00, 53-3053.00, 53-3054.00"
+ },
+ {
+  "code": "43-5021.00",
+  "title": "Messenger",
+  "my_next_move": "Y",
+  "occupation_id": "couriers-and-messengers",
+  "slug": "messenger",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-5031.00",
+  "title": "Communications Operator",
+  "my_next_move": "Y",
+  "occupation_id": "public-safety-telecommunicators",
+  "slug": "communications-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-2011.00, 43-2021.00, 43-5031.00, 55-3011.00"
+ },
+ {
+  "code": "43-5032.00",
+  "title": "City Dispatcher",
+  "my_next_move": "Y",
+  "occupation_id": "dispatchers-except-police-fire-and-ambulance",
+  "slug": "city-dispatcher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2042.00, 43-5031.00, 43-5032.00, 51-8012.00"
+ },
+ {
+  "code": "43-5032.00",
+  "title": "Dispatcher (Dispatch)",
+  "my_next_move": "Y",
+  "occupation_id": "dispatchers-except-police-fire-and-ambulance",
+  "slug": "dispatcher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 29-2042.00, 43-5031.00, 43-5032.00, 51-8012.00"
+ },
+ {
+  "code": "43-5041.00",
+  "title": "Meter Reader",
+  "my_next_move": "Y",
+  "occupation_id": "meter-readers-utilities",
+  "slug": "meter-reader",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-5041.00",
+  "title": "Meter Technician (Meter Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "meter-readers-utilities",
+  "slug": "meter-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5041.00, 47-2211.00, 49-2095.00, 49-9012.00"
+ },
+ {
+  "code": "43-5051.00",
+  "title": "Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-clerks",
+  "slug": "clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 23-1012.00, 43-4031.00, 43-4071.00, 43-4171.00, 43-5051.00, 43-9022.00, 43-9061.00"
+ },
+ {
+  "code": "43-5051.00",
+  "title": "Postal Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-clerks",
+  "slug": "postal-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3021.00, 43-3031.00, 43-5051.00, 43-9051.00"
+ },
+ {
+  "code": "43-5051.00",
+  "title": "Window Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-clerks",
+  "slug": "window-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-3023.00, 43-5051.00"
+ },
+ {
+  "code": "43-5052.00",
+  "title": "Letter Carrier",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-mail-carriers",
+  "slug": "letter-carrier",
+  "reason": "spelling variant of another title in this batch: City Letter Carrier"
+ },
+ {
+  "code": "43-5052.00",
+  "title": "Mail Carrier",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-mail-carriers",
+  "slug": "mail-carrier",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5021.00, 43-5052.00"
+ },
+ {
+  "code": "43-5052.00",
+  "title": "Rural Carrier Associate (RCA)",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-mail-carriers",
+  "slug": "rural-carrier-associate",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-1121.00, 31-1122.00, 43-5051.00, 43-5052.00"
+ },
+ {
+  "code": "43-5053.00",
+  "title": "Distribution Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "slug": "distribution-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5051.00, 43-5053.00, 43-5071.00, 43-9051.00"
+ },
+ {
+  "code": "43-5053.00",
+  "title": "Mail Handler",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "slug": "mail-handler",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5051.00, 43-5053.00, 43-9051.00"
+ },
+ {
+  "code": "43-5053.00",
+  "title": "Mail Processor",
+  "my_next_move": "Y",
+  "occupation_id": "postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "slug": "mail-processor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5053.00, 43-9051.00"
+ },
+ {
+  "code": "43-5061.00",
+  "title": "Expeditor",
+  "my_next_move": "Y",
+  "occupation_id": "production-planning-and-expediting-clerks",
+  "slug": "expeditor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 35-2021.00, 43-3061.00, 43-5053.00, 43-5061.00"
+ },
+ {
+  "code": "43-5061.00",
+  "title": "Materials Planner",
+  "my_next_move": "Y",
+  "occupation_id": "production-planning-and-expediting-clerks",
+  "slug": "materials-planner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3051.00, 11-3071.04, 13-1081.00, 43-5061.00"
+ },
+ {
+  "code": "43-5061.00",
+  "title": "Production Planner",
+  "my_next_move": "Y",
+  "occupation_id": "production-planning-and-expediting-clerks",
+  "slug": "production-planner",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.00, 43-5061.00, 51-9199.00"
+ },
+ {
+  "code": "43-5071.00",
+  "title": "Receiver",
+  "my_next_move": "Y",
+  "occupation_id": "shipping-receiving-and-inventory-clerks",
+  "slug": "receiver",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-2099.00, 43-4151.00, 43-5011.00, 43-5071.00, 53-7062.00, 53-7065.00"
+ },
+ {
+  "code": "43-5071.00",
+  "title": "Shipper",
+  "my_next_move": "Y",
+  "occupation_id": "shipping-receiving-and-inventory-clerks",
+  "slug": "shipper",
+  "reason": "generic one-word title that shares no word with its occupation title; a role link could mislead"
+ },
+ {
+  "code": "43-5111.00",
+  "title": "Inventory Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "weighers-measurers-checkers-and-samplers-recordkeeping",
+  "slug": "inventory-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5071.00, 43-5111.00"
+ },
+ {
+  "code": "43-5111.00",
+  "title": "Quality Assurance Inspector (QA Inspector)",
+  "my_next_move": "Y",
+  "occupation_id": "weighers-measurers-checkers-and-samplers-recordkeeping",
+  "slug": "quality-assurance-inspector",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1041.04, 43-5111.00, 51-9061.00, 53-6051.07"
+ },
+ {
+  "code": "43-6011.00",
+  "title": "Administrative Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "executive-secretaries-and-executive-administrative-assistants",
+  "slug": "administrative-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.00, 43-6011.00, 43-6014.00"
+ },
+ {
+  "code": "43-6011.00",
+  "title": "Administrative Secretary",
+  "my_next_move": "Y",
+  "occupation_id": "executive-secretaries-and-executive-administrative-assistants",
+  "slug": "administrative-secretary",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-6011.00, 43-6014.00"
+ },
+ {
+  "code": "43-6011.00",
+  "title": "Executive Secretary",
+  "my_next_move": "Y",
+  "occupation_id": "executive-secretaries-and-executive-administrative-assistants",
+  "slug": "executive-secretary",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-6012.00",
+  "title": "Legal Secretary",
+  "my_next_move": "Y",
+  "occupation_id": "legal-secretaries-and-administrative-assistants",
+  "slug": "legal-secretary",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-6013.00",
+  "title": "Medical Receptionist",
+  "my_next_move": "Y",
+  "occupation_id": "medical-secretaries-and-administrative-assistants",
+  "slug": "medical-receptionist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4171.00, 43-6013.00"
+ },
+ {
+  "code": "43-6013.00",
+  "title": "Medical Secretary",
+  "my_next_move": "Y",
+  "occupation_id": "medical-secretaries-and-administrative-assistants",
+  "slug": "medical-secretary",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-1199.00, 43-6013.00"
+ },
+ {
+  "code": "43-6013.00",
+  "title": "Unit Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "medical-secretaries-and-administrative-assistants",
+  "slug": "unit-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-6013.00, 43-9061.00"
+ },
+ {
+  "code": "43-6014.00",
+  "title": "Administrative Assistant (Admin Assistant)",
+  "my_next_move": "Y",
+  "occupation_id": "secretaries-and-administrative-assistants-except-legal-medical-and-executive",
+  "slug": "administrative-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.00, 43-6011.00, 43-6014.00"
+ },
+ {
+  "code": "43-6014.00",
+  "title": "Administrative Secretary (Admin Secretary)",
+  "my_next_move": "Y",
+  "occupation_id": "secretaries-and-administrative-assistants-except-legal-medical-and-executive",
+  "slug": "administrative-secretary",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-6011.00, 43-6014.00"
+ },
+ {
+  "code": "43-6014.00",
+  "title": "Office Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "secretaries-and-administrative-assistants-except-legal-medical-and-executive",
+  "slug": "office-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4071.00, 43-4171.00, 43-6011.00, 43-6014.00, 43-9061.00"
+ },
+ {
+  "code": "43-6014.00",
+  "title": "Secretary",
+  "my_next_move": "Y",
+  "occupation_id": "secretaries-and-administrative-assistants-except-legal-medical-and-executive",
+  "slug": "secretary",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4031.00, 43-6011.00, 43-6012.00, 43-6013.00, 43-6014.00"
+ },
+ {
+  "code": "43-9021.00",
+  "title": "Data Transcriber",
+  "my_next_move": "Y",
+  "occupation_id": "data-entry-keyers",
+  "slug": "data-transcriber",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 31-9094.00, 43-9021.00, 43-9022.00, 43-9199.00"
+ },
+ {
+  "code": "43-9022.00",
+  "title": "Clerk Typist",
+  "my_next_move": "Y",
+  "occupation_id": "word-processors-and-typists",
+  "slug": "clerk-typist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4071.00, 43-9022.00"
+ },
+ {
+  "code": "43-9022.00",
+  "title": "Keyboard Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "word-processors-and-typists",
+  "slug": "keyboard-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 27-2042.00, 43-9022.00, 51-5111.00"
+ },
+ {
+  "code": "43-9022.00",
+  "title": "Typist",
+  "my_next_move": "Y",
+  "occupation_id": "word-processors-and-typists",
+  "slug": "typist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 25-2031.00, 25-3021.00, 43-9022.00"
+ },
+ {
+  "code": "43-9022.00",
+  "title": "Word Processor",
+  "my_next_move": "Y",
+  "occupation_id": "word-processors-and-typists",
+  "slug": "word-processor",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-9031.00",
+  "title": "Compositor",
+  "my_next_move": "Y",
+  "occupation_id": "desktop-publishers",
+  "slug": "compositor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-9031.00, 51-5111.00"
+ },
+ {
+  "code": "43-9031.00",
+  "title": "Computer Typesetter",
+  "my_next_move": "Y",
+  "occupation_id": "desktop-publishers",
+  "slug": "computer-typesetter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-9021.00, 43-9031.00, 51-5111.00"
+ },
+ {
+  "code": "43-9031.00",
+  "title": "Publisher",
+  "my_next_move": "Y",
+  "occupation_id": "desktop-publishers",
+  "slug": "publisher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 43-9031.00, 43-9081.00"
+ },
+ {
+  "code": "43-9041.00",
+  "title": "Claims Processor",
+  "my_next_move": "Y",
+  "occupation_id": "insurance-claims-and-policy-processing-clerks",
+  "slug": "claims-processor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1031.00, 43-9041.00"
+ },
+ {
+  "code": "43-9041.00",
+  "title": "Claims Representative (Claims Rep)",
+  "my_next_move": "Y",
+  "occupation_id": "insurance-claims-and-policy-processing-clerks",
+  "slug": "claims-representative",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1031.00, 43-9041.00"
+ },
+ {
+  "code": "43-9051.00",
+  "title": "Mail Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "mail-clerks-and-mail-machine-operators-except-postal-service",
+  "slug": "mail-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5051.00, 43-5052.00, 43-9051.00"
+ },
+ {
+  "code": "43-9051.00",
+  "title": "Mail Machine Operator",
+  "my_next_move": "Y",
+  "occupation_id": "mail-clerks-and-mail-machine-operators-except-postal-service",
+  "slug": "mail-machine-operator",
+  "reason": "same name as its occupation or one part of its name (alias candidate)"
+ },
+ {
+  "code": "43-9051.00",
+  "title": "Mail Sorter",
+  "my_next_move": "Y",
+  "occupation_id": "mail-clerks-and-mail-machine-operators-except-postal-service",
+  "slug": "mail-sorter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-5053.00, 43-9051.00"
+ },
+ {
+  "code": "43-9051.00",
+  "title": "Postal Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "mail-clerks-and-mail-machine-operators-except-postal-service",
+  "slug": "postal-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-3021.00, 43-3031.00, 43-5051.00, 43-9051.00"
+ },
+ {
+  "code": "43-9061.00",
+  "title": "Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "office-clerks-general",
+  "slug": "clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.00, 23-1012.00, 43-4031.00, 43-4071.00, 43-4171.00, 43-5051.00, 43-9022.00, 43-9061.00"
+ },
+ {
+  "code": "43-9061.00",
+  "title": "Office Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "office-clerks-general",
+  "slug": "office-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-4071.00, 43-4171.00, 43-6011.00, 43-6014.00, 43-9061.00"
+ },
+ {
+  "code": "43-9061.00",
+  "title": "Office Clerk",
+  "my_next_move": "Y",
+  "occupation_id": "office-clerks-general",
+  "slug": "office-clerk",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-9022.00, 43-9061.00"
+ },
+ {
+  "code": "43-9071.00",
+  "title": "Machine Operator",
+  "my_next_move": "Y",
+  "occupation_id": "office-machine-operators-except-computer",
+  "slug": "machine-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 39-3021.00, 43-9071.00, 45-2091.00, 47-2071.00, 47-2073.00, 47-4061.00, 47-5049.00, 51-3091.00, 51-3093.00, 51-4021.00, 51-4022.00, 51-4023.00, 51-4031.00, 51-4032.00, 51-4034.00, 51-4035.00, 51-4072.00, 51-4081.00, 51-4121.00, 51-4122.00, 51-4193.00, 51-4199.00, 51-5113.00, 51-6031.00, 51-6042.00, 51-6061.00, 51-6062.00, 51-6063.00, 51-6091.00, 51-7042.00, 51-9021.00, 51-9023.00, 51-9032.00, 51-9041.00, 51-9111.00, 51-9124.00, 51-9161.00, 51-9191.00, 51-9193.00, 51-9195.00, 51-9199.00, 53-7011.00, 53-7021.00"
+ },
+ {
+  "code": "43-9081.00",
+  "title": "Proofreader",
+  "my_next_move": "Y",
+  "occupation_id": "proofreaders-and-copy-markers",
+  "slug": "proofreader",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-9081.00, 51-5111.00"
+ },
+ {
+  "code": "43-9081.00",
+  "title": "Typesetter",
+  "my_next_move": "Y",
+  "occupation_id": "proofreaders-and-copy-markers",
+  "slug": "typesetter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 43-9081.00, 51-5111.00, 51-5112.00"
+ },
+ {
+  "code": "43-9111.00",
+  "title": "Actuarial Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "statistical-assistants",
+  "slug": "actuarial-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2011.00, 43-9111.00"
+ },
+ {
+  "code": "43-9111.00",
+  "title": "Research Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "statistical-assistants",
+  "slug": "research-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 17-3029.00, 19-4021.00, 19-4061.00, 19-4099.00, 25-9044.00, 43-9111.00"
+ }
+]

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An MIT center that studies energy and environmental policy and works closely with industry partners.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-ceepr-about",
+        "locator": "About page, \"History\" paragraph"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://ceepr.mit.edu/",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mit-ceepr-location",
+        "locator": "homepage \"Contact\" block headed \"MIT Center for Energy and Environmental Policy Research\": \"Cambridge, MA 02139-4307\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

@@ -1,0 +1,38 @@
+{
+  "receipt": "74c-nonprofit-tax-classification-pmi",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6a6b58c36d1871fdb4b31747756d4047a444a806",
+  "batch": "review/batches/2026-12-18/74c-nonprofit-tax-classification-pmi",
+  "family": "nonprofit",
+  "field": "subtype_details.tax_classification",
+  "sources": {
+    "irs-eo-bmf-pa": {
+      "url": "https://www.irs.gov/pub/irs-soi/eo_pa.csv",
+      "reuse": "EIN, organization name, and subsection, classification, affiliation, group, organization and status codes only, with code meanings from the IRS EO BMF documentation (eo-info.pdf); no care-of names, street addresses, city, ZIP or financial fields."
+    }
+  },
+  "source_releases": [
+    "IRS EO BMF extract eo_pa.csv (Last-Modified 2026-12-07; sha256 c0b6625e…6080ddd); codes read against the IRS EO BMF documentation https://www.irs.gov/pub/foia/ig/tege/eo-info.pdf (January 2026)"
+  ],
+  "review": "IRS lists Project Management Institute Inc (EIN 231887442) under subsection 06, classification 2 (Business League), corporation, status 01. The reviewer streamed all IRS state files: four rows share the name, but 231887442 is the only parent of group exemption 3735 (122 chapter rows in 43 states), the only corporation and the only one in Pennsylvania; every same-name and group row is also 06/2, so the value cannot differ. Reuse line widened, at the reviewer's request, to cover the status code and code meanings. Accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "project-management-institute",
+      "record_path": "dataset/records/organizations/nonprofits/project-management-institute/record.json",
+      "fields": [
+        "subtype_details.tax_classification"
+      ],
+      "locator": "eo_pa.csv row EIN 231887442 | NAME PROJECT MANAGEMENT INSTITUTE INC | SUBSECTION 06 | CLASSIFICATION 2000 | AFFILIATION 6 | GROUP 3735 | ORGANIZATION 1 | STATUS 01; subsection 06, classification 2 = \"Business League\" (IRS EO BMF documentation eo-info.pdf, January 2026)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

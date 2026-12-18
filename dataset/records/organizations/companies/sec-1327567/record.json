@@ -25,18 +25,28 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.paloaltonetworks.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1327567",
+        "locator": "site footer: \"Copyright © 2026 Palo Alto Networks. All Rights Reserved\"; reached from Wikidata Q7128508, whose SEC CIK (P5531) 0001327567 matches this record and whose official website (P856) is https://www.paloaltonetworks.com"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Santa Clara",
+      "region": "California",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1327567-locations",
+        "locator": "Locations page, top block: \"CORPORATE HEADQUARTERS\" / \"Palo Alto Networks\" / [street omitted] / \"Santa Clara, CA 95054\"; the office carousel adds \"Palo Alto Networks new headquarters in Santa Clara, CA enables all Bay Area based employees to be together on a single campus\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -46,14 +56,19 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Palo Alto Networks, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1327567-terms-of-use",
+        "locator": "Palo Alto Networks: Terms of Use: \"These Website Terms of Use (“Terms”) constitute an agreement between you and Palo Alto Networks, Inc. and its affiliates (“Palo Alto Networks”)\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Company's own website (formal legal-name statement)",
+      "method": "Legal name as the company itself writes it in a formal statement (terms of use, privacy statement or legal notice) on its own site; the SEC conformed registrant name in the record's display_name checked as a cross-check, ignoring case, punctuation, a state suffix and the CORP and INC abbreviations; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -191,17 +206,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q7128508",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q7128508 (English label \"Palo Alto Networks\") has SEC CIK (P5531) \"0001327567\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
-    "headquarters_area": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

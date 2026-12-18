@@ -1,0 +1,87 @@
+{
+  "receipt": "90-description-later-pass",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "a9caee8b4eb1142f08b93ac10386a0833611b14b",
+  "batch": "review/batches/2026-12-18/90-description-later-pass",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-harvard-ramanathan-lab": {
+      "url": "https://hscrb.harvard.edu/labs/ramanathan-lab/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage opening paragraph, the sentences beginning \"The Ramanathan Lab studies\") only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-gerber-lab": {
+      "url": "https://gerber.bwh.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage opening statement) only; no street address, room, phone or other page text."
+    },
+    "org-page-mass-general-brigham-biotranslation-laboratory-about": {
+      "url": "https://www.thejoshilab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+    },
+    "org-page-mass-general-brigham-butovsky-lab-about": {
+      "url": "https://butovskylab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (Homepage opening paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 2dfec7d3e742c453…)",
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 302a5d6b2d012680…)",
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 62a1c25c9d7fbd1d…)",
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 93b19d0a0ce7f6ec…)",
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 dbe3b9559f7075b8…)"
+  ],
+  "review": "Later pass on lab descriptions held because the usable sentence was not the page's first or sat beside promotion or a mission statement: one plain sentence from the lab's own homepage, facts only, aims kept as aims, promotion and recognition dropped. A separate proposer agent proposed all 5; an independent reviewer refetched all 5 (HTTP 200, no bot check) and accepted 4, giving a clearer locator for one; one mission stated as fact was rejected and is re-proposed with the reviewer's text as 90c. Two reused lab sources widened in this commit.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-ramanathan-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-ramanathan-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, the sentences after the donation-button script text, beginning \"The Ramanathan Lab\" (under the heading \"Sharad Ramanathan, Ph.D.\")"
+    },
+    {
+      "record_id": "mass-general-brigham-biotranslation-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-biotranslation-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The BioTranslation Lab\" (under the heading \"Engineering next-generation drug delivery platforms\")"
+    },
+    {
+      "record_id": "mass-general-brigham-butovsky-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-butovsky-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The Butovsky Lab\" (under the heading \"Who We Are\")"
+    },
+    {
+      "record_id": "mass-general-brigham-gerber-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gerber-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"“Creating novel computational\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mass-general-brigham-laidlaw-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laidlaw-lab/record.json",
+      "verdict": "rejected",
+      "reason": "An aim is stated as fact. The paragraph reads 'The mission of the Laidlaw Lab is to bridge the divide between basic science and clinical medicine in order to improve the lives of patients …', so bridging is part of the mission. The value states it as fact ('A lab that links clinical medicine and basic science') and keeps only the patient benefit as an aim. The next sentence, about cross-specialty collaborations, describes an approach meant to speed bench-to-bedside work; it does not turn the mission into an achieved link. Exact replacement (25 words, longest copied run 3 words, 'is to bridge'): \"A lab whose mission is to bridge clinical medicine and basic science to help patients with sinus disease, respiratory inflammation and aspirin or NSAID hypersensitivity.\" The source, locator and widened reuse line can stay as proposed. No host is named; the record's host stays brigham-and-womens-hospital. The reused source has the same URL and needs its reuse line widened; the exact text is in review-notes.md. Re-fetched with curl and a generic browser User-Agent at 2026-12-18 11:45:55 UTC: HTTP 200, no redirect, no bot check. The page is the record's own website_url page or that site's About page. description is null and not_researched at HEAD af3dcda; neither commit since base a9caee8 (31d, lab hosts) touched this record."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-ramanathan-lab": "Homepage, the lab description right after the \"Donate to the Ramanathan Lab\" button, beginning \"The Ramanathan Lab studies\""
+  },
+  "held_before_review": "review/batches/2026-12-18/90-description-later-pass/held.json"
+}

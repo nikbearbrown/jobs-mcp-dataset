@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that applies materials science, process simulation, computational chemistry, electrochemistry and chemical engineering with the aim of reversing the human impact on natural cycles of carbon, nitrogen, phosphorus and water.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-reproduce-laboratory-about",
+        "locator": "Research page, opening paragraph (under the heading \"Our research\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://reproduce.lab.northeastern.edu",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

@@ -1,0 +1,3767 @@
+{
+  "receipt": "58-lab-headquarters-area",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "871f073fdc949bec9353cfb701659e3048825d76",
+  "batch": "review/batches/2026-12-18/58-lab-headquarters-area",
+  "family": "lab",
+  "field": "headquarters_area",
+  "sources": {
+    "lab-loc-beth-israel-deaconess-medical-center-adamopoulos-lab": {
+      "url": "https://research.bidmc.org/iannis-adamopoulos/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-alkalay-lab": {
+      "url": "https://research.bidmc.org/ron-alkalay",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-benitez-lab": {
+      "url": "https://research.bidmc.org/bruno-benitez",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-benson-lab": {
+      "url": "https://research.bidmc.org/mark-benson",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-bernard-lee-lab": {
+      "url": "https://research.bidmc.org/bernard-lee",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-fehnel-lab": {
+      "url": "https://research.bidmc.org/corey-fehnel",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-freedman-lab": {
+      "url": "https://research.bidmc.org/benjamin-freedman",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-gerszten-lab": {
+      "url": "https://research.bidmc.org/robert-gerszten",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-heng-lab": {
+      "url": "https://research.bidmc.org/janheng",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-jiang-lab": {
+      "url": "https://research.bidmc.org/zhenghui-jiang",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-kahn-lab": {
+      "url": "https://research.bidmc.org/barbara-kahn",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-kaur-lab": {
+      "url": "https://research.bidmc.org/satvinder-kaur/get-touch",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-kim-lab": {
+      "url": "https://research.bidmc.org/young-bum-kim/contact-0",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-lee-lab": {
+      "url": "https://research.bidmc.org/albert-lee/contact-1",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-liang-lab": {
+      "url": "https://research.bidmc.org/patric-liang",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-mantzoros-lab": {
+      "url": "https://research.bidmc.org/christos-mantzoros",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-marcantonio-lab": {
+      "url": "https://research.bidmc.org/edward-marcantonio",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-nazarian-lab": {
+      "url": "https://research.bidmc.org/ara-nazarian/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-rosen-lab": {
+      "url": "https://research.bidmc.org/evan-rosen/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-rutkove-lab": {
+      "url": "https://research.bidmc.org/seward-rutkove",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-saper-lab": {
+      "url": "https://research.bidmc.org/clifford-saper",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-scammell-lab": {
+      "url": "https://research.bidmc.org/thomas-scammell/contact-0",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-simon-lab": {
+      "url": "https://research.bidmc.org/david-simon",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-snyder-lab": {
+      "url": "https://research.bidmc.org/brian-snyder/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-stephenson-lab": {
+      "url": "https://research.bidmc.org/kathryn-stephenson",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-strom-lab": {
+      "url": "https://research.bidmc.org/jordan-strom",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-sun-lab": {
+      "url": "https://research.bidmc.org/lijun-sun",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-tsokos-lab": {
+      "url": "https://research.bidmc.org/george-tsokos/contact-9",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-vanderhorst-lab": {
+      "url": "https://research.bidmc.org/veronica-vanderhorst",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-yeh-mind-body-l": {
+      "url": "https://research.bidmc.org/gloria-yeh",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-beth-israel-deaconess-medical-center-zeidel-lab": {
+      "url": "https://research.bidmc.org/mark-zeidel/contact-0",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-alysandratos-lab": {
+      "url": "https://sites.bu.edu/alysandratoslab/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-language-acquisition-visual-attent": {
+      "url": "https://sites.bu.edu/lavalab/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-lex-lab": {
+      "url": "https://sites.bu.edu/lexlab/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-performance-recovery-optimization": {
+      "url": "https://www.bu-prolab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-rubenstein-lab": {
+      "url": "https://sites.bu.edu/rubenstein/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-sustainable-built-environment-lab": {
+      "url": "https://sites.bu.edu/fabian/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-boston-university-wilson-lab": {
+      "url": "https://sites.bu.edu/wilsonlab/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-alan-engelman-lab": {
+      "url": "https://labs.dana-farber.org/engelmanlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-andrew-aguirre-lab": {
+      "url": "https://labs.dana-farber.org/aguirrelab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-andrew-hantel-lab": {
+      "url": "https://labs.dana-farber.org/hantellab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-andrew-lane-lab": {
+      "url": "https://labs.dana-farber.org/lanelab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-benjamin-ebert-lab": {
+      "url": "https://labs.dana-farber.org/ebertlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-bruce-spiegelman-lab": {
+      "url": "https://labs.dana-farber.org/spiegelmanlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-charlotta-lindvall-lab": {
+      "url": "https://lindvalllab.dana-farber.org/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-dana-h-gabuzda-lab": {
+      "url": "https://labs.dana-farber.org/gabuzdalab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-david-barbie-lab": {
+      "url": "https://labs.dana-farber.org/barbielab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-david-liu-lab": {
+      "url": "https://liulab.dana-farber.org/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-david-pellman-lab": {
+      "url": "https://labs.dana-farber.org/pellmanlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-david-williams-lab": {
+      "url": "https://www.williamslaboratory.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-dipanjan-chowdhury-lab": {
+      "url": "https://labs.dana-farber.org/chowdhurylab/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-eliezer-van-allen-lab": {
+      "url": "https://labs.dana-farber.org/vanallenlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-emily-heikamp-lab": {
+      "url": "https://labs.dana-farber.org/heikamplab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-eric-fischer-lab": {
+      "url": "https://labs.dana-farber.org/fischerlab/contact-fischer-lab",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-erin-parry-lab": {
+      "url": "https://labs.dana-farber.org/parrylab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-evanna-mills-lab": {
+      "url": "https://labs.dana-farber.org/millslab/join-contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-fay-nicolson-lab": {
+      "url": "https://labs.dana-farber.org/nicolsonlab",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-geoffrey-shapiro-lab": {
+      "url": "https://labs.dana-farber.org/shapirolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-haribabu-arthanari-lab": {
+      "url": "https://labs.dana-farber.org/artlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-himisha-beltran-lab": {
+      "url": "https://labs.dana-farber.org/beltranlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-irene-ghobrial-lab": {
+      "url": "https://labs.dana-farber.org/ghobriallab/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-jaime-l-schneider-lab": {
+      "url": "https://labs.dana-farber.org/schneiderlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-james-decaprio-lab": {
+      "url": "https://labs.dana-farber.org/decapriolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-jean-zhao-lab": {
+      "url": "https://labs.dana-farber.org/zhaolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-jennifer-brown-lab": {
+      "url": "https://labs.dana-farber.org/brownlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-jose-cancelas-lab": {
+      "url": "https://labs.dana-farber.org/cancelaslab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-joseph-mancias-lab": {
+      "url": "https://labs.dana-farber.org/manciaslab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-judith-agudo-lab": {
+      "url": "https://labs.dana-farber.org/agudolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-jun-qi-lab": {
+      "url": "https://labs.dana-farber.org/qilab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kai-wucherpfennig-lab": {
+      "url": "https://labs.dana-farber.org/t-cells-treating-cancer/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-katherine-janeway-lab": {
+      "url": "https://labs.dana-farber.org/janewaylab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kathleen-burns-lab": {
+      "url": "https://labs.dana-farber.org/burnslab",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-katie-greenzang-lab": {
+      "url": "https://labs.dana-farber.org/greenzanglab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-keith-ligon-lab": {
+      "url": "https://labs.dana-farber.org/ligonlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kent-mouw-lab": {
+      "url": "https://labs.dana-farber.org/mouwlab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kevin-haigis-lab": {
+      "url": "https://www.haigislab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kimberly-stegmaier-lab": {
+      "url": "https://labs.dana-farber.org/stegmaierlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kira-bona-lab": {
+      "url": "https://labs.dana-farber.org/bonalab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-kornelia-polyak-lab": {
+      "url": "https://labs.dana-farber.org/polyaklab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-lachelle-d-weeks-lab": {
+      "url": "https://labs.dana-farber.org/weekslab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-lew-cantley-lab": {
+      "url": "https://labs.dana-farber.org/cantleylab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-lindsay-frazier-lab": {
+      "url": "https://labs.dana-farber.org/frazierlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-loren-walensky-lab": {
+      "url": "https://www.walenskylab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-margaret-a-shipp-lab": {
+      "url": "https://shipplab.dana-farber.org/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-mariella-filbin-lab": {
+      "url": "https://labs.dana-farber.org/filbinlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-marios-giannakis-lab": {
+      "url": "https://labs.dana-farber.org/giannakislab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-matthew-davids-lab": {
+      "url": "https://labs.dana-farber.org/davidslab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-matthew-meyerson-lab": {
+      "url": "https://labs.dana-farber.org/meyersonlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-matthew-oser-lab": {
+      "url": "https://labs.dana-farber.org/oserlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-megan-insco-lab": {
+      "url": "https://labs.dana-farber.org/inscolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-michael-j-eck-lab": {
+      "url": "https://labs.dana-farber.org/ecklab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-mohammad-rashidian-lab": {
+      "url": "https://labs.dana-farber.org/rashidianlab/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-murakami-lab": {
+      "url": "https://dfci-murakami-lab.github.io/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-myles-brown-lab": {
+      "url": "https://labs.dana-farber.org/mylesbrownlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-nika-danial-lab": {
+      "url": "https://www.daniallab-dana-farber.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-nilay-sethi-lab": {
+      "url": "https://labs.dana-farber.org/sethilab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-peter-sicinski-lab": {
+      "url": "https://labs.dana-farber.org/sicinskilab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-pietro-genovese-lab": {
+      "url": "https://labs.dana-farber.org/genoveselab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-r-coleman-lindsley-lab": {
+      "url": "https://labs.dana-farber.org/lindsleylab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-ramesh-shivdasani-lab": {
+      "url": "https://labs.dana-farber.org/shivdasanilab/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-rani-george-lab": {
+      "url": "https://labs.dana-farber.org/ranigeorgelab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-ravindra-uppaluri-lab": {
+      "url": "https://uppalurilab.dana-farber.org/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-riaz-gillani-lab": {
+      "url": "https://labs.dana-farber.org/gillanilab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-rizwan-haq-lab": {
+      "url": "https://labs.dana-farber.org/haqlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-rizwan-romee-lab": {
+      "url": "https://romeelab.dana-farber.org/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-rosalind-segal-lab": {
+      "url": "https://labs.dana-farber.org/segallab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-ruben-carrasco-lab": {
+      "url": "https://labs.dana-farber.org/carrascolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-ryan-collins-genomics-l": {
+      "url": "https://labs.dana-farber.org/collins-genomics/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-sara-buhrlage-lab": {
+      "url": "https://labs.dana-farber.org/buhrlagelab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-sarah-hill-lab": {
+      "url": "https://hilllab.dana-farber.org/contact-us.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-scott-armstrong-lab": {
+      "url": "https://www.armstronglab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-srinivas-viswanathan-la": {
+      "url": "https://labs.dana-farber.org/viswanathanlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-srivatsan-raghavan-lab": {
+      "url": "https://labs.dana-farber.org/raghavanlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-stephanie-dougan-lab": {
+      "url": "https://labs.dana-farber.org/douganlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-suneet-agarwal-lab": {
+      "url": "https://www.suneetagarwallab.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-toni-k-choueiri-lab": {
+      "url": "https://labs.dana-farber.org/choueirilab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-vijay-sankaran-lab": {
+      "url": "https://www.bloodgenes.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-wayne-a-marasco-lab": {
+      "url": "https://labs.dana-farber.org/marascolab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-william-freed-pastor-la": {
+      "url": "https://labs.dana-farber.org/freedpastorlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-william-hahn-lab": {
+      "url": "https://labs.dana-farber.org/hahnlab/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-william-kaelin-lab": {
+      "url": "https://labs.dana-farber.org/kaelinlab/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-william-m-shih-lab": {
+      "url": "https://www.shih.hms.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-william-sellers-lab": {
+      "url": "https://sellerslab.org/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-wolpin-nowak-lab": {
+      "url": "https://labs.dana-farber.org/wolpin-nowaklab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-xin-gu-lab": {
+      "url": "https://labs.dana-farber.org/xingulab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-yana-pikman-lab": {
+      "url": "https://labs.dana-farber.org/pikmanlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-dana-farber-cancer-institute-zuzana-tothova-lab": {
+      "url": "https://labs.dana-farber.org/tothovalab/join-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-arlotta-lab": {
+      "url": "https://hscrb.harvard.edu/labs/arlotta-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-camargo-lab": {
+      "url": "https://camargolab.squarespace.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-chen-lab": {
+      "url": "https://www.insitubiology.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-fishman-lab": {
+      "url": "https://hscrb.harvard.edu/labs/fishman-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-franklin-lab": {
+      "url": "https://www.ruthfranklinlab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-gaab-lab": {
+      "url": "https://www.gaablab.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-government-performance-lab": {
+      "url": "https://govlab.hks.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-hls-ylab": {
+      "url": "https://ylab.law.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-lee-lab": {
+      "url": "https://hscrb.harvard.edu/labs/lee-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-ramanathan-lab": {
+      "url": "https://hscrb.harvard.edu/labs/ramanathan-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-rubin-lab": {
+      "url": "https://hscrb.harvard.edu/labs/rubin-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-the-people-lab": {
+      "url": "https://peoplelab.hks.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-balskus-research-group": {
+      "url": "https://www.microbialchemist.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-liu-research-group": {
+      "url": "https://www.liugroup.us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-mason-research-group": {
+      "url": "https://www.mason.chemistry.harvard.edu/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-richard-liu-research-group": {
+      "url": "https://www.liu-group.org/about-1",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-shair-research-lab": {
+      "url": "https://sites.harvard.edu/shair-lab",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-whipple-lab": {
+      "url": "https://www.whipplelab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-woo-research-group": {
+      "url": "https://www.woolab.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-university-xu-research-lab-topoxu-lab": {
+      "url": "https://topo.chemistry.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-harvard-wagers-lab": {
+      "url": "https://hscrb.harvard.edu/labs/wagers-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-hks-growth-lab": {
+      "url": "https://growthlab.cid.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-albers-lab": {
+      "url": "https://www.alberslab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-anthony-lab": {
+      "url": "https://rmanthonylab.mgh.harvard.edu/contact-info/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-artzi-lab": {
+      "url": "https://www.natalieartzi.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-barrett-lab": {
+      "url": "https://barrettlab.bwh.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-bhattacharyya-lab": {
+      "url": "https://www.bhattacharyyalab.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-biotranslation-laboratory": {
+      "url": "https://www.thejoshilab.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-bod-lab": {
+      "url": "https://bodlab.mgh.harvard.edu/page8.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-borges-lab": {
+      "url": "https://borgeslab.mgh.harvard.edu/colibri-wp/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-brastianos-lab": {
+      "url": "https://brastianoslab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-cash-lab": {
+      "url": "https://cashlab.mgh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-christiani-lab": {
+      "url": "https://hsph.harvard.edu/research/christiani-lab/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-cynthia-morton-lab": {
+      "url": "https://mortonlab.bwh.harvard.edu/about/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-drug-use-lab": {
+      "url": "https://druguselab.bwh.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-edlow-lab": {
+      "url": "https://edlowlab.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-feany-lab": {
+      "url": "https://feany-lab.bwh.harvard.edu/contact/index.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-genital-tract-biology-research": {
+      "url": "https://fichorovalab.bwh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-gerber-lab": {
+      "url": "https://gerber.bwh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-haobo-li-lab": {
+      "url": "https://lilab.mgh.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-hata-lab": {
+      "url": "https://hatalab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-henske-lab": {
+      "url": "https://henskelab.bwh.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-hwang-lab": {
+      "url": "https://whwanglab.mgh.harvard.edu/contact-2/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-hyman-lab": {
+      "url": "https://hymanlab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-inspire-lab": {
+      "url": "https://www.inspire-lab.org/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-jan-lab": {
+      "url": "https://www.janlabmgh.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-jia-lab": {
+      "url": "https://jialab.bwh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-kean-lab": {
+      "url": "https://www.ctsilab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-kozberg-lab": {
+      "url": "https://www.kozberglab.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-laboratory-for-sleep-and-digita": {
+      "url": "https://lsdh.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-laboratory-for-surgical-and-met": {
+      "url": "https://surgery.bwh.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-lai-lab": {
+      "url": "https://www.lai-lab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-lin-lab": {
+      "url": "https://ltnr.mgh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-mahmood-lab": {
+      "url": "https://faisal.ai/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-mansour-lab": {
+      "url": "https://mansourlab.com/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-mapping-engineering-neural-dyna": {
+      "url": "https://www.rolstonlab.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-miyamoto-lab": {
+      "url": "https://miyamoto-lab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-morris-lab": {
+      "url": "https://morrislab.io/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-neural-prosthetic-lab": {
+      "url": "https://friedlab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-neurorehabilitation-lab": {
+      "url": "https://neurorehablab.org/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-ogino-lab": {
+      "url": "https://oginolab.bwh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-oh-lab": {
+      "url": "https://www.ohlabs.org/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-pourquie-laboratory": {
+      "url": "https://pourquielab.github.io/website/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-psychiatry-neuroimaging-laborat": {
+      "url": "https://pnl.bwh.harvard.edu/index.php/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-rahimi-lab": {
+      "url": "https://www.rahimi-lab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-sampson-lab-for-kidney-genomics": {
+      "url": "https://www.sampsonlab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-scott-rodig-lab": {
+      "url": "https://ciopath.dfci.harvard.edu/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-soumya-raychauduhuri-lab": {
+      "url": "https://raychaudhurilab.broadinstitute.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-surgical-planning-laboratory-sp": {
+      "url": "https://spl.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-tesfaigzi-lab": {
+      "url": "https://tesfaigzi.bwh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-amit-choudhary-lab": {
+      "url": "https://choudharylab.com/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-dwyer-lab": {
+      "url": "https://dwyerlab.bwh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-hollenhorst-laboratory": {
+      "url": "https://hollenhorst.bwh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-laboratory-for-emotion-and": {
+      "url": "https://holtlab.wixsite.com/esnlab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-manoach-lab": {
+      "url": "https://manoachlab.mgh.harvard.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-petti-lab": {
+      "url": "https://pettilab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-villani-lab": {
+      "url": "https://villani.mgh.harvard.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-wesemann-lab": {
+      "url": "https://wesemann.bwh.harvard.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-wheeler-lab": {
+      "url": "https://www.thewheelerlab.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-massachusetts-general-hospital-evans-lab": {
+      "url": "https://wellman.massgeneral.org/conor_evans",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-arch-urban-risk-lab": {
+      "url": "https://urbanrisklab.org/about",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-chakraborty-lab": {
+      "url": "https://chakrabortygroup.mit.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-csail": {
+      "url": "https://www.csail.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-d-lab": {
+      "url": "https://d-lab.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-dusp-colab": {
+      "url": "https://www.colab.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-gabrieli-lab": {
+      "url": "https://gablab.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-ibm-lab": {
+      "url": "https://mitibm.mit.edu",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-jwel": {
+      "url": "https://www.jwel.mit.edu/about/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-laboratory-for-multiscale-regenerative-technolog": {
+      "url": "https://www.lmrt.mit.edu/directions",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-lincoln-lab": {
+      "url": "https://www.ll.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-media-lab": {
+      "url": "https://www.media.mit.edu/about/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-mrl": {
+      "url": "https://mrl.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-mtl": {
+      "url": "https://www.mtl.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-nrl": {
+      "url": "https://nrl.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-aramaki-lab": {
+      "url": "https://aramakilab.sites.northeastern.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-barecka-laboratory": {
+      "url": "https://bareckalab.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-biointeractive-design-labora": {
+      "url": "https://biointeractive.lab.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-booth-lab": {
+      "url": "https://boothlab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-bowen-laboratory": {
+      "url": "https://jb2032.wixsite.com/bowenlab/about-me",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-copos-laboratory": {
+      "url": "https://calinacopos.github.io/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-dong-theoretical-and-computa": {
+      "url": "https://sdonglab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-earth-surface-systems-lab": {
+      "url": "https://munoz.sites.northeastern.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-ebong-laboratory": {
+      "url": "https://ebonglab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-geisinger-laboratory": {
+      "url": "https://geisingerlab.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-grabowski-lab": {
+      "url": "https://grabowskilab.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-hughes-lab": {
+      "url": "https://hugheslab.squarespace.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-kwon-lab-for-low-vision-and": {
+      "url": "https://kwonlab.sites.northeastern.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-lazer-lab": {
+      "url": "https://www.lazerlab.net/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-lee-parsons-laboratory": {
+      "url": "https://lee-parsons.sites.northeastern.edu/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-lewis-laboratory": {
+      "url": "https://lewislab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-manetsch-laboratory": {
+      "url": "https://manetschlab.com/contact-us",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-mhealth-research-group": {
+      "url": "https://www.mhealthgroup.org/contact-us.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-mind-lab-music-imaging-and-n": {
+      "url": "https://mindlab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-name-lab": {
+      "url": "https://name.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-ondrechen-research-group": {
+      "url": "https://theorg.sites.northeastern.edu",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-plasticity-in-neurodevelopme": {
+      "url": "https://www.plasticityinneurodevelopmentlab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-reid-lab": {
+      "url": "https://reid-lab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-ries-lab": {
+      "url": "https://rieslab.sites.northeastern.edu/contacts/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-saavedra-laboratory-of-host": {
+      "url": "https://www.saavedralab.com/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-sherbo-laboratory": {
+      "url": "https://rebeccasherbo.wixsite.com/sherbo-lab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-simbiosys-lab": {
+      "url": "https://sites.google.com/view/simbiosyslab/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-social-development-and-wellb": {
+      "url": "https://www.socialdevlab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-sustainability-science-lab": {
+      "url": "https://www.sustainabilitysciencelab.org/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-synergetic-media-learning-la": {
+      "url": "https://fulab.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-technology-equity-and-access": {
+      "url": "https://tealab.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-the-moore-bone-laboratory": {
+      "url": "https://moorebonelab.sites.northeastern.edu/contact-us/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-the-northeastern-university": {
+      "url": "https://seclab.nu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-tian-research-laboratory": {
+      "url": "https://tianlab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-vahabikashi-lab": {
+      "url": "https://www.vahabikashilab.com/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-venkatachalam-lab": {
+      "url": "https://www.venkatachalamlab.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-weng-laboratory": {
+      "url": "https://wenglab.net/contact/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-h-2": {
+      "url": "https://liulab.bio/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-h-3": {
+      "url": "https://www.ringel-lab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-h-4": {
+      "url": "https://hswonglab-ri.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-ragon-institute-of-mass-general-brigham-mit-and-harv": {
+      "url": "https://ragon.partners.org/musiebiostats/contact.html",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-tufts-allen-center": {
+      "url": "https://allencenter.tufts.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-tufts-university-shared-waters-lab": {
+      "url": "https://sharedwaterslab.org/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-whitehead-institute-for-biomedical-research-jain-lab": {
+      "url": "https://www.ajainlab.org/contact",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-whitehead-institute-for-biomedical-research-li-lab": {
+      "url": "https://lilab.wi.mit.edu/",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-loc-whitehead-institute-for-biomedical-research-sullivan": {
+      "url": "https://sullivanlab.wi.mit.edu",
+      "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    },
+    "lab-page-harvard-university-kahne-research-group": {
+      "url": "https://kahnelab.chemistry.harvard.edu/contact",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-harvard-whited-lab": {
+      "url": "https://www.whitedlab.com/contact.html",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-bar-peled-lab": {
+      "url": "https://www.barpeledlab.org/contact",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-laboratory-of-ang-cui-phd": {
+      "url": "https://sites.harvard.edu/angcui-lab/contact/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-langenau-lab": {
+      "url": "https://www.langenaulab.com/contact-us",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-mentzer-lab": {
+      "url": "https://mentzerlab.org/contact.html",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-rajagopal-lab": {
+      "url": "https://www.rajagopallab.com/contact",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-sen-lab": {
+      "url": "https://senlab.mgh.harvard.edu/contact/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-tokuda-laboratory": {
+      "url": "https://tokuda-lab.bwh.harvard.edu/about/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-van-galen-lab": {
+      "url": "https://vangalenlab.org/contact.html",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-page-mass-general-brigham-venkatesh-lab": {
+      "url": "https://venkateshlab.org/contact-us",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-child-centered-ai-lab": {
+      "url": "https://childcenteredai.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-gsd-just-city": {
+      "url": "https://www.designforthejustcity.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-hls-a2j": {
+      "url": "https://a2jlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-segel-lab": {
+      "url": "https://www.segel.group/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-harvard-university-park-research-group": {
+      "url": "https://hongkunparklab.com",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-allan-lab": {
+      "url": "https://madsen-allan-lab.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-bankova-lab": {
+      "url": "https://bankovalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-boyce-lab": {
+      "url": "https://jboycelab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-dettmer-lab": {
+      "url": "https://dettmerlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-eichler-lab": {
+      "url": "https://www.eichlerlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-gazzaniga-lab": {
+      "url": "https://www.gazzanigalab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-gopal-lab": {
+      "url": "https://gopal.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-hyun-sik-yang-lab": {
+      "url": "https://yanglab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-image-guided-neurosurgery-laboratory": {
+      "url": "https://golbylab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-kahle-lab": {
+      "url": "https://www.kahlelab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-laboratory-for-neuroimaging-of-coma-and": {
+      "url": "https://www.comarecoverylab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-laidlaw-lab": {
+      "url": "https://laidlawlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-li-lab": {
+      "url": "https://jonathanlilab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-mandinova-lab": {
+      "url": "https://mandinovalab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-medoff-lung-immunology-lab": {
+      "url": "https://medoff-lab.squarespace.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-mempel-lab": {
+      "url": "https://mempellab.mgh.harvard.edu/index.php",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-rao-lab": {
+      "url": "https://raolab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-serrano-pozo-lab": {
+      "url": "https://www.serranopozolab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-shin-lab": {
+      "url": "https://www.suryonshin.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-solt-laboratory": {
+      "url": "https://www.soltlab.com/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-stern-lab": {
+      "url": "https://sternlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-surgical-imaging-and-mechatroni": {
+      "url": "https://simlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-the-clinical-neuroscience-laboratory-of": {
+      "url": "https://www.cnl-sd.mgh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-the-galloway-lab": {
+      "url": "https://labgalloway.wixsite.com/website",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-the-kleinstiver-lab": {
+      "url": "https://www.kleinstiverlab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "lab-site-mass-general-brigham-vesela-kovacheva-lab": {
+      "url": "https://kovachevalab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and the lab's location city and state; a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-id-check-mit-jwafs": {
+      "url": "https://jwafs.mit.edu/",
+      "reuse": "Official organization or campus name, website, and main location city and state only; no street address, phone or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200)"
+  ],
+  "review": "Lab headquarters city from each lab's own site (contact, about or footer blocks tied to the lab). An independent reviewer fetched all 313 cited pages with curl (all HTTP 200, no bot checks), found every quoted phrase on its page, confirmed every page is on the record's own site or its redirect target, and confirmed all targets were empty. 310 accepted. Charlestown lines (21) set to Boston: boston.gov lists Charlestown as a Boston neighbourhood, and six labs on the same campus write 'Boston, MA 02129'. Broad Institute addresses accepted as Cambridge where the lab's own page gives them. Nahant accepted for six Marine Science Center labs. Ondrechen group: 'Boston, USA' with the state taken from the host record. Not accepted: Kimmelman lab (conflict: the lab's own site places it at NYU Langone, New York, while the record names Dana-Farber as host); Civic A.I. Lab and Day Laboratory (only the college or university footer). Reuse lines of 43 reused sources widened to the lab's location city and state. One locator trimmed of a room number; one ambiguity note's ZIP wording corrected.",
+  "counts": {
+    "proposed": 313,
+    "accepted_and_applied": 310,
+    "held_by_reviewer": 3,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "beth-israel-deaconess-medical-center-adamopoulos-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-adamopoulos-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page, lab contact block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-alkalay-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-alkalay-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact-Details\" block (orthopaedic biomechanics group): \"Boston, MA, 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-benitez-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-benitez-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block headed \"Benitez Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-benson-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-benson-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-bernard-lee-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-bernard-lee-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block: \"Boston, MA 02215-5400\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-fehnel-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-fehnel-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-freedman-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-freedman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block headed \"Freedman Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-gerszten-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-gerszten-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer address block (Center for Life Sciences, BIDMC): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-heng-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-heng-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact\" block headed \"Heng Lab\": \"Boston MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-jiang-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-jiang-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Jiang Lab\": \"Boston, MA, 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-kahn-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-kahn-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Barbara Kahn Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-kaur-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-kaur-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Get in Touch!\" page, lab contact block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-kim-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-kim-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Shipping Address\" block for the lab room: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-lee-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-lee-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page, principal-investigator block at BIDMC: \"Boston, Massachusetts, USA\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-liang-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-liang-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Who We Are\" sentence: \"The Liang Lab is based in the Research North Building of the Beth Israel Deaconess Medical Center, Boston MA.\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-mantzoros-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-mantzoros-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Mantzoros Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-marcantonio-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-marcantonio-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block headed \"Marcantonio Lab\": \"Boston, Massachusetts 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-nazarian-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-nazarian-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Physical Location:\" line: \"Boston | MA | 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-rosen-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-rosen-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab block (BIDMC, Center for Life Sciences): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-rutkove-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-rutkove-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block (BIDMC East Campus): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-saper-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-saper-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Saper Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-scammell-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-scammell-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Get in Touch\" page \"Laboratory Address:\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-simon-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-simon-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Simon Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-snyder-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-snyder-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Get in Touch\" page \"Lab Physical Location:\" line: \"Boston, Massachusetts, 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-stephenson-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-stephenson-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Stephenson Group\": \"Boston, Massachusetts\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-strom-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-strom-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block (BIDMC): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-sun-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-sun-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block headed \"Sun Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-tsokos-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-tsokos-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab block (Division of Rheumatology, Center for Life Sciences): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-vanderhorst-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-vanderhorst-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"VanderHorst Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-yeh-mind-body-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-yeh-mind-body-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Yeh Mind-Body Lab\" (BIDMC, Division of General Medicine and Primary Care): \"Brookline, MA 02446\""
+    },
+    {
+      "record_id": "beth-israel-deaconess-medical-center-zeidel-lab",
+      "record_path": "dataset/records/organizations/labs/beth-israel-deaconess-medical-center-zeidel-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block headed \"Zeidel Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "boston-university-alysandratos-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-alysandratos-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page \"Our mailing/shipping address is:\" block: \"Boston, MA 02118\""
+    },
+    {
+      "record_id": "boston-university-language-acquisition-visual-attention-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-language-acquisition-visual-attention-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page sentence and \"Location:\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "boston-university-lex-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-lex-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Address:\" line: \"Boston MA 02215\""
+    },
+    {
+      "record_id": "boston-university-performance-recovery-optimization-pro-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-performance-recovery-optimization-pro-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact Us\" / \"Primary Address:\" block (room at BU): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "boston-university-rubenstein-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-rubenstein-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact information:\" block: \"Boston, Massachusetts 02121\""
+    },
+    {
+      "record_id": "boston-university-sustainable-built-environment-lab-sbl",
+      "record_path": "dataset/records/organizations/labs/boston-university-sustainable-built-environment-lab-sbl/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing Address:\" block: \"Boston MA 02118\""
+    },
+    {
+      "record_id": "boston-university-wilson-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-wilson-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page block headed \"Wilson Laboratory\": \"Boston, MA 02118\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-alan-engelman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-alan-engelman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Engelman Lab\" page, PI block at Dana-Farber: \"Boston, MA 02215 USA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-andrew-aguirre-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-aguirre-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-andrew-hantel-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-hantel-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Hantel Lab Address\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-andrew-lane-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-lane-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Us\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-benjamin-ebert-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-benjamin-ebert-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab communications/shipping block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-bruce-spiegelman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-bruce-spiegelman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" block headed \"Spiegelman Laboratory\" (\"Mail:\" and \"Lab:\" lines): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-charlotta-lindvall-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-charlotta-lindvall-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Location:\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-dana-h-gabuzda-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-dana-h-gabuzda-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Gabuzda Lab\" page \"Office Address:\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-barbie-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-barbie-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Barbie Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-liu-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-liu-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Liu Lab\" block headed \"Liu Laboratory\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-pellman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-pellman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Regular Mail\" block: \"Boston, Massachusetts 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-david-williams-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-david-williams-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Williams Laboratory\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-dipanjan-chowdhury-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-dipanjan-chowdhury-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page PI block of the Chowdhury Lab: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-eliezer-van-allen-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-eliezer-van-allen-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Location\" block headed with the lab name: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-emily-heikamp-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-emily-heikamp-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Heikamp Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-eric-fischer-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-eric-fischer-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Fischer Lab\" page shipping block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-erin-parry-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-erin-parry-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Parry Lab\" block headed \"Parry Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-evanna-mills-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-evanna-mills-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Mills Lab\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-fay-nicolson-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-fay-nicolson-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Welcome\" sentence: \"...within the Department of Radiation Oncology at Dana-Farber Cancer Institute and Harvard Medical School in Boston, MA.\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-geoffrey-shapiro-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-geoffrey-shapiro-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Shapiro Lab\" block: \"Boston MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-haribabu-arthanari-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-haribabu-arthanari-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Location\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-himisha-beltran-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-himisha-beltran-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Beltran Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-irene-ghobrial-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-irene-ghobrial-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block at Dana-Farber: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-jaime-l-schneider-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-jaime-l-schneider-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Schneider Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-james-decaprio-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-james-decaprio-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (division, institute): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-jean-zhao-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-jean-zhao-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Address:\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-jennifer-brown-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-jennifer-brown-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (CLL Center, Dana-Farber): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-jose-cancelas-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-jose-cancelas-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Dana-Farber, Harvard Medical School): \"Boston, MA, 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-joseph-mancias-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-joseph-mancias-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Welcome\" sentence: \"The Mancias Lab, located at the Dana-Farber Cancer Institute, Brigham and Women's Hospital, and Harvard Medical School, in Boston, Massachusetts\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-judith-agudo-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-judith-agudo-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Agudo Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-jun-qi-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-jun-qi-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Qi Lab\" PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kai-wucherpfennig-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kai-wucherpfennig-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Contact Information\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-katherine-janeway-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-katherine-janeway-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Janeway Lab\" PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kathleen-burns-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kathleen-burns-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Us\" block headed \"Burns Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-katie-greenzang-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-katie-greenzang-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Greenzang Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-keith-ligon-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-keith-ligon-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Research Lab Address\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kent-mouw-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kent-mouw-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Welcome to the Mouw Lab!\" sentence: \"...located in the Department of Radiation Oncology at the Dana-Farber Cancer Institute and Harvard Medical School in Boston, MA.\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kevin-haigis-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kevin-haigis-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site header/footer address block (Squarespace site): \"Boston, MA, 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kimberly-stegmaier-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kimberly-stegmaier-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Stegmaier Lab\" block headed \"Stegmaier Lab\": \"Boston, MA 02215.\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kira-bona-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kira-bona-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Bona Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-kornelia-polyak-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-kornelia-polyak-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Dana-Farber): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-lachelle-d-weeks-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-lachelle-d-weeks-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Division of Population Sciences): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-lew-cantley-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-lew-cantley-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Cantley Lab\" block: \"Boston, MA, 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-lindsay-frazier-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-lindsay-frazier-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Frazier Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-loren-walensky-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-loren-walensky-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Walensky Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-margaret-a-shipp-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-margaret-a-shipp-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact/Join Shipp Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-mariella-filbin-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-mariella-filbin-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Filbin Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-marios-giannakis-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-marios-giannakis-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block: \"Boston MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-matthew-davids-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-matthew-davids-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page shipping block (Mayer building): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-matthew-meyerson-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-matthew-meyerson-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed \"Meyerson Laboratory\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-matthew-oser-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-matthew-oser-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-megan-insco-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-megan-insco-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Insco Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-michael-j-eck-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-michael-j-eck-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed with the lab name: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-mohammad-rashidian-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-mohammad-rashidian-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Rashidian Lab\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-murakami-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-murakami-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Murakami Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-myles-brown-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-myles-brown-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Center for Functional Cancer Epigenetics): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-nika-danial-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-nika-danial-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer above \"© 2024 Danial Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-nilay-sethi-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-nilay-sethi-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Department of Medical Oncology): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-peter-sicinski-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-peter-sicinski-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Sicinski Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-pietro-genovese-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-pietro-genovese-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Genovese Lab\" PI block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-r-coleman-lindsley-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-r-coleman-lindsley-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Lindsley Lab\" PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ramesh-shivdasani-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ramesh-shivdasani-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Shivdasani Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rani-george-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rani-george-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page address line above the lab copyright: \"Boston, Massachusetts 02215-5450\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ravindra-uppaluri-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ravindra-uppaluri-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Dana-Farber): \"Boston, MA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-riaz-gillani-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-riaz-gillani-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Gillani Lab\" PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rizwan-haq-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rizwan-haq-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Haq Lab\" \"Location\" block headed with the lab name: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rizwan-romee-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rizwan-romee-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Romee Lab\" page PI and \"Lab Shipping Address:\" lines: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-rosalind-segal-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-rosalind-segal-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Segal Lab\" \"Location\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ruben-carrasco-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ruben-carrasco-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing address:\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-ryan-collins-genomics-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-ryan-collins-genomics-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed \"The Collins Genomics Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-sara-buhrlage-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-sara-buhrlage-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Our Information\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-sarah-hill-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-sarah-hill-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Hill Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-scott-armstrong-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-scott-armstrong-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Armstrong Lab\": \"Boston, Massachusetts 02215 USA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-srinivas-viswanathan-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-srinivas-viswanathan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed with the lab name: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-srivatsan-raghavan-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-srivatsan-raghavan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-stephanie-dougan-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-stephanie-dougan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Dougan Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-suneet-agarwal-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-suneet-agarwal-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Info\" block headed \"Agarwal Lab\" (Boston Children's Hospital): \"Boston, MA 02115 USA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-toni-k-choueiri-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-toni-k-choueiri-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Choueiri Lab\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-vijay-sankaran-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-vijay-sankaran-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Sankaran Lab\" (Boston Children's Hospital): \"Boston MA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-wayne-a-marasco-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-wayne-a-marasco-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Marasco Lab\" block: \"Boston MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-freed-pastor-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-freed-pastor-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Freed-Pastor Lab\" block headed \"The Freed-Pastor Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-hahn-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-hahn-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Dana-Farber): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-kaelin-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-kaelin-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Kaelin Lab\" \"Lab Address\" block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-m-shih-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-m-shih-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page title and footer \"SHIH LABORATORIES\" (two sites: Dana-Farber and Wyss Institute): Boston, MA (title); \"Boston, MA 02215 USA\" and \"Boston, MA 02115 USA\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-william-sellers-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-william-sellers-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Our address:\" block (The Broad Institute): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-wolpin-nowak-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-wolpin-nowak-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Shipping Address\" block naming the Wolpin-Nowak Lab: \"Boston, MA, 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-xin-gu-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-xin-gu-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab-head block (Department of Cancer Biology): \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-yana-pikman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-yana-pikman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Address:\" block headed \"Pikman Lab\": \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-zuzana-tothova-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-zuzana-tothova-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "join-us page \"Contact Us\" PI block: \"Boston, MA 02215\""
+    },
+    {
+      "record_id": "harvard-child-centered-ai-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-child-centered-ai-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\" (Harvard Graduate School of Education): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-gaab-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-gaab-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page \"Cambridge Lab\" and \"Neuroimaging Lab\" blocks: \"Cambridge, MA 02138 (both sites)\""
+    },
+    {
+      "record_id": "harvard-government-performance-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-government-performance-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address block with the lab email (Harvard Kennedy School): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-gsd-just-city",
+      "record_path": "dataset/records/organizations/labs/harvard-gsd-just-city/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"The Just City Lab\" (Harvard Graduate School of Design): \"Cambridge, MA\""
+    },
+    {
+      "record_id": "harvard-hls-a2j",
+      "record_path": "dataset/records/organizations/labs/harvard-hls-a2j/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block \"Access to Justice Lab, Harvard Law School\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-hls-ylab",
+      "record_path": "dataset/records/organizations/labs/harvard-hls-ylab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Youth Advocacy & Policy Lab\" (Harvard Law School): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-segel-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-segel-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer line naming the lab: \"Segel Lab, Department of Stem Cell and Regenerative Biology, Harvard University, Cambridge, MA, USA\""
+    },
+    {
+      "record_id": "harvard-the-people-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-the-people-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"The People Lab\" (Harvard Kennedy School): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-kahne-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-kahne-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab-administrator block (Department of Chemistry and Chemical Biology): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-park-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-park-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Map\" sentence: \"The Park Group is located at the Conant Laboratory, ..., Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-woo-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-woo-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing Address:\" block (department): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-whited-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-whited-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" block headed \"The Whited Lab\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "hks-growth-lab",
+      "record_path": "dataset/records/organizations/labs/hks-growth-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer contact block with the lab email (Harvard Kennedy School): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "mass-general-brigham-allan-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-allan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site contact block (MGH Center for Transplantation Sciences): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-anthony-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-anthony-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Location:\" line: \"Charlestown MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-bankova-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bankova-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer address block above \"Copyright Bankova Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-bar-peled-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bar-peled-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Address\" block: \"Boston, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-barrett-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-barrett-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" lab block (Hale Building, BWH): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-borges-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-borges-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" block (MGH Center for Transplantation Sciences): \"Boston, MA. 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-boyce-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-boyce-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\" block (BWH Allergy and Clinical Immunology): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-dettmer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-dettmer-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address block (Building for Transformative Medicine): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-drug-use-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-drug-use-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Drug U.S.E. LAB\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-edlow-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-edlow-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Location:\" block (MGH Main Campus): \"Boston, MA 02113\""
+    },
+    {
+      "record_id": "mass-general-brigham-eichler-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-eichler-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Our Location\" line: \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-gazzaniga-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gazzaniga-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page sentence and footer block headed \"Gazzaniga Lab\": \"Located in the Charlestown Navy Yard, The Gazzaniga Lab...\"; \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-genital-tract-biology-research-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-genital-tract-biology-research-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" block headed \"Laboratory of Genital Tract Biology\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-gopal-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gopal-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer block (Ann Romney Center, Hale Building): \"Boston, MA, 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-haobo-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-haobo-li-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" page \"Lab mailing address:\" block: \"Boston, 02114 MA\""
+    },
+    {
+      "record_id": "mass-general-brigham-hyun-sik-yang-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hyun-sik-yang-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"ADDRESS\" block, entry \"Laboratory\": \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "mass-general-brigham-image-guided-neurosurgery-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-image-guided-neurosurgery-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer block (Hale Building, BWH): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-jia-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-jia-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block (Urology research lab, BWH): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-kahle-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kahle-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Info\" block (MGH): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-kozberg-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kozberg-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page \"address:\" line: \"Charlestown, MA 02029\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer contact block: \"Boston, MA, 02114,\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-surgical-and-metabolic-research",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-surgical-and-metabolic-research/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed \"Laboratory for Surgical and Metabolic Research\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-of-ang-cui-phd",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-of-ang-cui-phd/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page lab-director block (BWH): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-laidlaw-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laidlaw-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"LAIDLAW LAB\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-langenau-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-langenau-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page sentence and address: \"We are located at the Massachusetts General Hospital - Charlestown Navy Yard (CNY) Campus\"; \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-li-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Us\" sentence: \"The Li Laboratory is located in Boston MA, and is part of Mass General Brigham and affiliated with Harvard Medical School.\""
+    },
+    {
+      "record_id": "mass-general-brigham-mandinova-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mandinova-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"We are located at the MGH Cutaneous Biology Research Center\" and footer: \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-mansour-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mansour-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page PI block (MGH): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-medoff-lung-immunology-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-medoff-lung-immunology-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Medoff Lab\" (Charlestown Navy Yard Building 149): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-mempel-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mempel-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page lab address block (Charlestown Navy Yard Campus of MGH): \"Boston, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-mentzer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mentzer-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" PI block (BWH): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-oh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-oh-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact information\" block headed \"Molecular Oncology Lab\" (MGH Cancer Center): \"Charlestown MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-psychiatry-neuroimaging-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-psychiatry-neuroimaging-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block headed \"Psychiatry Neuroimaging Laboratory\": \"Somerville, MA 02145\""
+    },
+    {
+      "record_id": "mass-general-brigham-rajagopal-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rajagopal-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI and lab blocks (MGH Center for Regenerative Medicine): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-rao-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rao-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page address block (BWH, Hale Building): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-sen-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-sen-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page sentence and contact block: The Sen lab is located at the historic Navy Yard campus of MGH in the Charlestown neighborhood of Boston.; \"Boston, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-serrano-pozo-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-serrano-pozo-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Location\" sentence and footer: \"We are located in Charlestown, MA...\"; \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-shin-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-shin-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page header line \"The Shin Lab:\": \"Boston, MA 02115 – USA\""
+    },
+    {
+      "record_id": "mass-general-brigham-solt-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-solt-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Laboratory\" entry (MGH - Charlestown Navy Yard Campus) and footer \"Solt Lab\": \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-stern-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-stern-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"ADDRESS\" block (lab room, Hale Building): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "header/footer block headed \"Surgical Imaging and Mechatronics Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-tesfaigzi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-tesfaigzi-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"TESFAIGZI LAB\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed with the lab name (Mass General Hospital Navy Yard): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-dwyer-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-dwyer-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page PI block (Hale Building): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-galloway-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-galloway-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"GALLOWAY LAB\" (MGH Center for Regenerative Medicine): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-hollenhorst-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-hollenhorst-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Address\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-kleinstiver-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-kleinstiver-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page title, header and footer (Center for Genomic Medicine, MGH): Boston, MA (title); \"Boston, MA, USA\" (footer)"
+    },
+    {
+      "record_id": "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Emotion & Social Neuroscience Lab\" (Martinos Center): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-petti-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-petti-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page header block (MGH & HMS): \"Boston, MA USA\""
+    },
+    {
+      "record_id": "mass-general-brigham-tokuda-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-tokuda-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "about page \"Contact\" \"Address:\" line: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-van-galen-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-van-galen-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Address\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-venkatesh-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-venkatesh-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact the Lab\" page \"Where we are\" block headed \"The Venkatesh Lab\": \"Boston, Massachusetts 02115, United States\""
+    },
+    {
+      "record_id": "mass-general-brigham-vesela-kovacheva-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-vesela-kovacheva-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "header block \"Kovacheva Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-villani-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-villani-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" block headed \"Villani Lab\" (Charlestown Navy Yard Building 149): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "massachusetts-general-hospital-evans-lab",
+      "record_path": "dataset/records/organizations/labs/massachusetts-general-hospital-evans-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Us\" sentence and address: \"Our laboratory is located in the historic Charlestown Navy Yard in Building 149.\"; \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mit-arch-urban-risk-lab",
+      "record_path": "dataset/records/organizations/labs/mit-arch-urban-risk-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "about page \"Lab Address\" block (separate from \"Mail Address\"): \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-chakraborty-lab",
+      "record_path": "dataset/records/organizations/labs/mit-chakraborty-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page PI and lab blocks: \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-csail",
+      "record_path": "dataset/records/organizations/labs/mit-csail/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block \"MIT CSAIL\" / \"Computer Science & Artificial Intelligence Laboratory\": \"Cambridge MA 02139\""
+    },
+    {
+      "record_id": "mit-d-lab",
+      "record_path": "dataset/records/organizations/labs/mit-d-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address block (MIT N51): \"Cambridge, MA 02139 USA\""
+    },
+    {
+      "record_id": "mit-dusp-colab",
+      "record_path": "dataset/records/organizations/labs/mit-dusp-colab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block (MIT Building 9): \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-gabrieli-lab",
+      "record_path": "dataset/records/organizations/labs/mit-gabrieli-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page block headed \"Gabrieli Laboratory\": \"Cambridge, Massachusetts 02139\""
+    },
+    {
+      "record_id": "mit-ibm-lab",
+      "record_path": "dataset/records/organizations/labs/mit-ibm-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site address block under the \"MIT x IBM Research\" logos: Cambridge, MA (then \"02141\")"
+    },
+    {
+      "record_id": "mit-jwafs",
+      "record_path": "dataset/records/organizations/labs/mit-jwafs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Water & Food Systems Lab\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-jwel",
+      "record_path": "dataset/records/organizations/labs/mit-jwel/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block \"Jameel World Education Lab at the Abdul Latif Jameel Poverty Action Lab\": \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-laboratory-for-multiscale-regenerative-technologies",
+      "record_path": "dataset/records/organizations/labs/mit-laboratory-for-multiscale-regenerative-technologies/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "directions page block headed with the lab name (Koch Institute at MIT): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mit-lincoln-lab",
+      "record_path": "dataset/records/organizations/labs/mit-lincoln-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer address line of the lab's own site: \"Lexington, MA 02421-6426\""
+    },
+    {
+      "record_id": "mit-media-lab",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing address\" block headed \"MIT Media Lab\": \"Cambridge, MA 02139-4307 USA\""
+    },
+    {
+      "record_id": "mit-mrl",
+      "record_path": "dataset/records/organizations/labs/mit-mrl/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer contact block: \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-mtl",
+      "record_path": "dataset/records/organizations/labs/mit-mtl/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Microsystems Technology Laboratories\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "mit-nrl",
+      "record_path": "dataset/records/organizations/labs/mit-nrl/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Nuclear Reactor Laboratory\": \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "northeastern-university-aramaki-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-aramaki-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"CONTACT\" page block headed \"ARAMAKI LAB\" (\"Office:\" and \"Lab:\"): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-barecka-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-barecka-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Contact:\" line: \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-university-biointeractive-design-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-biointeractive-design-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab:\" line: \"Boston, MA 02120\""
+    },
+    {
+      "record_id": "northeastern-university-booth-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-booth-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Information\" \"Building Location:\" line: \"Boston, Massachusetts, 02115, United States\""
+    },
+    {
+      "record_id": "northeastern-university-bowen-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-bowen-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site header block \"Bowen Lab ... Marine Science Center\" and about-page \"address:\" block: \"Nahant, MA 01908\""
+    },
+    {
+      "record_id": "northeastern-university-copos-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-copos-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact\" section (\"Lab space:\" ...): \"Boston MA\""
+    },
+    {
+      "record_id": "northeastern-university-dong-theoretical-and-computational-chemistry-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-dong-theoretical-and-computational-chemistry-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block naming the lab and department: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-earth-surface-systems-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-earth-surface-systems-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page block (Marine Science Center, Northeastern University): \"Nahant MA 01908\""
+    },
+    {
+      "record_id": "northeastern-university-ebong-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ebong-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Ebong Laboratory\": \"Boston, Massachusetts 02115\""
+    },
+    {
+      "record_id": "northeastern-university-geisinger-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-geisinger-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"address:\" block: \"Boston, MA, 02115\""
+    },
+    {
+      "record_id": "northeastern-university-grabowski-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-grabowski-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Prospective Students\" (contact-us) page sentence: \"The Grabowski Lab is located at the Marine Science Center in Nahant, Massachusetts.\""
+    },
+    {
+      "record_id": "northeastern-university-hughes-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-hughes-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" block (Northeastern University Marine Science Center): \"Nahant, MA 01908\""
+    },
+    {
+      "record_id": "northeastern-university-kwon-lab-for-low-vision-and-brain-research",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-kwon-lab-for-low-vision-and-brain-research/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Address & Contact Information\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-lazer-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-lazer-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Lazer Lab\" / \"Northeastern University\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-lee-parsons-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-lee-parsons-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Laboratory Address:\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-lewis-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-lewis-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page PI block (Mugar Life Sciences Building, Northeastern University): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-manetsch-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-manetsch-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Our location\" line: \"Boston, Massachusetts 02115, United States\""
+    },
+    {
+      "record_id": "northeastern-university-mhealth-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-mhealth-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"PHYSICAL ADDRESS\" block: \"Boston, Massachusetts\""
+    },
+    {
+      "record_id": "northeastern-university-mind-lab-music-imaging-and-neural-dynamics",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-mind-lab-music-imaging-and-neural-dynamics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Us\" sentence: \"We're based out of the Interdisciplinary Science and Engineering Complex (ISEC) on the Northeastern University Boston Campus, ... Boston, MA 02120.\""
+    },
+    {
+      "record_id": "northeastern-university-name-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-name-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing Address\" block (KRI building): \"Burlington, MA 01803\""
+    },
+    {
+      "record_id": "northeastern-university-ondrechen-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ondrechen-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page sentence: \"The Ondrechen Research Group (The O.R.G.) is based in the Department of Chemistry and Chemical Biology at Northeastern University in Boston, USA.\""
+    },
+    {
+      "record_id": "northeastern-university-plasticity-in-neurodevelopment-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-plasticity-in-neurodevelopment-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer contact line: \"Boston MA\""
+    },
+    {
+      "record_id": "northeastern-university-reid-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-reid-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Location\" section: Our lab is in the Institute for Cognitive and Brain Health at Northeastern University.; \"Boston MA, 02120\""
+    },
+    {
+      "record_id": "northeastern-university-ries-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ries-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contacts\" page block (Marine Science Center, Northeastern University): \"Nahant, MA 01908\""
+    },
+    {
+      "record_id": "northeastern-university-saavedra-laboratory-of-host-microbe-interactions",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-saavedra-laboratory-of-host-microbe-interactions/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact us\" block of the lab's own site: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-sherbo-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-sherbo-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page address block (Northeastern University): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-simbiosys-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-simbiosys-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"SimBioSys Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-social-development-and-wellbeing-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-social-development-and-wellbeing-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer (Department of Psychology, Institute for Cognitive and Brain Health): \"Boston MA\""
+    },
+    {
+      "record_id": "northeastern-university-sustainability-science-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-sustainability-science-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page sentence and \"Visit the lab\" entries: \"We are located in the Marine Science Center (MSC) at historic East Point in Nahant, Massachusetts.\""
+    },
+    {
+      "record_id": "northeastern-university-synergetic-media-learning-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-synergetic-media-learning-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block (Richards Hall, Northeastern University): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-technology-equity-and-accessibility-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-technology-equity-and-accessibility-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block (Khoury College, West Village H): \"Boston, MA 02115, USA\""
+    },
+    {
+      "record_id": "northeastern-university-the-moore-bone-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-the-moore-bone-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page block (lab room and office room): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-the-northeastern-university-systems-security-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-the-northeastern-university-systems-security-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer under \"© 2011-2026 NEU SecLab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "northeastern-university-tian-research-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-tian-research-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page sentence: \"The Tian lab is located at Northeastern University, in the heart of Boston, MA.\""
+    },
+    {
+      "record_id": "northeastern-university-vahabikashi-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-vahabikashi-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"About Us\" block (lab head's ISEC office): \"Boston, MA 02120\""
+    },
+    {
+      "record_id": "northeastern-university-venkatachalam-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-venkatachalam-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page location line: \"Boston, MA 02120\""
+    },
+    {
+      "record_id": "northeastern-university-weng-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-weng-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page block (Institute for Plant-Human Interface, Northeastern University): \"Boston, MA 02120\""
+    },
+    {
+      "record_id": "tufts-allen-center",
+      "record_path": "dataset/records/organizations/labs/tufts-allen-center/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Contact\" block naming \"Allen Discovery Center at Tufts University\": \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-university-shared-waters-lab",
+      "record_path": "dataset/records/organizations/labs/tufts-university-shared-waters-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Contact SWL\": \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-jain-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-jain-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing Address:\" block (Whitehead Institute): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-li-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-li-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\" block (Whitehead Institute & MIT): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "whitehead-institute-for-biomedical-research-sullivan-lab",
+      "record_path": "dataset/records/organizations/labs/whitehead-institute-for-biomedical-research-sullivan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address line: \"Cambridge MA 02142\""
+    },
+    {
+      "record_id": "harvard-arlotta-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-arlotta-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Information\" block (above the department footer): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-camargo-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-camargo-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Address: The Camargo Laboratory\" line: \"Boston MA 02115\""
+    },
+    {
+      "record_id": "harvard-chen-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-chen-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Location\" block (Broad Institute of MIT and Harvard): \"Cambridge, MA, 02142\""
+    },
+    {
+      "record_id": "harvard-fishman-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-fishman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Information\" block (above the department footer): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-franklin-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-franklin-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer after \"Lab home\" (Harvard Medical School): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "harvard-lee-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-lee-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Information\" block (above the department footer): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-ramanathan-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-ramanathan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Information\" block (above the department footer): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-rubin-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-rubin-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Information\" block (above the department footer): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-balskus-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-balskus-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page PI and lab-administrator blocks: \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-liu-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-liu-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Us\" section (\"Have a question for the Liu group?\"): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "harvard-university-mason-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-mason-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Mailing Address\" block: \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-richard-liu-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-richard-liu-research-group/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\" block (Department of Chemistry and Chemical Biology): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-shair-research-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-shair-research-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address block: \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-whipple-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-whipple-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page line beginning \"Whipple Lab,\": \"Cambridge MA 02138\""
+    },
+    {
+      "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-xu-research-lab-topoxu-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Xu Lab\" (Harvard University): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "harvard-wagers-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-wagers-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Contact Information\" block (above the department footer): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "mass-general-brigham-albers-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-albers-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer contact line: \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-artzi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-artzi-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page \"Address\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-bhattacharyya-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bhattacharyya-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Bhattacharyya lab\" (Broad Institute of MIT and Harvard): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mass-general-brigham-biotranslation-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-biotranslation-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page \"Lab 1 Address:\" and \"Lab 2 Address:\": \"Boston, MA 02115 / Boston MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-bod-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-bod-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contacts page sentence and address: \"We are located at the historic Navy Yard campus of MGH in the Charlestown neighborhood of Boston.\""
+    },
+    {
+      "record_id": "mass-general-brigham-brastianos-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-brastianos-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contact Us!\" block: \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-cash-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-cash-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page \"Lab Address\" block (Thier Research Building, MGH): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-christiani-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-christiani-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab page \"Location\" block (above the school footer): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-cynthia-morton-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-cynthia-morton-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "about page block headed \"Cynthia Morton Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-feany-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-feany-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab-head block (BWH, Harvard New Research Building): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-gerber-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gerber-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"physical address:\" line: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-hata-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hata-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Hata Lab\" (MGH Cancer Center): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-henske-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-henske-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block (Krantz Family Center for Cancer Research, MGH Navy Yard): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-hwang-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hwang-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block (Simches Research Center): \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-hyman-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-hyman-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\" block: \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-inspire-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-inspire-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page address block of the lab's own site (above \"© 2026 INSPIRE Lab\"): \"Cambridge, MA 02138\""
+    },
+    {
+      "record_id": "mass-general-brigham-jan-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-jan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" block (MGH Cancer Center): \"Charlestown MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-kean-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-kean-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Cellular Therapeutics and Systems Immunology Lab\" (Boston Children's Hospital): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-sleep-and-digital-health/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\": \"Boston, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-lai-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-lai-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Lai Lab\": \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-lin-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-lin-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Lab Address:\" block headed \"Laboratory for Translational Neurorecovery\": \"Boston, MA 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-mahmood-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mahmood-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Contacts\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page block headed \"RolstonLab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-miyamoto-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-miyamoto-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page \"Where are we located?\" PI contact block: \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-morris-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-morris-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page sentence and \"Address\" block: The lab is situated in the Longwood Medical Area, Boston, USA.; \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-neural-prosthetic-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-neural-prosthetic-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact\" block for the lab director (Neural Prosthetic Research Laboratory): \"Boston, Massachusetts, 02114\""
+    },
+    {
+      "record_id": "mass-general-brigham-neurorehabilitation-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-neurorehabilitation-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page block headed \"Neurorehabilitation Laboratory\" (Spaulding): \"Charlestown, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-ogino-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-ogino-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Office Address\" and \"Lab Shipping Address\" blocks: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-pourquie-laboratory",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-pourquie-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page address line: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-rahimi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rahimi-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer block headed \"Rahimi Laboratory\" (MGH CIID): \"Boston, MA 02129\""
+    },
+    {
+      "record_id": "mass-general-brigham-sampson-lab-for-kidney-genomics",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-sampson-lab-for-kidney-genomics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer \"Contact us\" block: \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-scott-rodig-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-scott-rodig-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page \"Address:\" block headed \"Center for Immuno-Oncology Tissue Biomarker Laboratory\": \"Boston MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-soumya-raychauduhuri-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Find Us\" block headed \"Raychaudhuri Lab\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-surgical-planning-laboratory-spl",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-surgical-planning-laboratory-spl/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page block headed \"Surgical Planning Laboratory\": \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-amit-choudhary-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-amit-choudhary-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "contact page lab-head block (HMS, BWH Renal Division, Broad Institute): \"Cambridge, MA 02142\""
+    },
+    {
+      "record_id": "mass-general-brigham-the-manoach-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-manoach-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" lab-head block: \"Charlestown, MA 02129 USA\""
+    },
+    {
+      "record_id": "mass-general-brigham-wesemann-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-wesemann-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address block (New Research Building): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "mass-general-brigham-wheeler-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-wheeler-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Get in Touch\" block (Hale Building, Ann Romney Center): \"Boston, MA 02115\""
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page block \"THE RAGON INSTITUTE OF MGH, MIT, AND HARVARD\": \"Cambridge,\" / \"MA 02139-3583\""
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer address line: \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab-site footer line (MIT | Ragon Institute): \"Cambridge, MA 02139\""
+    },
+    {
+      "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab",
+      "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "footer \"Our Institutions\" block above the lab copyright: \"Cambridge MA 02139\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "dana-farber-cancer-institute-alec-kimmelman-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-alec-kimmelman-lab/record.json",
+      "verdict": "conflict",
+      "reason": "Cited page loaded HTTP 200. The page is the lab's own site (thekimmelmanlab.org, the record website_url) and says \"THE KIMMELMAN LAB IS LOCATED IN THE SMILOW RESEARCH BUILDING AT THE PERLMUTTER CANCER CENTER, NYU LANGONE HEALTH IN NYC\"; its contact block ends \"New York, NY 10016\". New York, New York, US is right for the lab the site describes. But the record id and host_organization_id (from research-jobs-labs) make it a Dana-Farber lab, and the page never mentions Dana-Farber: the lab has moved, so the host link (or the record) is stale. Writing a New York headquarters onto a Dana-Farber-hosted record would hide that. Resolve the host first (re-host to NYU Langone or retire the record); then this source supports New York. Target at HEAD 8d63ba2: headquarters_area null, value_status not_researched, as at base 871f073. Source URL registered exactly once, as lab-loc-dana-farber-cancer-institute-alec-kimmelman-lab in new-sources.json."
+    },
+    {
+      "record_id": "northeastern-university-civic-a-i-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-civic-a-i-lab/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Cited page loaded HTTP 200. The only city on the page is the footer \"Contact\" block: the Khoury College building address with the college's main phone and TTY. That is the host school's site-wide footer, not a lab-written address. The lab's own text says only that it is \"a research laboratory in Northeastern University's Khoury College of Computer Science\", which names no city (Khoury has campuses outside Boston). Boston is likely but not shown for the lab. Needs a lab-specific location statement. Target at HEAD 8d63ba2: headquarters_area null, value_status not_researched, as at base 871f073. Source URL registered exactly once, as lab-loc-northeastern-university-civic-a-i-lab in new-sources.json."
+    },
+    {
+      "record_id": "northeastern-university-day-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-day-laboratory/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Cited page loaded HTTP 200. The only location on the cited home page is the footer line ending \"Boston, Massachusetts 02115\", which is Northeastern University's boilerplate footer (the university's street address and main switchboard number, repeated on every page), not a lab address. Not enough on its own. Easy fix: the lab's own contact page, https://daylab.northeastern.edu/contact/ (fetched 2026-12-18, HTTP 200), gives an \"Office Address\" in the Mugar Life Sciences Building ending \"Boston, MA 02115\"; re-cite that page (and register it) and the line can be accepted. Target at HEAD 8d63ba2: headquarters_area null, value_status not_researched, as at base 871f073. Source URL registered exactly once, as lab-loc-northeastern-university-day-laboratory in new-sources.json."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "northeastern-university-the-moore-bone-laboratory": "\"Contact\" page block (lab room and office room): \"Boston, MA 02115\""
+  },
+  "held_before_review": "review/batches/2026-12-18/58-lab-headquarters-area/held.json"
+}

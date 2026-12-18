@@ -1,0 +1,54 @@
+{
+  "receipt": "05-certification-cost",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d19d7e80072402741e3608b278d3a279ef557a90",
+  "batch": "review/batches/2026-12-18/05-certification-cost",
+  "family": "certification",
+  "field": "facts.cost",
+  "sources": {
+    "aws-ccp-page": {
+      "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "reuse": "Short factual values (validity, exam cost) restated; no page text or media."
+    },
+    "lex-verified-certified-associate-in-project-management": {
+      "url": "https://www.pmi.org/certifications/certified-associate-capm",
+      "reuse": "Independent short factual summary and link; no third-party source prose copied."
+    }
+  },
+  "source_releases": [
+    "Official page as displayed on 2026-12-18"
+  ],
+  "review": "Separate reviewer agent reopened each issuer or regulator page on 2026-12-18 (curl for AWS and Microsoft; built-in browser, read only, for PMI and mass.gov) and confirmed value, unit, identity and field status. Details: review/batches/2026-12-18/credentials-review-notes.md. 2 accepted; Azure line was source_only and needs a dated price for a stated country.",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 1
+  },
+  "applied": [
+    {
+      "record_id": "aws-certified-cloud-practitioner",
+      "record_path": "dataset/records/certifications/aws-certified-cloud-practitioner/record.json",
+      "fields": [
+        "facts.cost"
+      ],
+      "locator": "Exam overview table, 'Cost': 100 USD, with a link to Exam pricing for foreign exchange rates."
+    },
+    {
+      "record_id": "certified-associate-in-project-management",
+      "record_path": "dataset/records/certifications/certified-associate-in-project-management/record.json",
+      "fields": [
+        "facts.cost"
+      ],
+      "locator": "Price block under the page heading: Member price $225, Full price $300; exam fee due after application accepted; page store context USA/USD."
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "microsoft-certified-azure-solutions-architect-expert",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-solutions-architect-expert/record.json",
+      "verdict": "needs_evidence",
+      "reason": "source_only line with no value; the page confirms no single price is published (price depends on the country or region where the exam is proctored), so a dated price for a stated country is still needed."
+    }
+  ],
+  "held_before_review": null
+}

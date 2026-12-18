@@ -1,0 +1,23 @@
+{
+ "org-page-massinc-about": {
+  "title": "MassINC: About Us page",
+  "url": "https://massinc.org/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page: the paragraph beginning \"We believe public\" and the \"Our Mission\" paragraph) only; no other page text."
+ },
+ "org-page-mit-iwer-about": {
+  "title": "Institute for Work and Employment Research (IWER): About IWER page",
+  "url": "https://mitsloan.mit.edu/institute-work-and-employment-research/about-iwer",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About IWER page second paragraph) only; no other page text."
+ },
+ "org-page-northeastern-ssehri-about": {
+  "title": "Social Science Environmental Health Research Institute: About page",
+  "url": "https://cssh.northeastern.edu/ssehri/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page second to fourth paragraphs) only; no other page text."
+ }
+}

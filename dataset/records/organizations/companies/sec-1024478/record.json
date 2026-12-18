@@ -25,9 +25,14 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.rockwellautomation.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1024478",
+        "locator": "homepage schema.org Corporation data (read in a browser): \"legalName\": \"Rockwell Automation, Inc.\", url https://www.rockwellautomation.com/; reached from Wikidata Q1529234, whose SEC CIK (P5531) 0001024478 matches this record and whose official website (P856) is http://www.rockwellautomation.com"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
@@ -46,14 +51,19 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Rockwell Automation Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1024478-privacy-and-cookies-policy",
+        "locator": "Rockwell Automation: Privacy and Cookies Policy, \"What We Do at Rockwell Automation\": \"Rockwell Automation Inc. and its subsidiaries (collectively “we” or ”Rockwell Automation”)\"; scope: \"This policy applies where Rockwell Automation is acting as controller.\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Company's own website (formal legal-name statement)",
+      "method": "Legal name as the company itself writes it in a formal statement (terms of use, privacy statement or legal notice) on its own site; the SEC conformed registrant name in the record's display_name checked as a cross-check, ignoring case, punctuation, a state suffix and the CORP and INC abbreviations; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -191,17 +201,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q1529234",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q1529234 (English label \"Rockwell Automation\") has SEC CIK (P5531) \"0001024478\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
+    "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

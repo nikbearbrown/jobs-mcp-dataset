@@ -1,0 +1,38 @@
+{
+  "receipt": "31e-lab-host-organization-reviewer-lead",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "af3dcda3c5890276d9a80ac3f257e6ebd5125a30",
+  "batch": "review/batches/2026-12-18/31e-lab-host-organization-reviewer-lead",
+  "family": "lab",
+  "field": "subtype_details.host_organization_id",
+  "sources": {
+    "org-home-harvard-digital-reskilling-lab": {
+      "url": "https://aiinstitute.hbs.edu/digital-reskilling",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and the host affiliation that tag states, restated as an organization ID, only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page read by the batch 31d reviewer with curl on 2026-12-18 (HTTP 200, one redirect adding a trailing slash)"
+  ],
+  "review": "One lab host line held by the batch 31d proposer (as site chrome only) and proposed by the 31d reviewer: the lab page's own description tag states the lab is at HBS, so under batch 31's convention for Harvard school labs the host is harvard-university. A third agent, which had held the line, refetched the page (HTTP 200), found the phrase in both description tags, agreed its hold was wrong, and accepted it. One reuse line widened in this commit.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-digital-reskilling-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-digital-reskilling-lab/record.json",
+      "fields": [
+        "subtype_details.host_organization_id"
+      ],
+      "locator": "Page description tag (name=\"description\" and og:description): \"The Digital Reskilling Lab at HBS\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

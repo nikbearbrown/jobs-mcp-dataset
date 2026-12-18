@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An MIT center whose mission is to serve, without partisanship, policymakers who seek evidence-based climate policy, convening across sectors and turning MIT climate research into analysis they can use.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sloan-climate-policy-location",
+        "locator": "Homepage, opening paragraph (under the main heading of the page)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://mitsloan.mit.edu/centers-initiatives/climate-policy-center/welcome",
@@ -31,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sloan-climate-policy-location",
+        "locator": "Center page \"Contact Us\" line (with the Center's own email): \"Cambridge , MA 02142\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -187,9 +197,9 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

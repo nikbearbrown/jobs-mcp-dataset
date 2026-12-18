@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research lab that studies reproductive health in its religious, cultural and political setting, focusing on Muslim reproductive health, the Middle East and North Africa region, and the health of immigrants and refugees.",
+    "evidence": [
+      {
+        "source_id": "org-home-beth-israel-deaconess-medical-center-shahawy-lab",
+        "locator": "homepage <meta name=\"description\">"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://research.bidmc.org/sarrah-shahawy",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

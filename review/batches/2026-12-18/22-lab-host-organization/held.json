@@ -1,0 +1,1026 @@
+[
+ {
+  "record_id": "mass-general-brigham-venkatesh-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-venkatesh-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://venkateshlab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-whipple-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-university-whipple-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.whipplelab.com/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-translational-neuro-oncology-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://cahill.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-gsd-just-city",
+  "record_path": "dataset/records/organizations/labs/harvard-gsd-just-city/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": null,
+  "url": "https://www.designforthejustcity.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-shakhnovich-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-shakhnovich-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://shakhnovich.faculty.chemistry.harvard.edu/",
+  "reason": "Lab website fetch failed (HTTP 403); not checked in a browser."
+ },
+ {
+  "record_id": "mass-general-brigham-neural-prosthetic-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-neural-prosthetic-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://friedlab.mgh.harvard.edu/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-university-jacobsen-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-jacobsen-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://jacobsengroup.sites.fas.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-christiani-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-christiani-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://hsph.harvard.edu/research/christiani-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-arlotta-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-arlotta-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://hscrb.harvard.edu/labs/arlotta-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-nehs-neurometabolism-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://nehslab.mgh.harvard.edu/index/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-the-amit-choudhary-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-amit-choudhary-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://choudharylab.com/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-tesfaigzi-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-tesfaigzi-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://tesfaigzi.bwh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-laboratory-of-ang-cui-phd",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-of-ang-cui-phd/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://sites.harvard.edu/angcui-lab/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-shair-research-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-university-shair-research-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://sites.harvard.edu/shair-lab",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-laboratory-for-sleep-and-digital-health",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-laboratory-for-sleep-and-digital-health/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://lsdh.mgh.harvard.edu/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-rajagopal-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-rajagopal-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.rajagopallab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab",
+  "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "url": "https://liulab.bio/",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity."
+ },
+ {
+  "record_id": "mass-general-brigham-fanning-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-fanning-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://fanninglab.bwh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-lin-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-lin-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://ltnr.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-hata-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-hata-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://hatalab.mgh.harvard.edu/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-bar-peled-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-bar-peled-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.barpeledlab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-the-galloway-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-galloway-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://labgalloway.wixsite.com/website",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-the-petti-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-petti-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://pettilab.mgh.harvard.edu/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-bennett-alzheimers-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.bennettalzlab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-medoff-lung-immunology-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-medoff-lung-immunology-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://medoff-lab.squarespace.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-mahmood-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-mahmood-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://faisal.ai/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-ott-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-ott-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://ottlab.org/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-wesemann-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-wesemann-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://wesemann.bwh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-diaz-cuadros-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-diaz-cuadros-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://mol.bio/faculty/3217",
+  "reason": "Lab website fetch failed (HTTP 521); not checked in a browser."
+ },
+ {
+  "record_id": "mass-general-brigham-sen-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-sen-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://senlab.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-vazquez-garcia-laboratory",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-vazquez-garcia-laboratory/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://ivazquez.github.io/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab",
+  "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "url": "https://ragon.partners.org/musiebiostats/",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity."
+ },
+ {
+  "record_id": "mass-general-brigham-miyamoto-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-miyamoto-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://miyamoto-lab.mgh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (brigham-and-womens-hospital, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-chen-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-chen-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://www.insitubiology.org/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-solt-laboratory",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-solt-laboratory/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.soltlab.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-morris-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-morris-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://morrislab.io/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-scott-rodig-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-scott-rodig-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://ciopath.dfci.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-artzi-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-artzi-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.natalieartzi.com/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-shin-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-shin-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.suryonshin.com/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-biotranslation-laboratory",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-biotranslation-laboratory/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.thejoshilab.com/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-albers-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-albers-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.alberslab.org/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-university-balskus-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-balskus-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.microbialchemist.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-brain-modulation-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-brain-modulation-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.brainmodulationlab.org/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-camargo-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-camargo-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://camargolab.squarespace.com/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-hamed-khalili-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-hamed-khalili-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.hkhalili.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-ogino-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-ogino-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://oginolab.bwh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-kean-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-kean-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.ctsilab.com/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-bankova-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-bankova-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://bankovalab.bwh.harvard.edu/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-digital-reskilling-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-digital-reskilling-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://aiinstitute.hbs.edu/digital-reskilling",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-university-xu-research-lab-topoxu-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://topo.chemistry.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-mentzer-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-mentzer-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://mentzerlab.org/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-pourquie-laboratory",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-pourquie-laboratory/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://pourquielab.github.io/website/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-the-kleinstiver-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-kleinstiver-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.kleinstiverlab.org/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-mempel-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-mempel-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://mempellab.mgh.harvard.edu/index.php",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-cash-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-cash-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://cashlab.mgh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-neurorehabilitation-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-neurorehabilitation-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.neurorehablab.org/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.rolstonlab.com/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-hyman-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-hyman-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://hymanlab.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-soumya-raychauduhuri-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://raychaudhurilab.broadinstitute.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab",
+  "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "url": "https://www.ringel-lab.org/",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity."
+ },
+ {
+  "record_id": "mass-general-brigham-bod-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-bod-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://bodlab.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-kim-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-kim-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://kimlab.mit.edu/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-university-aizenberg-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-aizenberg-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://aizenberglab.seas.harvard.edu/",
+  "reason": "Lab website fetch failed (HTTP 403); not checked in a browser."
+ },
+ {
+  "record_id": "harvard-whited-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-whited-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://www.whitedlab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-ramanathan-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-ramanathan-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://hscrb.harvard.edu/labs/ramanathan-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-stott-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-stott-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://stottlab.massgeneral.org/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-napadow-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-napadow-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://napadowlab.mgh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-wein-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-wein-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://weinlab.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-sengupta-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-sengupta-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.cetbwh.org/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-feany-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-feany-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://feany-lab.bwh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-inspire-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-inspire-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.inspire-lab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-zon-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-zon-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://www.zonlab.org/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-langenau-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-langenau-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.langenaulab.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-hwang-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-hwang-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://whwanglab.mgh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-bo-xia-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-bo-xia-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.boxialab.org/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-boyce-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-boyce-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://jboycelab.com/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-john-hanna-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-john-hanna-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://hanna.bwh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-van-galen-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-van-galen-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://vangalenlab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-lee-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-lee-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://hscrb.harvard.edu/labs/lee-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-university-khalil-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-university-khalil-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://khalillab.github.io/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-khurana-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-khurana-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://khuranalab.bwh.harvard.edu/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-ruvkun-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-ruvkun-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://mol.bio/faculty/268",
+  "reason": "Lab website fetch failed (HTTP 521); not checked in a browser."
+ },
+ {
+  "record_id": "mass-general-brigham-elia-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-elia-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://elia-lab.org/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-hls-a2j",
+  "record_path": "dataset/records/organizations/labs/harvard-hls-a2j/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": null,
+  "url": "https://a2jlab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-kahne-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-kahne-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.kahnelabharvard.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-wheeler-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-wheeler-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.thewheelerlab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-allegretti-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-allegretti-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.allegrettilab.com/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-the-wei-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-wei-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://kevinweilab.com/",
+  "reason": "Lab website fetch failed (HTTP 000); not checked in a browser."
+ },
+ {
+  "record_id": "mass-general-brigham-butovsky-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-butovsky-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://butovskylab.bwh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-bhattacharyya-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-bhattacharyya-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.bhattacharyyalab.org/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-jan-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-jan-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.janlabmgh.org/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-government-performance-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-government-performance-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://govlab.hks.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-wagers-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-wagers-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://hscrb.harvard.edu/labs/wagers-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-lai-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-lai-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.lai-lab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-kozberg-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-kozberg-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.kozberglab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-kahle-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-kahle-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.kahlelab.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-university-bellono-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-university-bellono-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.bellonolab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab",
+  "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "url": "https://dang-lab.mgh.harvard.edu/",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity."
+ },
+ {
+  "record_id": "mass-general-brigham-brastianos-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-brastianos-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://brastianoslab.mgh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "hks-public-interest-tech-lab",
+  "record_path": "dataset/records/organizations/labs/hks-public-interest-tech-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": null,
+  "url": "https://techlab.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-mason-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-mason-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.mason.chemistry.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-rahimi-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-rahimi-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.rahimi-lab.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-tokuda-laboratory",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-tokuda-laboratory/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://tokuda-lab.bwh.harvard.edu/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-abudayyeh-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-abudayyeh-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.abugootlab.org/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-sampson-lab-for-kidney-genomics",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-sampson-lab-for-kidney-genomics/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.sampsonlab.org/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-li-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-li-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://jonathanlilab.bwh.harvard.edu/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-cuenca-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-cuenca-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://research.childrenshospital.org/research-units/cuenca-lab-research",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab",
+  "record_path": "dataset/records/organizations/labs/ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Ragon Institute of Mass General Brigham, MIT and Harvard",
+  "url": "https://hswonglab-ri.mit.edu/",
+  "reason": "Joint institute (Ragon Institute of Mass General Brigham, MIT and Harvard); research-jobs-import.md says not to set one host for a joint entity."
+ },
+ {
+  "record_id": "mass-general-brigham-dougan-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-dougan-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://douganlab.mgh.harvard.edu/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-cynthia-morton-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-cynthia-morton-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://mortonlab.bwh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-xavier-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-xavier-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://mol.bio/faculty/343",
+  "reason": "Lab website fetch failed (HTTP 521); not checked in a browser."
+ },
+ {
+  "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://simlab.bwh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-the-manoach-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-manoach-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://manoachlab.mgh.harvard.edu/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-walt-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-walt-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://waltlab.bwh.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-manguso-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-manguso-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.mangusolab.org/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-surgical-planning-laboratory-spl",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-surgical-planning-laboratory-spl/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://spl.harvard.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, brigham-and-womens-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-riella-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-riella-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.leoriella.com/",
+  "reason": "Page mentions massachusetts-general-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-chitnis-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-chitnis-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.tanujachitnis-tnrc.org/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-rao-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-rao-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://raolab.bwh.harvard.edu/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-rubin-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-rubin-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://hscrb.harvard.edu/labs/rubin-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-franklin-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-franklin-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://www.ruthfranklinlab.com/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-university-richard-liu-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-richard-liu-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.liu-group.org/about-1",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.drcrlab.com/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "mass-general-brigham-gerber-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-gerber-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://gerber.bwh.harvard.edu/",
+  "reason": "Page mentions brigham-and-womens-hospital only in a weak context (standalone footer/affiliation line, PI appointment, award, clinic or news item), not a statement placing the lab there."
+ },
+ {
+  "record_id": "harvard-university-liu-research-group",
+  "record_path": "dataset/records/organizations/labs/harvard-university-liu-research-group/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard University",
+  "url": "https://www.liugroup.us/",
+  "reason": "Page names more than one candidate institution (OTHER): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+  "record_path": "dataset/records/organizations/labs/mass-general-brigham-neuroscience-statistics-research-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Mass General Brigham",
+  "url": "https://www.neurostat.mit.edu/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ },
+ {
+  "record_id": "harvard-hbs-lish",
+  "record_path": "dataset/records/organizations/labs/harvard-hbs-lish/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": null,
+  "url": "https://aiinstitute.hbs.edu/lish/",
+  "reason": "Lab page (static HTML) names no host hospital or institution explicitly; may be JavaScript-rendered. Unknown, not none."
+ },
+ {
+  "record_id": "harvard-fishman-lab",
+  "record_path": "dataset/records/organizations/labs/harvard-fishman-lab/record.json",
+  "field_path": "subtype_details.host_organization_id",
+  "source_institution": "Harvard",
+  "url": "https://hscrb.harvard.edu/labs/fishman-lab/",
+  "reason": "Page names more than one candidate institution (OTHER, massachusetts-general-hospital): possible cross-appointment or collaborator mention; needs a human read."
+ }
+]

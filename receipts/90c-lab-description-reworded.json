@@ -1,0 +1,38 @@
+{
+  "receipt": "90c-lab-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "0c7336d20e5e9b5abf61d0280ae4bf9d4f30c5f1",
+  "batch": "review/batches/2026-12-18/90c-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-site-mass-general-brigham-laidlaw-lab": {
+      "url": "https://laidlawlab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage opening mission paragraph); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:43:02 UTC (HTTP 200; html sha256 62a1c25c9d7fbd1d…)"
+  ],
+  "review": "Re-proposal of one lab description rejected in batch 90 for stating the lab's mission as fact, using that reviewer's exact replacement with the same source and locator. A different reviewer refetched the page (HTTP 200, no challenge; cited paragraph unchanged) and accepted it. One reused source widened in this commit.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mass-general-brigham-laidlaw-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-laidlaw-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text, beginning \"The mission of\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

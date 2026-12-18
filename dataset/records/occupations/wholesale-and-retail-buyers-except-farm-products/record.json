@@ -152,8 +152,33 @@
     }
   },
   "relations": [],
-  "aliases": [],
-  "external_ids": [],
+  "aliases": [
+    {
+      "name": "Retail Buyer",
+      "kind": "alternate_title",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 13-1022.00 | Retail Buyer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "external_ids": [
+    {
+      "scheme": "onet_soc",
+      "identifier": "13-1022.00",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 13-1022.00 | Wholesale and Retail Buyers, Except Farm Products"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -168,7 +193,7 @@
     "facts.qualification_requirements": "not_researched",
     "facts.ratings_ref": "populated",
     "relations": "unknown",
-    "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "aliases": "populated",
+    "external_ids": "populated"
   }
 }

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Harvard graduate school of design that trains leaders in design, scholarship and research, with departments of architecture, landscape architecture, and urban planning and design, and programs in real estate, design studies and design engineering.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-gsd-about",
+        "locator": "About page, first full paragraph under the heading \"About\" (after a one-word \"About\" label)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.gsd.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

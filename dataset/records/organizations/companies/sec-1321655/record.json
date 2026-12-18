@@ -25,18 +25,28 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.palantir.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1321655",
+        "locator": "homepage embedded footer data (footerFootnote, drawn by script; not in the static HTML text): \"© 2025 Palantir Technologies Inc. All rights reserved.\"; reached from Wikidata Q2047336, whose SEC CIK (P5531) 0001321655 matches this record and whose official website (P856) is https://www.palantir.com/"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Aventura",
+      "region": "Florida",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1321655-contact",
+        "locator": "Contact page, office cards by state or country (content data embedded in the page and drawn by script; not in the static HTML text): card with heading \"Florida\" and text \"Aventura (Headquarters)\"; other cards read e.g. \"California\": \"Palo Alto\" and \"Colorado\": \"Denver\", with no headquarters label"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -46,14 +56,19 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Palantir Technologies Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1321655-terms-and-conditions",
+        "locator": "Palantir: Terms of Use: \"any other websites of Palantir Technologies Inc. or its subsidiaries (collectively, “Palantir”)\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Company's own website (formal legal-name statement)",
+      "method": "Legal name as the company itself writes it in a formal statement (terms of use, privacy statement or legal notice) on its own site; the SEC conformed registrant name in the record's display_name checked as a cross-check, ignoring case, punctuation, a state suffix and the CORP and INC abbreviations; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -191,17 +206,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q2047336",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q2047336 (English label \"Palantir Technologies\") has SEC CIK (P5531) \"0001321655\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
-    "headquarters_area": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

@@ -1,0 +1,38 @@
+{
+  "receipt": "55b-company-headquarters-synthium",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "55fe52ac5701bb2f666ec692bf450d1dc779ee55",
+  "batch": "review/batches/2026-12-18/55b-company-headquarters-synthium",
+  "family": "company",
+  "field": "headquarters_area",
+  "sources": {
+    "startup-site-synthium": {
+      "url": "https://www.synthium.xyz/",
+      "reuse": "Company operating name, public homepage URL, and headquarters city, state and country (footer and schema.org address); no source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 783499eb06c2e7d2…)"
+  ],
+  "review": "Synthium line of batch 55, applied on its own because its URL is registered twice. Reviewer accepted it in batch 55; state from the site's schema.org address. startup-site-synthium reuse widened to headquarters city, state and country.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "synthium",
+      "record_path": "dataset/records/organizations/companies/synthium/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "https://www.synthium.xyz/ footer: \"HQ\" \"Synthium Inc.\" \"Boston\"; JSON-LD Organization: \"legalName\":\"Synthium Inc.\", \"address\":{\"addressLocality\":\"Boston\",\"addressRegion\":\"MA\",\"addressCountry\":\"US\"}"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": null
+}

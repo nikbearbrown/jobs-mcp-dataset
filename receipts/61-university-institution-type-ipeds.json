@@ -1,0 +1,94 @@
+{
+  "receipt": "61-university-institution-type-ipeds",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "72c819cf998d90bfc49153e44f58363f86349d8c",
+  "batch": "review/batches/2026-12-18/61-university-institution-type-ipeds",
+  "family": "university",
+  "field": "subtype_details.institution_type",
+  "sources": {
+    "ipeds-hd2024": {
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "reuse": "Public U.S. government institutional directory (HD2024.csv and its HD2024_Dict.zip data dictionary). Used: UNITID, reviewed name and website; CITY, STABBR and FIPS state for headquarters area; CONTROL and SECTOR codes with their published dictionary value labels. Not used: street address, ZIP, telephone, chief administrator name or title, or any other individual contact information. EIN used only as a join key to the IRS exempt-organization file."
+    }
+  },
+  "source_releases": [
+    "IPEDS 2024-25 Institutional Characteristics, HD2024 (zip sha256 d98425c1…8345; dictionary zip sha256 a68c3800…487d)"
+  ],
+  "review": "Independent reviewer re-downloaded HD2024.zip and HD2024_Dict.zip (hashes match), confirmed each UNITID is the record's own, SECTOR and its label, CYACTIVE 1, and that CONTROL agrees with each record's existing ownership. NCES College Navigator shows the same pair as an institution's 'Type'. The separate dictionary source was dropped; the ipeds-hd2024 reuse line was widened to name the dictionary and the CITY/STABBR/FIPS, CONTROL and SECTOR columns already in use.",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 164924 (INSTNM Boston College): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 164988 (INSTNM Boston University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 165015 (INSTNM Brandeis University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 166027 (INSTNM Harvard University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 166683 (INSTNM Massachusetts Institute of Technology): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 167358 (INSTNM Northeastern University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "tufts-university",
+      "record_path": "dataset/records/organizations/universities/tufts-university/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 168148 (INSTNM Tufts University): SECTOR 2; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 2 = \"Private not-for-profit, 4-year or above\""
+    },
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "fields": [
+        "subtype_details.institution_type"
+      ],
+      "locator": "HD2024.csv UNITID 166638 (INSTNM University of Massachusetts-Boston): SECTOR 1; value label from HD2024_Dict.zip, Frequencies sheet, SECTOR 1 = \"Public, 4-year or above\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/61-university-institution-type-ipeds/held.json"
+}

@@ -1,0 +1,1416 @@
+{
+  "receipt": "44-occupation-aliases-compound-parts",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "442c3560f980cd8f13aa157b47ebf2b3e361429d",
+  "batch": "review/batches/2026-12-18/44-occupation-aliases-compound-parts",
+  "family": "occupation",
+  "field": "aliases",
+  "sources": {
+    "onet-31": {
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+    }
+  },
+  "source_releases": [
+    "O*NET 31.0 database, text files (archive sha256 6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9)"
+  ],
+  "review": "Independent reviewer re-derived every line from its own copy of O*NET 31.0 (sha256 verified): each title is in Job Titles.txt under the record's own code and equals one named part of the compound occupation title. 157 of 179 lines accepted; 16 conflicts (title also used under other codes, generic, or misleading once a qualifier is dropped) and 6 duplicates of existing roles held. Applier held 2 more accepted lines (Orthotist/Prosthetist, Welder) for consistency with the status-word rule of role batches 01 and 20. 86 accepted aliases are role-shaped (one joined job of a compound title); kept as aliases because no role record exists for them; rule for aliases vs roles is in the review queue. First use of aliases in the dataset (kind alternate_title).",
+  "counts": {
+    "proposed": 179,
+    "accepted_and_applied": 155,
+    "held_by_reviewer": 22,
+    "held_by_applier": 2
+  },
+  "applied": [
+    {
+      "record_id": "postmasters-and-mail-superintendents",
+      "record_path": "dataset/records/occupations/postmasters-and-mail-superintendents/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 11-9131.00 | Mail Superintendent"
+    },
+    {
+      "record_id": "fitness-and-wellness-coordinators",
+      "record_path": "dataset/records/occupations/fitness-and-wellness-coordinators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 11-9179.01 | Wellness Coordinator"
+    },
+    {
+      "record_id": "brownfield-redevelopment-specialists-and-site-managers",
+      "record_path": "dataset/records/occupations/brownfield-redevelopment-specialists-and-site-managers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 11-9199.11 | Brownfield Redevelopment Specialist"
+    },
+    {
+      "record_id": "wholesale-and-retail-buyers-except-farm-products",
+      "record_path": "dataset/records/occupations/wholesale-and-retail-buyers-except-farm-products/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 13-1022.00 | Retail Buyer"
+    },
+    {
+      "record_id": "claims-adjusters-examiners-and-investigators",
+      "record_path": "dataset/records/occupations/claims-adjusters-examiners-and-investigators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 13-1031.00 | Claims Adjuster"
+    },
+    {
+      "record_id": "fraud-examiners-investigators-and-analysts",
+      "record_path": "dataset/records/occupations/fraud-examiners-investigators-and-analysts/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 13-2099.04 | Fraud Examiner"
+    },
+    {
+      "record_id": "software-quality-assurance-analysts-and-testers",
+      "record_path": "dataset/records/occupations/software-quality-assurance-analysts-and-testers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 15-1253.00 | Software Quality Assurance Analyst (SQA Analyst)"
+    },
+    {
+      "record_id": "architects-except-landscape-and-naval",
+      "record_path": "dataset/records/occupations/architects-except-landscape-and-naval/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-1011.00 | Architect"
+    },
+    {
+      "record_id": "water-wastewater-engineers",
+      "record_path": "dataset/records/occupations/water-wastewater-engineers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-2051.02 | Wastewater Engineer"
+    },
+    {
+      "record_id": "mining-and-geological-engineers-including-mining-safety-engineers",
+      "record_path": "dataset/records/occupations/mining-and-geological-engineers-including-mining-safety-engineers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-2151.00 | Geological Engineer"
+    },
+    {
+      "record_id": "energy-engineers-except-wind-and-solar",
+      "record_path": "dataset/records/occupations/energy-engineers-except-wind-and-solar/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-2199.03 | Energy Engineer"
+    },
+    {
+      "record_id": "architectural-and-civil-drafters",
+      "record_path": "dataset/records/occupations/architectural-and-civil-drafters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3011.00 | Civil Drafter"
+    },
+    {
+      "record_id": "electrical-and-electronics-drafters",
+      "record_path": "dataset/records/occupations/electrical-and-electronics-drafters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3012.00 | Electronic Drafter"
+    },
+    {
+      "record_id": "civil-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/civil-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3022.00 | Civil Engineering Technologist"
+    },
+    {
+      "record_id": "electrical-and-electronic-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/electrical-and-electronic-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3023.00 | Electronic Engineering Technologist"
+    },
+    {
+      "record_id": "electro-mechanical-and-mechatronics-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/electro-mechanical-and-mechatronics-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3024.00 | Mechatronics Technologist"
+    },
+    {
+      "record_id": "environmental-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/environmental-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3025.00 | Environmental Engineering Technologist"
+    },
+    {
+      "record_id": "industrial-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/industrial-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3026.00 | Industrial Engineering Technologist"
+    },
+    {
+      "record_id": "mechanical-engineering-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/mechanical-engineering-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3027.00 | Mechanical Engineering Technologist"
+    },
+    {
+      "record_id": "calibration-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/calibration-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 17-3028.00 | Calibration Technologist"
+    },
+    {
+      "record_id": "soil-and-plant-scientists",
+      "record_path": "dataset/records/occupations/soil-and-plant-scientists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-1013.00 | Plant Scientist"
+    },
+    {
+      "record_id": "biochemists-and-biophysicists",
+      "record_path": "dataset/records/occupations/biochemists-and-biophysicists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-1021.00 | Biophysicist"
+    },
+    {
+      "record_id": "zoologists-and-wildlife-biologists",
+      "record_path": "dataset/records/occupations/zoologists-and-wildlife-biologists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-1023.00 | Zoologist"
+    },
+    {
+      "record_id": "molecular-and-cellular-biologists",
+      "record_path": "dataset/records/occupations/molecular-and-cellular-biologists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-1029.02 | Cellular Biologist"
+    },
+    {
+      "record_id": "medical-scientists-except-epidemiologists",
+      "record_path": "dataset/records/occupations/medical-scientists-except-epidemiologists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-1042.00 | Medical Scientist"
+    },
+    {
+      "record_id": "geoscientists-except-hydrologists-and-geographers",
+      "record_path": "dataset/records/occupations/geoscientists-except-hydrologists-and-geographers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-2042.00 | Geoscientist"
+    },
+    {
+      "record_id": "urban-and-regional-planners",
+      "record_path": "dataset/records/occupations/urban-and-regional-planners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-3051.00 | Regional Planner"
+    },
+    {
+      "record_id": "geological-technicians-except-hydrologic-technicians",
+      "record_path": "dataset/records/occupations/geological-technicians-except-hydrologic-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-4043.00 | Geological Technician"
+    },
+    {
+      "record_id": "occupational-health-and-safety-technicians",
+      "record_path": "dataset/records/occupations/occupational-health-and-safety-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 19-5012.00 | Safety Technician (Safety Tech)"
+    },
+    {
+      "record_id": "probation-officers-and-correctional-treatment-specialists",
+      "record_path": "dataset/records/occupations/probation-officers-and-correctional-treatment-specialists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 21-1092.00 | Correctional Treatment Specialist"
+    },
+    {
+      "record_id": "social-and-human-service-assistants",
+      "record_path": "dataset/records/occupations/social-and-human-service-assistants/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 21-1093.00 | Human Services Assistant"
+    },
+    {
+      "record_id": "administrative-law-judges-adjudicators-and-hearing-officers",
+      "record_path": "dataset/records/occupations/administrative-law-judges-adjudicators-and-hearing-officers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 23-1021.00 | Administrative Law Judge"
+    },
+    {
+      "record_id": "arbitrators-mediators-and-conciliators",
+      "record_path": "dataset/records/occupations/arbitrators-mediators-and-conciliators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 23-1022.00 | Arbitrator"
+    },
+    {
+      "record_id": "judges-magistrate-judges-and-magistrates",
+      "record_path": "dataset/records/occupations/judges-magistrate-judges-and-magistrates/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 23-1023.00 | Judge; 23-1023.00 | Magistrate Judge"
+    },
+    {
+      "record_id": "title-examiners-abstractors-and-searchers",
+      "record_path": "dataset/records/occupations/title-examiners-abstractors-and-searchers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 23-2093.00 | Title Examiner"
+    },
+    {
+      "record_id": "engineering-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/engineering-teachers-postsecondary/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 25-1032.00 | Engineering Teacher"
+    },
+    {
+      "record_id": "agricultural-sciences-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/agricultural-sciences-teachers-postsecondary/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 25-1041.00 | Agricultural Science Teacher"
+    },
+    {
+      "record_id": "recreation-and-fitness-studies-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/recreation-and-fitness-studies-teachers-postsecondary/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 25-1193.00 | Fitness Studies Teacher"
+    },
+    {
+      "record_id": "preschool-teachers-except-special-education",
+      "record_path": "dataset/records/occupations/preschool-teachers-except-special-education/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 25-2011.00 | Preschool Teacher"
+    },
+    {
+      "record_id": "elementary-school-teachers-except-special-education",
+      "record_path": "dataset/records/occupations/elementary-school-teachers-except-special-education/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 25-2021.00 | Elementary School Teacher"
+    },
+    {
+      "record_id": "museum-technicians-and-conservators",
+      "record_path": "dataset/records/occupations/museum-technicians-and-conservators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 25-4013.00 | Museum Technician (Museum Tech)"
+    },
+    {
+      "record_id": "fine-artists-including-painters-sculptors-and-illustrators",
+      "record_path": "dataset/records/occupations/fine-artists-including-painters-sculptors-and-illustrators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-1013.00 | Fine Artist"
+    },
+    {
+      "record_id": "special-effects-artists-and-animators",
+      "record_path": "dataset/records/occupations/special-effects-artists-and-animators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-1014.00 | Special Effects Artist"
+    },
+    {
+      "record_id": "merchandise-displayers-and-window-trimmers",
+      "record_path": "dataset/records/occupations/merchandise-displayers-and-window-trimmers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-1026.00 | Merchandise Displayer; 27-1026.00 | Window Trimmer"
+    },
+    {
+      "record_id": "athletes-and-sports-competitors",
+      "record_path": "dataset/records/occupations/athletes-and-sports-competitors/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-2021.00 | Athlete"
+    },
+    {
+      "record_id": "umpires-referees-and-other-sports-officials",
+      "record_path": "dataset/records/occupations/umpires-referees-and-other-sports-officials/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-2023.00 | Umpire"
+    },
+    {
+      "record_id": "news-analysts-reporters-and-journalists",
+      "record_path": "dataset/records/occupations/news-analysts-reporters-and-journalists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-3023.00 | News Analyst"
+    },
+    {
+      "record_id": "poets-lyricists-and-creative-writers",
+      "record_path": "dataset/records/occupations/poets-lyricists-and-creative-writers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-3043.05 | Creative Writer; 27-3043.05 | Lyricist"
+    },
+    {
+      "record_id": "audio-and-video-technicians",
+      "record_path": "dataset/records/occupations/audio-and-video-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-4011.00 | Video Technician"
+    },
+    {
+      "record_id": "camera-operators-television-video-and-film",
+      "record_path": "dataset/records/occupations/camera-operators-television-video-and-film/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 27-4031.00 | Camera Operator"
+    },
+    {
+      "record_id": "dentists-general",
+      "record_path": "dataset/records/occupations/dentists-general/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-1021.00 | Dentist"
+    },
+    {
+      "record_id": "pediatricians-general",
+      "record_path": "dataset/records/occupations/pediatricians-general/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-1221.00 | Pediatrician"
+    },
+    {
+      "record_id": "physical-medicine-and-rehabilitation-physicians",
+      "record_path": "dataset/records/occupations/physical-medicine-and-rehabilitation-physicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-1229.04 | Rehabilitation Physician"
+    },
+    {
+      "record_id": "orthopedic-surgeons-except-pediatric",
+      "record_path": "dataset/records/occupations/orthopedic-surgeons-except-pediatric/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-1242.00 | Orthopedic Surgeon"
+    },
+    {
+      "record_id": "cardiovascular-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/cardiovascular-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-2031.00 | Cardiovascular Technologist (CVT); Job Titles.txt: 29-2056.00 | Certified Veterinary Technician (CVT)"
+    },
+    {
+      "record_id": "veterinary-technologists-and-technicians",
+      "record_path": "dataset/records/occupations/veterinary-technologists-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 29-2056.00 | Veterinary Technologist"
+    },
+    {
+      "record_id": "veterinary-assistants-and-laboratory-animal-caretakers",
+      "record_path": "dataset/records/occupations/veterinary-assistants-and-laboratory-animal-caretakers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 31-9096.00 | Laboratory Animal Caretaker"
+    },
+    {
+      "record_id": "fire-inspectors-and-investigators",
+      "record_path": "dataset/records/occupations/fire-inspectors-and-investigators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-2021.00 | Fire Inspector"
+    },
+    {
+      "record_id": "correctional-officers-and-jailers",
+      "record_path": "dataset/records/occupations/correctional-officers-and-jailers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-3012.00 | Jailer"
+    },
+    {
+      "record_id": "detectives-and-criminal-investigators",
+      "record_path": "dataset/records/occupations/detectives-and-criminal-investigators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-3021.00 | Criminal Investigator"
+    },
+    {
+      "record_id": "fish-and-game-wardens",
+      "record_path": "dataset/records/occupations/fish-and-game-wardens/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-3031.00 | Game Warden"
+    },
+    {
+      "record_id": "transit-and-railroad-police",
+      "record_path": "dataset/records/occupations/transit-and-railroad-police/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-3052.00 | Railroad Police"
+    },
+    {
+      "record_id": "private-detectives-and-investigators",
+      "record_path": "dataset/records/occupations/private-detectives-and-investigators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-9021.00 | Private Detective"
+    },
+    {
+      "record_id": "gambling-surveillance-officers-and-gambling-investigators",
+      "record_path": "dataset/records/occupations/gambling-surveillance-officers-and-gambling-investigators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-9031.00 | Gambling Surveillance Officer"
+    },
+    {
+      "record_id": "crossing-guards-and-flaggers",
+      "record_path": "dataset/records/occupations/crossing-guards-and-flaggers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-9091.00 | Crossing Guard"
+    },
+    {
+      "record_id": "lifeguards-ski-patrol-and-other-recreational-protective-service-workers",
+      "record_path": "dataset/records/occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 33-9092.00 | Lifeguard"
+    },
+    {
+      "record_id": "chefs-and-head-cooks",
+      "record_path": "dataset/records/occupations/chefs-and-head-cooks/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 35-1011.00 | Chef; 35-1011.00 | Head Cook"
+    },
+    {
+      "record_id": "fast-food-and-counter-workers",
+      "record_path": "dataset/records/occupations/fast-food-and-counter-workers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 35-3023.00 | Counter Worker"
+    },
+    {
+      "record_id": "waiters-and-waitresses",
+      "record_path": "dataset/records/occupations/waiters-and-waitresses/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 35-3031.00 | Waiter"
+    },
+    {
+      "record_id": "dining-room-and-cafeteria-attendants-and-bartender-helpers",
+      "record_path": "dataset/records/occupations/dining-room-and-cafeteria-attendants-and-bartender-helpers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 35-9011.00 | Bartender Helper; 35-9011.00 | Cafeteria Attendant"
+    },
+    {
+      "record_id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
+      "record_path": "dataset/records/occupations/janitors-and-cleaners-except-maids-and-housekeeping-cleaners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 37-2011.00 | Janitor"
+    },
+    {
+      "record_id": "maids-and-housekeeping-cleaners",
+      "record_path": "dataset/records/occupations/maids-and-housekeeping-cleaners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 37-2012.00 | Housekeeping Cleaner; 37-2012.00 | Maid"
+    },
+    {
+      "record_id": "tree-trimmers-and-pruners",
+      "record_path": "dataset/records/occupations/tree-trimmers-and-pruners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 37-3013.00 | Pruner"
+    },
+    {
+      "record_id": "gambling-and-sports-book-writers-and-runners",
+      "record_path": "dataset/records/occupations/gambling-and-sports-book-writers-and-runners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-3012.00 | Sports Book Writer"
+    },
+    {
+      "record_id": "ushers-lobby-attendants-and-ticket-takers",
+      "record_path": "dataset/records/occupations/ushers-lobby-attendants-and-ticket-takers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-3031.00 | Usher"
+    },
+    {
+      "record_id": "amusement-and-recreation-attendants",
+      "record_path": "dataset/records/occupations/amusement-and-recreation-attendants/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-3091.00 | Recreation Attendant"
+    },
+    {
+      "record_id": "morticians-undertakers-and-funeral-arrangers",
+      "record_path": "dataset/records/occupations/morticians-undertakers-and-funeral-arrangers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-4031.00 | Mortician; 39-4031.00 | Undertaker"
+    },
+    {
+      "record_id": "makeup-artists-theatrical-and-performance",
+      "record_path": "dataset/records/occupations/makeup-artists-theatrical-and-performance/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-5091.00 | Makeup Artist (MUA)"
+    },
+    {
+      "record_id": "manicurists-and-pedicurists",
+      "record_path": "dataset/records/occupations/manicurists-and-pedicurists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-5092.00 | Manicurist; 39-5092.00 | Pedicurist"
+    },
+    {
+      "record_id": "baggage-porters-and-bellhops",
+      "record_path": "dataset/records/occupations/baggage-porters-and-bellhops/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-6011.00 | Baggage Porter; 39-6011.00 | Bellhop"
+    },
+    {
+      "record_id": "tour-guides-and-escorts",
+      "record_path": "dataset/records/occupations/tour-guides-and-escorts/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-7011.00 | Tour Guide"
+    },
+    {
+      "record_id": "exercise-trainers-and-group-fitness-instructors",
+      "record_path": "dataset/records/occupations/exercise-trainers-and-group-fitness-instructors/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 39-9031.00 | Group Fitness Instructor"
+    },
+    {
+      "record_id": "gambling-change-persons-and-booth-cashiers",
+      "record_path": "dataset/records/occupations/gambling-change-persons-and-booth-cashiers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 41-2012.00 | Booth Cashier"
+    },
+    {
+      "record_id": "counter-and-rental-clerks",
+      "record_path": "dataset/records/occupations/counter-and-rental-clerks/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 41-2021.00 | Rental Clerk"
+    },
+    {
+      "record_id": "solar-sales-representatives-and-assessors",
+      "record_path": "dataset/records/occupations/solar-sales-representatives-and-assessors/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 41-4011.07 | Solar Sales Representative (Solar Sales Rep)"
+    },
+    {
+      "record_id": "demonstrators-and-product-promoters",
+      "record_path": "dataset/records/occupations/demonstrators-and-product-promoters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 41-9011.00 | Demonstrator"
+    },
+    {
+      "record_id": "door-to-door-sales-workers-news-and-street-vendors-and-related-workers",
+      "record_path": "dataset/records/occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 41-9091.00 | Street Vendor"
+    },
+    {
+      "record_id": "bill-and-account-collectors",
+      "record_path": "dataset/records/occupations/bill-and-account-collectors/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-3011.00 | Accounts Collector"
+    },
+    {
+      "record_id": "credit-authorizers-checkers-and-clerks",
+      "record_path": "dataset/records/occupations/credit-authorizers-checkers-and-clerks/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-4041.00 | Credit Authorizer"
+    },
+    {
+      "record_id": "human-resources-assistants-except-payroll-and-timekeeping",
+      "record_path": "dataset/records/occupations/human-resources-assistants-except-payroll-and-timekeeping/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-4161.00 | Human Resources Assistant (HR Assistant)"
+    },
+    {
+      "record_id": "receptionists-and-information-clerks",
+      "record_path": "dataset/records/occupations/receptionists-and-information-clerks/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-4171.00 | Receptionist"
+    },
+    {
+      "record_id": "cargo-and-freight-agents",
+      "record_path": "dataset/records/occupations/cargo-and-freight-agents/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-5011.00 | Freight Agent"
+    },
+    {
+      "record_id": "couriers-and-messengers",
+      "record_path": "dataset/records/occupations/couriers-and-messengers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-5021.00 | Courier; 43-5021.00 | Messenger"
+    },
+    {
+      "record_id": "meter-readers-utilities",
+      "record_path": "dataset/records/occupations/meter-readers-utilities/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-5041.00 | Meter Reader"
+    },
+    {
+      "record_id": "executive-secretaries-and-executive-administrative-assistants",
+      "record_path": "dataset/records/occupations/executive-secretaries-and-executive-administrative-assistants/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-6011.00 | Executive Administrative Assistant; 43-6011.00 | Executive Secretary"
+    },
+    {
+      "record_id": "legal-secretaries-and-administrative-assistants",
+      "record_path": "dataset/records/occupations/legal-secretaries-and-administrative-assistants/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-6012.00 | Legal Secretary"
+    },
+    {
+      "record_id": "medical-secretaries-and-administrative-assistants",
+      "record_path": "dataset/records/occupations/medical-secretaries-and-administrative-assistants/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-6013.00 | Medical Secretary"
+    },
+    {
+      "record_id": "word-processors-and-typists",
+      "record_path": "dataset/records/occupations/word-processors-and-typists/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-9022.00 | Typist; 43-9022.00 | Word Processor"
+    },
+    {
+      "record_id": "mail-clerks-and-mail-machine-operators-except-postal-service",
+      "record_path": "dataset/records/occupations/mail-clerks-and-mail-machine-operators-except-postal-service/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 43-9051.00 | Mail Machine Operator"
+    },
+    {
+      "record_id": "log-graders-and-scalers",
+      "record_path": "dataset/records/occupations/log-graders-and-scalers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 45-4023.00 | Log Grader"
+    },
+    {
+      "record_id": "brickmasons-and-blockmasons",
+      "record_path": "dataset/records/occupations/brickmasons-and-blockmasons/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2021.00 | Blockmason; 47-2021.00 | Brickmason"
+    },
+    {
+      "record_id": "floor-layers-except-carpet-wood-and-hard-tiles",
+      "record_path": "dataset/records/occupations/floor-layers-except-carpet-wood-and-hard-tiles/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2042.00 | Floor Layer"
+    },
+    {
+      "record_id": "floor-sanders-and-finishers",
+      "record_path": "dataset/records/occupations/floor-sanders-and-finishers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2043.00 | Floor Sander"
+    },
+    {
+      "record_id": "cement-masons-and-concrete-finishers",
+      "record_path": "dataset/records/occupations/cement-masons-and-concrete-finishers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2051.00 | Cement Mason; 47-2051.00 | Concrete Finisher"
+    },
+    {
+      "record_id": "terrazzo-workers-and-finishers",
+      "record_path": "dataset/records/occupations/terrazzo-workers-and-finishers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2053.00 | Terrazzo Worker"
+    },
+    {
+      "record_id": "solar-thermal-installers-and-technicians",
+      "record_path": "dataset/records/occupations/solar-thermal-installers-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2152.04 | Solar Thermal Installer"
+    },
+    {
+      "record_id": "plasterers-and-stucco-masons",
+      "record_path": "dataset/records/occupations/plasterers-and-stucco-masons/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2161.00 | Stucco Mason"
+    },
+    {
+      "record_id": "reinforcing-iron-and-rebar-workers",
+      "record_path": "dataset/records/occupations/reinforcing-iron-and-rebar-workers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-2171.00 | Rebar Worker"
+    },
+    {
+      "record_id": "elevator-and-escalator-installers-and-repairers",
+      "record_path": "dataset/records/occupations/elevator-and-escalator-installers-and-repairers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-4021.00 | Escalator Installer"
+    },
+    {
+      "record_id": "septic-tank-servicers-and-sewer-pipe-cleaners",
+      "record_path": "dataset/records/occupations/septic-tank-servicers-and-sewer-pipe-cleaners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-4071.00 | Sewer Pipe Cleaner"
+    },
+    {
+      "record_id": "weatherization-installers-and-technicians",
+      "record_path": "dataset/records/occupations/weatherization-installers-and-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-4099.03 | Weatherization Installer"
+    },
+    {
+      "record_id": "rotary-drill-operators-oil-and-gas",
+      "record_path": "dataset/records/occupations/rotary-drill-operators-oil-and-gas/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-5012.00 | Rotary Drill Operator"
+    },
+    {
+      "record_id": "service-unit-operators-oil-and-gas",
+      "record_path": "dataset/records/occupations/service-unit-operators-oil-and-gas/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-5013.00 | Service Unit Operator"
+    },
+    {
+      "record_id": "excavating-and-loading-machine-and-dragline-operators-surface-mining",
+      "record_path": "dataset/records/occupations/excavating-and-loading-machine-and-dragline-operators-surface-mining/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-5022.00 | Dragline Operator"
+    },
+    {
+      "record_id": "explosives-workers-ordnance-handling-experts-and-blasters",
+      "record_path": "dataset/records/occupations/explosives-workers-ordnance-handling-experts-and-blasters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-5032.00 | Explosives Worker"
+    },
+    {
+      "record_id": "roof-bolters-mining",
+      "record_path": "dataset/records/occupations/roof-bolters-mining/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 47-5043.00 | Roof Bolter"
+    },
+    {
+      "record_id": "aircraft-mechanics-and-service-technicians",
+      "record_path": "dataset/records/occupations/aircraft-mechanics-and-service-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-3011.00 | Aircraft Mechanic"
+    },
+    {
+      "record_id": "farm-equipment-mechanics-and-service-technicians",
+      "record_path": "dataset/records/occupations/farm-equipment-mechanics-and-service-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-3041.00 | Farm Equipment Mechanic"
+    },
+    {
+      "record_id": "mobile-heavy-equipment-mechanics-except-engines",
+      "record_path": "dataset/records/occupations/mobile-heavy-equipment-mechanics-except-engines/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-3042.00 | Mobile Heavy Equipment Mechanic"
+    },
+    {
+      "record_id": "motorboat-mechanics-and-service-technicians",
+      "record_path": "dataset/records/occupations/motorboat-mechanics-and-service-technicians/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-3051.00 | Motorboat Mechanic"
+    },
+    {
+      "record_id": "tire-repairers-and-changers",
+      "record_path": "dataset/records/occupations/tire-repairers-and-changers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-3093.00 | Tire Repairer"
+    },
+    {
+      "record_id": "refractory-materials-repairers-except-brickmasons",
+      "record_path": "dataset/records/occupations/refractory-materials-repairers-except-brickmasons/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-9045.00 | Refractory Materials Repairer"
+    },
+    {
+      "record_id": "telecommunications-line-installers-and-repairers",
+      "record_path": "dataset/records/occupations/telecommunications-line-installers-and-repairers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-9052.00 | Telecommunications Line Installer"
+    },
+    {
+      "record_id": "watch-and-clock-repairers",
+      "record_path": "dataset/records/occupations/watch-and-clock-repairers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-9064.00 | Clock Repairer"
+    },
+    {
+      "record_id": "locksmiths-and-safe-repairers",
+      "record_path": "dataset/records/occupations/locksmiths-and-safe-repairers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-9094.00 | Locksmith"
+    },
+    {
+      "record_id": "manufactured-building-and-mobile-home-installers",
+      "record_path": "dataset/records/occupations/manufactured-building-and-mobile-home-installers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 49-9095.00 | Mobile Home Installer"
+    },
+    {
+      "record_id": "coil-winders-tapers-and-finishers",
+      "record_path": "dataset/records/occupations/coil-winders-tapers-and-finishers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-2021.00 | Coil Winder"
+    },
+    {
+      "record_id": "structural-metal-fabricators-and-fitters",
+      "record_path": "dataset/records/occupations/structural-metal-fabricators-and-fitters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-2041.00 | Structural Metal Fabricator"
+    },
+    {
+      "record_id": "slaughterers-and-meat-packers",
+      "record_path": "dataset/records/occupations/slaughterers-and-meat-packers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-3023.00 | Slaughterer"
+    },
+    {
+      "record_id": "food-cooking-machine-operators-and-tenders",
+      "record_path": "dataset/records/occupations/food-cooking-machine-operators-and-tenders/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-3093.00 | Food Cooking Machine Operator"
+    },
+    {
+      "record_id": "foundry-mold-and-coremakers",
+      "record_path": "dataset/records/occupations/foundry-mold-and-coremakers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-4071.00 | Coremaker"
+    },
+    {
+      "record_id": "tool-and-die-makers",
+      "record_path": "dataset/records/occupations/tool-and-die-makers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-4111.00 | Die Maker"
+    },
+    {
+      "record_id": "tool-grinders-filers-and-sharpeners",
+      "record_path": "dataset/records/occupations/tool-grinders-filers-and-sharpeners/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-4194.00 | Tool Grinder"
+    },
+    {
+      "record_id": "prepress-technicians-and-workers",
+      "record_path": "dataset/records/occupations/prepress-technicians-and-workers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-5111.00 | Prepress Technician"
+    },
+    {
+      "record_id": "tailors-dressmakers-and-custom-sewers",
+      "record_path": "dataset/records/occupations/tailors-dressmakers-and-custom-sewers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-6052.00 | Tailor"
+    },
+    {
+      "record_id": "fabric-and-apparel-patternmakers",
+      "record_path": "dataset/records/occupations/fabric-and-apparel-patternmakers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-6092.00 | Apparel Patternmaker"
+    },
+    {
+      "record_id": "woodworking-machine-setters-operators-and-tenders-except-sawing",
+      "record_path": "dataset/records/occupations/woodworking-machine-setters-operators-and-tenders-except-sawing/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-7042.00 | Woodworking Machine Setter"
+    },
+    {
+      "record_id": "stationary-engineers-and-boiler-operators",
+      "record_path": "dataset/records/occupations/stationary-engineers-and-boiler-operators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-8021.00 | Boiler Operator; 51-8021.00 | Stationary Engineer"
+    },
+    {
+      "record_id": "jewelers-and-precious-stone-and-metal-workers",
+      "record_path": "dataset/records/occupations/jewelers-and-precious-stone-and-metal-workers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-9071.00 | Jeweler"
+    },
+    {
+      "record_id": "packaging-and-filling-machine-operators-and-tenders",
+      "record_path": "dataset/records/occupations/packaging-and-filling-machine-operators-and-tenders/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-9111.00 | Filling Machine Operator"
+    },
+    {
+      "record_id": "photographic-process-workers-and-processing-machine-operators",
+      "record_path": "dataset/records/occupations/photographic-process-workers-and-processing-machine-operators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-9151.00 | Photographic Process Worker"
+    },
+    {
+      "record_id": "etchers-and-engravers",
+      "record_path": "dataset/records/occupations/etchers-and-engravers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-9194.00 | Etcher"
+    },
+    {
+      "record_id": "potters-manufacturing",
+      "record_path": "dataset/records/occupations/potters-manufacturing/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 51-9195.05 | Potter"
+    },
+    {
+      "record_id": "airline-pilots-copilots-and-flight-engineers",
+      "record_path": "dataset/records/occupations/airline-pilots-copilots-and-flight-engineers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-2011.00 | Airline Pilot"
+    },
+    {
+      "record_id": "heavy-and-tractor-trailer-truck-drivers",
+      "record_path": "dataset/records/occupations/heavy-and-tractor-trailer-truck-drivers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-3032.00 | Tractor Trailer Truck Driver"
+    },
+    {
+      "record_id": "shuttle-drivers-and-chauffeurs",
+      "record_path": "dataset/records/occupations/shuttle-drivers-and-chauffeurs/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-3053.00 | Chauffeur"
+    },
+    {
+      "record_id": "rail-yard-engineers-dinkey-operators-and-hostlers",
+      "record_path": "dataset/records/occupations/rail-yard-engineers-dinkey-operators-and-hostlers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-4013.00 | Dinkey Operator; 53-4013.00 | Rail Yard Engineer"
+    },
+    {
+      "record_id": "railroad-brake-signal-and-switch-operators-and-locomotive-firers",
+      "record_path": "dataset/records/occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-4022.00 | Locomotive Firer"
+    },
+    {
+      "record_id": "railroad-conductors-and-yardmasters",
+      "record_path": "dataset/records/occupations/railroad-conductors-and-yardmasters/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-4031.00 | Railroad Conductor; 53-4031.00 | Yardmaster"
+    },
+    {
+      "record_id": "subway-and-streetcar-operators",
+      "record_path": "dataset/records/occupations/subway-and-streetcar-operators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-4041.00 | Streetcar Operator"
+    },
+    {
+      "record_id": "sailors-and-marine-oilers",
+      "record_path": "dataset/records/occupations/sailors-and-marine-oilers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-5011.00 | Marine Oiler; 53-5011.00 | Sailor"
+    },
+    {
+      "record_id": "conveyor-operators-and-tenders",
+      "record_path": "dataset/records/occupations/conveyor-operators-and-tenders/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-7011.00 | Conveyor Operator"
+    },
+    {
+      "record_id": "hoist-and-winch-operators",
+      "record_path": "dataset/records/occupations/hoist-and-winch-operators/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-7041.00 | Winch Operator"
+    },
+    {
+      "record_id": "machine-feeders-and-offbearers",
+      "record_path": "dataset/records/occupations/machine-feeders-and-offbearers/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-7063.00 | Machine Feeder; 53-7063.00 | Offbearer"
+    },
+    {
+      "record_id": "refuse-and-recyclable-material-collectors",
+      "record_path": "dataset/records/occupations/refuse-and-recyclable-material-collectors/record.json",
+      "fields": [
+        "aliases"
+      ],
+      "locator": "Job Titles.txt: 53-7081.00 | Recyclable Materials Collector"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "training-and-development-specialists",
+      "record_path": "dataset/records/occupations/training-and-development-specialists/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING. Splitting 'Training and Development' changes the meaning. Bare 'Development Specialist' is mostly used for fundraising (nonprofit development), business development or economic development. O*NET lists '<X> Development Specialist' under 20 other codes, e.g. Business Development Specialist (13-1161.00), Economic Development Specialist (19-3011.00), Organizational Development Specialist (19-3032.00) and Career Development Specialist (13-1071.00, 21-1012.00). As an alternate title for the whole occupation it would mislead. Row '13-1151.00 | Development Specialist' (Source(s) 10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "marine-engineers-and-naval-architects",
+      "record_path": "dataset/records/occupations/marine-engineers-and-naval-architects/record.json",
+      "verdict": "conflict",
+      "reason": "UNDER ANOTHER CODE / MISLEADING. 'Licensed Marine Engineer' and 'Operating Marine Engineer' are listed under 53-5031.00 (Ship Engineers). In maritime use a marine engineer is a ship's engineering officer, so the bare title is ambiguous between design (17-2121.00) and shipboard work (53-5031.00). Batch 01 marked the role marine-engineer conflict on the same evidence. The sibling part Naval Architect is already a role. Row '17-2121.00 | Marine Engineer' (Source(s) 02,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "atmospheric-and-space-scientists",
+      "record_path": "dataset/records/occupations/atmospheric-and-space-scientists/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING. The occupation is meteorology: its description covers atmospheric phenomena and weather forecasts, and its roles are Meteorologist and Research Meteorologist. 'Atmospheric and Space' is one field qualifier; split off, 'Space Scientist' reads as astronomy, planetary or space-physics work (19-2011.00, 19-2012.00). The row exists (source 04 only) and is unique, but as an alternate title for the whole occupation it would mislead. This is a meaning judgement; a maintainer may override. Row '19-2021.00 | Space Scientist' (Source(s) 04) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "anthropologists-and-archeologists",
+      "record_path": "dataset/records/occupations/anthropologists-and-archeologists/record.json",
+      "verdict": "duplicate",
+      "reason": "DUPLICATE OF A ROLE. 'Archeologist' is the same title, by the archeo/archaeo spelling, as the existing role 'Archaeologist' under this occupation (roles/archaeologist, added in 7427480, before the base commit); the proposer's role check missed the spelling variant. Anthropologist is fine (unique, no role; role-shaped) and can be split out. Row '19-3091.00 | Anthropologist' (Source(s) 04,08); '19-3091.00 | Archeologist' (Source(s) 08,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states. Fine to apply from this line: Anthropologist."
+    },
+    {
+      "record_id": "education-teachers-postsecondary",
+      "record_path": "dataset/records/occupations/education-teachers-postsecondary/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING / VARIANT UNDER OTHER CODES. 'General Education Teacher' is listed under 25-2021.00 and 25-3011.00; with the listed qualifier 'General' dropped it is the same title, and in K-12 'general education' is a classroom type, not a subject. The bare phrase is also the tail of many K-12 and adult titles (Physical, Special, Bilingual, Adult Education Teacher). With 'Postsecondary' dropped it would not lead a reader to teacher-education faculty. Row '25-1081.00 | Education Teacher' (Source(s) 02,04,07) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "middle-school-teachers-except-special-and-career-technical-education",
+      "record_path": "dataset/records/occupations/middle-school-teachers-except-special-and-career-technical-education/record.json",
+      "verdict": "conflict",
+      "reason": "UNDER ANOTHER CODE. 'MS Teacher (Middle School Teacher)' is listed under 25-2057.00 (Special Education Teachers, Middle School). Its parenthetical long form is the same title, so the no-other-code claim fails under the batch's own rule. The meaning would otherwise be natural; a maintainer could accept it knowingly. Row '25-2022.00 | Middle School Teacher' (Source(s) 02,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "teaching-assistants-postsecondary",
+      "record_path": "dataset/records/occupations/teaching-assistants-postsecondary/record.json",
+      "verdict": "conflict",
+      "reason": "UNDER ANOTHER CODE / MISLEADING. 'TA (Teaching Assistant)' is listed under 25-9042.00 and 25-9043.00 in Job Titles.txt and Sample of Reported Titles.txt. 'TA' is also O*NET's short form of Teacher Assistant and Teacher's Assistant there. 'Teaching Assistants' is the head of three other occupation names (25-9042.00, 25-9043.00, 25-9049.00). Without 'Postsecondary' the title mostly means a K-12 classroom aide. Batch 23 held it as multi-code for the same reason. Row '25-9044.00 | Teaching Assistant (TA)' (Source(s) 02,04,07,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "oral-and-maxillofacial-surgeons",
+      "record_path": "dataset/records/occupations/oral-and-maxillofacial-surgeons/record.json",
+      "verdict": "duplicate",
+      "reason": "DUPLICATE OF A ROLE. The role 'Maxillofacial Surgeon' (roles/maxillofacial-surgeon) was added under this occupation in 7bea346, after the base commit. The proposer's own rule (role exists, hold) now applies. Row '29-1022.00 | Maxillofacial Surgeon' (Source(s) 02,04,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "dietitians-and-nutritionists",
+      "record_path": "dataset/records/occupations/dietitians-and-nutritionists/record.json",
+      "verdict": "duplicate",
+      "reason": "DUPLICATE OF A ROLE for Dietitian: the role 'Dietitian' (roles/dietitian) was added in 7bea346, after the base commit. Nutritionist is fine and can be split out: it is unique, and batch 30's applier held the role nutritionist as 'an occupation alias candidate rather than a role'. Animal and Swine Nutritionist under 19-1011.00 and 19-1012.00 are qualified. Row '29-1031.00 | Dietitian' (Source(s) 02,04,08,10); '29-1031.00 | Nutritionist' (Source(s) 02,04,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states. Fine to apply from this line: Nutritionist."
+    },
+    {
+      "record_id": "low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists",
+      "record_path": "dataset/records/occupations/low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING: Mobility Specialist. Splitting 'Orientation and Mobility Specialists' drops the defining word 'Orientation'. The bare title is widely used for HR global-mobility (relocation) work and for hospital patient-mobility or wheelchair seating-and-mobility jobs; O*NET's own list for this code includes 'Global Mobility Specialist', which shows that sense leaking in. The proper title, Certified Orientation and Mobility Specialist (COMS), is already a role here. Low Vision Therapist is fine (unique, no role; role-shaped) and can be split out. Row '29-1122.01 | Low Vision Therapist' (Source(s) 08); '29-1122.01 | Mobility Specialist' (Source(s) 02,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states. Fine to apply from this line: Low Vision Therapist."
+    },
+    {
+      "record_id": "allergists-and-immunologists",
+      "record_path": "dataset/records/occupations/allergists-and-immunologists/record.json",
+      "verdict": "duplicate",
+      "reason": "DUPLICATE OF A ROLE. The role 'Allergist' (roles/allergist) was added under this occupation in 7bea346, after the base commit. Row '29-1229.01 | Allergist' (Source(s) 02,08,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "medical-and-clinical-laboratory-technologists",
+      "record_path": "dataset/records/occupations/medical-and-clinical-laboratory-technologists/record.json",
+      "verdict": "duplicate",
+      "reason": "DUPLICATE OF A ROLE. The role 'Clinical Laboratory Technologist' (roles/clinical-laboratory-technologist) was added under this occupation in 7bea346, after the base commit. Row '29-2011.00 | Clinical Laboratory Technologist' (Source(s) 02,04) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "licensed-practical-and-licensed-vocational-nurses",
+      "record_path": "dataset/records/occupations/licensed-practical-and-licensed-vocational-nurses/record.json",
+      "verdict": "duplicate",
+      "reason": "DUPLICATE OF A ROLE. The role 'Licensed Vocational Nurse (LVN)' (roles/licensed-vocational-nurse) was added under this occupation in 7bea346, after the base commit. Row '29-2061.00 | Licensed Vocational Nurse (LVN)' (Source(s) 02,04,08,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "hairdressers-hairstylists-and-cosmetologists",
+      "record_path": "dataset/records/occupations/hairdressers-hairstylists-and-cosmetologists/record.json",
+      "verdict": "conflict",
+      "reason": "UNDER ANOTHER CODE: Hairstylist. 'Hair Stylist' is listed under 39-5011.00 (Barbers) in Job Titles.txt and Sample of Reported Titles.txt, a spacing variant under another code. Hairdresser is fine (unique; a synonym for the occupation) and can be split out. Row '39-5012.00 | Hairdresser' (Source(s) 02,04); '39-5012.00 | Hairstylist' (Source(s) 02) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states. Fine to apply from this line: Hairdresser."
+    },
+    {
+      "record_id": "farmworkers-and-laborers-crop-nursery-and-greenhouse",
+      "record_path": "dataset/records/occupations/farmworkers-and-laborers-crop-nursery-and-greenhouse/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING / NAME OF ANOTHER OCCUPATION. 'Farmworkers' is the head of 45-2093.00 'Farmworkers, Farm, Ranch, and Aquacultural Animals', and O*NET lists Livestock, Dairy, Poultry, Oyster and Frog Farmworker there (and Machine Farmworker under 45-2091.00). The bare title covers animal as well as crop farmworkers, so as the alias of the crop occupation alone it would mislead. Row '45-2092.00 | Farmworker' (Source(s) 08) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "plumbers-pipefitters-and-steamfitters",
+      "record_path": "dataset/records/occupations/plumbers-pipefitters-and-steamfitters/record.json",
+      "verdict": "conflict",
+      "reason": "UNDER ANOTHER CODE: Pipefitter. 'Pipe Fitter' is listed under 47-2151.00 (Pipelayers), a spacing variant under another code; batch 40 held the role for the same reason. Plumber is fine and can be split out: it is unique, and 'Plumbers' appears elsewhere only in the name of the helpers occupation 47-3015.00. Plumber is role-shaped but the usual name. Row '47-2152.00 | Pipefitter' (Source(s) 02,04,08); '47-2152.00 | Plumber' (Source(s) 02,04,08) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states. Fine to apply from this line: Plumber."
+    },
+    {
+      "record_id": "electronic-equipment-installers-and-repairers-motor-vehicles",
+      "record_path": "dataset/records/occupations/electronic-equipment-installers-and-repairers-motor-vehicles/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING. The occupation is defined by motor vehicles (car audio, alarm and navigation installers). With 'Motor Vehicles' and 'Repairers' dropped, the title reads as a general electronics installer. It fits 49-2093.00 (Electrical and Electronics Installers and Repairers, Transportation Equipment), 49-2097.00 (Audiovisual Equipment Installers and Repairers), 49-2098.00 (Security and Fire Alarm Systems Installers) and 49-2022.00 as well. As an alternate title for the whole occupation it would mislead. Row '49-2096.00 | Electronic Equipment Installer' (Source(s) 02) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "musical-instrument-repairers-and-tuners",
+      "record_path": "dataset/records/occupations/musical-instrument-repairers-and-tuners/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING (generic). A generic one-word title; the batch held other generic one-word titles (Agent, Advisor, Director). Bare 'tuner' mostly names a device or car tuning, and 'Wheel Tuner' is under 49-3023.00. The occupation's own titles qualify it (Piano, Organ, Accordion Tuner), and tuning is only part of an occupation that is mainly repair. Row '49-9063.00 | Tuner' (Source(s) 10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "stone-cutters-and-carvers-manufacturing",
+      "record_path": "dataset/records/occupations/stone-cutters-and-carvers-manufacturing/record.json",
+      "verdict": "conflict",
+      "reason": "UNDER ANOTHER CODE. 'Stonecutter' is listed under 51-9071.00 (Jewelers and Precious Stone and Metal Workers), a spacing variant under another code; 'Gem Stone Cutter' is under 51-9071.06. Batch 40 held the role Stone Cutter for the same reason. Row '51-9195.03 | Stone Cutter' (Source(s) 02) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "glass-blowers-molders-benders-and-finishers",
+      "record_path": "dataset/records/occupations/glass-blowers-molders-benders-and-finishers/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING (generic). A generic one-word title. O*NET lists '<X> Bender' under 13 other codes, e.g. Rebar Bender (47-2171.00), Pipe Bender (51-4031.00), Wire Bender (51-4199.00) and Machine Bender (51-7042.00). Even 'Glass Bender' is listed under 51-9195.00 as well as here. As an alias of the glass occupation alone it would mislead. Row '51-9195.04 | Bender' (Source(s) 02,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "bus-drivers-transit-and-intercity",
+      "record_path": "dataset/records/occupations/bus-drivers-transit-and-intercity/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING / NAME OF ANOTHER OCCUPATION. 'Bus Drivers' is the head of 53-3051.00 'Bus Drivers, School'. O*NET lists School Bus Driver, Substitute Bus Driver, Shuttle Bus Driver and 'CDL Bus Driver (Commercial Driver's License Bus Driver)' under 53-3051.00, and Shuttle Bus Driver also under 53-3053.00. The bare title covers school as well as transit drivers; batch 40 held the role Bus Driver as multi-code. Row '53-3052.00 | Bus Driver' (Source(s) 02,10) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    },
+    {
+      "record_id": "captains-mates-and-pilots-of-water-vessels",
+      "record_path": "dataset/records/occupations/captains-mates-and-pilots-of-water-vessels/record.json",
+      "verdict": "conflict",
+      "reason": "MISLEADING (generic). A generic one-word title and a single rank: a mate is a deck officer below the captain, not a name for the whole occupation (captains, mates and pilots). O*NET also lists Dredge Mate (53-7031.00), Carpenter Mate (47-3012.00), and the navy ratings Gunner's Mate and Torpedoman's Mate (55-3014.00). The batch held other generic one-word titles. Row '53-5021.00 | Mate' (Source(s) 02,08) in Job Titles.txt under the record's own code; aliases is [] and value_status.aliases is not_researched at HEAD 9f6cc3c, as the line states."
+    }
+  ],
+  "held_by_applier": [
+    {
+      "record_id": "orthotists-and-prosthetists",
+      "record_path": "dataset/records/occupations/orthotists-and-prosthetists/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: O*NET lists \"Certified Orthotist (CO)\" and \"Certified Prosthetist (CP)\" under 51-9082.00; role batches 01 and 20 treated status words such as Certified as variants of the same title, so under that rule these bare titles are ambiguous. Held for consistency."
+    },
+    {
+      "record_id": "welders-cutters-solderers-and-brazers",
+      "record_path": "dataset/records/occupations/welders-cutters-solderers-and-brazers/record.json",
+      "verdict": "accepted",
+      "reason": "Reviewer flag: O*NET lists \"Certified Welder\" under 51-4122.00; under the stricter rule used in role batches 01 and 20 (drop status words) the bare title Welder is ambiguous. Held for consistency."
+    }
+  ],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/44-occupation-aliases-compound-parts/held.json"
+}

@@ -1,0 +1,44 @@
+{
+  "org-page-airanaculus-about": {
+    "title": "AiRANACULUS: About Us page",
+    "url": "https://airanaculus.com/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+  },
+  "org-page-axoft-about": {
+    "title": "Axoft: About page",
+    "url": "https://axoft.us/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+  },
+  "org-page-cor-platform-about": {
+    "title": "COR-Platform: About page",
+    "url": "https://www.corp-ldig.com/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+  },
+  "org-page-commonwealth-fusion-systems-about": {
+    "title": "Commonwealth Fusion Systems: Our Mission page",
+    "url": "https://www.cfs.energy/company/our-mission/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Our Mission page second and third paragraphs) only; no other page text."
+  },
+  "org-page-finwave-about": {
+    "title": "Finwave: About Us page",
+    "url": "https://finwavesemi.com/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About Us page second paragraph) only; no other page text."
+  },
+  "org-page-dynocardia-about": {
+    "title": "Dynocardia: About page",
+    "url": "https://www.dynocardia.care/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+  }
+}

@@ -1,0 +1,662 @@
+[
+ {
+  "record_id": "bc-biology",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "bc-chemistry",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "bc-computer-science",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "bc-math",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "bc-physics",
+  "reason": "Held: the description tag is a welcome line."
+ },
+ {
+  "record_id": "bc-psychology-neuroscience",
+  "reason": "Held: the description tag is a welcome line."
+ },
+ {
+  "record_id": "bc-sociology",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "brandeis-biochemistry",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "brandeis-biology",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "brandeis-chemistry",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "brandeis-computer-science",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "brandeis-mathematics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "brandeis-physics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-anatneuro",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-astronomy",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-biochemcellbio",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-bme",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-camed",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-cas",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-cds",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-dental",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-ece",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-eng",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-gms",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-me",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-mse",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-pardee",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-physics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-ppb",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-questrom-is",
+  "reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+ },
+ {
+  "record_id": "bu-questrom-mo",
+  "reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+ },
+ {
+  "record_id": "bu-questrom-mppl",
+  "reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+ },
+ {
+  "record_id": "bu-questrom-otm",
+  "reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+ },
+ {
+  "record_id": "bu-questrom-si",
+  "reason": "Held: the description tag is the Questrom department-page template (faculty are experts; 'Learn more about our … department'), not a description."
+ },
+ {
+  "record_id": "bu-questrom",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-sargent",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-se",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "bu-sph-biostatistics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-sph-chs",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-sph-envhealth",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "bu-sph-epi",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-sph-globalhealth",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "bu-sph",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "bu-vim",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "bu-wheelock",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "dana-farber-cancer-biology",
+  "reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+ },
+ {
+  "record_id": "dana-farber-cancer-immunology-virology",
+  "reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+ },
+ {
+  "record_id": "dana-farber-data-science",
+  "reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+ },
+ {
+  "record_id": "harvard-eps",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "harvard-government",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "harvard-gsd",
+  "reason": "Held: the description tag is a slogan or mission line."
+ },
+ {
+  "record_id": "harvard-gse",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "harvard-hbs-am",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-bgie",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-em",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-finance",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-gm",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-marketing",
+  "reason": "Held: the description tag describes marketing as a field, not the unit, and is cut off."
+ },
+ {
+  "record_id": "harvard-hbs-nom",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-ob",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-strategy",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs-tom",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "harvard-hbs",
+  "reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+ },
+ {
+  "record_id": "harvard-hls",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-bcmp",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-cellbio",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-dbmi",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "harvard-hms-genetics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-ghsm",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-hcp",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-immunology",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "harvard-hms-microbiology",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hms-sysbio",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "harvard-hsph-environmental-health",
+  "reason": "Held: the description tag is a slogan or mission line."
+ },
+ {
+  "record_id": "harvard-hsph-molecular-metabolism",
+  "reason": "Held: the description tag is promotional ('Explore…', 'Discover…', 'Learn about…') rather than a description."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Held: HTTP 403 on fetch (bot check or block); not retried."
+ },
+ {
+  "record_id": "harvard-seas-applied-math",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas-applied-physics",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas-bioengineering",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas-cs",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas-ece",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas-ese",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas-msme",
+  "reason": "Held: the description tag is degree-marketing copy in note form, not a description of the area."
+ },
+ {
+  "record_id": "harvard-seas",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-aeroastro",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-anthropology",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-bcs",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-be",
+  "reason": "Held: HTTP 403 on fetch (bot check or block); not retried."
+ },
+ {
+  "record_id": "mit-biology",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-cee",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-dmse",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-dusp",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-eaps",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "mit-economics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-eecs",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-global-languages",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-history",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-hst",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-linguistics",
+  "reason": "Held: HTTP 403 on fetch (bot check or block); not retried."
+ },
+ {
+  "record_id": "mit-literature",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-math",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "mit-mta",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-physics",
+  "reason": "Held: HTTP 403 on fetch (bot check or block); not retried."
+ },
+ {
+  "record_id": "mit-polisci",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "mit-sap",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-school-of-engineering",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "mit-school-of-science",
+  "reason": "Held: the description tag is a slogan or mission line."
+ },
+ {
+  "record_id": "mit-shass",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "mit-sloan-it",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "mit-sloan-ties",
+  "reason": "Held: the description tag gives only the group's name."
+ },
+ {
+  "record_id": "mit-sloan-wos",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "mit-sts",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "northeastern-biology",
+  "reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+ },
+ {
+  "record_id": "northeastern-chemistry",
+  "reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+ },
+ {
+  "record_id": "northeastern-coe",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "northeastern-cos",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "northeastern-cssh",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "northeastern-dmsb",
+  "reason": "Held: the description tag is a slogan or mission line."
+ },
+ {
+  "record_id": "northeastern-khoury",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "northeastern-mes",
+  "reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+ },
+ {
+  "record_id": "northeastern-pharm-sci",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "northeastern-physics",
+  "reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+ },
+ {
+  "record_id": "northeastern-policyschool",
+  "reason": "Held: the description tag is mainly promotional or recruiting text (rankings, 'world-class', 'Join us', 'Learn more')."
+ },
+ {
+  "record_id": "northeastern-polisci",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "northeastern-psychology",
+  "reason": "Held: the description tag describes a degree programme to prospective students, not the department."
+ },
+ {
+  "record_id": "northeastern-pt",
+  "reason": "Held: the description tag says only that the page gives contact information."
+ },
+ {
+  "record_id": "tufts-anthropology",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-as",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-biology",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-bme",
+  "reason": "Held: the description tag describes the discipline or one degree track, not the department."
+ },
+ {
+  "record_id": "tufts-cbe",
+  "reason": "Held: the description tag describes the discipline or one degree track, not the department."
+ },
+ {
+  "record_id": "tufts-cee",
+  "reason": "Held: the description tag describes the discipline or one degree track, not the department."
+ },
+ {
+  "record_id": "tufts-chemistry",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-commhealth",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-dental",
+  "reason": "Held: the description tag is a welcome line."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "tufts-ece",
+  "reason": "Held: the description tag describes the discipline or one degree track, not the department."
+ },
+ {
+  "record_id": "tufts-economics",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-ecs",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-engineering",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-epcshd",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-gsbs",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-math",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "tufts-me",
+  "reason": "Held: the description tag describes the discipline or one degree track, not the department."
+ },
+ {
+  "record_id": "tufts-medicine",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-neuroscience",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "tufts-phcm",
+  "reason": "Held: the description tag is short (under about 70 characters): the unit's name, a tagline or a fragment."
+ },
+ {
+  "record_id": "tufts-polisci",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-psychology",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-sociology",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-tisch",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "tufts-vet-cp",
+  "reason": "Held: the description tag is generic mission or commitment wording and does not say what the unit teaches or studies."
+ },
+ {
+  "record_id": "tufts-vet",
+  "reason": "Held: every description tag on the page repeats text found on other units' pages (a school or university default)."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-biology",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-chemistry",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-computer-science",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-engineering",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-mathematics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-physics",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ },
+ {
+  "record_id": "umass-boston-school-for-environment",
+  "reason": "Held: no description, og:description or twitter:description tag on the fetched page."
+ }
+]

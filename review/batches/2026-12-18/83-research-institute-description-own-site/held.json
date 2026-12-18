@@ -1,0 +1,270 @@
+[
+  {
+    "record_id": "boston-municipal-research-bureau",
+    "reason": "No description tag: the homepage (https://bmrb.org redirects to https://www.bmrb.org/) has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "northeastern-icbh",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-cbmm",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "harvard-cmsa",
+    "reason": "Skipped as instructed: the site showed a Cloudflare bot check in an earlier batch. Not fetched."
+  },
+  {
+    "record_id": "northeastern-qmsi",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "tufts-cellag",
+    "reason": "Generic tag: name=\"description\" is only the word 'Homepage'."
+  },
+  {
+    "record_id": "mit-edgerton",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-cre",
+    "reason": "Generic tag: the description tags give only a short tagline about real estate development at MIT, which restates the name."
+  },
+  {
+    "record_id": "whitehead",
+    "reason": "No name=\"description\" or og:description tag. The page has only twitter:description, which this batch's method does not use. A candidate if twitter:description is accepted."
+  },
+  {
+    "record_id": "northeastern-chphr",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "bu-crem",
+    "reason": "Not a self-description: the description tags are auto-generated from page text (menu labels and a news paragraph). The only descriptive part is the center's name with its hosts."
+  },
+  {
+    "record_id": "harvard-kempner",
+    "reason": "Bot check: curl got HTTP 403 with a Cloudflare 'Just a moment...' challenge page. Not retried; browser not used."
+  },
+  {
+    "record_id": "mit-isn",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "burning-glass-institute",
+    "reason": "CAPTCHA on page: a Webflow form on the homepage carries a Cloudflare Turnstile site key. Held under the any-CAPTCHA rule. The name=\"description\" and og:description tags are otherwise usable (nonprofit data lab on economic mobility)."
+  },
+  {
+    "record_id": "mit-dcm",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "northeastern-nanosi",
+    "reason": "CAPTCHA on page: the homepage markup includes a reCAPTCHA widget in a Ninja Forms form. Held under the any-CAPTCHA rule. The name=\"description\" and og:description tags are otherwise usable (semiconductor research, learning and innovation)."
+  },
+  {
+    "record_id": "mit-stone-center",
+    "reason": "CAPTCHA on page: a Gravity Forms form on the homepage includes a Cloudflare Turnstile field. Held under the any-CAPTCHA rule. The name=\"description\" and og:description tags are otherwise usable (research on inequality and job quality)."
+  },
+  {
+    "record_id": "mit-cehs",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "harvard-gse-digital-thriving",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description (only the page title describes it)."
+  },
+  {
+    "record_id": "hks-ash",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mass-taxpayers-foundation",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "northeastern-roux",
+    "reason": "CAPTCHA on page: the homepage markup includes a reCAPTCHA v2 widget in a WPForms form. Held under the any-CAPTCHA rule. The name=\"description\" and og:description tags are otherwise usable (graduate education, research and entrepreneurship in Maine)."
+  },
+  {
+    "record_id": "harvard-hls-petrie-flom",
+    "reason": "Not a self-description: the description tags are auto-generated from event and scholarship listings on the homepage."
+  },
+  {
+    "record_id": "mgh-cgm",
+    "reason": "Not a self-description: the description tags are page text about a disease-research paradigm, not about the center."
+  },
+  {
+    "record_id": "northeastern-kostas",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "northeastern-chew",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "tufts-fletcher",
+    "reason": "No description tag, and the site is the Fletcher School's own homepage, not a page for its research centers as a group."
+  },
+  {
+    "record_id": "massinc",
+    "reason": "Not a self-description: the description tags are feed text from affiliated publications."
+  },
+  {
+    "record_id": "lincoln-institute",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-ccse",
+    "reason": "Generic tag: name=\"description\" and og:description give only the center's name."
+  },
+  {
+    "record_id": "harvard-gsd-cgbc",
+    "reason": "Not a self-description: there is no name=\"description\", and og:description is press and event listing text."
+  },
+  {
+    "record_id": "harvard-jchs",
+    "reason": "Skipped as instructed: the site showed a Cloudflare bot check in an earlier batch. Not fetched."
+  },
+  {
+    "record_id": "mit-cctr",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-cis",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description (only the page title describes it)."
+  },
+  {
+    "record_id": "northeastern-ifm",
+    "reason": "Generic tag: there is no name=\"description\", and og:description is only the words 'at Northeastern'."
+  },
+  {
+    "record_id": "harvard-hls-clp",
+    "reason": "Parent's text: name=\"description\" and og:description are only 'Harvard Law School'."
+  },
+  {
+    "record_id": "mit-cci",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-ssrc",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mgh-wellman",
+    "reason": "Generic tag: name=\"description\" gives only the center's name."
+  },
+  {
+    "record_id": "mit-orc",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-lcau",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "tufts-cspa",
+    "reason": "Generic tag: name=\"description\" is only the word 'Homepage'."
+  },
+  {
+    "record_id": "tufts-epsilon",
+    "reason": "Generic tag: name=\"description\" is only the word 'Homepage'."
+  },
+  {
+    "record_id": "mgh-research-institute",
+    "reason": "Not this institute's text: the site is a Mass General Brigham research and education page, and its description tags are a news headline."
+  },
+  {
+    "record_id": "mit-cs3",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "broad",
+    "reason": "Blocked: curl got HTTP 403 'Access Denied' (372-byte page). Not retried; browser not used."
+  },
+  {
+    "record_id": "forsyth",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-ceepr",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "harvard-hms-primarycare",
+    "reason": "Not this institute's page and a bot-check stub: https://primarycare.hms.harvard.edu/ redirects to an HMS MD-program curriculum page, which returned only an Incapsula script stub with no content."
+  },
+  {
+    "record_id": "harvard-hms-bioethics",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description (it also loads an Incapsula script)."
+  },
+  {
+    "record_id": "northeastern-cyber",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "harvard-salata",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mgh-csb",
+    "reason": "Generic tag: name=\"description\" gives only the center's name."
+  },
+  {
+    "record_id": "mit-scsb",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "wyss",
+    "reason": "Slogan only: the description tags carry a promotional line with no statement of what the institute is or studies."
+  },
+  {
+    "record_id": "nber",
+    "reason": "Blocked: curl got HTTP 403 Forbidden (425-byte page). Not retried; browser not used."
+  },
+  {
+    "record_id": "tufts-hnrca",
+    "reason": "Generic tag: name=\"description\" is only the word 'Homepage'."
+  },
+  {
+    "record_id": "harvard-hls-olin",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "umass-boston-ai-institute",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "ragon",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-imes",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "mit-cisr",
+    "reason": "Not usable: https://cisr.mit.edu/ redirects to an MIT Sloan about page whose description tags read only 'Fill' (a placeholder)."
+  },
+  {
+    "record_id": "tufts-icdo",
+    "reason": "Generic tag: name=\"description\" is only the word 'Homepage'."
+  },
+  {
+    "record_id": "harvard-hls-iglp",
+    "reason": "Not usable: there is no name=\"description\", and og:description is only a '[...] Read More...' fragment."
+  },
+  {
+    "record_id": "tufts-wpf",
+    "reason": "CAPTCHA on page: a Gravity Forms form on the homepage includes a Cloudflare Turnstile field. Held under the any-CAPTCHA rule. The name=\"description\" and og:description tags are otherwise usable (a center at Tufts's Fletcher School researching nonviolent futures)."
+  },
+  {
+    "record_id": "boston-global-forum",
+    "reason": "No description tag: the homepage has neither name=\"description\" nor og:description."
+  },
+  {
+    "record_id": "pioneer-institute",
+    "reason": "Not a self-description: there is no name=\"description\", and og:description promotes a publication."
+  }
+]

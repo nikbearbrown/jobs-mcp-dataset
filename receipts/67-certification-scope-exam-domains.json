@@ -1,0 +1,53 @@
+{
+  "receipt": "67-certification-scope-exam-domains",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "292e1eea77549392cad687ae1e11197a1457e403",
+  "batch": "review/batches/2026-12-18/67-certification-scope-exam-domains",
+  "family": "certification",
+  "field": "facts.scope",
+  "sources": {
+    "aws-cloud-exam": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+      "reuse": "Exam code and the verbatim top-level content-domain names; otherwise paraphrased factual summary only; no other original page text or media."
+    },
+    "ms-az-305-study-guide": {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
+      "reuse": "Exam domain or skill-area names only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 172702ee423e40ae…; page \"Last updated on 2026-10-30\")",
+    "Live page fetched 2026-12-18 (HTTP 200; html sha256 1744ce41cf09d4cf…); AWS Certified Cloud Practitioner (CLF-C02) exam guide"
+  ],
+  "review": "Independent reviewer refetched both issuer pages (html hashes match), confirmed every domain name verbatim and in order, the exam codes against facts.exam_code, that both pages are current (AWS guide v1.3, 2026-10-29; Microsoft 'Skills measured as of April 17, 2026', updated 2026-10-30), and that both fields were empty. AWS: the registered source aws-cloud-exam was the directory URL, which redirects to the .html guide; its url now points at the .html page and its reuse line covers the verbatim domain names. Microsoft study guide registered as a new source. CAPM held: PMI hosts its outline only in a third-party flipbook viewer. as_of: check date for AWS, outline date for Microsoft.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "aws-certified-cloud-practitioner",
+      "record_path": "dataset/records/certifications/aws-certified-cloud-practitioner/record.json",
+      "fields": [
+        "facts.scope"
+      ],
+      "locator": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html — exam guide Introduction: \"The exam has the following content domains and weightings:\" Content Domain 1: Cloud Concepts (24% of scored content); Content Domain 2: Security and Compliance (30%); Content Domain 3: Cloud Technology and Services (34%); Content Domain 4: Billing, Pricing, and Support (12%)"
+    },
+    {
+      "record_id": "microsoft-certified-azure-solutions-architect-expert",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-solutions-architect-expert/record.json",
+      "fields": [
+        "facts.scope"
+      ],
+      "locator": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305 — study guide for Exam AZ-305, \"Skills measured as of April 17, 2026\", \"Skills at a glance\": Design identity, governance, and monitoring solutions (25–30%); Design data storage solutions (20–25%); Design business continuity solutions (15–20%); Design infrastructure solutions (30–35%)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "aws-certified-cloud-practitioner": "exam guide Introduction: \"The exam has the following content domains and weightings:\" Content Domain 1: Cloud Concepts (24% of scored content); Content Domain 2: Security and Compliance (30%); Content Domain 3: Cloud Technology and Services (34%); Content Domain 4: Billing, Pricing, and Support (12%); exam guide version 1.3 (2026-10-29, per its Revisions page)"
+  },
+  "held_before_review": "review/batches/2026-12-18/67-certification-scope-exam-domains/held.json"
+}

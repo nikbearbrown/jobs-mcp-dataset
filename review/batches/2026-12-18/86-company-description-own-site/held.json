@@ -1,0 +1,410 @@
+[
+  {
+    "record_id": "ascend-robotics",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "algorized",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "scalable-robotics",
+    "reason": "Not a self-description: the only tag (og:description) is about the company's patents."
+  },
+  {
+    "record_id": "active-surfaces",
+    "reason": "No usable description tag: the homepage's description tags are missing or empty."
+  },
+  {
+    "record_id": "craniosense",
+    "reason": "No usable description tag: the homepage's description tags are missing or empty."
+  },
+  {
+    "record_id": "dynocardia",
+    "reason": "No usable description tag: the homepage's description tags are missing or empty."
+  },
+  {
+    "record_id": "air-robotics",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "pison-technology",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "finwave",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "osmoses",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "sanaheal",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "mantel",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "spacerake",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "rstream",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "bloomer-tech",
+    "reason": "No usable description tag: the homepage's description tags are missing or empty."
+  },
+  {
+    "record_id": "thinking-robots",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "hypervend",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "ori",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "brecourt-solutions",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "revolute-robotics",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "addis-energy",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "window-therapeutics",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "cleo",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "rise-robotics",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "phagepro",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "bridge-appliances",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "sangtera",
+    "reason": "Blocked: curl got HTTP 403. Not retried; browser not used."
+  },
+  {
+    "record_id": "synthium",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "magnendo",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "adden-energy",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "form-energy",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "sora-fuel",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "droplet-biosciences",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "foray-bioscience",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "axoft",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "electrified-thermal-solutions",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "kano",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "logicboots",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "cor-platform",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "dawn-industries",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "zulusolar",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "predicta",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "contactile",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "matrisome-bio",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "tatum-robotics",
+    "reason": "Generic tag: og:description is only the company's name."
+  },
+  {
+    "record_id": "maglev-aero",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "riibotics",
+    "reason": "Generic tag: name=\"description\" is only the name and a short tagline."
+  },
+  {
+    "record_id": "highland-instruments",
+    "reason": "No usable description tag: the homepage's description tags are missing or empty."
+  },
+  {
+    "record_id": "boost-robotics",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "onyx",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "greensight",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "rhoman-aerospace",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "nexterity",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "prosperous-robotics",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "cambridge-terahertz",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "gaia-ai",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "robigo",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "activ-surgical",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "realtime-robotics",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "sereact",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "tennibot",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "cellino",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "cerulion",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "inndura-therapeutics",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "cobionix",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "mente",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "dusty-robotics",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "vectorwave",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "innotech-precision-medicine",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "hyperlight",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "quantivly",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "revimo",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "gelsight",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "via-separations",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "robot-on-rails",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "untill",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "whelix",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "copernic-catalysts",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "palmr",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "cellarray",
+    "reason": "No usable description tag: the homepage's description tags are missing or empty."
+  },
+  {
+    "record_id": "nabla-bio",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "kytopen",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "isee",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "kinetic-blocks",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "commonwealth-fusion-systems",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "macrocycle",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "airanaculus",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "anthology",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "nanopath",
+    "reason": "Slogan or marketing only: the tag makes claims or a tagline without a plain statement of what the company makes or does."
+  },
+  {
+    "record_id": "peke-labs",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "aeroshield",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "amazon-web-services",
+    "reason": "Not fetched: amazon.com is excluded tonight."
+  },
+  {
+    "record_id": "dephy",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "black-i-robotics",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "aura-intelligent-systems",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "volta-labs",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "idx20",
+    "reason": "Bot check: curl got HTTP 202 with a SiteGround CAPTCHA redirect page (sgcaptcha). Not retried; browser not used."
+  },
+  {
+    "record_id": "g5-labs",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "woho",
+    "reason": "No description tag: the homepage has no name=\"description\", og:description or twitter:description."
+  },
+  {
+    "record_id": "ubiros",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "humanoid",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  },
+  {
+    "record_id": "foundation-alloy",
+    "reason": "Not attempted in the time box; the page has a description tag that was not reviewed for a proposal."
+  }
+]

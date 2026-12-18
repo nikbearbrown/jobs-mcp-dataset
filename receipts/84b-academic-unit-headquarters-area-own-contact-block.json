@@ -1,0 +1,430 @@
+{
+  "receipt": "84b-academic-unit-headquarters-area-own-contact-block",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "9e29b5281af289ffe7962e215abdecf87d466752",
+  "batch": "review/batches/2026-12-18/84b-academic-unit-headquarters-area-own-contact-block",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "org-page-bu-questrom-home": {
+      "url": "https://www.bu.edu/questrom/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-sargent-home": {
+      "url": "https://www.bu.edu/sargent/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-bu-vim-home": {
+      "url": "https://www.bumc.bu.edu/virol-immunol-microbio/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-eps-home": {
+      "url": "https://eps.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hls-home": {
+      "url": "https://hls.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-ghsm-home": {
+      "url": "https://ghsm.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-hcp-home": {
+      "url": "https://hcp.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hms-neurobiology-home": {
+      "url": "https://neuro.hms.harvard.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-biostatistics-home": {
+      "url": "https://hsph.harvard.edu/department/biostatistics/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-environmental-health-home": {
+      "url": "https://hsph.harvard.edu/department/environmental-health/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-epidemiology-home": {
+      "url": "https://hsph.harvard.edu/department/epidemiology/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-ghp-home": {
+      "url": "https://hsph.harvard.edu/department/global-health-population/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-hpm-home": {
+      "url": "https://hsph.harvard.edu/department/health-policy-management/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-nutrition-home": {
+      "url": "https://hsph.harvard.edu/department/nutrition/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-hsph-sbs-home": {
+      "url": "https://hsph.harvard.edu/department/social-behavioral-sciences/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-biology-home": {
+      "url": "https://biology.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-economics-home": {
+      "url": "https://economics.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-history-home": {
+      "url": "https://history.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-math-home": {
+      "url": "https://math.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-school-of-engineering-home": {
+      "url": "https://engineering.mit.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-biology-home": {
+      "url": "https://cos.northeastern.edu/biology/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-chemistry-home": {
+      "url": "https://cos.northeastern.edu/chemistry-chemical-biology/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-cssh-home": {
+      "url": "https://cssh.northeastern.edu/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-economics-home": {
+      "url": "https://cssh.northeastern.edu/economics/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-physics-home": {
+      "url": "https://cos.northeastern.edu/physics/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-policyschool-home": {
+      "url": "https://cssh.northeastern.edu/policyschool/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-polisci-home": {
+      "url": "https://cssh.northeastern.edu/polisci/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-psychology-home": {
+      "url": "https://cos.northeastern.edu/psychology/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-sccj-home": {
+      "url": "https://cssh.northeastern.edu/sccj/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-socant-home": {
+      "url": "https://cssh.northeastern.edu/socant/",
+      "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-18T05:14:07-0500 (HTTP 200); html sha256 prefix 04b356b93a89",
+    "Live page fetched 2026-12-18T05:14:08-0500 (HTTP 200); html sha256 prefix d252a5c9661f",
+    "Live page fetched 2026-12-18T05:14:20-0500 (HTTP 200); html sha256 prefix 41b41d357ea0",
+    "Live page fetched 2026-12-18T05:14:29-0500 (HTTP 200); html sha256 prefix 8e5bbac1656c",
+    "Live page fetched 2026-12-18T05:14:45-0500 (HTTP 200); html sha256 prefix a80c93e91870",
+    "Live page fetched 2026-12-18T05:14:49-0500 (HTTP 200); html sha256 prefix 4d56cc00a4b9",
+    "Live page fetched 2026-12-18T05:14:50-0500 (HTTP 200); html sha256 prefix 38ed1ab94056",
+    "Live page fetched 2026-12-18T05:14:52-0500 (HTTP 200); html sha256 prefix 5a7710a9ee41",
+    "Live page fetched 2026-12-18T05:14:54-0500 (HTTP 200); html sha256 prefix 18ec79c261cb",
+    "Live page fetched 2026-12-18T05:14:55-0500 (HTTP 200); html sha256 prefix 28cc8d913a84",
+    "Live page fetched 2026-12-18T05:14:55-0500 (HTTP 200); html sha256 prefix 5186d52a18f4",
+    "Live page fetched 2026-12-18T05:14:56-0500 (HTTP 200); html sha256 prefix 41fa9992324d",
+    "Live page fetched 2026-12-18T05:14:57-0500 (HTTP 200); html sha256 prefix bb832f815df3",
+    "Live page fetched 2026-12-18T05:14:59-0500 (HTTP 200); html sha256 prefix ad13ea8c2029",
+    "Live page fetched 2026-12-18T05:15:00-0500 (HTTP 200); html sha256 prefix 3a9a55e7cba1",
+    "Live page fetched 2026-12-18T05:15:12-0500 (HTTP 200); html sha256 prefix 09d201958f84",
+    "Live page fetched 2026-12-18T05:15:18-0500 (HTTP 200); html sha256 prefix 024a1a29fc4e",
+    "Live page fetched 2026-12-18T05:15:21-0500 (HTTP 200); html sha256 prefix e3e12cd1deab",
+    "Live page fetched 2026-12-18T05:15:24-0500 (HTTP 200); html sha256 prefix f80508b3c3fa",
+    "Live page fetched 2026-12-18T05:15:29-0500 (HTTP 200); html sha256 prefix 3571cba1a610",
+    "Live page fetched 2026-12-18T05:15:37-0500 (HTTP 200); html sha256 prefix 08f05f9bdf62",
+    "Live page fetched 2026-12-18T05:15:38-0500 (HTTP 200); html sha256 prefix 84708d042d70",
+    "Live page fetched 2026-12-18T05:15:42-0500 (HTTP 200); html sha256 prefix 089256bf5acb",
+    "Live page fetched 2026-12-18T05:15:43-0500 (HTTP 200); html sha256 prefix b2558ffe8d47",
+    "Live page fetched 2026-12-18T05:15:49-0500 (HTTP 200); html sha256 prefix 649c287b836b",
+    "Live page fetched 2026-12-18T05:15:49-0500 (HTTP 200); html sha256 prefix cb201ac36cd5",
+    "Live page fetched 2026-12-18T05:15:50-0500 (HTTP 200); html sha256 prefix 3bee64048de3",
+    "Live page fetched 2026-12-18T05:15:51-0500 (HTTP 200); html sha256 prefix 733cb2f5954e",
+    "Live page fetched 2026-12-18T05:15:55-0500 (HTTP 200); html sha256 prefix 09ea20b03211",
+    "Live page fetched 2026-12-18T05:15:55-0500 (HTTP 200); html sha256 prefix 20160d060322"
+  ],
+  "review": "Headquarters city for academic units whose own page carries a contact or location block that does not name the unit but is the unit's own (its own building, room or address, distinct from the parent school's and from sibling units'), the rule the batch 84 reviewer accepted for four units. Batch 58 and 84 conventions apply. The same independent reviewer refetched all 30 (HTTP 200, no bot check) and accepted all 30, with 14 locator overrides so that locators quote only the city line. Held: harvard-gsd (only a building-hours block).",
+  "counts": {
+    "proposed": 30,
+    "accepted_and_applied": 30,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bu-questrom",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the school's own site, giving the school's building: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-sargent",
+      "record_path": "dataset/records/organizations/academic-units/bu-sargent/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the college's own site: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "bu-vim",
+      "record_path": "dataset/records/organizations/academic-units/bu-vim/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, one-line contact entry near the foot of the department's own page: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-eps",
+      "record_path": "dataset/records/organizations/academic-units/harvard-eps/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address line on the department's own site: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "harvard-hls",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hls/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address line on the school's own site: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "harvard-hms-ghsm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-ghsm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block on the department's own subdomain: city line \"Boston, Massachusetts\""
+    },
+    {
+      "record_id": "harvard-hms-hcp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-hcp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block on the department's own subdomain: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hms-neurobiology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-neurobiology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, address block on the department's own subdomain, with building and room: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-biostatistics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-biostatistics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-environmental-health",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-environmental-health/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-epidemiology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-epidemiology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-ghp",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-ghp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-hpm",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-hpm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-nutrition",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-nutrition/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "harvard-hsph-sbs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-sbs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, location block in the department's own header panel: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "mit-biology",
+      "record_path": "dataset/records/organizations/academic-units/mit-biology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the department's own site: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-economics",
+      "record_path": "dataset/records/organizations/academic-units/mit-economics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Economics: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-history",
+      "record_path": "dataset/records/organizations/academic-units/mit-history/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the unit's own site: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-math",
+      "record_path": "dataset/records/organizations/academic-units/mit-math/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block naming the Department of Mathematics headquarters office: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "mit-school-of-engineering",
+      "record_path": "dataset/records/organizations/academic-units/mit-school-of-engineering/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body and site footer, contact block on the school's own site: city line \"Cambridge, MA\""
+    },
+    {
+      "record_id": "northeastern-biology",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-biology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block on the department's own page: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-chemistry/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block on the department's own page: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-cssh",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-cssh/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the college's own site: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-economics",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-economics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the unit's own path of the college site: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-physics",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-physics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block on the department's own page: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-policyschool",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-policyschool/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the unit's own path of the college site: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-polisci",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-polisci/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the unit's own path of the college site: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-psychology",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-psychology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, contact block on the department's own page: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-sccj",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-sccj/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the unit's own path of the college site: city line \"Boston, MA\""
+    },
+    {
+      "record_id": "northeastern-socant",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-socant/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "site footer, contact block on the unit's own path of the college site: city line \"Boston, MA\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-hsph-biostatistics": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "harvard-hsph-environmental-health": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "harvard-hsph-epidemiology": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "harvard-hsph-ghp": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "harvard-hsph-hpm": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "harvard-hsph-nutrition": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "harvard-hsph-sbs": "page body, location block in the department's own header panel: city line \"Boston, MA\"",
+    "mit-biology": "site footer, contact block on the department's own site: city line \"Cambridge, MA\"",
+    "mit-history": "site footer, contact block on the unit's own site: city line \"Cambridge, MA\"",
+    "northeastern-biology": "page body, contact block on the department's own page: city line \"Boston, MA\"",
+    "northeastern-chemistry": "page body, contact block on the department's own page: city line \"Boston, MA\"",
+    "northeastern-cssh": "site footer, contact block on the college's own site: city line \"Boston, MA\"",
+    "northeastern-physics": "page body, contact block on the department's own page: city line \"Boston, MA\"",
+    "northeastern-psychology": "page body, contact block on the department's own page: city line \"Boston, MA\""
+  },
+  "held_before_review": "review/batches/2026-12-18/84b-academic-unit-headquarters-area-own-contact-block/held.json"
+}

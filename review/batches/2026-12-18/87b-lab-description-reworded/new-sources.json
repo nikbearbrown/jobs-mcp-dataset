@@ -1,0 +1,16 @@
+{
+ "org-home-mass-general-brigham-allegretti-lab": {
+  "title": "Allegretti Lab: lab website homepage",
+  "url": "https://www.allegrettilab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+ },
+ "org-home-northeastern-university-civic-a-i-lab": {
+  "title": "Civic A.I. Lab: lab website homepage",
+  "url": "https://civicai.khoury.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (page og:description tag) only; no other page text."
+ }
+}

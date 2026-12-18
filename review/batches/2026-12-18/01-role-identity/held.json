@@ -1,0 +1,1802 @@
+[
+ {
+  "code": "15-1211.00",
+  "title": "Business Systems Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-analysts",
+  "slug": "business-systems-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1111.00, 13-2061.00, 15-1211.00, 15-2051.01"
+ },
+ {
+  "code": "15-1211.00",
+  "title": "Computer Systems Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-analysts",
+  "slug": "computer-systems-analyst",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-1211.00",
+  "title": "Programmer Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-analysts",
+  "slug": "programmer-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1251.00"
+ },
+ {
+  "code": "15-1211.00",
+  "title": "Systems Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-analysts",
+  "slug": "systems-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1212.00, 15-1253.00, 15-2031.00, 17-3027.00"
+ },
+ {
+  "code": "15-1212.00",
+  "title": "Information Technology Security Analyst (IT Security Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "information-security-analysts",
+  "slug": "information-technology-security-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1212.00"
+ },
+ {
+  "code": "15-1212.00",
+  "title": "Network Security Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "information-security-analysts",
+  "slug": "network-security-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1212.00, 15-1241.00"
+ },
+ {
+  "code": "15-1221.00",
+  "title": "Computer Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "computer-and-information-research-scientists",
+  "slug": "computer-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-1232.00"
+ },
+ {
+  "code": "15-1221.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "computer-and-information-research-scientists",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "15-1231.00",
+  "title": "Network Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "computer-network-support-specialists",
+  "slug": "network-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1231.00, 15-1241.00, 15-1244.00"
+ },
+ {
+  "code": "15-1231.00",
+  "title": "Network Technician",
+  "my_next_move": "Y",
+  "occupation_id": "computer-network-support-specialists",
+  "slug": "network-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1231.00, 15-1244.00, 49-2022.00"
+ },
+ {
+  "code": "15-1231.00",
+  "title": "Systems Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "computer-network-support-specialists",
+  "slug": "systems-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1231.00, 15-1244.00"
+ },
+ {
+  "code": "15-1232.00",
+  "title": "Computer Support Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "computer-user-support-specialists",
+  "slug": "computer-support-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1232.00, 15-1244.00"
+ },
+ {
+  "code": "15-1232.00",
+  "title": "IS Tech (Information Systems Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "computer-user-support-specialists",
+  "slug": "is-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1232.00, 15-1299.00"
+ },
+ {
+  "code": "15-1241.00",
+  "title": "Network Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "computer-network-architects",
+  "slug": "network-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1231.00, 15-1241.00, 15-1244.00, 15-1299.08"
+ },
+ {
+  "code": "15-1241.00",
+  "title": "Solutions Architect",
+  "my_next_move": "Y",
+  "occupation_id": "computer-network-architects",
+  "slug": "solutions-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.00, 15-1243.00, 15-1252.00, 15-1253.00, 15-1299.08"
+ },
+ {
+  "code": "15-1241.00",
+  "title": "Systems Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-network-architects",
+  "slug": "systems-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.00, 15-1244.00, 15-1252.00, 15-1299.05, 15-1299.08, 17-2072.01, 17-2112.00, 17-2112.02, 17-2141.00, 17-2199.05, 17-2199.06"
+ },
+ {
+  "code": "15-1241.01",
+  "title": "Communications Systems Technician (Communications Systems Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "telecommunications-engineering-specialists",
+  "slug": "communications-systems-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.01, 49-2021.00"
+ },
+ {
+  "code": "15-1241.01",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "telecommunications-engineering-specialists",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "15-1241.01",
+  "title": "Telecommunications Engineer (Telecom Engineer)",
+  "my_next_move": "Y",
+  "occupation_id": "telecommunications-engineering-specialists",
+  "slug": "telecommunications-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.01, 17-2072.00"
+ },
+ {
+  "code": "15-1242.00",
+  "title": "Database Administrator (DBA)",
+  "my_next_move": "Y",
+  "occupation_id": "database-administrators",
+  "slug": "database-administrator",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-1242.00",
+  "title": "Database Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "database-administrators",
+  "slug": "database-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1242.00, 15-1243.00, 15-2041.00"
+ },
+ {
+  "code": "15-1242.00",
+  "title": "Systems Administrator (Systems Admin)",
+  "my_next_move": "Y",
+  "occupation_id": "database-administrators",
+  "slug": "systems-administrator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1242.00, 15-1244.00"
+ },
+ {
+  "code": "15-1243.00",
+  "title": "Database Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "database-architects",
+  "slug": "database-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1242.00, 15-1243.00, 15-2041.00"
+ },
+ {
+  "code": "15-1243.00",
+  "title": "Database Developer",
+  "my_next_move": "Y",
+  "occupation_id": "database-architects",
+  "slug": "database-developer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1242.00, 15-1243.00"
+ },
+ {
+  "code": "15-1243.00",
+  "title": "Database Programmer",
+  "my_next_move": "Y",
+  "occupation_id": "database-architects",
+  "slug": "database-programmer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1242.00, 15-1243.00, 15-1251.00"
+ },
+ {
+  "code": "15-1243.00",
+  "title": "Information Architect",
+  "my_next_move": "Y",
+  "occupation_id": "database-architects",
+  "slug": "information-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1243.00, 15-1252.00, 15-1299.08"
+ },
+ {
+  "code": "15-1244.00",
+  "title": "Network Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "network-and-computer-systems-administrators",
+  "slug": "network-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.01, 15-1244.00, 15-1299.05, 15-1299.08"
+ },
+ {
+  "code": "15-1244.00",
+  "title": "Systems Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "network-and-computer-systems-administrators",
+  "slug": "systems-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.00, 15-1244.00, 15-1252.00, 15-1299.05, 15-1299.08, 17-2072.01, 17-2112.00, 17-2112.02, 17-2141.00, 17-2199.05, 17-2199.06"
+ },
+ {
+  "code": "15-1251.00",
+  "title": "Computer Programmer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-programmers",
+  "slug": "computer-programmer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-1251.00",
+  "title": "Programmer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-programmers",
+  "slug": "programmer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1251.00, 51-9162.00"
+ },
+ {
+  "code": "15-1251.00",
+  "title": "Programmer Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "computer-programmers",
+  "slug": "programmer-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1251.00"
+ },
+ {
+  "code": "15-1252.00",
+  "title": "Developer",
+  "my_next_move": "Y",
+  "occupation_id": "software-developers",
+  "slug": "developer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1243.00, 15-1252.00, 51-9151.00"
+ },
+ {
+  "code": "15-1252.00",
+  "title": "Software Developer",
+  "my_next_move": "Y",
+  "occupation_id": "software-developers",
+  "slug": "software-developer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-1253.00",
+  "title": "Quality Assurance Analyst (QA Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "software-quality-assurance-analysts-and-testers",
+  "slug": "quality-assurance-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1253.00, 19-4013.00, 19-4099.01, 51-9061.00"
+ },
+ {
+  "code": "15-1253.00",
+  "title": "Software Quality Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "software-quality-assurance-analysts-and-testers",
+  "slug": "software-quality-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1252.00, 15-1253.00"
+ },
+ {
+  "code": "15-1254.00",
+  "title": "Web Architect",
+  "my_next_move": "Y",
+  "occupation_id": "web-developers",
+  "slug": "web-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00, 15-1299.08"
+ },
+ {
+  "code": "15-1254.00",
+  "title": "Web Design Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "web-developers",
+  "slug": "web-design-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00"
+ },
+ {
+  "code": "15-1254.00",
+  "title": "Web Developer",
+  "my_next_move": "Y",
+  "occupation_id": "web-developers",
+  "slug": "web-developer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-1254.00",
+  "title": "Webmaster",
+  "my_next_move": "Y",
+  "occupation_id": "web-developers",
+  "slug": "webmaster",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00, 15-1299.01"
+ },
+ {
+  "code": "15-1255.00",
+  "title": "Web Architect",
+  "my_next_move": "Y",
+  "occupation_id": "web-and-digital-interface-designers",
+  "slug": "web-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00, 15-1299.08"
+ },
+ {
+  "code": "15-1255.00",
+  "title": "Web Design Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "web-and-digital-interface-designers",
+  "slug": "web-design-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00"
+ },
+ {
+  "code": "15-1255.00",
+  "title": "Webmaster",
+  "my_next_move": "Y",
+  "occupation_id": "web-and-digital-interface-designers",
+  "slug": "webmaster",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00, 15-1299.01"
+ },
+ {
+  "code": "15-1255.01",
+  "title": "Design Director",
+  "my_next_move": "Y",
+  "occupation_id": "video-game-designers",
+  "slug": "design-director",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 27-1011.00"
+ },
+ {
+  "code": "15-1255.01",
+  "title": "Designer",
+  "my_next_move": "Y",
+  "occupation_id": "video-game-designers",
+  "slug": "designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 17-3012.00, 27-1019.00, 27-1021.00, 27-1022.00, 27-1024.00, 27-1025.00, 27-1027.00, 27-1029.00, 51-6092.00, 51-6099.00"
+ },
+ {
+  "code": "15-1255.01",
+  "title": "Game Designer",
+  "my_next_move": "Y",
+  "occupation_id": "video-game-designers",
+  "slug": "game-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1255.01, 27-1021.00, 27-1029.00"
+ },
+ {
+  "code": "15-1299.01",
+  "title": "Webmaster",
+  "my_next_move": "Y",
+  "occupation_id": "web-administrators",
+  "slug": "webmaster",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1254.00, 15-1255.00, 15-1299.01"
+ },
+ {
+  "code": "15-1299.02",
+  "title": "GIS Coordinator (Geographic Information Systems Coordinator)",
+  "my_next_move": "Y",
+  "occupation_id": "geographic-information-systems-technologists-and-technicians",
+  "slug": "gis-coordinator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1299.02, 19-3092.00"
+ },
+ {
+  "code": "15-1299.03",
+  "title": "Records Manager",
+  "my_next_move": "Y",
+  "occupation_id": "document-management-specialists",
+  "slug": "records-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.01, 15-1299.03, 25-4011.00"
+ },
+ {
+  "code": "15-1299.04",
+  "title": "Threat Hunter",
+  "my_next_move": "Y",
+  "occupation_id": "penetration-testers",
+  "slug": "threat-hunter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1212.00, 15-1299.04"
+ },
+ {
+  "code": "15-1299.04",
+  "title": "Vulnerability Assessor",
+  "my_next_move": "Y",
+  "occupation_id": "penetration-testers",
+  "slug": "vulnerability-assessor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1299.04"
+ },
+ {
+  "code": "15-1299.05",
+  "title": "Security Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "information-security-engineers",
+  "slug": "security-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1199.07, 15-1299.04, 15-1299.05, 17-2111.00, 49-2098.00"
+ },
+ {
+  "code": "15-1299.06",
+  "title": "Digital Forensics Examiner",
+  "my_next_move": "Y",
+  "occupation_id": "digital-forensics-analysts",
+  "slug": "digital-forensics-examiner",
+  "reason": "spelling variant of another title in this batch: Digital Forensic Examiner"
+ },
+ {
+  "code": "15-1299.08",
+  "title": "Infrastructure Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-engineers-architects",
+  "slug": "infrastructure-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.01, 15-1252.00, 15-1299.08"
+ },
+ {
+  "code": "15-1299.08",
+  "title": "IT Architect (Information Technology Architect)",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-engineers-architects",
+  "slug": "it-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1299.05, 15-1299.08"
+ },
+ {
+  "code": "15-1299.08",
+  "title": "Solutions Architect",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-engineers-architects",
+  "slug": "solutions-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.00, 15-1243.00, 15-1252.00, 15-1253.00, 15-1299.08"
+ },
+ {
+  "code": "15-1299.08",
+  "title": "Systems Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-systems-engineers-architects",
+  "slug": "systems-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.00, 15-1244.00, 15-1252.00, 15-1299.05, 15-1299.08, 17-2072.01, 17-2112.00, 17-2112.02, 17-2141.00, 17-2199.05, 17-2199.06"
+ },
+ {
+  "code": "15-1299.09",
+  "title": "IT Manager (Information Technology Manager)",
+  "my_next_move": "Y",
+  "occupation_id": "information-technology-project-managers",
+  "slug": "it-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-3021.00, 15-1299.09"
+ },
+ {
+  "code": "15-2011.00",
+  "title": "Actuarial Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "actuaries",
+  "slug": "actuarial-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2011.00, 43-9111.00"
+ },
+ {
+  "code": "15-2011.00",
+  "title": "Actuary",
+  "my_next_move": "Y",
+  "occupation_id": "actuaries",
+  "slug": "actuary",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2021.00",
+  "title": "Computational Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "mathematicians",
+  "slug": "computational-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 19-1029.04"
+ },
+ {
+  "code": "15-2021.00",
+  "title": "Mathematician",
+  "my_next_move": "Y",
+  "occupation_id": "mathematicians",
+  "slug": "mathematician",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2021.00",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "mathematicians",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "15-2031.00",
+  "title": "Operations Research Analyst (Ops Research Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "operations-research-analysts",
+  "slug": "operations-research-analyst",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2031.00",
+  "title": "Researcher",
+  "my_next_move": "Y",
+  "occupation_id": "operations-research-analysts",
+  "slug": "researcher",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2021.00, 15-2031.00, 19-1029.02, 19-1042.00, 19-2041.03, 19-3022.00, 19-3091.00, 19-3093.00"
+ },
+ {
+  "code": "15-2041.00",
+  "title": "Database Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "statisticians",
+  "slug": "database-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1211.00, 15-1242.00, 15-1243.00, 15-2041.00"
+ },
+ {
+  "code": "15-2041.00",
+  "title": "Statistical Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "statisticians",
+  "slug": "statistical-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2041.00, 15-2051.00"
+ },
+ {
+  "code": "15-2041.00",
+  "title": "Statistician",
+  "my_next_move": "Y",
+  "occupation_id": "statisticians",
+  "slug": "statistician",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2041.01",
+  "title": "Biometrician",
+  "my_next_move": "Y",
+  "occupation_id": "biostatisticians",
+  "slug": "biometrician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2041.00, 15-2041.01, 19-4092.00"
+ },
+ {
+  "code": "15-2041.01",
+  "title": "Biostatistician",
+  "my_next_move": "Y",
+  "occupation_id": "biostatisticians",
+  "slug": "biostatistician",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2041.01",
+  "title": "Research Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "biostatisticians",
+  "slug": "research-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 15-2021.00, 15-2031.00, 15-2041.01, 15-2051.00, 15-2099.01, 17-3026.01, 19-1011.00, 19-1012.00, 19-1013.00, 19-1029.01, 19-1029.02, 19-1029.03, 19-1029.04, 19-1042.00, 19-2031.00, 19-2032.00, 19-2041.03, 19-2099.00, 19-2099.01, 19-3022.00, 19-3032.00, 19-3041.00, 19-4061.00"
+ },
+ {
+  "code": "15-2041.01",
+  "title": "Statistical Scientist",
+  "my_next_move": "Y",
+  "occupation_id": "biostatisticians",
+  "slug": "statistical-scientist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2041.00, 15-2041.01"
+ },
+ {
+  "code": "15-2051.01",
+  "title": "Business Intelligence Analyst (BI Analyst)",
+  "my_next_move": "Y",
+  "occupation_id": "business-intelligence-analysts",
+  "slug": "business-intelligence-analyst",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2051.01",
+  "title": "Competitive Intelligence Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "business-intelligence-analysts",
+  "slug": "competitive-intelligence-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2051.01, 33-3021.06"
+ },
+ {
+  "code": "15-2051.01",
+  "title": "Intelligence Analyst",
+  "my_next_move": "Y",
+  "occupation_id": "business-intelligence-analysts",
+  "slug": "intelligence-analyst",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2051.01, 33-3021.06, 55-3015.00, 55-3019.00"
+ },
+ {
+  "code": "15-2051.02",
+  "title": "Clinical Data Manager",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-data-managers",
+  "slug": "clinical-data-manager",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "15-2051.02",
+  "title": "Data Management Manager",
+  "my_next_move": "Y",
+  "occupation_id": "clinical-data-managers",
+  "slug": "data-management-manager",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1243.01, 15-2051.02"
+ },
+ {
+  "code": "15-2099.01",
+  "title": "Biotechnician",
+  "my_next_move": "Y",
+  "occupation_id": "bioinformatics-technicians",
+  "slug": "biotechnician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2099.01, 19-4012.00, 19-4013.00, 19-4021.00, 19-4042.00"
+ },
+ {
+  "code": "17-1011.00",
+  "title": "Architect",
+  "my_next_move": "Y",
+  "occupation_id": "architects-except-landscape-and-naval",
+  "slug": "architect",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-1011.00",
+  "title": "Architectural Designer",
+  "my_next_move": "Y",
+  "occupation_id": "architects-except-landscape-and-naval",
+  "slug": "architectural-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1011.00, 17-3011.00"
+ },
+ {
+  "code": "17-1011.00",
+  "title": "Project Architect",
+  "my_next_move": "Y",
+  "occupation_id": "architects-except-landscape-and-naval",
+  "slug": "project-architect",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1011.00, 17-1012.00"
+ },
+ {
+  "code": "17-1012.00",
+  "title": "Landscape Architect",
+  "my_next_move": "Y",
+  "occupation_id": "landscape-architects",
+  "slug": "landscape-architect",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-1021.00",
+  "title": "Photogrammetric Technician",
+  "my_next_move": "Y",
+  "occupation_id": "cartographers-and-photogrammetrists",
+  "slug": "photogrammetric-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1021.00, 17-3031.00"
+ },
+ {
+  "code": "17-1021.00",
+  "title": "Stereo Compiler",
+  "my_next_move": "Y",
+  "occupation_id": "cartographers-and-photogrammetrists",
+  "slug": "stereo-compiler",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1021.00, 17-3031.00"
+ },
+ {
+  "code": "17-1022.00",
+  "title": "Land Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "surveyors",
+  "slug": "land-surveyor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1022.00, 17-1022.01, 17-3031.00"
+ },
+ {
+  "code": "17-1022.00",
+  "title": "Licensed Land Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "surveyors",
+  "slug": "licensed-land-surveyor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1022.00, 17-1022.01"
+ },
+ {
+  "code": "17-1022.00",
+  "title": "Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "surveyors",
+  "slug": "surveyor",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-1022.01",
+  "title": "Geodesist",
+  "my_next_move": "Y",
+  "occupation_id": "geodetic-surveyors",
+  "slug": "geodesist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1022.01, 19-2042.00"
+ },
+ {
+  "code": "17-1022.01",
+  "title": "Geodetic Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "geodetic-surveyors",
+  "slug": "geodetic-surveyor",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-1022.01",
+  "title": "Land Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "geodetic-surveyors",
+  "slug": "land-surveyor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1022.00, 17-1022.01, 17-3031.00"
+ },
+ {
+  "code": "17-2011.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "aerospace-engineers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2021.00",
+  "title": "Agricultural Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-engineers",
+  "slug": "agricultural-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2021.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2021.00",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "agricultural-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2031.00",
+  "title": "Biomedical Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "bioengineers-and-biomedical-engineers",
+  "slug": "biomedical-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2199.00"
+ },
+ {
+  "code": "17-2031.00",
+  "title": "Biomedical Technician (Biomedical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "bioengineers-and-biomedical-engineers",
+  "slug": "biomedical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 49-9062.00"
+ },
+ {
+  "code": "17-2031.00",
+  "title": "Process Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "bioengineers-and-biomedical-engineers",
+  "slug": "process-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2051.00, 17-2112.00, 17-2112.02, 17-2112.03, 17-2131.00, 17-2199.06"
+ },
+ {
+  "code": "17-2031.00",
+  "title": "Research Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "bioengineers-and-biomedical-engineers",
+  "slug": "research-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2021.00, 17-2031.00, 17-2141.01, 17-2141.02, 17-2171.00, 17-2199.07, 17-2199.08, 17-2199.09, 17-2199.11"
+ },
+ {
+  "code": "17-2041.00",
+  "title": "Chemical Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-engineers",
+  "slug": "chemical-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2041.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2041.00",
+  "title": "Process Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "chemical-engineers",
+  "slug": "process-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2051.00, 17-2112.00, 17-2112.02, 17-2112.03, 17-2131.00, 17-2199.06"
+ },
+ {
+  "code": "17-2051.00",
+  "title": "Civil Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "civil-engineers",
+  "slug": "civil-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.00, 17-2081.00"
+ },
+ {
+  "code": "17-2051.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "civil-engineers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2051.00",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "civil-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2051.00",
+  "title": "Structural Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "civil-engineers",
+  "slug": "structural-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.00, 17-2121.00, 17-2161.00"
+ },
+ {
+  "code": "17-2051.01",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2051.01",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2051.01",
+  "title": "Traffic Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-engineers",
+  "slug": "traffic-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.01, 17-2199.00"
+ },
+ {
+  "code": "17-2051.01",
+  "title": "Transportation Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "transportation-engineers",
+  "slug": "transportation-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2051.02",
+  "title": "Consulting Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "water-wastewater-engineers",
+  "slug": "consulting-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.02, 17-2111.02, 17-2199.00, 17-2199.11"
+ },
+ {
+  "code": "17-2051.02",
+  "title": "County Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "water-wastewater-engineers",
+  "slug": "county-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.00, 17-2051.02"
+ },
+ {
+  "code": "17-2051.02",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "water-wastewater-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2061.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-hardware-engineers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2061.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-hardware-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2061.00",
+  "title": "Systems Integration Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "computer-hardware-engineers",
+  "slug": "systems-integration-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1252.00, 15-1253.00, 17-2061.00"
+ },
+ {
+  "code": "17-2071.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-engineers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2071.00",
+  "title": "Electrical Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-engineers",
+  "slug": "electrical-design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1241.01, 17-2071.00"
+ },
+ {
+  "code": "17-2071.00",
+  "title": "Electrical Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-engineers",
+  "slug": "electrical-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2071.00, 17-2072.01"
+ },
+ {
+  "code": "17-2071.00",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2072.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electronics-engineers-except-computer",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2072.00",
+  "title": "Product Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electronics-engineers-except-computer",
+  "slug": "product-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2072.00, 17-2141.00, 17-2141.02"
+ },
+ {
+  "code": "17-2072.00",
+  "title": "Test Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "electronics-engineers-except-computer",
+  "slug": "test-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1253.00, 17-2021.00, 17-2071.00, 17-2072.00, 17-2141.00, 17-2171.00, 17-2199.05, 17-2199.06"
+ },
+ {
+  "code": "17-2072.01",
+  "title": "Technical Support Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "radio-frequency-identification-device-specialists",
+  "slug": "technical-support-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1232.00, 15-1253.00, 17-2072.01"
+ },
+ {
+  "code": "17-2081.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2081.00",
+  "title": "Environmental Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-engineers",
+  "slug": "environmental-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2081.00, 19-4043.00"
+ },
+ {
+  "code": "17-2081.00",
+  "title": "Environmental Remediation Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-engineers",
+  "slug": "environmental-remediation-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 11-9199.11, 17-2081.00"
+ },
+ {
+  "code": "17-2081.00",
+  "title": "Sanitary Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-engineers",
+  "slug": "sanitary-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.00, 17-2081.00"
+ },
+ {
+  "code": "17-2111.00",
+  "title": "Safety Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "health-and-safety-engineers-except-mining-safety-engineers-and-inspectors",
+  "slug": "safety-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 17-2151.00, 17-2161.00"
+ },
+ {
+  "code": "17-2111.00",
+  "title": "System Safety Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "health-and-safety-engineers-except-mining-safety-engineers-and-inspectors",
+  "slug": "system-safety-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 17-2161.00"
+ },
+ {
+  "code": "17-2111.02",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "fire-prevention-and-protection-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2111.02",
+  "title": "Fire Protection Engineer (FPE)",
+  "my_next_move": "Y",
+  "occupation_id": "fire-prevention-and-protection-engineers",
+  "slug": "fire-protection-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2111.00, 17-2111.02"
+ },
+ {
+  "code": "17-2112.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2112.00",
+  "title": "Industrial Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-engineers",
+  "slug": "industrial-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2112.00",
+  "title": "Process Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-engineers",
+  "slug": "process-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2051.00, 17-2112.00, 17-2112.02, 17-2112.03, 17-2131.00, 17-2199.06"
+ },
+ {
+  "code": "17-2112.00",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2112.01",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "human-factors-engineers-and-ergonomists",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2112.02",
+  "title": "Quality Assurance Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "validation-engineers",
+  "slug": "quality-assurance-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1253.00, 17-2112.00, 17-2112.02, 17-2141.02"
+ },
+ {
+  "code": "17-2112.02",
+  "title": "Quality Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "validation-engineers",
+  "slug": "quality-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1253.00, 17-2112.00, 17-2112.02, 17-2141.02"
+ },
+ {
+  "code": "17-2112.02",
+  "title": "Supplier Quality Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "validation-engineers",
+  "slug": "supplier-quality-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2031.00, 17-2112.00, 17-2112.02, 17-2141.00, 17-2171.00"
+ },
+ {
+  "code": "17-2112.03",
+  "title": "Manufacturing Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "manufacturing-engineers",
+  "slug": "manufacturing-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2112.03",
+  "title": "Plant Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "manufacturing-engineers",
+  "slug": "plant-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2041.00, 17-2071.00, 17-2112.00, 17-2112.03, 17-2141.00, 51-8021.00"
+ },
+ {
+  "code": "17-2112.03",
+  "title": "Process Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "manufacturing-engineers",
+  "slug": "process-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2051.00, 17-2112.00, 17-2112.02, 17-2112.03, 17-2131.00, 17-2199.06"
+ },
+ {
+  "code": "17-2112.03",
+  "title": "Process Improvement Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "manufacturing-engineers",
+  "slug": "process-improvement-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2041.00, 17-2112.03"
+ },
+ {
+  "code": "17-2121.00",
+  "title": "Marine Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "marine-engineers-and-naval-architects",
+  "slug": "marine-surveyor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2121.00, 17-3029.00, 53-6051.00"
+ },
+ {
+  "code": "17-2131.00",
+  "title": "Materials Research Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "materials-engineers",
+  "slug": "materials-research-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2131.00, 19-2032.00"
+ },
+ {
+  "code": "17-2131.00",
+  "title": "Metallurgist",
+  "my_next_move": "Y",
+  "occupation_id": "materials-engineers",
+  "slug": "metallurgist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2131.00, 19-2032.00"
+ },
+ {
+  "code": "17-2131.00",
+  "title": "Process Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "materials-engineers",
+  "slug": "process-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2051.00, 17-2112.00, 17-2112.02, 17-2112.03, 17-2131.00, 17-2199.06"
+ },
+ {
+  "code": "17-2131.00",
+  "title": "Textile Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "materials-engineers",
+  "slug": "textile-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2131.00, 17-2141.00"
+ },
+ {
+  "code": "17-2141.00",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2141.00",
+  "title": "Mechanical Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineers",
+  "slug": "mechanical-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2141.00",
+  "title": "Product Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineers",
+  "slug": "product-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2072.00, 17-2141.00, 17-2141.02"
+ },
+ {
+  "code": "17-2141.00",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2141.01",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "fuel-cell-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2141.01",
+  "title": "Fuel Cell Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "fuel-cell-engineers",
+  "slug": "fuel-cell-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2141.01",
+  "title": "Research Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "fuel-cell-engineers",
+  "slug": "research-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2021.00, 17-2031.00, 17-2141.01, 17-2141.02, 17-2171.00, 17-2199.07, 17-2199.08, 17-2199.09, 17-2199.11"
+ },
+ {
+  "code": "17-2141.02",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "automotive-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2141.02",
+  "title": "Product Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "automotive-engineers",
+  "slug": "product-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2072.00, 17-2141.00, 17-2141.02"
+ },
+ {
+  "code": "17-2141.02",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "automotive-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2141.02",
+  "title": "Research Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "automotive-engineers",
+  "slug": "research-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2021.00, 17-2031.00, 17-2141.01, 17-2141.02, 17-2171.00, 17-2199.07, 17-2199.08, 17-2199.09, 17-2199.11"
+ },
+ {
+  "code": "17-2151.00",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mining-and-geological-engineers-including-mining-safety-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2161.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2161.00",
+  "title": "Nuclear Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "nuclear-engineers",
+  "slug": "nuclear-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2171.00",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "petroleum-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2171.00",
+  "title": "Petroleum Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "petroleum-engineers",
+  "slug": "petroleum-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2171.00",
+  "title": "Reservoir Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "petroleum-engineers",
+  "slug": "reservoir-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2081.00, 17-2171.00"
+ },
+ {
+  "code": "17-2199.03",
+  "title": "Energy Efficiency Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "energy-engineers-except-wind-and-solar",
+  "slug": "energy-efficiency-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2199.03, 47-4011.01"
+ },
+ {
+  "code": "17-2199.03",
+  "title": "Energy Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "energy-engineers-except-wind-and-solar",
+  "slug": "energy-engineer",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-2199.05",
+  "title": "Automation Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechatronics-engineers",
+  "slug": "automation-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2071.00, 17-2072.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2199.05, 17-2199.08"
+ },
+ {
+  "code": "17-2199.05",
+  "title": "Equipment Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechatronics-engineers",
+  "slug": "equipment-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2072.00, 17-2112.02, 17-2141.00, 17-2199.05"
+ },
+ {
+  "code": "17-2199.05",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "mechatronics-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2199.06",
+  "title": "Process Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "microsystems-engineers",
+  "slug": "process-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2051.00, 17-2112.00, 17-2112.02, 17-2112.03, 17-2131.00, 17-2199.06"
+ },
+ {
+  "code": "17-2199.06",
+  "title": "Product Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "microsystems-engineers",
+  "slug": "product-design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2199.06, 27-1021.00"
+ },
+ {
+  "code": "17-2199.06",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "microsystems-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2199.06",
+  "title": "Radio Frequency Design Engineer (RF Design Engineer)",
+  "my_next_move": "Y",
+  "occupation_id": "microsystems-engineers",
+  "slug": "radio-frequency-design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2072.00, 17-2072.01, 17-2199.06"
+ },
+ {
+  "code": "17-2199.07",
+  "title": "Laser Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "photonics-engineers",
+  "slug": "laser-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2071.00, 17-2199.07"
+ },
+ {
+  "code": "17-2199.07",
+  "title": "Optical Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "photonics-engineers",
+  "slug": "optical-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2199.00, 17-2199.07"
+ },
+ {
+  "code": "17-2199.08",
+  "title": "Automation Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "robotics-engineers",
+  "slug": "automation-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2071.00, 17-2072.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2199.05, 17-2199.08"
+ },
+ {
+  "code": "17-2199.08",
+  "title": "Design Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "robotics-engineers",
+  "slug": "design-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2011.00, 17-2051.00, 17-2061.00, 17-2071.00, 17-2072.00, 17-2112.03, 17-2141.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.08, 27-1021.00"
+ },
+ {
+  "code": "17-2199.09",
+  "title": "Process Development Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "nanosystems-engineers",
+  "slug": "process-development-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2031.00, 17-2041.00, 17-2112.02, 17-2199.05, 17-2199.09"
+ },
+ {
+  "code": "17-2199.09",
+  "title": "Research Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "nanosystems-engineers",
+  "slug": "research-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-1221.00, 17-2021.00, 17-2031.00, 17-2141.01, 17-2141.02, 17-2171.00, 17-2199.07, 17-2199.08, 17-2199.09, 17-2199.11"
+ },
+ {
+  "code": "17-2199.10",
+  "title": "Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-engineers",
+  "slug": "engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 13-1081.01, 15-1241.01, 15-1251.00, 15-1299.05, 17-2021.00, 17-2031.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2051.02, 17-2061.00, 17-2071.00, 17-2072.00, 17-2072.01, 17-2081.00, 17-2111.00, 17-2111.02, 17-2112.00, 17-2112.01, 17-2112.02, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.01, 17-2141.02, 17-2151.00, 17-2161.00, 17-2171.00, 17-2199.00, 17-2199.05, 17-2199.06, 17-2199.07, 17-2199.10, 17-2199.11, 17-3025.00, 27-1021.00, 51-8021.00, 53-4011.00, 53-4013.00, 53-5031.00"
+ },
+ {
+  "code": "17-2199.10",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2199.10",
+  "title": "Utility Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "wind-energy-engineers",
+  "slug": "utility-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2051.00, 17-2071.00, 17-2199.10"
+ },
+ {
+  "code": "17-2199.11",
+  "title": "Power Systems Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "solar-energy-systems-engineers",
+  "slug": "power-systems-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2071.00, 17-2199.11"
+ },
+ {
+  "code": "17-2199.11",
+  "title": "Project Engineer",
+  "my_next_move": "Y",
+  "occupation_id": "solar-energy-systems-engineers",
+  "slug": "project-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2021.00, 17-2041.00, 17-2051.00, 17-2051.01, 17-2061.00, 17-2071.00, 17-2081.00, 17-2112.00, 17-2112.03, 17-2121.00, 17-2141.00, 17-2141.02, 17-2151.00, 17-2199.05, 17-2199.06, 17-2199.10, 17-2199.11"
+ },
+ {
+  "code": "17-2199.11",
+  "title": "Solar Designer",
+  "my_next_move": "Y",
+  "occupation_id": "solar-energy-systems-engineers",
+  "slug": "solar-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2199.11, 47-2231.00"
+ },
+ {
+  "code": "17-3011.00",
+  "title": "Architectural Designer",
+  "my_next_move": "Y",
+  "occupation_id": "architectural-and-civil-drafters",
+  "slug": "architectural-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1011.00, 17-3011.00"
+ },
+ {
+  "code": "17-3011.00",
+  "title": "CAD Tech (Computer-Aided Design Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "architectural-and-civil-drafters",
+  "slug": "cad-tech",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3011.00, 17-3012.00, 17-3013.00, 51-9081.00"
+ },
+ {
+  "code": "17-3012.00",
+  "title": "Computer-Aided Design Operator",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-and-electronics-drafters",
+  "slug": "computer-aided-design-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3012.00, 17-3013.00, 17-3019.00"
+ },
+ {
+  "code": "17-3012.00",
+  "title": "Drafter",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-and-electronics-drafters",
+  "slug": "drafter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3012.00, 17-3013.00"
+ },
+ {
+  "code": "17-3012.00",
+  "title": "Electrical Designer",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-and-electronics-drafters",
+  "slug": "electrical-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2071.00, 17-3012.00"
+ },
+ {
+  "code": "17-3013.00",
+  "title": "Design Drafter",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-drafters",
+  "slug": "design-drafter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3012.00, 17-3013.00"
+ },
+ {
+  "code": "17-3013.00",
+  "title": "Die Designer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-drafters",
+  "slug": "die-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3013.00, 51-4111.00"
+ },
+ {
+  "code": "17-3013.00",
+  "title": "Drafter",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-drafters",
+  "slug": "drafter",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3012.00, 17-3013.00"
+ },
+ {
+  "code": "17-3013.00",
+  "title": "Mechanical Designer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-drafters",
+  "slug": "mechanical-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2141.00, 17-3013.00, 17-3024.00, 17-3027.00, 27-1021.00"
+ },
+ {
+  "code": "17-3021.00",
+  "title": "Engineering Technician",
+  "my_next_move": "Y",
+  "occupation_id": "aerospace-engineering-and-operations-technologists-and-technicians",
+  "slug": "engineering-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3019.00, 17-3021.00, 17-3022.00, 17-3026.00, 17-3026.01, 17-3027.00, 17-3029.00"
+ },
+ {
+  "code": "17-3021.00",
+  "title": "Instrumentation Technician",
+  "my_next_move": "Y",
+  "occupation_id": "aerospace-engineering-and-operations-technologists-and-technicians",
+  "slug": "instrumentation-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3021.00, 17-3024.00, 17-3028.00, 17-3031.00, 49-2092.00, 49-9012.00"
+ },
+ {
+  "code": "17-3021.00",
+  "title": "Test Technician",
+  "my_next_move": "Y",
+  "occupation_id": "aerospace-engineering-and-operations-technologists-and-technicians",
+  "slug": "test-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3021.00, 17-3024.00, 17-3024.01, 17-3028.00, 17-3029.00, 17-3029.01, 17-3029.08, 19-4043.00, 43-9061.00, 49-2022.00, 49-2091.00, 49-2092.00, 49-2095.00, 51-9061.00, 51-9083.00"
+ },
+ {
+  "code": "17-3022.00",
+  "title": "Engineering Assistant",
+  "my_next_move": "Y",
+  "occupation_id": "civil-engineering-technologists-and-technicians",
+  "slug": "engineering-assistant",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3022.00, 17-3029.00"
+ },
+ {
+  "code": "17-3022.00",
+  "title": "Engineering Technician",
+  "my_next_move": "Y",
+  "occupation_id": "civil-engineering-technologists-and-technicians",
+  "slug": "engineering-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3019.00, 17-3021.00, 17-3022.00, 17-3026.00, 17-3026.01, 17-3027.00, 17-3029.00"
+ },
+ {
+  "code": "17-3023.00",
+  "title": "Electrical Technician (Electrical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-and-electronic-engineering-technologists-and-technicians",
+  "slug": "electrical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 49-2092.00, 49-2094.00, 49-2095.00, 49-9012.00"
+ },
+ {
+  "code": "17-3023.00",
+  "title": "Electronics Technician",
+  "my_next_move": "Y",
+  "occupation_id": "electrical-and-electronic-engineering-technologists-and-technicians",
+  "slug": "electronics-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 17-3024.00, 49-2093.00, 49-2098.00"
+ },
+ {
+  "code": "17-3024.00",
+  "title": "Electro-Mechanic",
+  "my_next_move": "Y",
+  "occupation_id": "electro-mechanical-and-mechatronics-technologists-and-technicians",
+  "slug": "electro-mechanic",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3024.00, 49-2092.00"
+ },
+ {
+  "code": "17-3024.00",
+  "title": "Electromechanical Technician (EM Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "electro-mechanical-and-mechatronics-technologists-and-technicians",
+  "slug": "electromechanical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3024.00, 51-2023.00"
+ },
+ {
+  "code": "17-3024.00",
+  "title": "Electronics Technician (Electronics Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "electro-mechanical-and-mechatronics-technologists-and-technicians",
+  "slug": "electronics-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 17-3024.00, 49-2093.00, 49-2098.00"
+ },
+ {
+  "code": "17-3024.00",
+  "title": "Mechanical Technician (Mechanical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "electro-mechanical-and-mechatronics-technologists-and-technicians",
+  "slug": "mechanical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3024.00, 17-3027.00, 49-2092.00"
+ },
+ {
+  "code": "17-3024.01",
+  "title": "Automation Technician",
+  "my_next_move": "Y",
+  "occupation_id": "robotics-technicians",
+  "slug": "automation-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3024.00, 17-3024.01, 49-2094.00"
+ },
+ {
+  "code": "17-3024.01",
+  "title": "Electrical and Instrumentation Technician (E and I Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "robotics-technicians",
+  "slug": "electrical-and-instrumentation-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 17-3024.00, 17-3024.01, 49-2095.00"
+ },
+ {
+  "code": "17-3024.01",
+  "title": "Process Control Technician",
+  "my_next_move": "Y",
+  "occupation_id": "robotics-technicians",
+  "slug": "process-control-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 17-3024.01"
+ },
+ {
+  "code": "17-3025.00",
+  "title": "Environmental Field Technician (Environmental Field Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-engineering-technologists-and-technicians",
+  "slug": "environmental-field-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3025.00, 19-4042.00"
+ },
+ {
+  "code": "17-3025.00",
+  "title": "Environmental Technician (Environmental Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "environmental-engineering-technologists-and-technicians",
+  "slug": "environmental-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3025.00, 19-4021.00, 19-4042.00"
+ },
+ {
+  "code": "17-3026.00",
+  "title": "Engineering Technician (Engineering Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "industrial-engineering-technologists-and-technicians",
+  "slug": "engineering-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3019.00, 17-3021.00, 17-3022.00, 17-3026.00, 17-3026.01, 17-3027.00, 17-3029.00"
+ },
+ {
+  "code": "17-3026.01",
+  "title": "Process Engineering Technician (Process Engineering Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "nanotechnology-engineering-technologists-and-technicians",
+  "slug": "process-engineering-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.01, 17-3027.00"
+ },
+ {
+  "code": "17-3026.01",
+  "title": "R and D Engineer (Research and Development Engineer)",
+  "my_next_move": "Y",
+  "occupation_id": "nanotechnology-engineering-technologists-and-technicians",
+  "slug": "r-and-d-engineer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2072.00, 17-2112.00, 17-2141.00, 17-2199.05, 17-2199.07, 17-3026.01"
+ },
+ {
+  "code": "17-3027.00",
+  "title": "Engineering Technician (Engineering Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineering-technologists-and-technicians",
+  "slug": "engineering-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3019.00, 17-3021.00, 17-3022.00, 17-3026.00, 17-3026.01, 17-3027.00, 17-3029.00"
+ },
+ {
+  "code": "17-3027.00",
+  "title": "Mechanical Designer",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineering-technologists-and-technicians",
+  "slug": "mechanical-designer",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-2141.00, 17-3013.00, 17-3024.00, 17-3027.00, 27-1021.00"
+ },
+ {
+  "code": "17-3027.00",
+  "title": "Mechanical Technician (Mechanical Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "mechanical-engineering-technologists-and-technicians",
+  "slug": "mechanical-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3024.00, 17-3027.00, 49-2092.00"
+ },
+ {
+  "code": "17-3027.01",
+  "title": "Laboratory Technician (Lab Technician)",
+  "my_next_move": "Y",
+  "occupation_id": "automotive-engineering-technicians",
+  "slug": "laboratory-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3026.01, 17-3027.01, 17-3029.00, 19-4012.00, 19-4013.00, 19-4031.00, 19-4042.00, 19-4043.00, 19-4099.00, 19-4099.01, 29-2012.00, 29-2031.00, 45-2041.00, 51-9081.00, 51-9082.00, 51-9083.00, 51-9151.00"
+ },
+ {
+  "code": "17-3027.01",
+  "title": "Research Technician",
+  "my_next_move": "Y",
+  "occupation_id": "automotive-engineering-technicians",
+  "slug": "research-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 15-2031.00, 17-3026.01, 17-3027.01, 19-1029.02, 19-4013.00, 19-4031.00, 19-4061.00"
+ },
+ {
+  "code": "17-3028.00",
+  "title": "Calibration Specialist",
+  "my_next_move": "Y",
+  "occupation_id": "calibration-technologists-and-technicians",
+  "slug": "calibration-specialist",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3028.00, 51-2061.00"
+ },
+ {
+  "code": "17-3028.00",
+  "title": "Calibration Technician (Calibration Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "calibration-technologists-and-technicians",
+  "slug": "calibration-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3024.00, 17-3028.00"
+ },
+ {
+  "code": "17-3028.00",
+  "title": "Instrument Control Technician (Instrument Control Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "calibration-technologists-and-technicians",
+  "slug": "instrument-control-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 17-3028.00"
+ },
+ {
+  "code": "17-3029.08",
+  "title": "Laser Technician (Laser Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "photonics-technicians",
+  "slug": "laser-technician",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-3023.00, 17-3027.00, 17-3029.08, 19-4099.00"
+ },
+ {
+  "code": "17-3029.08",
+  "title": "Photonics Technician (Photonics Tech)",
+  "my_next_move": "Y",
+  "occupation_id": "photonics-technicians",
+  "slug": "photonics-technician",
+  "reason": "same name as its occupation"
+ },
+ {
+  "code": "17-3031.00",
+  "title": "Land Surveyor",
+  "my_next_move": "Y",
+  "occupation_id": "surveying-and-mapping-technicians",
+  "slug": "land-surveyor",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1022.00, 17-1022.01, 17-3031.00"
+ },
+ {
+  "code": "17-3031.00",
+  "title": "Stereoplotter Operator",
+  "my_next_move": "Y",
+  "occupation_id": "surveying-and-mapping-technicians",
+  "slug": "stereoplotter-operator",
+  "reason": "title or its short/long form appears under more than one O*NET-SOC code: 17-1021.00, 17-3031.00"
+ }
+]

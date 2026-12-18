@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A department that studies how biomolecules work, seeking the molecular mechanisms of biology and disease through chemical, structural and molecular approaches.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-hms-bcmp-about",
+        "locator": "About Us page, opening paragraph (under \"Welcome!\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://bcmp.hms.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

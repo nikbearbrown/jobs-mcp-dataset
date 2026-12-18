@@ -1,0 +1,221 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "organization",
+  "organization_id": "project-management-institute",
+  "organization_type": "nonprofit",
+  "visibility": "public",
+  "display_name": {
+    "value": "Project Management Institute",
+    "evidence": [
+      {
+        "source_id": "org-home-project-management-institute",
+        "locator": "page title \"Home of Project Management | Project Management Institute\"; footer \"© 2026 Project Management Institute\""
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "website_url": {
+    "value": "https://www.pmi.org/",
+    "evidence": [
+      {
+        "source_id": "org-home-project-management-institute",
+        "locator": "page title \"Home of Project Management | Project Management Institute\"; footer \"© 2026 Project Management Institute\""
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": null,
+      "region": null,
+      "country_code": null
+    },
+    "evidence": [],
+    "review_status": null
+  },
+  "office_areas": [],
+  "focus_areas": {
+    "value": [],
+    "evidence": [],
+    "review_status": null
+  },
+  "recruiting_routes": [],
+  "legal_name": {
+    "value": "Project Management Institute, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-pmi-terms-of-use",
+        "locator": "Terms of Use, definition 2.8: \"The term \\\"Site\\\" refers to the website www.pmi.org, which is owned and operated by Project Management Institute, Inc.\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
+    "verification": {
+      "as_of": "2026-12-18",
+      "authority": "Organization's own website (formal legal-name statement)",
+      "method": "Legal name as the organization itself writes it in a formal statement (terms of use); IRS Exempt Organizations BMF NAME for the EIN tied by legal name and group-exemption parentage checked as a cross-check; reopened by a separate reviewer"
+    }
+  },
+  "legal_jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "locations": [],
+  "industry": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "ownership": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "business_stage": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "founded_on": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "employee_count": {
+    "value": {
+      "value": null,
+      "as_of": null,
+      "scope": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "sponsorship_policy": {
+    "value": {
+      "statement": null,
+      "jurisdiction": null,
+      "applies_to": null,
+      "as_of": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_employer_ids": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "subtype_details": {
+    "registration_id": {
+      "value": "231887442",
+      "evidence": [
+        {
+          "source_id": "irs-eo-bmf-pa",
+          "locator": "eo_pa.csv row EIN 231887442, NAME \"PROJECT MANAGEMENT INSTITUTE INC\", SUBSECTION 06, CLASSIFICATION 2000, AFFILIATION 6, GROUP 3735, ORGANIZATION 1, STATUS 01"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-07",
+      "verification": {
+        "as_of": "2026-12-18",
+        "authority": "IRS Exempt Organizations Business Master File extract (eo_pa.csv, Last-Modified 2026-12-07)",
+        "method": "EIN of the row tied to the organization by its exact legal name, its group-exemption parentage (only parent of group 3735) and its corporate form; nine digits as in the file; recorded as registration_id because external_ids has no EIN scheme; reopened by a separate reviewer"
+      }
+    },
+    "tax_classification": {
+      "value": "501(c)(6)",
+      "evidence": [
+        {
+          "source_id": "irs-eo-bmf-pa",
+          "locator": "eo_pa.csv row EIN 231887442, NAME \"PROJECT MANAGEMENT INSTITUTE INC\", SUBSECTION 06, CLASSIFICATION 2000, AFFILIATION 6, GROUP 3735, ORGANIZATION 1, STATUS 01; SUBSECTION 06 with classification 2 = \"Business League\" in the IRS subsection and classification table"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-07",
+      "verification": {
+        "as_of": "2026-12-18",
+        "authority": "IRS Exempt Organizations Business Master File extract (eo_pa.csv, Last-Modified 2026-12-07)",
+        "method": "Row for the EIN tied to the organization by its exact legal name, its group-exemption parentage (only parent of group 3735) and its corporate form; subsection and classification codes read against the IRS EO BMF documentation (eo-info.pdf, January 2026); value written as 501(c)(N); reopened by a separate reviewer"
+      }
+    }
+  },
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "not_researched",
+    "office_areas": "not_researched",
+    "focus_areas": "not_researched",
+    "recruiting_routes": "not_researched",
+    "legal_name": "populated",
+    "legal_jurisdiction": "not_researched",
+    "locations": "not_researched",
+    "industry": "not_researched",
+    "ownership": "not_researched",
+    "business_stage": "not_researched",
+    "founded_on": "not_researched",
+    "employee_count": "not_researched",
+    "sponsorship_policy": "not_researched",
+    "legal_employer_ids": "not_researched",
+    "subtype_details.registration_id": "populated",
+    "subtype_details.tax_classification": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

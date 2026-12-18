@@ -1,0 +1,510 @@
+{
+  "receipt": "86b-company-description-own-site-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "265d6642a136ac72c80a126dbba0786c6f259cce",
+  "batch": "review/batches/2026-12-18/86b-company-description-own-site-pass2",
+  "family": "company",
+  "field": "description",
+  "sources": {
+    "startup-site-activ-surgical": {
+      "url": "https://www.activsurgical.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-aura-intelligent-systems": {
+      "url": "https://www.auraisystems.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-brecourt-solutions": {
+      "url": "https://brecourtsolutions.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-bridge-appliances": {
+      "url": "https://www.bridgeappliances.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-cambridge-terahertz": {
+      "url": "https://www.thzcorp.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-dephy": {
+      "url": "https://dephy.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page og:description tag) only; no other source prose."
+    },
+    "startup-site-dusty-robotics": {
+      "url": "https://www.dustyrobotics.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-foray-bioscience": {
+      "url": "https://foraybio.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-foundation-alloy": {
+      "url": "https://foundationalloy.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-g5-labs": {
+      "url": "https://g5labs.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-gaia-ai": {
+      "url": "https://www.gaia-ai.eco/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-greensight": {
+      "url": "https://www.greensightag.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-humanoid": {
+      "url": "https://thehumanoid.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-hyperlight": {
+      "url": "https://hyperlightcorp.com/home",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-inndura-therapeutics": {
+      "url": "https://www.inndura.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-innotech-precision-medicine": {
+      "url": "https://innotechprecisionmed.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-isee": {
+      "url": "https://www.isee.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-kytopen": {
+      "url": "https://www.kytopen.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-logicboots": {
+      "url": "https://logicboots.com",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-maglev-aero": {
+      "url": "https://maglevaero.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-magnendo": {
+      "url": "https://www.magnendo.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-mente": {
+      "url": "https://www.mentemedical.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-nexterity": {
+      "url": "https://www.nexterity.tech/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-onyx": {
+      "url": "https://www.onyxresearch.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-peke-labs": {
+      "url": "https://pekelabs.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-pison-technology": {
+      "url": "https://pison.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page og:description tag) only; no other source prose."
+    },
+    "startup-site-prosperous-robotics": {
+      "url": "https://prosperousrobotics.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-realtime-robotics": {
+      "url": "https://rtr.ai/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-revimo": {
+      "url": "https://www.revimo.care/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-rhoman-aerospace": {
+      "url": "https://www.rhoman.aero/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-robot-on-rails": {
+      "url": "https://www.robotonrails.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-synthium": {
+      "url": "https://www.synthium.xyz/",
+      "reuse": "Company operating name, public homepage URL, headquarters city, state and country (footer and schema.org address), and a short paraphrased self-description (page og:description tag) only; no other source prose."
+    },
+    "startup-site-tennibot": {
+      "url": "https://www.tennibot.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-ubiros": {
+      "url": "https://www.ubiros.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-vectorwave": {
+      "url": "https://www.vectorwave.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-volta-labs": {
+      "url": "https://www.voltalabs.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    },
+    "startup-site-whelix": {
+      "url": "https://whelix.com/",
+      "reuse": "Company operating name, public homepage URL, and a short paraphrased self-description (page meta description) only; no other source prose."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 2283c6b3a5da3698…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 429e378d8191859c…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 4ed2d92e77c1e4ab…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 5106d6bfce62bd68…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 535b9eccf4f9dcde…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 64259012ea0f3ccb…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 77fedfdaea62117e…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 783499eb06c2e7d2…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 83a2678eacf8ab43…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 8f16d15aad89d621…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 9282d8899a08b7de…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 951b99521d009142…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 bf9bff0369162600…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 cf85eaedf68fec02…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 d02e34b05b2bdaf1…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 d80ec7ca5b3bac12…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 ead589e78b634fce…)",
+    "Live page fetched with curl 2026-12-18 10:38:28 UTC (HTTP 200; html sha256 f77d5484e8285f38…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 1f8745e702c672d0…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 31046bbc07a02bfc…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 5166f6df6631718d…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 548e62705b06a1eb…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 a23fb6873eb402b9…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 a6b64bd598938843…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 a7e5e39f75c3702e…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 a8f6b711613bbe22…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 ae479504b1a8d782…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 af96cd745fe168b9…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 b42b32d6ed5b1f8f…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 bbae86419db96d5a…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 c3c274b1ab9be5ac…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 c6b3368ddff0edb1…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 c885d340c0eaf370…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 cfdef3bb1ec16ac2…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 d5a31fedae1846e4…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 e9925993771d8161…)",
+    "Live page fetched with curl 2026-12-18 10:38:29 UTC (HTTP 200; html sha256 ee633c87732f4c8b…)"
+  ],
+  "review": "Second pass of batch 86's method over the 46 startups batch 86 did not attempt. The same proposer wrote 37 lines and held 9 (slogans, tags that do not describe the company, a four-word tag); an independent reviewer refetched all 37 (HTTP 200, no challenge page) and accepted all 37, with three locators narrowed to the opening text used. Each line cites the record's registered startup-site source via --source-map; reuse lines widened in this commit (Synthium's keeps its headquarters clause from batch 55b).",
+  "counts": {
+    "proposed": 37,
+    "accepted_and_applied": 37,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "pison-technology",
+      "record_path": "dataset/records/organizations/companies/pison-technology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "og:description (property=\"og:description\"; the page has no name=\"description\"), opening text up to \"trains your cognition.\""
+    },
+    {
+      "record_id": "brecourt-solutions",
+      "record_path": "dataset/records/organizations/companies/brecourt-solutions/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "bridge-appliances",
+      "record_path": "dataset/records/organizations/companies/bridge-appliances/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "synthium",
+      "record_path": "dataset/records/organizations/companies/synthium/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "og:description (property=\"og:description\")"
+    },
+    {
+      "record_id": "magnendo",
+      "record_path": "dataset/records/organizations/companies/magnendo/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "foray-bioscience",
+      "record_path": "dataset/records/organizations/companies/foray-bioscience/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "logicboots",
+      "record_path": "dataset/records/organizations/companies/logicboots/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "maglev-aero",
+      "record_path": "dataset/records/organizations/companies/maglev-aero/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "onyx",
+      "record_path": "dataset/records/organizations/companies/onyx/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "greensight",
+      "record_path": "dataset/records/organizations/companies/greensight/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "rhoman-aerospace",
+      "record_path": "dataset/records/organizations/companies/rhoman-aerospace/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "nexterity",
+      "record_path": "dataset/records/organizations/companies/nexterity/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\"), first sentence"
+    },
+    {
+      "record_id": "prosperous-robotics",
+      "record_path": "dataset/records/organizations/companies/prosperous-robotics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "cambridge-terahertz",
+      "record_path": "dataset/records/organizations/companies/cambridge-terahertz/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "gaia-ai",
+      "record_path": "dataset/records/organizations/companies/gaia-ai/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "activ-surgical",
+      "record_path": "dataset/records/organizations/companies/activ-surgical/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "realtime-robotics",
+      "record_path": "dataset/records/organizations/companies/realtime-robotics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "tennibot",
+      "record_path": "dataset/records/organizations/companies/tennibot/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "inndura-therapeutics",
+      "record_path": "dataset/records/organizations/companies/inndura-therapeutics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "mente",
+      "record_path": "dataset/records/organizations/companies/mente/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "dusty-robotics",
+      "record_path": "dataset/records/organizations/companies/dusty-robotics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "vectorwave",
+      "record_path": "dataset/records/organizations/companies/vectorwave/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "innotech-precision-medicine",
+      "record_path": "dataset/records/organizations/companies/innotech-precision-medicine/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "hyperlight",
+      "record_path": "dataset/records/organizations/companies/hyperlight/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "revimo",
+      "record_path": "dataset/records/organizations/companies/revimo/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\"), first sentence"
+    },
+    {
+      "record_id": "robot-on-rails",
+      "record_path": "dataset/records/organizations/companies/robot-on-rails/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "whelix",
+      "record_path": "dataset/records/organizations/companies/whelix/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "kytopen",
+      "record_path": "dataset/records/organizations/companies/kytopen/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "isee",
+      "record_path": "dataset/records/organizations/companies/isee/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "peke-labs",
+      "record_path": "dataset/records/organizations/companies/peke-labs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "dephy",
+      "record_path": "dataset/records/organizations/companies/dephy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "og:description (property=\"og:description\")"
+    },
+    {
+      "record_id": "aura-intelligent-systems",
+      "record_path": "dataset/records/organizations/companies/aura-intelligent-systems/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "volta-labs",
+      "record_path": "dataset/records/organizations/companies/volta-labs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "g5-labs",
+      "record_path": "dataset/records/organizations/companies/g5-labs/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "ubiros",
+      "record_path": "dataset/records/organizations/companies/ubiros/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "humanoid",
+      "record_path": "dataset/records/organizations/companies/humanoid/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    },
+    {
+      "record_id": "foundation-alloy",
+      "record_path": "dataset/records/organizations/companies/foundation-alloy/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "page meta description (name=\"description\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "pison-technology": "og:description (property=\"og:description\"; the page has no name=\"description\"), opening text up to \"trains your cognition.\"",
+    "nexterity": "page meta description (name=\"description\"), first sentence",
+    "revimo": "page meta description (name=\"description\"), first sentence"
+  },
+  "held_before_review": "review/batches/2026-12-18/86b-company-description-own-site-pass2/held.json"
+}

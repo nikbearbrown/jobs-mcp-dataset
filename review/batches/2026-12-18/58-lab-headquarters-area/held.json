@@ -1,0 +1,794 @@
+[
+ {
+  "record_id": "beth-israel-deaconess-medical-center-balk-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-banks-lab",
+  "reason": "The only location found is on a page for a core facility run on the same site (\"Energy Balance Core ... We are located in the Center for Life Science Boston\"), not a statement about the lab itself."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-battelli-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-collier-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-hide-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-kirby-lab",
+  "reason": "No lab location on the home page or PI page; the only city mentions are in the PI biography (training history)."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-meissner-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-parsons-lab",
+  "reason": "Contact page shows only unfilled site-template placeholders (e.g. \"Institution Name\", \"City, State Zip\"); no real address."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-schermerhorn-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-shahawy-lab",
+  "reason": "No location statement or lab address found on the home page, contact/support page (email only) or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-tenen-lab",
+  "reason": "No location statement or lab address found on the home page, contact-info page (email/phone only) or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "boston-university-airway-protection-research-lab",
+  "reason": "Home and \"Contact Us\" pages give only email and phone; footer is the Boston University site-wide footer with no address."
+ },
+ {
+  "record_id": "boston-university-bilingual-learning-lab",
+  "reason": "Home and \"Contact Us\" pages give only forms, email and phone; no address or location statement."
+ },
+ {
+  "record_id": "boston-university-development-experience-and-motor-recovery-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about page link found under the lab site); nothing explicit, so held."
+ },
+ {
+  "record_id": "boston-university-diet-quality-and-healthy-aging-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about page link found under the lab site); nothing explicit, so held."
+ },
+ {
+  "record_id": "boston-university-eating-patterns-metabolism-lab",
+  "reason": "No lab location found; the only place names on the home page are in the director's biography."
+ },
+ {
+  "record_id": "boston-university-fetterman-lab",
+  "reason": "Lab page lives on the host institute site (bumc.bu.edu/busm-wci); no lab-specific location statement found."
+ },
+ {
+  "record_id": "boston-university-gouon-evans-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about page link found under the lab site); nothing explicit, so held."
+ },
+ {
+  "record_id": "boston-university-herriges-lab",
+  "reason": "Home and \"Contact Us\" pages give only an email contact; no address or location statement."
+ },
+ {
+  "record_id": "boston-university-rehabilitation-linc-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about page link found under the lab site); nothing explicit, so held."
+ },
+ {
+  "record_id": "boston-university-vanuytsel-lab",
+  "reason": "Home and \"Contact Us\" pages give only an email contact; no address or location statement."
+ },
+ {
+  "record_id": "bu-neidl",
+  "reason": "About page says the lab is \"located within BioSquare\" next to the university medical campus but writes no city; contact page gives a form only."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-bradley-bernstein-lab",
+  "reason": "Home page \"Locations\" section lists two lab sites with none marked main: Dana-Farber (Boston, MA) and the Broad Institute (Cambridge, MA)."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-christina-dieli-conwright-lab",
+  "reason": "Contact page gives only email and phone for the lab head; no address or location statement on home or contact page."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-desiree-azizoddin-lab",
+  "reason": "Contact page is a web form only; no address or location statement on home or contact page."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-edward-chouchani-lab",
+  "reason": "No lab location found on the home page (city names appear only in news items); no contact page link found under the lab site."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-eric-smith-lab",
+  "reason": "Home page \"Team Science\" paragraph lists several member institutions and says \"situated in Boston\" without a state or an address; too indirect to cite as the lab location."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-gabriel-griffin-lab",
+  "reason": "Contact page lists two addresses with none marked main: Dana-Farber (Boston, MA 02215) and the Broad Institute (Cambridge, MA 02142)."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-giada-bianchi-lab",
+  "reason": "Contact page is a web form only; no address or location statement on home or contact page."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-jennifer-ligibel-lab",
+  "reason": "Contact page gives an email address only; no address or location statement."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-pamela-silver-lab",
+  "reason": "No location statement or address on the home page; no contact or about link found under the lab site."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+  "reason": "Contact page says the lab is based at both Dana-Farber and the Broad Institute (none marked main); the address block shown is Dana-Farber, Boston, MA 02215, but the Broad site is in Cambridge."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-rinath-jeselsohn-lab",
+  "reason": "Contact page gives a street and room but no city line; nothing explicit, so held."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-stephen-blacklow-lab",
+  "reason": "website_url is a department faculty profile page (bcmp.hms.harvard.edu); the only address seen is the department-wide footer, not a lab contact block."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-sylvan-baca-lab",
+  "reason": "Contact page says the lab is in the Longwood Medical Area at an address whose city line reads \"Brookline, MA 02215\"; the written city and the Boston ZIP code disagree, so held rather than guessed."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-todd-golub-lab",
+  "reason": "fetch refused: www.broadinstitute.org returned HTTP 403 to curl."
+ },
+ {
+  "record_id": "harvard-blair-economics-lab-be-lab",
+  "reason": "Home and contact pages give no address or location statement (city names on the home page refer to collaborators and press)."
+ },
+ {
+  "record_id": "harvard-gsd-grg",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-gsd-healthy-places",
+  "reason": "No location statement or lab address found on the home page, contact page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-gsd-maps",
+  "reason": "No location statement or lab address found on the home page, contact page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-gsd-real",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found under the lab path); nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-gsd-vibe",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-gse-creative-computing",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-mckinley-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-university-bellono-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-university-lee-research-group",
+  "reason": "No lab location on home or about page; the about page is the lab head's biography."
+ },
+ {
+  "record_id": "harvard-university-thompson-lab",
+  "reason": "Lab page sits on the Harvard Forest site; the only address seen is the Harvard Forest site-wide footer (Petersham, MA), not a lab-specific location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-hero-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-lee-lab",
+  "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-li-tdr-lab-guoping-li-phd",
+  "reason": "No location statement or lab address found on the home page (record URL is the research page; no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
+  "reason": "Home page gives the lab head's titles and institution but no city or address; no contact page link was fetched."
+ },
+ {
+  "record_id": "mass-general-brigham-orefice-lab",
+  "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-rezende-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-sadreyev-lab",
+  "reason": "fetch failed: mol.bio returned HTTP 521 to curl (site down); also a department faculty profile page."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-anderson-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-bouma-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-carlson-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-castro-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-garris-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-hasan-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-higgins-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-hulsmans-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-hwang-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-im-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-lee-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-miller-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-nadkarni-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-nahrendorf-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-redmond-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-tearney-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-tsao-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-vakoc-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-weissleder-lab",
+  "reason": "Lab page lives on the host center's site (csb.mgh.harvard.edu); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-wu-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-yun-lab",
+  "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
+ },
+ {
+  "record_id": "mit-arch-design-intelligence",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mit-arch-self-assembly-lab",
+  "reason": "No location statement or lab address found on the home page, contact page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mit-dusp-civic-data-design",
+  "reason": "Home page served to curl is a near-empty JavaScript shell (no readable text); no location statement seen."
+ },
+ {
+  "record_id": "mit-dusp-data-feminism",
+  "reason": "Home page served to curl is a near-empty JavaScript shell (no readable text); no location statement seen."
+ },
+ {
+  "record_id": "mit-dusp-political-economy-lab",
+  "reason": "Only address seen is the generic MIT identity footer (\"Massachusetts Institute of Technology\", Cambridge, MA 02139), not a lab contact block or location sentence."
+ },
+ {
+  "record_id": "mit-jones-lab-at-mit",
+  "reason": "Home and contact pages name the host institutes (Koch Institute, IMES, MIT) but write no city or address."
+ },
+ {
+  "record_id": "mit-lewis-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mit-lmp",
+  "reason": "Only address seen is the generic MIT identity footer (Cambridge, MA, USA), not a lab contact block or location sentence."
+ },
+ {
+  "record_id": "mit-media-lab-affective-computing",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-biomechatronics",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-camera-culture",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-city-science",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-conformable-decoders",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-constructive-communication",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-critical-matter",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-cyborg-psychology",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-fluid-interfaces",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-future-sketches",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-lifelong-kindergarten",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-molecular-machines",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-multisensory-intelligence",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-nano-cybernetic-biotrek",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-opera-of-the-future",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-personal-robots",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-responsive-environments",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-sculpting-evolution",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-signal-kinetics",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-social-algorithms",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-space-enabled",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-tangible-media",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-media-lab-viral-communications",
+  "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
+ },
+ {
+  "record_id": "mit-sloan-behavioral-lab",
+  "reason": "Lab page lives on the MIT Sloan school site (mitsloan.mit.edu); the only address seen is the school-wide \"Find Us\" footer (Cambridge, MA 02142), not a lab-specific location statement."
+ },
+ {
+  "record_id": "mit-sloan-cryptoeconomics",
+  "reason": "Lab page lives on the MIT Sloan school site (mitsloan.mit.edu); the only address seen is the school-wide \"Find Us\" footer (Cambridge, MA 02142), not a lab-specific location statement."
+ },
+ {
+  "record_id": "northeastern-university-act-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-belonging-and-social-identities-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-climate-dynamics-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-collaborative-social-systems-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-conceptual-organization-reasoning-and-education-laboratory-core-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-cram-laboratory",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-dai-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-dmas-research-group",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-generative-ai-research-group",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-helping-hands-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-interact-animal-lab",
+  "reason": "No lab location found; place names on the home page are in press and talk listings only."
+ },
+ {
+  "record_id": "northeastern-university-ionescu-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-kar-lab",
+  "reason": "Home page says the lab is \"Currently located at the Boston Campus\" but \"will be relocated to the Innovation Campus of Northeastern at Burlington, MA, by Fall, 2024\" (date now past); current site unclear, so held."
+ },
+ {
+  "record_id": "northeastern-university-kimbro-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-knowledge-discovery-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-laboratory-for-movement-neuroscience",
+  "reason": "Home page served to curl (after redirect to tuniklab.sites.northeastern.edu) has almost no text; no location statement seen."
+ },
+ {
+  "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-language-and-mind-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-makowski-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+  "reason": "No location statement or lab address found on the home page or the lab head's about-me page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-mattos-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-mig-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-net-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-neurai-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-northeastern-university-public-evaluation-lab-nu-pel",
+  "reason": "Lab page lives on the host college site (bouve.northeastern.edu); the only address seen is the college-wide footer (Boston, MA 02115, \"Office of the Dean\"), not a lab-specific location statement."
+ },
+ {
+  "record_id": "northeastern-university-okeke-laboratory",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-peltier-research-group",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-pfas-project-lab",
+  "reason": "Lab page lives on the host college site (cssh.northeastern.edu); no lab-specific address or location statement found."
+ },
+ {
+  "record_id": "northeastern-university-physical-activity-brain-behavior-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-reality-design-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-reproduce-laboratory",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-sayre-photocatalysis-research-group",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-slavov-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-social-urban-networks-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-sociotechnical-equity-and-agency-lab",
+  "reason": "No lab location found; place names on the home page are in publication listings only."
+ },
+ {
+  "record_id": "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-vision-laboratory",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-voice-of-women-voxx-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-water-resources-ecohydrology-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "northeastern-university-williams-laboratory-for-single-molecule-biophysics",
+  "reason": "No lab location on the home page; the only address is the lab head's office in a CV-style page (Dean's office, Boston, MA 02115), not a lab address."
+ },
+ {
+  "record_id": "tufts-university-climate-policy-lab",
+  "reason": "No location statement or lab address found on the home page, contact page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "umass-boston-ssl",
+  "reason": "Lab page lives on the university site (umb.edu/ssl); the lab's \"Contact Us\" block names a library floor and \"UMass Boston\" but no city line; the only city line is the university-wide footer (Boston, MA 02125)."
+ },
+ {
+  "record_id": "whitehead-institute-for-biomedical-research-page-lab",
+  "reason": "No location statement or lab address found on the home page, contact page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-digital-reskilling-lab",
+  "reason": "Lab page lives on the host institute site (aiinstitute.hbs.edu); no address or location statement on home or contact page."
+ },
+ {
+  "record_id": "harvard-hbs-lish",
+  "reason": "Lab page lives on the host institute site (aiinstitute.hbs.edu); no address or location statement found."
+ },
+ {
+  "record_id": "harvard-university-aizenberg-research-group",
+  "reason": "fetch refused: aizenberglab.seas.harvard.edu returned HTTP 403 to curl."
+ },
+ {
+  "record_id": "harvard-university-jacobsen-research-group",
+  "reason": "No location statement or lab address found on the home page (near-empty page) or the lab head's about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-university-khalil-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "harvard-university-shakhnovich-research-group",
+  "reason": "fetch refused: shakhnovich.faculty.chemistry.harvard.edu returned HTTP 403 to curl."
+ },
+ {
+  "record_id": "harvard-zon-lab",
+  "reason": "Footer lists two lab sites with none marked main: \"Cambridge Lab\" (Cambridge, MA 02138) and \"Boston Lab\" (Boston, MA 02115)."
+ },
+ {
+  "record_id": "hks-public-interest-tech-lab",
+  "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-abudayyeh-lab",
+  "reason": "Page lists two addresses with none marked main: a Mass General Brigham institute in Cambridge, MA 02139 and a BIDMC building in Boston, MA 02215."
+ },
+ {
+  "record_id": "mass-general-brigham-allegretti-lab",
+  "reason": "Contact page address reads \"Chestnut Hill, MA 02467\", a postal place name that spans more than one municipality, so the municipality is not written; the home page only says the lab head works at a Boston hospital."
+ },
+ {
+  "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-bo-xia-lab",
+  "reason": "No location statement or lab address found on the home page or the lab head's biography page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-brain-modulation-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-butovsky-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-chitnis-lab",
+  "reason": "Contact page lists only clinical appointment centers (Boston, MA), not a lab address or lab location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-cuenca-lab",
+  "reason": "Lab page lives on the host hospital research site (research.childrenshospital.org); the only address is the hospital-wide footer (Boston, MA 02115), not a lab-specific statement."
+ },
+ {
+  "record_id": "mass-general-brigham-diaz-cuadros-lab",
+  "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-dougan-lab",
+  "reason": "No location statement or lab address found on the home page or research page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-elia-lab",
+  "reason": "Home page says the lab is part of a center and department at Massachusetts General Hospital but writes no city or address; no contact page link found."
+ },
+ {
+  "record_id": "mass-general-brigham-fanning-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-hamed-khalili-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-john-hanna-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-khurana-lab",
+  "reason": "No location statement or lab address found on the home page, contact page or research page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-kim-lab",
+  "reason": "Home page served to curl is a near-empty JavaScript shell (no readable text); no location statement seen."
+ },
+ {
+  "record_id": "mass-general-brigham-manguso-lab",
+  "reason": "Home page says the lab is based at two institutions (Broad Institute and MGH Center for Cancer Research) with none marked main and no city written."
+ },
+ {
+  "record_id": "mass-general-brigham-napadow-lab",
+  "reason": "Home page names the host hospitals and centers but writes no city or address; no contact page link found."
+ },
+ {
+  "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-ott-lab",
+  "reason": "Home page names the host hospital and school but writes no city or address; no contact page link found."
+ },
+ {
+  "record_id": "mass-general-brigham-riella-lab",
+  "reason": "No lab location found; the home page mentions the hospital only in news text; no contact page link found."
+ },
+ {
+  "record_id": "mass-general-brigham-ruvkun-lab",
+  "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-sengupta-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-stott-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-the-wei-lab",
+  "reason": "fetch failed: kevinweilab.com SSL connection error (curl exit 35); page not read."
+ },
+ {
+  "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+  "reason": "No location statement or lab address found on the home page or about page (biographies only); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-vazquez-garcia-laboratory",
+  "reason": "Contact page lists two addresses with none marked main: MGH (Boston, MA 02129) and the Broad Institute (Cambridge, MA 02142)."
+ },
+ {
+  "record_id": "mass-general-brigham-walt-lab",
+  "reason": "No location statement or lab address found on the home page or the lab head's page; nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-wein-lab",
+  "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
+ },
+ {
+  "record_id": "mass-general-brigham-xavier-lab",
+  "reason": "fetch failed: mol.bio returned HTTP 521 to curl (site down); also a department faculty profile page."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab",
+  "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
+ }
+]

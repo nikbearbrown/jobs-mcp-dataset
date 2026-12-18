@@ -1,0 +1,10 @@
+[
+ {
+  "record_id": "harvard-university",
+  "reason": "Possible second careers page https://hr.harvard.edu/careers returned 403 to scripted fetch; not checked."
+ },
+ {
+  "record_id": "tufts-university",
+  "reason": "jobs.tufts.edu unreachable on 2026-12-18."
+ }
+]

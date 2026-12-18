@@ -65,12 +65,17 @@
       }
     },
     "catalog_version": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "2026-2027 Edition",
+      "evidence": [
+        {
+          "source_id": "neu-analytics-certificate",
+          "locator": "Catalog header and edition label: \"Academic Catalog 2026-2027\", \"2026-2027 Edition\""
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -89,12 +94,17 @@
     "eligibility": [],
     "capability_claims": [],
     "catalog_url": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "value": "https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/data-analytics-engineering-graduate-certificate/",
+      "evidence": [
+        {
+          "source_id": "neu-analytics-certificate",
+          "locator": "Page heading: Data Analytics Engineering, Graduate Certificate (Boston); Academic Catalog 2026-2027"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-18",
       "verification": {
-        "as_of": null,
+        "as_of": "2026-12-18",
         "authority": null,
         "method": null
       }
@@ -121,11 +131,11 @@
     "facts.certificate_kind": "populated",
     "facts.duration": "not_researched",
     "facts.cost": "not_researched",
-    "facts.catalog_version": "not_researched",
+    "facts.catalog_version": "populated",
     "facts.admissions_prerequisites": "not_researched",
     "facts.eligibility": "not_researched",
     "facts.capability_claims": "not_researched",
-    "facts.catalog_url": "not_researched",
+    "facts.catalog_url": "populated",
     "relations": "populated",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -1,0 +1,179 @@
+{
+  "receipt": "48-company-headquarters-area-form-d",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "2965a5ebecae310dde8004dcd705f6b786d79352",
+  "batch": "review/batches/2026-12-18/48-company-headquarters-area-form-d",
+  "family": "company",
+  "field": "headquarters_area",
+  "sources": {
+    "sec-form-d-2025q1-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip",
+      "reuse": "Issuer legal name, CIK, jurisdiction of incorporation, and principal-place-of-business city and state only. No street, ZIP, phone, contacts, people or funding data."
+    },
+    "sec-form-d-2025q2-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip",
+      "reuse": "Issuer legal name, CIK, jurisdiction of incorporation, and principal-place-of-business city and state only. No street, ZIP, phone, contacts, people or funding data."
+    },
+    "sec-form-d-2025q3-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip",
+      "reuse": "Issuer legal name, CIK, jurisdiction of incorporation, and principal-place-of-business city and state only. No street, ZIP, phone, contacts, people or funding data."
+    },
+    "sec-form-d-2025q4-d": {
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q4_d.zip",
+      "reuse": "Issuer legal name, CIK, jurisdiction of incorporation, and principal-place-of-business city and state only. No street, ZIP, phone, contacts, people or funding data."
+    },
+    "sec-form-d-2026q2-d": {
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q2_d.zip",
+      "reuse": "Issuer legal name, CIK, jurisdiction of incorporation, and principal-place-of-business city and state only. No street, ZIP, phone, contacts, people or funding data."
+    },
+    "sec-form-d-2026q3-d": {
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q3_d.zip",
+      "reuse": "Issuer legal name, CIK, jurisdiction of incorporation, and principal-place-of-business city and state only. No street, ZIP, phone, contacts, people or funding data."
+    }
+  },
+  "source_releases": [
+    "SEC Form D data set 2025q1 (zip sha256 d98c166e1b7995a2daf0632028825cd3217186299912ae4cdee0e1e3dd7c281c); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2025q2 (zip sha256 ea133398badf32d0abf6ecc92bdcd7db4c6daafd901f007b380dc5fccee64ff2); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2025q3 (zip sha256 18c57a72d6d19b65b51ad55a43c18bfd78aadf88643437fcfca2a279a9f0a26b); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2025q4 (zip sha256 74cd9fc70ef008e5cbd27ffa7fab7c715947d8a712d3a28dcda98790248a0f29); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2026q1 (zip sha256 3d2fb8915fd6c22747b7935f05d1cc66523d2bc1134896d1f03c6f1c16fad9d8); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2026q2 (zip sha256 e7a08365a5600d1e72357687c76cda20075c00e6817008fcd9fa7064a984592a); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw",
+    "SEC Form D data set 2026q3 (zip sha256 03669a23e724645a8bbcad51822cf7f4b27f91c3f2bedac9dcff3c23e68e84bf); copy read from the Explorer cluster folder <research-cluster>/jobs/data-sets/sec-form-d/raw"
+  ],
+  "review": "Independent reviewer recopied all 35 Form D zips read-only from the Explorer cluster (sha256 verified), read only ISSUERS.tsv and FORMDSUBMISSION.tsv, confirmed every accession is the latest live primary-issuer filing for the record's CIK, and checked each company's own site. 13 accepted; 3 conflicts not applied (Snowflake site says Menlo Park HQ; Cambridge Terahertz site lists Santa Clara and Cambridge, not Sunnyvale; Electrified Thermal Solutions job board lists Charlestown, not Medford). Reuse lines of six Form D sources widened to cover city and state, as the reviewer advised. All 53 holds verified.",
+  "counts": {
+    "proposed": 16,
+    "accepted_and_applied": 13,
+    "held_by_reviewer": 3,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "acumino",
+      "record_path": "dataset/records/organizations/companies/acumino/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2026q2_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001963324-26-000005 | IS_PRIMARYISSUER_FLAG YES | CIK 0001963324 | ENTITYNAME Acumino, Inc. | CITY Boston | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 25-JUN-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 4 issuer rows for CIK 0001963324 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "axoft",
+      "record_path": "dataset/records/organizations/companies/axoft/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2026q2_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002014351-26-000003 | IS_PRIMARYISSUER_FLAG YES | CIK 0002014351 | ENTITYNAME AXOFT, INC. | CITY Cambridge | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 07-MAY-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 3 issuer rows for CIK 0002014351 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "code-metal",
+      "record_path": "dataset/records/organizations/companies/code-metal/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2026q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002001452-26-000002 | IS_PRIMARYISSUER_FLAG YES | CIK 0002001452 | ENTITYNAME Code Metal, Inc. | CITY BOSTON | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 13-JUL-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 6 issuer rows for CIK 0002001452 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "kytopen",
+      "record_path": "dataset/records/organizations/companies/kytopen/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0000929638-25-000827 | IS_PRIMARYISSUER_FLAG YES | CIK 0001777277 | ENTITYNAME Kytopen Corp. | CITY CAMBRIDGE | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 20-FEB-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 5 issuer rows for CIK 0001777277 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "magnendo",
+      "record_path": "dataset/records/organizations/companies/magnendo/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2026q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002026763-26-000003 | IS_PRIMARYISSUER_FLAG YES | CIK 0002026763 | ENTITYNAME Magnendo Corp. | CITY NEWTON | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 29-JUL-2026 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 3 issuer rows for CIK 0002026763 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "nanopath",
+      "record_path": "dataset/records/organizations/companies/nanopath/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0002054472-25-000002 | IS_PRIMARYISSUER_FLAG YES | CIK 0001940981 | ENTITYNAME Nanopath Inc | CITY CAMBRIDGE | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 06-FEB-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 2 issuer rows for CIK 0001940981 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "pison-technology",
+      "record_path": "dataset/records/organizations/companies/pison-technology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001772585-25-000001 | IS_PRIMARYISSUER_FLAG YES | CIK 0001772585 | ENTITYNAME Pison Technology, Inc. | CITY BOSTON | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 29-JAN-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 4 issuer rows for CIK 0001772585 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "realtime-robotics",
+      "record_path": "dataset/records/organizations/companies/realtime-robotics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001771953-25-000002 | IS_PRIMARYISSUER_FLAG YES | CIK 0001771953 | ENTITYNAME Realtime Robotics, Inc. | CITY Boston | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 21-MAR-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 5 issuer rows for CIK 0001771953 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "sec-1373715",
+      "record_path": "dataset/records/organizations/companies/sec-1373715/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001373715-25-000301 | IS_PRIMARYISSUER_FLAG YES | CIK 0001373715 | ENTITYNAME ServiceNow, Inc. | CITY SANTA CLARA | STATEORCOUNTRY CA | STATEORCOUNTRYDESCRIPTION CALIFORNIA; FORMDSUBMISSION.tsv: FILING_DATE 26-SEP-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 1 issuer rows for CIK 0001373715 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "sec-50863",
+      "record_path": "dataset/records/organizations/companies/sec-50863/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q1_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0000950172-25-000078 | IS_PRIMARYISSUER_FLAG YES | CIK 0000050863 | ENTITYNAME INTEL CORP | CITY SANTA CLARA | STATEORCOUNTRY CA | STATEORCOUNTRYDESCRIPTION CALIFORNIA; FORMDSUBMISSION.tsv: FILING_DATE 25-MAR-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 2 issuer rows for CIK 0000050863 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "sec-883241",
+      "record_path": "dataset/records/organizations/companies/sec-883241/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q4_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001193125-25-310760 | IS_PRIMARYISSUER_FLAG YES | CIK 0000883241 | ENTITYNAME SYNOPSYS INC | CITY Sunnyvale | STATEORCOUNTRY CA | STATEORCOUNTRYDESCRIPTION CALIFORNIA; FORMDSUBMISSION.tsv: FILING_DATE 08-DEC-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 1 issuer rows for CIK 0000883241 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "tutor-intelligence",
+      "record_path": "dataset/records/organizations/companies/tutor-intelligence/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q2_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001893758-25-000001 | IS_PRIMARYISSUER_FLAG YES | CIK 0001893758 | ENTITYNAME Tutor Intelligence, Inc. | CITY Watertown | STATEORCOUNTRY MA | STATEORCOUNTRYDESCRIPTION MASSACHUSETTS; FORMDSUBMISSION.tsv: FILING_DATE 14-MAY-2025 | SUBMISSIONTYPE D | TESTORLIVE LIVE; 6 issuer rows for CIK 0001893758 in 2018q1-2026q3, this is the latest"
+    },
+    {
+      "record_id": "wibotic",
+      "record_path": "dataset/records/organizations/companies/wibotic/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "2025q3_d.zip ISSUERS.tsv: ACCESSIONNUMBER 0001644020-25-000004 | IS_PRIMARYISSUER_FLAG YES | CIK 0001644020 | ENTITYNAME WiBotic Inc. | CITY SEATTLE | STATEORCOUNTRY WA | STATEORCOUNTRYDESCRIPTION WASHINGTON; FORMDSUBMISSION.tsv: FILING_DATE 21-AUG-2025 | SUBMISSIONTYPE D/A | TESTORLIVE LIVE; 9 issuer rows for CIK 0001644020 in 2018q1-2026q3, this is the latest"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "cambridge-terahertz",
+      "record_path": "dataset/records/organizations/companies/cambridge-terahertz/record.json",
+      "verdict": "conflict",
+      "reason": "Form D row is as proposed: 2025q3_d.zip accession 0002069942-25-000004, primary YES, CIK 0002069942 = sec_cik, ENTITYNAME 'Cambridge Terahertz, Inc.' = legal_name, CITY SUNNYVALE, CA (CALIFORNIA), FILING_DATE 21-JUL-2025, D, LIVE; it is the only row for this CIK in 2018q1-2026q3. But the company's own site (thzcorp.com home, /about/, /contact/ and /careers/, fetched 2026-12-18) lists two locations, 'Santa Clara, CA' and 'Cambridge, MA', marks neither as HQ, and never names Sunnyvale. The single 17-month-old filing therefore conflicts with the current official site on the city. Do not apply Sunnyvale. A later Form D, or a site page that names an HQ, should settle it; if it is Santa Clara that needs its own proposal and source. (Identity, value transcription, null/not_researched target and source sec-form-d-2025q3-d all check out; only currency fails.)"
+    },
+    {
+      "record_id": "electrified-thermal-solutions",
+      "record_path": "dataset/records/organizations/companies/electrified-thermal-solutions/record.json",
+      "verdict": "conflict",
+      "reason": "Form D row is as proposed: 2025q1_d.zip accession 0001936497-25-000001, primary YES, CIK 0001936497 = sec_cik, ENTITYNAME 'Electrified Thermal Solutions, Inc.' = legal_name, CITY MEDFORD, MA (MASSACHUSETTS), FILING_DATE 13-FEB-2025, D, LIVE. It is the latest of 2 rows (both MEDFORD). But the currency check fails. electrifiedthermal.com served a bot-challenge page (HTTP 202 to curl; 'Robot Challenge Screen' in the built-in browser), which I did not try to pass. The company's official Lever job board, jobs.lever.co/ElectrifiedThermalSolutions (the recruiting route already in this record; fetched 2026-12-18, HTTP 200), lists every open role, including on-site manufacturing and lab roles, in 'Charlestown, MA'. It never names Medford. That suggests the company has moved since the 22-month-old filing. Hold Medford. Recheck the company site or a newer Form D; Charlestown is a Boston neighbourhood, so do not guess the city. (Identity, value transcription, null/not_researched target and source sec-form-d-2025q1-d all check out; only currency fails.)"
+    },
+    {
+      "record_id": "sec-1640147",
+      "record_path": "dataset/records/organizations/companies/sec-1640147/record.json",
+      "verdict": "conflict",
+      "reason": "Form D row is as proposed: 2026q1_d.zip accession 0001640147-26-000001, primary YES, CIK 0001640147 = sec_cik, ENTITYNAME 'Snowflake Inc.', CITY BOZEMAN, MT (MONTANA), FILING_DATE 17-FEB-2026, D, LIVE. It is the latest of 7 rows: SAN MATEO, CA from 2018-01-25 to 2020-05-06, then BOZEMAN on 2022-04-20 and 2026-02-17. But the company's own contact page, snowflake.com/en/contact/ (built-in browser, 2026-12-18), heads its office list with 'Menlo Park (HQ)', California, US, and does not mention Bozeman anywhere on the page. Bozeman is the place Snowflake gives in SEC filings, not the headquarters it names publicly. A headquarters_area of Bozeman, Montana would mislead users. Do not apply. If Menlo Park, California is wanted, it needs its own proposal citing the Snowflake page, not this Form D source. (Identity, value transcription, null/not_researched target and source sec-form-d-2026q1-d all check out; only currency fails.)"
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/48-company-headquarters-area-form-d/held.json"
+}

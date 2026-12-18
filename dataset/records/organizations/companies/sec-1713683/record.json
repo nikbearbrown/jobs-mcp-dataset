@@ -25,18 +25,28 @@
     "review_status": "source_checked"
   },
   "website_url": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "https://www.zscaler.com/",
+    "evidence": [
+      {
+        "source_id": "org-site-sec-1713683",
+        "locator": "site footer: \"© 2026 Zscaler, Inc. All rights reserved.\"; reached from Wikidata Q8074786, whose SEC CIK (P5531) 0001713683 matches this record and whose official website (P856) is https://www.zscaler.com/"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Santa Clara",
+      "region": "California",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1713683-contact",
+        "locator": "Contact page, US office list: \"Santa Clara, CA (Worldwide HQ)\" / [street omitted] / \"Santa Clara, CA 95054\"; the page's schema.org Organization data gives \"legalName\":\"Zscaler, Inc.\" with \"addressLocality\":\"Santa Clara\",\"addressRegion\":\"CA\",\"addressCountry\":\"US\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -46,14 +56,19 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Zscaler, Inc.",
+    "evidence": [
+      {
+        "source_id": "org-page-sec-1713683-company-privacy-policy",
+        "locator": "Zscaler: Company Privacy Policy: \"applies to the personal data that Zscaler, Inc. and its affiliates (“Zscaler”, “we”, “us”, or “our”) process\""
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-18",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "Company's own website (formal legal-name statement)",
+      "method": "Legal name as the company itself writes it in a formal statement (terms of use, privacy statement or legal notice) on its own site; the SEC conformed registrant name in the record's display_name checked as a cross-check, ignoring case, punctuation, a state suffix and the CORP and INC abbreviations; reopened by a separate reviewer"
     }
   },
   "legal_jurisdiction": {
@@ -191,17 +206,29 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "wikidata",
+      "identifier": "Q8074786",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "wikidata-query-service",
+          "locator": "Wikidata Query Service, query wikidata-query.rq: item Q8074786 (English label \"Zscaler\") has SEC CIK (P5531) \"0001713683\", the CIK in this record's external_ids; it is the only item with that CIK"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
-    "website_url": "not_researched",
-    "headquarters_area": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

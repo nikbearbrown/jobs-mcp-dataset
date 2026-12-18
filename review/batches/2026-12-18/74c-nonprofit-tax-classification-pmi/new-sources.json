@@ -1,0 +1,9 @@
+{
+  "irs-eo-bmf-pa": {
+    "title": "IRS Exempt Organizations Business Master File extract: Pennsylvania (eo_pa.csv)",
+    "url": "https://www.irs.gov/pub/irs-soi/eo_pa.csv",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "EIN, organization name, and subsection, classification, affiliation, group, organization and status codes only, with code meanings from the IRS EO BMF documentation (eo-info.pdf); no care-of names, street addresses, city, ZIP or financial fields."
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "boston-college": "eo_ma.csv row EIN 042103545 | NAME BOSTON COLLEGE TRUSTEES (IRS word order); EIN from IPEDS HD2024.csv UNITID 164924 (INSTNM Boston College), the UNITID in this record's external_ids",
+ "boston-university": "eo_ma.csv row EIN 042103547 | NAME TRUSTEES OF BOSTON UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 164988 (INSTNM Boston University), the UNITID in this record's external_ids",
+ "brandeis-university": "eo_ma.csv row EIN 042103552 | NAME BRANDEIS UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 165015 (INSTNM Brandeis University), the UNITID in this record's external_ids",
+ "harvard-university": "eo_ma.csv row EIN 042103580 | NAME PRESIDENT AND FELLOWS OF HARVARD COLLEGE; EIN from IPEDS HD2024.csv UNITID 166027 (INSTNM Harvard University), the UNITID in this record's external_ids",
+ "mit": "eo_ma.csv row EIN 042103594 | NAME MASSACHUSETTS INSTITUTE OF TECHNOLOGY; EIN from IPEDS HD2024.csv UNITID 166683 (INSTNM Massachusetts Institute of Technology), the UNITID in this record's external_ids",
+ "northeastern-university": "eo_ma.csv row EIN 041679980 | NAME NORTHEASTERN UNIVERSITY; EIN from IPEDS HD2024.csv UNITID 167358 (INSTNM Northeastern University), the UNITID in this record's external_ids",
+ "tufts-university": "eo_ma.csv row EIN 042103634 | NAME TRUSTEES OF TUFTS COLLEGE; EIN from IPEDS HD2024.csv UNITID 168148 (INSTNM Tufts University), the UNITID in this record's external_ids"
+}

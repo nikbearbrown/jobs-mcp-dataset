@@ -1,0 +1,30 @@
+{
+  "sec-form-d-2026q2-d": {
+    "title": "SEC 2026Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+  },
+  "sec-form-d-2026q3-d": {
+    "title": "SEC 2026Q3_d Form D data set",
+    "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q3_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+  },
+  "sec-form-d-2026q1-d": {
+    "title": "SEC 2026Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2026q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+  },
+  "sec-form-d-2025q4-d": {
+    "title": "SEC 2025Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "Issuer legal name, CIK and jurisdiction of incorporation only. No contacts, people or funding data."
+  }
+}

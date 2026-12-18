@@ -1,0 +1,9 @@
+{
+  "irs-eo-bmf-ma": {
+    "title": "IRS Exempt Organizations Business Master File extract: Massachusetts (eo_ma.csv)",
+    "url": "https://www.irs.gov/pub/irs-soi/eo_ma.csv",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "EIN and organization name only; no care-of names, street addresses or financial fields."
+  }
+}

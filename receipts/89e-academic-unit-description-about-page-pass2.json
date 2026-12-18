@@ -1,0 +1,129 @@
+{
+  "receipt": "89e-academic-unit-description-about-page-pass2",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "428274a8b77680f71de630d1649ba1e77bdfb77c",
+  "batch": "review/batches/2026-12-18/89e-academic-unit-description-about-page-pass2",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-bc-math-about": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/math/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bc-physics-about": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/about.html",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-gms-about": {
+      "url": "https://www.bumc.bu.edu/gms/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-bu-wheelock-about": {
+      "url": "https://www.bu.edu/wheelock/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-gsd-about": {
+      "url": "https://www.gsd.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page first full paragraph) only; no other page text."
+    },
+    "org-page-harvard-gse-about": {
+      "url": "https://www.gse.harvard.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page opening (mission) paragraph) only; no other page text."
+    },
+    "org-page-harvard-hms-dbmi-about": {
+      "url": "https://dbmi.hms.harvard.edu/about-dbmi",
+      "reuse": "Name, link and a short paraphrased self-description (About DBMI page opening paragraph) only; no other page text."
+    },
+    "org-page-harvard-hms-immunology-about": {
+      "url": "https://immunology.hms.harvard.edu/welcome",
+      "reuse": "Name, link and a short paraphrased self-description (Welcome page opening (mission) paragraph) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 11:32:36 UTC (HTTP 200; html sha256 0fe8e23592b4ab5f…)",
+    "Live page fetched with curl 2026-12-18 11:32:36 UTC (HTTP 200; html sha256 2a24321570ef01c5…)",
+    "Live page fetched with curl 2026-12-18 11:32:36 UTC (HTTP 200; html sha256 463e06aca861b901…)",
+    "Live page fetched with curl 2026-12-18 11:32:36 UTC (HTTP 200; html sha256 c041063a668b57ba…)",
+    "Live page fetched with curl 2026-12-18 11:32:36 UTC (HTTP 200; html sha256 d963a30030709c10…)",
+    "Live page fetched with curl 2026-12-18 11:32:36 UTC (HTTP 200; html sha256 ef1fe0343253ae9e…)",
+    "Live page fetched with curl 2026-12-18 11:32:37 UTC (HTTP 200; html sha256 b423d44a79fab633…)",
+    "Live page fetched with curl 2026-12-18 11:32:37 UTC (HTTP 200; html sha256 c2944597212c08d5…)"
+  ],
+  "review": "Academic-unit descriptions from each unit's own About, Mission or Welcome page, for batch 89 holds whose homepage tag was promotional, a slogan, short, a welcome line or about one program (89c method). Facts only; no rankings, years, names or promotion; aims kept as aims; parents named only where the page names them. A separate proposer agent read 38 units and proposed 8; an independent reviewer refetched all 8 (HTTP 200, no bot check, each on the unit's own site) and accepted all 8. 8 new page sources. 30 held before review, 17 of them because the unit links only to its parent's About page.",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-physics",
+      "record_path": "dataset/records/organizations/academic-units/bc-physics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"About\")"
+    },
+    {
+      "record_id": "bc-math",
+      "record_path": "dataset/records/organizations/academic-units/bc-math/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"About\")"
+    },
+    {
+      "record_id": "harvard-hms-dbmi",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-dbmi/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About DBMI page, opening paragraph (under the heading \"About DBMI\")"
+    },
+    {
+      "record_id": "harvard-hms-immunology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-immunology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Welcome page (linked as \"About\"), opening paragraph, labeled \"Our Mission\" (under the heading \"Welcome\")"
+    },
+    {
+      "record_id": "harvard-gse",
+      "record_path": "dataset/records/organizations/academic-units/harvard-gse/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"Our Mission\")"
+    },
+    {
+      "record_id": "harvard-gsd",
+      "record_path": "dataset/records/organizations/academic-units/harvard-gsd/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, first full paragraph under the heading \"About\" (after a one-word \"About\" label)"
+    },
+    {
+      "record_id": "bu-gms",
+      "record_path": "dataset/records/organizations/academic-units/bu-gms/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"Welcome & Our Mission\")"
+    },
+    {
+      "record_id": "bu-wheelock",
+      "record_path": "dataset/records/organizations/academic-units/bu-wheelock/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph (under the heading \"We Don't Just Work Within the System—We Change It\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "held_before_review": "review/batches/2026-12-18/89e-academic-unit-description-about-page-pass2/held.json"
+}

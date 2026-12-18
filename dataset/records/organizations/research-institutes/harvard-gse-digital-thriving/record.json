@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Harvard Graduate School of Education center for research and innovation, based at Project Zero, that aims to help people, especially young people, thrive amid technology.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-gse-digital-thriving-about",
+        "locator": "About page, first two paragraphs (\"About\": what the center is, then its mission)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://digitalthriving.gse.harvard.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

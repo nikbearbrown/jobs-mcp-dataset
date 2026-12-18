@@ -19,9 +19,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A company offering tools for simulating, testing and optimizing robot systems in parallel.",
+    "evidence": [
+      {
+        "source_id": "startup-site-realtime-robotics",
+        "locator": "page meta description (name=\"description\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://rtr.ai/",
@@ -39,12 +44,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0001771953-25-000002; CIK 0001771953; IS_PRIMARYISSUER_FLAG YES; CITY Boston; STATEORCOUNTRY MA (MASSACHUSETTS); FORMDSUBMISSION.tsv FILING_DATE 21-MAR-2025"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -97,14 +107,19 @@
     }
   },
   "legal_jurisdiction": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Delaware",
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0001771953-25-000002; CIK 0001771953; JURISDICTIONOFINC DELAWARE; FORMDSUBMISSION.tsv FILING_DATE 21-MAR-2025"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2025-03-21",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-18",
+      "authority": "SEC Form D data sets, ISSUERS.tsv JURISDICTIONOFINC (issuer-reported)",
+      "method": "Latest issuer row for the CIK already linked in external_ids, across 2018q1-2026q3; every row for the CIK agrees; filings older than mid-2024 held"
     }
   },
   "locations": [],
@@ -243,14 +258,14 @@
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",
     "legal_name": "populated",
-    "legal_jurisdiction": "not_researched",
+    "legal_jurisdiction": "populated",
     "locations": "not_researched",
     "industry": "not_researched",
     "ownership": "not_researched",

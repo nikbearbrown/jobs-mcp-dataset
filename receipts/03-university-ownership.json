@@ -1,0 +1,91 @@
+{
+  "receipt": "03-university-ownership",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "d19d7e80072402741e3608b278d3a279ef557a90",
+  "batch": "review/batches/2026-12-18/03-university-ownership",
+  "family": "university",
+  "field": "ownership",
+  "sources": {
+    "ipeds-hd2024": {
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "reuse": "Public U.S. government institutional directory. UNITID, reviewed name and website used; no individual contact information."
+    }
+  },
+  "source_releases": [
+    "IPEDS HD2024 directory file (archive sha256 d98425c123d7c0e872aec6e83960dfb501884818bf17385c340790f3d1f28345); labels from HD2024_Dict.zip (sha256 a68c38003a9e56b1b5f444377540d5120d86cecc35855f84f1393480b862487d)"
+  ],
+  "review": "Separate reviewer agent (no access to proposer code) recomputed HD2024.zip and dictionary sha256 and re-read CONTROL for each UNITID; 8 accepted.",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 164924 | INSTNM Boston College | WEBADDR www.bc.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "boston-university",
+      "record_path": "dataset/records/organizations/universities/boston-university/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 164988 | INSTNM Boston University | WEBADDR www.bu.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "brandeis-university",
+      "record_path": "dataset/records/organizations/universities/brandeis-university/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 165015 | INSTNM Brandeis University | WEBADDR https://www.brandeis.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "harvard-university",
+      "record_path": "dataset/records/organizations/universities/harvard-university/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 166027 | INSTNM Harvard University | WEBADDR www.harvard.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "mit",
+      "record_path": "dataset/records/organizations/universities/mit/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 166683 | INSTNM Massachusetts Institute of Technology | WEBADDR web.mit.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "northeastern-university",
+      "record_path": "dataset/records/organizations/universities/northeastern-university/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 167358 | INSTNM Northeastern University | WEBADDR www.northeastern.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "tufts-university",
+      "record_path": "dataset/records/organizations/universities/tufts-university/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 168148 | INSTNM Tufts University | WEBADDR https://www.tufts.edu/ | CONTROL 2 (Private not-for-profit) | SECTOR 2 (Private not-for-profit, 4-year or above) | CYACTIVE 1"
+    },
+    {
+      "record_id": "umass-boston",
+      "record_path": "dataset/records/organizations/universities/umass-boston/record.json",
+      "fields": [
+        "ownership"
+      ],
+      "locator": "HD2024.csv: UNITID 166638 | INSTNM University of Massachusetts-Boston | WEBADDR www.umb.edu/ | CONTROL 1 (Public) | SECTOR 1 (Public, 4-year or above) | CYACTIVE 1"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_before_review": null
+}

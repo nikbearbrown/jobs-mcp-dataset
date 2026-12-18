@@ -1,0 +1,23 @@
+{
+  "org-careers-boston-university": {
+    "title": "Boston University HR careers page",
+    "url": "https://www.bu.edu/hr/careers/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+  },
+  "org-careers-northeastern-university": {
+    "title": "Northeastern University HR job listings page",
+    "url": "https://hr.northeastern.edu/careers/job-listings/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+  },
+  "org-careers-umass-boston": {
+    "title": "UMass Boston HR job seekers page",
+    "url": "https://hr.umb.edu/job-seekers/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Public navigation links only; no posting content, headcount or vacancy evidence."
+  }
+}
