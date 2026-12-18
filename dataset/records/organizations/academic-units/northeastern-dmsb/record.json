@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A Northeastern business school whose students apply business theory in practice, inside and beyond the classroom, across campuses and employer partners worldwide.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-dmsb-overview",
+        "locator": "Explore D'Amore-McKim page, opening paragraph of body text (the first under the heading \"Explore D'Amore-McKim\"), beginning \"At the D'Amore-McKim\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://damore-mckim.northeastern.edu/",
@@ -197,7 +202,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

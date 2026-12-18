@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A university-wide faculty that grants degrees and centers on computing and data-driven inquiry, both core and applied.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-cds-about",
+        "locator": "About CDS page, second paragraph of body text (the second under the heading \"About CDS\"), the one containing \"degree-granting academic unit\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/cds-faculty/",
@@ -216,7 +221,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

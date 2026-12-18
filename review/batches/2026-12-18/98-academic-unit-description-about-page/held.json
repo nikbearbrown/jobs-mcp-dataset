@@ -1,0 +1,126 @@
+[
+ {
+  "record_id": "brandeis-biochemistry",
+  "reason": "No About, Overview, Mission or Research page is linked from the record website_url (the BS in Biochemistry page, fetched with curl 2026-12-18, HTTP 200). Its \"Home\" link, https://www.brandeis.edu/biochemistry/index.html (fetched with curl 2026-12-18, HTTP 200), is the department's own homepage, not an About-type page; its paragraphs are a field definition, a faculty-honours paragraph and program blurbs. The record website_url may need correcting separately."
+ },
+ {
+  "record_id": "brandeis-computer-science",
+  "reason": "No About, Overview or Mission page is linked. The linked Research and Innovation page (https://www.brandeis.edu/computer-science/research/index.html, fetched with curl 2026-12-18, HTTP 200) has only a lead-in to lab descriptions, blurbs for single labs and a faculty spotlight; no paragraph describes the department as a whole."
+ },
+ {
+  "record_id": "brandeis-mathematics",
+  "reason": "The record website_url is the undergraduate page (fetched with curl 2026-12-18, HTTP 200); it links no About, Overview, Mission or Research page, only degree, placement, people, news, events and positions pages."
+ },
+ {
+  "record_id": "brandeis-physics",
+  "reason": "No About, Overview or Mission page is linked. The linked Research page (https://www.brandeis.edu/physics/research/index.html, fetched with curl 2026-12-18, HTTP 200) has only topic lists per research area, \"Faculty:\" labels and a quotation; no paragraph describes the department."
+ },
+ {
+  "record_id": "bu-biochemcellbio",
+  "reason": "No About, Overview or Mission page is linked. The linked Research page (https://www.bumc.bu.edu/biochemcellbio/research/, fetched with curl 2026-12-18, HTTP 200) has only publication news. The only description is in the Chair's Welcome letter (people/chairs-welcome/, fetched with curl 2026-12-18, HTTP 200, paragraph 2 beginning \"This is an\"), which is a chair's letter with a ranking claim, not an About-type page; left for an owner decision."
+ },
+ {
+  "record_id": "bu-bme",
+  "reason": "The linked About BME page (department-resources/about-bme/, fetched with curl 2026-12-18, HTTP 200) has two promotional paragraphs (size, award-winning, top-ranked, counts, founding year); the Mission Statement page (about-bme/mission-statement/, fetched with curl 2026-12-18, HTTP 200) has only headings and lists of educational objectives, no paragraph."
+ },
+ {
+  "record_id": "bu-camed",
+  "reason": "The About page (https://www.bumc.bu.edu/camed/about/, fetched with curl 2026-12-18, HTTP 200) has history with years, separate MD and PhD/master's student blurbs, link blurbs and a history of inclusion; none describes the school as a whole."
+ },
+ {
+  "record_id": "bu-ece",
+  "reason": "No About, Overview or Mission page is linked. The linked Research page (fetched with curl 2026-12-18, HTTP 200) has one paragraph per research area (data science, photonics, cloud computing and others); none describes the department as a whole."
+ },
+ {
+  "record_id": "bu-eng",
+  "reason": "The About ENG page (https://www.bu.edu/eng/about-eng/, fetched with curl 2026-12-18, HTTP 200) has a slogan-style paragraph contrasting siloed engineering education with broad-minded thinkers, lead-ins to lists and diversity text; no paragraph names what the college teaches or studies."
+ },
+ {
+  "record_id": "bu-pardee",
+  "reason": "The About page (https://www.bu.edu/pardeeschool/about/, fetched with curl 2026-12-18, HTTP 200) opens with an aim statement (improving the human condition) that names no subject area; the rest are an invitation, dean, benefactor, faculty and staff blurbs."
+ },
+ {
+  "record_id": "bu-questrom",
+  "reason": "The About page (https://www.bu.edu/questrom/about/, fetched with curl 2026-12-18, HTTP 200) body is the dean's letter (mission, rallying cry, values, addressed to the reader in the first person); not used under the rule against the dean's welcome."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page; its sub-pages are faculty and staff, publications, archive, a policy lab and an advisory board."
+ },
+ {
+  "record_id": "bu-sph",
+  "reason": "The About page (https://www.bu.edu/sph/about/, fetched with curl 2026-12-18, HTTP 200) has only statistic captions (with a ranking), a leadership link and a diversity statement; no description of the school."
+ },
+ {
+  "record_id": "harvard-hbs-finance",
+  "reason": "The unit page (record website_url, redirects in one hop to https://www.hbs.edu/faculty/academic-units/finance, fetched with curl 2026-12-18, HTTP 200) links no separate About, Overview, Mission or Research page for the unit; its own Overview was held in batch 94 (a strategy statement split across list paragraphs)."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "The linked About Us page (https://neuro.hms.harvard.edu/life-department/about-us, fetched with curl 2026-12-18, HTTP 200) and Our Research page (https://neuro.hms.harvard.edu/our-research-0, fetched with curl 2026-12-18, HTTP 200) have no paragraph text in the served HTML, only a copyright line; their content is not in the curl response, and the browser is not used."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Host refused in batch 94; not retried (www.math.harvard.edu returned HTTP 403 in batch 89c). No request was sent to this host in batch 98."
+ },
+ {
+  "record_id": "mit-be",
+  "reason": "Host refused in batch 94; not retried (be.mit.edu returned HTTP 403 in batch 89c). No request was sent to this host in batch 98."
+ },
+ {
+  "record_id": "mit-history",
+  "reason": "The About page (https://history.mit.edu/about/, fetched with curl 2026-12-18, HTTP 200) has only contact details, a blurb for the journal Social Science History, a support line and a diversity-statement link; no paragraph describes the department."
+ },
+ {
+  "record_id": "mit-linguistics",
+  "reason": "Host refused in batch 94; not retried (linguistics.mit.edu returned HTTP 403 in batch 89c). No request was sent to this host in batch 98."
+ },
+ {
+  "record_id": "mit-mta",
+  "reason": "The homepage (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page on mta.mit.edu; it links out to the separate music, music technology and theater sites, each about one program."
+ },
+ {
+  "record_id": "mit-physics",
+  "reason": "Host refused in batch 94; not retried (physics.mit.edu returned HTTP 403 in batch 89c). No request was sent to this host in batch 98."
+ },
+ {
+  "record_id": "tufts-bme",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; its only same-site navigation is back to \"Departments & Centers\"."
+ },
+ {
+  "record_id": "tufts-cbe",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; its only same-site navigation is back to \"Departments & Centers\"."
+ },
+ {
+  "record_id": "tufts-cee",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; its only same-site navigation is back to \"Departments & Centers\"."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; the only nearby link is the school-wide \"Academic Departments\" list."
+ },
+ {
+  "record_id": "tufts-ece",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; its only same-site navigation is back to \"Departments & Centers\"."
+ },
+ {
+  "record_id": "tufts-engineering",
+  "reason": "The About page (https://engineering.tufts.edu/about, fetched with curl 2026-12-18, HTTP 200) has no paragraph text. The Mission and Vision page (https://engineering.tufts.edu/about/mission, fetched with curl 2026-12-18, HTTP 200) gives the mission only as a two-item bulleted list and the vision as a list after a lead-in; no paragraph. A later pass could use the mission list if the rules allow list items."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; the only nearby link is the school-wide \"Academic Departments\" list."
+ },
+ {
+  "record_id": "tufts-me",
+  "reason": "The department page (fetched with curl 2026-12-18, HTTP 200) links no About, Overview, Mission or Research page of its own; its only same-site navigation is back to \"Departments & Centers\"."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Identity conflict, as in batch 94: the record is \"Department of Biochemistry\" (unit_kind department), but its page (fetched with curl 2026-12-18, HTTP 200) is \"Welcome to the Biochemistry Program\", a program offered by the Departments of Biology and Chemistry; its only About-type link (Research & Impact) is the program's. Not fetched further."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "No About, Overview or Mission page is linked. The linked Research page (https://www.umb.edu/mccormack/research/, fetched with curl 2026-12-18, HTTP 200) has one promotional sentence (\"nationally and internationally recognized\", \"values-driven research\") and a list lead-in; no description of the school."
+ }
+]

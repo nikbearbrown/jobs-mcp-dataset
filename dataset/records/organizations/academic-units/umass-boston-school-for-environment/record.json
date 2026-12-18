@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A UMass Boston school that studies complex problems across the natural, built and social environment.",
+    "evidence": [
+      {
+        "source_id": "org-page-umass-boston-school-for-environment-research",
+        "locator": "Research & Impact page, opening paragraph of body text (the first under the heading \"Research & Impact\"), beginning \"The School for the Environment (SFE)\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.umb.edu/environment/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

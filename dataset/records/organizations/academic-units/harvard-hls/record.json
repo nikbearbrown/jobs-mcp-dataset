@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A law school that offers learning opportunities and scholarship across many subjects in law and justice.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-hls-about",
+        "locator": "About HLS page, 11th paragraph of body text (the first under the heading \"Areas of Interest\"), beginning \"Law connects to\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hls.harvard.edu/",
@@ -197,7 +202,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

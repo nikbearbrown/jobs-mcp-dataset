@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A computer sciences college whose mission is to prepare leaders to build computing systems that improve life for all communities, with fair access to innovation.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-khoury-mission",
+        "locator": "Mission, Vision, and Values page, opening paragraph of body text (the first under the heading \"Our mission\"), beginning \"To equip leaders\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.khoury.northeastern.edu/",
@@ -211,7 +216,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

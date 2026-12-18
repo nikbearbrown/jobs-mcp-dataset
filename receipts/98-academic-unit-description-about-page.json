@@ -1,0 +1,409 @@
+{
+  "receipt": "98-academic-unit-description-about-page",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "c1b45b9343080bd6b23518a02dcdc7d6987bc05a",
+  "batch": "review/batches/2026-12-18/98-academic-unit-description-about-page",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-bc-chemistry-research": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry/research.html",
+      "reuse": "Name, link and a short paraphrased self-description (Research page, paragraph beginning \"The Chemistry Department\") only; no other page text."
+    },
+    "org-page-brandeis-biology-mission": {
+      "url": "https://www.brandeis.edu/biology/department-values/index.html",
+      "reuse": "Name, link and a short paraphrased self-description (Department Values page, paragraph beginning \"Our department strives\") only; no other page text."
+    },
+    "org-page-bu-cds-about": {
+      "url": "https://www.bu.edu/cds-faculty/explore/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About CDS page, second paragraph under \"About CDS\", the one containing \"degree-granting academic unit\") only; no other page text."
+    },
+    "org-page-bu-dental-about": {
+      "url": "https://www.bu.edu/dental/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The Henry M.\") only; no other page text."
+    },
+    "org-page-bu-ppb-about": {
+      "url": "https://www.bumc.bu.edu/ppb/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page, paragraph beginning \"Advanced research in\") only; no other page text."
+    },
+    "org-page-bu-sargent-mission": {
+      "url": "https://www.bu.edu/sargent/about-us/vision-mission-and-values/",
+      "reuse": "Name, link and a short paraphrased self-description (Vision, Mission & Values page, paragraph beginning \"Advancing a healthier,\") only; no other page text."
+    },
+    "org-page-bu-vim-about": {
+      "url": "https://www.bumc.bu.edu/virol-immunol-microbio/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Research in the\") only; no other page text."
+    },
+    "org-page-harvard-eps-about": {
+      "url": "https://eps.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Our department is\") only; no other page text."
+    },
+    "org-page-harvard-government-about": {
+      "url": "https://www.gov.harvard.edu/about/why-harvard-dept-of-govt/",
+      "reuse": "Name, link and a short paraphrased self-description (Why the Department of Government page, paragraph beginning \"We have strength\") only; no other page text."
+    },
+    "org-page-harvard-hls-about": {
+      "url": "https://hls.harvard.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About HLS page, paragraph beginning \"Law connects to\") only; no other page text."
+    },
+    "org-page-harvard-hms-cellbio-about": {
+      "url": "https://cellbio.hms.harvard.edu/about-us",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page, paragraph beginning \"Over these past\") only; no other page text."
+    },
+    "org-page-harvard-hms-microbiology-about": {
+      "url": "https://micro.hms.harvard.edu/about-department",
+      "reuse": "Name, link and a short paraphrased self-description (About the department page, paragraph beginning \"Welcome to the\") only; no other page text."
+    },
+    "org-page-harvard-hsph-environmental-health-about": {
+      "url": "https://hsph.harvard.edu/department/environmental-health/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Our research addresses\") only; no other page text."
+    },
+    "org-page-mit-aeroastro-about": {
+      "url": "https://aeroastro.mit.edu/about-us/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"In the MIT\") only; no other page text."
+    },
+    "org-page-mit-anthropology-about": {
+      "url": "https://anthropology.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"MIT Anthropology faculty\") only; no other page text."
+    },
+    "org-page-mit-cee-about": {
+      "url": "https://cee.mit.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"In the MIT\") only; no other page text."
+    },
+    "org-page-mit-economics-about": {
+      "url": "https://economics.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"For over a\") only; no other page text."
+    },
+    "org-page-mit-school-of-engineering-about": {
+      "url": "https://engineering.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About Us page, paragraph beginning \"The MIT School\") only; no other page text."
+    },
+    "org-page-northeastern-coe-about": {
+      "url": "https://coe.northeastern.edu/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The College of\") only; no other page text."
+    },
+    "org-page-northeastern-dmsb-overview": {
+      "url": "https://damore-mckim.northeastern.edu/explore/",
+      "reuse": "Name, link and a short paraphrased self-description (Explore D'Amore-McKim page, paragraph beginning \"At the D'Amore-McKim\") only; no other page text."
+    },
+    "org-page-northeastern-khoury-mission": {
+      "url": "https://www.khoury.northeastern.edu/mission-vision-values/",
+      "reuse": "Name, link and a short paraphrased self-description (Mission, Vision, and Values page, paragraph beginning \"To equip leaders\") only; no other page text."
+    },
+    "org-page-northeastern-policyschool-about": {
+      "url": "https://cssh.northeastern.edu/policyschool/about/",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The School of\") only; no other page text."
+    },
+    "org-page-tufts-anthropology-about": {
+      "url": "https://as.tufts.edu/anthropology/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Anthropologists study global\") only; no other page text."
+    },
+    "org-page-tufts-as-about": {
+      "url": "https://as.tufts.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Tufts University's largest\") only; no other page text."
+    },
+    "org-page-tufts-commhealth-about": {
+      "url": "https://as.tufts.edu/commhealth/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"CH courses span\") only; no other page text."
+    },
+    "org-page-tufts-medicine-about": {
+      "url": "https://medicine.tufts.edu/about/school-medicine/about-school-medicine",
+      "reuse": "Name, link and a short paraphrased self-description (About School of Medicine page, paragraph beginning \"Tufts University School\") only; no other page text."
+    },
+    "org-page-tufts-sociology-about": {
+      "url": "https://as.tufts.edu/sociology/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The mission of\") only; no other page text."
+    },
+    "org-page-umass-boston-school-for-environment-research": {
+      "url": "https://www.umb.edu/environment/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research & Impact page, paragraph beginning \"The School for the Environment (SFE)\") only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 18:35:39 UTC (HTTP 200; html sha256 7ea2f34921bc497b…)",
+    "Live page fetched with curl 2026-12-18 18:35:44 UTC (HTTP 200; html sha256 b71038470febb896…)",
+    "Live page fetched with curl 2026-12-18 18:35:45 UTC (HTTP 200; html sha256 a89b556a0aa58c54…)",
+    "Live page fetched with curl 2026-12-18 18:35:49 UTC (HTTP 200; html sha256 60c9d765a80f34ca…)",
+    "Live page fetched with curl 2026-12-18 18:35:52 UTC (HTTP 200; html sha256 7150364cbfa2955e…)",
+    "Live page fetched with curl 2026-12-18 18:35:53 UTC (HTTP 200; html sha256 96c85c02391b1b4c…)",
+    "Live page fetched with curl 2026-12-18 18:35:55 UTC (HTTP 200; html sha256 afbe3ffb616e5fda…)",
+    "Live page fetched with curl 2026-12-18 18:35:56 UTC (HTTP 200; html sha256 03e5bc455f0a5049…)",
+    "Live page fetched with curl 2026-12-18 18:35:57 UTC (HTTP 200; html sha256 ce00bc00083a0bc6…)",
+    "Live page fetched with curl 2026-12-18 18:35:58 UTC (HTTP 200; html sha256 189e0c89d5348f41…)",
+    "Live page fetched with curl 2026-12-18 18:35:59 UTC (HTTP 200; html sha256 8afdd47db42f8614…)",
+    "Live page fetched with curl 2026-12-18 18:36:00 UTC (HTTP 200; html sha256 3bccd7a89f776a32…)",
+    "Live page fetched with curl 2026-12-18 18:36:01 UTC (HTTP 200; html sha256 334216e04c80aeff…)",
+    "Live page fetched with curl 2026-12-18 18:36:01 UTC (HTTP 200; html sha256 53ee03e952033884…)",
+    "Live page fetched with curl 2026-12-18 18:36:03 UTC (HTTP 200; html sha256 7da3e3d0629ee37f…)",
+    "Live page fetched with curl 2026-12-18 18:36:05 UTC (HTTP 200; html sha256 e8f0edfe324f8177…; reached from https://engineering.mit.edu/about/ by 1 redirect)",
+    "Live page fetched with curl 2026-12-18 18:36:06 UTC (HTTP 200; html sha256 9acee04054c94cad…)",
+    "Live page fetched with curl 2026-12-18 18:36:07 UTC (HTTP 200; html sha256 b43c043d58e0925b…)",
+    "Live page fetched with curl 2026-12-18 18:36:08 UTC (HTTP 200; html sha256 3e2f9aa1c82293f6…)",
+    "Live page fetched with curl 2026-12-18 18:36:09 UTC (HTTP 200; html sha256 1e7fc8339d78fcf5…)",
+    "Live page fetched with curl 2026-12-18 18:36:10 UTC (HTTP 200; html sha256 18b12b0b13429c0e…)",
+    "Live page fetched with curl 2026-12-18 18:36:11 UTC (HTTP 200; html sha256 483561df513067f2…)",
+    "Live page fetched with curl 2026-12-18 18:36:12 UTC (HTTP 200; html sha256 00483e4f515bbd3d…)",
+    "Live page fetched with curl 2026-12-18 18:36:13 UTC (HTTP 200; html sha256 98fbaece3d05bff5…)",
+    "Live page fetched with curl 2026-12-18 18:36:14 UTC (HTTP 200; html sha256 51c91d96839eff52…)",
+    "Live page fetched with curl 2026-12-18 18:36:14 UTC (HTTP 200; html sha256 73dec3989c821d60…)",
+    "Live page fetched with curl 2026-12-18 18:36:16 UTC (HTTP 200; html sha256 0f0319ceb1147a82…)",
+    "Live page fetched with curl 2026-12-18 18:38:11 UTC (HTTP 200; html sha256 4e19a72affa71fd6…)",
+    "Live page fetched with curl 2026-12-18 18:38:14 UTC (HTTP 200; html sha256 ba98ad702835be75…)",
+    "Live page fetched with curl 2026-12-18 18:38:15 UTC (HTTP 200; html sha256 a9c8c8029e596cdb…)"
+  ],
+  "review": "Academic-unit description from one paragraph on the unit's own About, Mission, Overview or Research page linked from its homepage, for units whose homepage had no describing paragraph (batch 94). A separate reviewer refetched every cited page and homepage: 28 accepted (3 with corrected locators), 2 rejected for wording (a claim of influence; a commitment stated as fact), re-proposed as 98b. The unit's own word for itself is kept.",
+  "counts": {
+    "proposed": 30,
+    "accepted_and_applied": 28,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/bc-chemistry/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, opening paragraph of body text (the first under the heading \"Research\"), beginning \"The Chemistry Department\""
+    },
+    {
+      "record_id": "brandeis-biology",
+      "record_path": "dataset/records/organizations/academic-units/brandeis-biology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Department Values page, second paragraph of body text (the first under the heading \"Mission Statement\"), beginning \"Our department strives\""
+    },
+    {
+      "record_id": "bu-cds",
+      "record_path": "dataset/records/organizations/academic-units/bu-cds/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About CDS page, second paragraph of body text (the second under the heading \"About CDS\"), the one containing \"degree-granting academic unit\""
+    },
+    {
+      "record_id": "bu-dental",
+      "record_path": "dataset/records/organizations/academic-units/bu-dental/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, sixth paragraph of body text (the first under the heading \"A place to launch or advance your career\"), beginning \"The Henry M.\""
+    },
+    {
+      "record_id": "bu-ppb",
+      "record_path": "dataset/records/organizations/academic-units/bu-ppb/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, fifth paragraph of body text (the fifth under the heading \"About Us\"), beginning \"Advanced research in\""
+    },
+    {
+      "record_id": "bu-sargent",
+      "record_path": "dataset/records/organizations/academic-units/bu-sargent/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Vision, Mission & Values page, opening paragraph of body text (the first under the heading \"Our Mission\"), beginning \"Advancing a healthier,\""
+    },
+    {
+      "record_id": "bu-vim",
+      "record_path": "dataset/records/organizations/academic-units/bu-vim/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the second under the heading \"About\"), beginning \"Research in the\""
+    },
+    {
+      "record_id": "harvard-eps",
+      "record_path": "dataset/records/organizations/academic-units/harvard-eps/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, sixth paragraph of body text (the first under the heading \"Our Mission\"), beginning \"Our department is\""
+    },
+    {
+      "record_id": "harvard-government",
+      "record_path": "dataset/records/organizations/academic-units/harvard-government/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Why the Department of Government page, third paragraph of body text (the third under the page's opening banner heading), beginning \"We have strength\""
+    },
+    {
+      "record_id": "harvard-hls",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hls/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About HLS page, 11th paragraph of body text (the first under the heading \"Areas of Interest\"), beginning \"Law connects to\""
+    },
+    {
+      "record_id": "harvard-hms-cellbio",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-cellbio/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, fifth paragraph of body text (the first under the heading \"Our Research and Educational Priorities\"), beginning \"Over these past\""
+    },
+    {
+      "record_id": "harvard-hms-microbiology",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hms-microbiology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About the department page, opening paragraph of body text (the first under the heading \"About the department\"), beginning \"Welcome to the\""
+    },
+    {
+      "record_id": "harvard-hsph-environmental-health",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hsph-environmental-health/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, seventh paragraph of body text (the second under the heading \"About the Department of Environmental Health\"), beginning \"Our research addresses\""
+    },
+    {
+      "record_id": "mit-aeroastro",
+      "record_path": "dataset/records/organizations/academic-units/mit-aeroastro/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text (the first under the heading \"Our Mission\"), beginning \"In the MIT\""
+    },
+    {
+      "record_id": "mit-anthropology",
+      "record_path": "dataset/records/organizations/academic-units/mit-anthropology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the second under the heading \"MIT Anthropology\"), beginning \"MIT Anthropology faculty\""
+    },
+    {
+      "record_id": "mit-cee",
+      "record_path": "dataset/records/organizations/academic-units/mit-cee/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the first under the heading \"MISSION\"), beginning \"In the MIT\""
+    },
+    {
+      "record_id": "mit-economics",
+      "record_path": "dataset/records/organizations/academic-units/mit-economics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text (the first under the heading \"Who we are\"), beginning \"For over a\""
+    },
+    {
+      "record_id": "mit-school-of-engineering",
+      "record_path": "dataset/records/organizations/academic-units/mit-school-of-engineering/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About Us page, opening paragraph of body text (the first under the heading \"Our Mission\"), beginning \"The MIT School\""
+    },
+    {
+      "record_id": "northeastern-coe",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-coe/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the second under the page's opening heading), beginning \"The College of\""
+    },
+    {
+      "record_id": "northeastern-dmsb",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-dmsb/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Explore D'Amore-McKim page, opening paragraph of body text (the first under the heading \"Explore D'Amore-McKim\"), beginning \"At the D'Amore-McKim\""
+    },
+    {
+      "record_id": "northeastern-khoury",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-khoury/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Mission, Vision, and Values page, opening paragraph of body text (the first under the heading \"Our mission\"), beginning \"To equip leaders\""
+    },
+    {
+      "record_id": "northeastern-policyschool",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-policyschool/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the second under the heading \"About\"), beginning \"The School of\""
+    },
+    {
+      "record_id": "tufts-anthropology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-anthropology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text (the first under the heading \"About\"), beginning \"Anthropologists study global\""
+    },
+    {
+      "record_id": "tufts-as",
+      "record_path": "dataset/records/organizations/academic-units/tufts-as/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, opening paragraph of body text (the first under the heading \"About\"), beginning \"Tufts University's largest\""
+    },
+    {
+      "record_id": "tufts-commhealth",
+      "record_path": "dataset/records/organizations/academic-units/tufts-commhealth/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the second under the heading \"About\"), beginning \"CH courses span\""
+    },
+    {
+      "record_id": "tufts-medicine",
+      "record_path": "dataset/records/organizations/academic-units/tufts-medicine/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About School of Medicine page, opening paragraph of body text (the first under the heading \"About School of Medicine\"), beginning \"Tufts University School\""
+    },
+    {
+      "record_id": "tufts-sociology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-sociology/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text (the second under the heading \"About\"), beginning \"The mission of\""
+    },
+    {
+      "record_id": "umass-boston-school-for-environment",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-school-for-environment/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research & Impact page, opening paragraph of body text (the first under the heading \"Research & Impact\"), beginning \"The School for the Environment (SFE)\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "harvard-hbs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hbs/record.json",
+      "verdict": "rejected",
+      "reason": "The paragraph supports everything except 'influencing business and management practice'. That is its claim of influence on practice 'worldwide': a claim about the school's effect on others, not a plain statement of what it does, so under the rules it is promotion. My reworded value uses the same paragraph: the founding purpose without the year, 'global community of learners' and 'working to positively impact society', kept as an effort. Reworded: \"A business school, founded to educate general managers for large organizations, that is now a global learning community working to benefit society.\" Longest shared run 4 ('to educate general managers'). Position confirmed: paragraph 1 under 'About'. Cited page and record website_url both fetched 2026-12-18 with curl (HTTP 200, no redirect, no challenge); the website_url page links the cited page. Record at HEAD 3d3df34: description null, no evidence, value_status not_researched; display_name and host fit the page."
+    },
+    {
+      "record_id": "tufts-vet",
+      "record_path": "dataset/records/organizations/academic-units/tufts-vet/record.json",
+      "verdict": "rejected",
+      "reason": "The page choice is fine: the Welcome page (linked from the homepage as 'Welcome') is a third-person overview, not a dean's letter. But paragraph 2 says the school is 'committed to serving the needs of' Massachusetts and New England through education, research, clinical care and community service. The value turns that commitment into a fact and limits the school's research and education to the region ('offers research, education ... for Massachusetts and New England'). Aims stay aims. Reworded: \"A Tufts University veterinary school whose teaching, research, clinical care and community service aim to serve Massachusetts and New England.\" Longest shared run 4 ('research clinical care and'; 'Massachusetts and New England' is a proper name). Position confirmed: paragraph 2, 1st under the slogan heading. Cited page and record website_url both fetched 2026-12-18 with curl (HTTP 200, no redirect, no challenge); the website_url page links the cited page. Record at HEAD 3d3df34: description null, no evidence, value_status not_researched; display_name and host fit the page."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "bu-cds": "About CDS page, second paragraph of body text (the second under the heading \"About CDS\"), the one containing \"degree-granting academic unit\"",
+    "harvard-government": "Why the Department of Government page, third paragraph of body text (the third under the page's opening banner heading), beginning \"We have strength\"",
+    "northeastern-coe": "About page, second paragraph of body text (the second under the page's opening heading), beginning \"The College of\""
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/98-academic-unit-description-about-page/held.json"
+}

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A health and rehabilitation sciences college whose mission combines experiential teaching, research and clinical practice to train health professionals and improve people's health and function.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-sargent-mission",
+        "locator": "Vision, Mission & Values page, opening paragraph of body text (the first under the heading \"Our Mission\"), beginning \"Advancing a healthier,\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/sargent/",
@@ -216,7 +221,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

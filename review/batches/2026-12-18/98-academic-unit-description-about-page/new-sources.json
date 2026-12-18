@@ -1,0 +1,212 @@
+{
+ "org-page-bc-chemistry-research": {
+  "title": "Department of Chemistry (Boston College): Research page",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry/research.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research page, paragraph beginning \"The Chemistry Department\") only; no other page text."
+ },
+ "org-page-brandeis-biology-mission": {
+  "title": "Department of Biology (Brandeis University): Department Values page",
+  "url": "https://www.brandeis.edu/biology/department-values/index.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Department Values page, paragraph beginning \"Our department strives\") only; no other page text."
+ },
+ "org-page-bu-cds-about": {
+  "title": "Faculty of Computing & Data Sciences (Boston University): About CDS page",
+  "url": "https://www.bu.edu/cds-faculty/explore/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About CDS page, second paragraph under \"About CDS\", the one containing \"degree-granting academic unit\") only; no other page text."
+ },
+ "org-page-bu-dental-about": {
+  "title": "Henry M. Goldman School of Dental Medicine (Boston University): About page",
+  "url": "https://www.bu.edu/dental/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The Henry M.\") only; no other page text."
+ },
+ "org-page-bu-ppb-about": {
+  "title": "Department of Pharmacology, Physiology & Biophysics (Boston University): About Us page",
+  "url": "https://www.bumc.bu.edu/ppb/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page, paragraph beginning \"Advanced research in\") only; no other page text."
+ },
+ "org-page-bu-sargent-mission": {
+  "title": "Sargent College of Health & Rehabilitation Sciences (Boston University): Vision, Mission & Values page",
+  "url": "https://www.bu.edu/sargent/about-us/vision-mission-and-values/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Vision, Mission & Values page, paragraph beginning \"Advancing a healthier,\") only; no other page text."
+ },
+ "org-page-bu-vim-about": {
+  "title": "Department of Virology, Immunology & Microbiology (Boston University): About page",
+  "url": "https://www.bumc.bu.edu/virol-immunol-microbio/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Research in the\") only; no other page text."
+ },
+ "org-page-harvard-eps-about": {
+  "title": "Harvard Earth and Planetary Sciences: About page",
+  "url": "https://eps.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Our department is\") only; no other page text."
+ },
+ "org-page-harvard-government-about": {
+  "title": "Department of Government (Harvard FAS): Why the Department of Government page",
+  "url": "https://www.gov.harvard.edu/about/why-harvard-dept-of-govt/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Why the Department of Government page, paragraph beginning \"We have strength\") only; no other page text."
+ },
+ "org-page-harvard-hbs-about": {
+  "title": "Harvard Business School: About page",
+  "url": "https://www.hbs.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Harvard Business School\") only; no other page text."
+ },
+ "org-page-harvard-hls-about": {
+  "title": "Harvard Law School: About HLS page",
+  "url": "https://hls.harvard.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About HLS page, paragraph beginning \"Law connects to\") only; no other page text."
+ },
+ "org-page-harvard-hms-cellbio-about": {
+  "title": "Department of Cell Biology (Harvard HMS): About Us page",
+  "url": "https://cellbio.hms.harvard.edu/about-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page, paragraph beginning \"Over these past\") only; no other page text."
+ },
+ "org-page-harvard-hms-microbiology-about": {
+  "title": "Department of Microbiology (Harvard HMS): About the department page",
+  "url": "https://micro.hms.harvard.edu/about-department",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About the department page, paragraph beginning \"Welcome to the\") only; no other page text."
+ },
+ "org-page-harvard-hsph-environmental-health-about": {
+  "title": "Department of Environmental Health (Harvard HSPH): About page",
+  "url": "https://hsph.harvard.edu/department/environmental-health/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Our research addresses\") only; no other page text."
+ },
+ "org-page-mit-aeroastro-about": {
+  "title": "Department of Aeronautics and Astronautics (MIT): About page",
+  "url": "https://aeroastro.mit.edu/about-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"In the MIT\") only; no other page text."
+ },
+ "org-page-mit-anthropology-about": {
+  "title": "Anthropology (MIT): About page",
+  "url": "https://anthropology.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"MIT Anthropology faculty\") only; no other page text."
+ },
+ "org-page-mit-cee-about": {
+  "title": "Department of Civil and Environmental Engineering (MIT): About page",
+  "url": "https://cee.mit.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"In the MIT\") only; no other page text."
+ },
+ "org-page-mit-economics-about": {
+  "title": "Department of Economics (MIT): About page",
+  "url": "https://economics.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"For over a\") only; no other page text."
+ },
+ "org-page-mit-school-of-engineering-about": {
+  "title": "School of Engineering (MIT): About Us page",
+  "url": "https://engineering.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About Us page, paragraph beginning \"The MIT School\") only; no other page text."
+ },
+ "org-page-northeastern-coe-about": {
+  "title": "College of Engineering (Northeastern University): About page",
+  "url": "https://coe.northeastern.edu/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The College of\") only; no other page text."
+ },
+ "org-page-northeastern-dmsb-overview": {
+  "title": "D'Amore-McKim School of Business (Northeastern University): Explore D'Amore-McKim page",
+  "url": "https://damore-mckim.northeastern.edu/explore/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Explore D'Amore-McKim page, paragraph beginning \"At the D'Amore-McKim\") only; no other page text."
+ },
+ "org-page-northeastern-khoury-mission": {
+  "title": "Khoury College of Computer Sciences (Northeastern University): Mission, Vision, and Values page",
+  "url": "https://www.khoury.northeastern.edu/mission-vision-values/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Mission, Vision, and Values page, paragraph beginning \"To equip leaders\") only; no other page text."
+ },
+ "org-page-northeastern-policyschool-about": {
+  "title": "School of Public Policy and Urban Affairs (Northeastern University): About page",
+  "url": "https://cssh.northeastern.edu/policyschool/about/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The School of\") only; no other page text."
+ },
+ "org-page-tufts-anthropology-about": {
+  "title": "Department of Anthropology (Tufts University): About page",
+  "url": "https://as.tufts.edu/anthropology/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Anthropologists study global\") only; no other page text."
+ },
+ "org-page-tufts-as-about": {
+  "title": "School of Arts and Sciences (Tufts University): About page",
+  "url": "https://as.tufts.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"Tufts University's largest\") only; no other page text."
+ },
+ "org-page-tufts-commhealth-about": {
+  "title": "Department of Community Health (Tufts University): About page",
+  "url": "https://as.tufts.edu/commhealth/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"CH courses span\") only; no other page text."
+ },
+ "org-page-tufts-medicine-about": {
+  "title": "School of Medicine (Tufts University): About School of Medicine page",
+  "url": "https://medicine.tufts.edu/about/school-medicine/about-school-medicine",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About School of Medicine page, paragraph beginning \"Tufts University School\") only; no other page text."
+ },
+ "org-page-tufts-sociology-about": {
+  "title": "Department of Sociology (Tufts University): About page",
+  "url": "https://as.tufts.edu/sociology/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page, paragraph beginning \"The mission of\") only; no other page text."
+ },
+ "org-page-tufts-vet-about": {
+  "title": "Cummings School of Veterinary Medicine (Tufts University): Welcome page",
+  "url": "https://vet.tufts.edu/welcome",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Welcome page, paragraph beginning \"Cummings School of\") only; no other page text."
+ },
+ "org-page-umass-boston-school-for-environment-research": {
+  "title": "School for the Environment (UMass Boston): Research & Impact page",
+  "url": "https://www.umb.edu/environment/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Research & Impact page, paragraph beginning \"The School for the Environment (SFE)\") only; no other page text."
+ }
+}
