@@ -5919,7 +5919,7 @@
     "url": "https://www.liugroup.us/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (homepage tagline under \"THE LIU LAB\" and the three research-area headings under \"We conduct research in three major areas:\") only; no street address, room, phone or other page text."
   },
   "lab-loc-harvard-university-mason-research-group": {
     "title": "Mason Research Group: lab website contact page",
@@ -6171,7 +6171,7 @@
     "url": "https://www.rahimi-lab.com/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph beginning \"Type 2 immunity\") only; no street address, room, phone or other page text."
   },
   "lab-loc-mass-general-brigham-sampson-lab-for-kidney-genomics": {
     "title": "Sampson Lab for Kidney Genomics: lab website home page",
@@ -11422,5 +11422,19 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+  },
+  "org-page-mass-general-brigham-haobo-li-lab-research": {
+    "title": "Haobo Li Lab: Research page",
+    "url": "https://lilab.mgh.harvard.edu/research/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page research-topics list named in the locator, read in a browser) only; no other page text."
+  },
+  "org-page-mit-laboratory-for-multiscale-regenerative-technologies-research": {
+    "title": "Laboratory for Multiscale Regenerative Technologies: Research page",
+    "url": "https://www.lmrt.mit.edu/research",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (Research page paragraphs named in the locator, read in a browser) only; no other page text."
   }
 }

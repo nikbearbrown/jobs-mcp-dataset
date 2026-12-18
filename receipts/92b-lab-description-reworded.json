@@ -1,0 +1,93 @@
+{
+  "receipt": "92b-lab-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "c1b45b9343080bd6b23518a02dcdc7d6987bc05a",
+  "batch": "review/batches/2026-12-18/92b-lab-description-reworded",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-harvard-university-liu-research-group": {
+      "url": "https://www.liugroup.us/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage tagline under \"THE LIU LAB\" and the three research-area headings under \"We conduct research in three major areas:\") only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-rahimi-lab": {
+      "url": "https://www.rahimi-lab.com/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph beginning \"Type 2 immunity\") only; no street address, room, phone or other page text."
+    },
+    "org-page-mass-general-brigham-haobo-li-lab-research": {
+      "url": "https://lilab.mgh.harvard.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (Research page research-topics list named in the locator, read in a browser) only; no other page text."
+    },
+    "org-page-mit-laboratory-for-multiscale-regenerative-technologies-research": {
+      "url": "https://www.lmrt.mit.edu/research",
+      "reuse": "Name, link and a short paraphrased self-description (Research page paragraphs named in the locator, read in a browser) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page read in a browser 2026-12-18 17:42 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:47 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:49 UTC, after the record's homepage showed no lab-level paragraph; the cited text is also in this page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page read in a browser 2026-12-18 17:53 UTC; the cited text is also in the page's served HTML (curl re-check 2026-12-18 18:16 to 18:17 UTC)",
+    "Live page rendered in a browser 2026-12-18 18:00 UTC",
+    "Live page rendered in a browser 2026-12-18 18:00 UTC (a same-site page linked from the record's homepage, read in the same browser session); the record's website_url https://lmrt.mit.edu/ redirected to https://www.lmrt.mit.edu/"
+  ],
+  "review": "Six batch 92 lab descriptions rejected for wording, re-proposed with those reviewers' sentences and checked by a third reviewer who refetched every page: 4 accepted; 2 rejected again (a goal stated as fact; a narrowed community), re-proposed as 92c.",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-university-liu-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-liu-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "https://www.liugroup.us/ (curl 2026-12-18 18:32 UTC, HTTP 200): <h2> under <h1>THE LIU LAB</h1>, beginning \"Creatively integrating chemistry\"; <p>We conduct research in three major areas:</p>; the H4s DNA-Templated Synthesis, Protein Evolution & Delivery and Genome Editing; the locator is confirmed"
+    },
+    {
+      "record_id": "mass-general-brigham-haobo-li-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-haobo-li-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "https://lilab.mgh.harvard.edu/research/ (curl 2026-12-18 18:32 UTC, HTTP 200): under <h1>Research</h1>, four <p> elements: \"Research topics:\", then \"#1 RNA biology ...\", \"#2 Molecular mechanism ...\" and \"#3 Organ crosstalk ...\"; the locator ('first to fourth non-empty paragraphs') is confirmed"
+    },
+    {
+      "record_id": "mass-general-brigham-rahimi-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-rahimi-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "https://www.rahimi-lab.com/ (curl 2026-12-18 18:32 UTC, HTTP 200): the first <p> under <h2>Welcome to the Rahimi Lab</h2>, beginning \"Type 2 immunity\"; the locator is confirmed"
+    },
+    {
+      "record_id": "mit-laboratory-for-multiscale-regenerative-technologies",
+      "record_path": "dataset/records/organizations/labs/mit-laboratory-for-multiscale-regenerative-technologies/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "https://www.lmrt.mit.edu/research (curl 2026-12-18 18:32 UTC, HTTP 200; https://lmrt.mit.edu/ redirects to www, and the homepage nav links /research): first and second <p> under the H1 'Our focus: tiny technologies and human health', beginning \"The worlds of\" and \"In our laboratory\"; the locator is confirmed"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "dana-farber-cancer-institute-charlotta-lindvall-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-charlotta-lindvall-lab/record.json",
+      "verdict": "rejected",
+      "reason": "Aim stated as fact. The cited block names deep learning (with NLP) only inside the aim: 'Our ultimate goal is to develop and implement scalable quality improvement programs that utilize methods such as ... deep learning.' The extraction work itself is credited to unnamed 'state-of-the-art technologies', and NLP is named only as approaches being developed to capture quality measures. The value says the lab already uses NLP and deep learning to extract the information. Everything else is fine: it starts with 'A', is one sentence, names no host, person, year or count, and its longest shared run is 4 words ('scalable quality improvement programs', counting the hyphen as a word break). Record at HEAD: description null, not_researched. The new source's URL is not in sources.json (only contact.html is), and its title and reuse line are accurate. Replacement in review-notes.md."
+    },
+    {
+      "record_id": "mit-mrl",
+      "record_path": "dataset/records/organizations/labs/mit-mrl/record.json",
+      "verdict": "rejected",
+      "reason": "Narrowing. The page supports 'the broad materials science and engineering community at MIT'; the value says 'MIT's materials science and engineering researchers'. A community is wider than its researchers (this is the same kind of narrowing as 'interactions' to 'conversations', which got the first round rejected). Everything else passes. The mission stays an aim ('aiming to'). The footer paragraph is plainly the lab's own self-description ('The mission of the MRL is ...', on mrl.mit.edu). MIT is named in the cited text and matches the record's host_organization_id 'mit'. The longest shared run is 4 words ('materials science and engineering', 'disciplinary and interdisciplinary research'). Record at HEAD: description null, not_researched. The widened reuse line for lab-loc-mit-mrl keeps 'only; no street address, room, phone or other page text', names the footer paragraph, and also covers the replacement. Replacement in review-notes.md."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/92b-lab-description-reworded/held.json"
+}

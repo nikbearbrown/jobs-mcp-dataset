@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that combines chemistry and evolution to probe biology and enable new therapies, working on genome editing, DNA-templated synthesis, and protein evolution and delivery.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-harvard-university-liu-research-group",
+        "locator": "Rendered in a browser 2026-12-18 17:47 UTC: Home page, the H2 heading under the H1 \"THE LIU LAB\", beginning \"Creatively integrating chemistry\", together with the first paragraph, beginning \"We conduct research\", and the three H4 research-area headings that follow it"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.liugroup.us/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",
