@@ -1,0 +1,9 @@
+{
+ "census-geocoder-2026-12-18": {
+  "title": "U.S. Census Bureau Geocoder: geographies by one-line address (benchmark Public_AR_Current, vintage Current_Current)",
+  "url": "https://geocoding.geo.census.gov/geocoder/",
+  "source_type": "government_dataset",
+  "checked_on": "2026-12-18",
+  "reuse": "Matched address and the state, county, county subdivision and incorporated or census-designated place names and GEOIDs returned for the institutional address named in the locator only; no other returned geographies used. U.S. government public data."
+ }
+}

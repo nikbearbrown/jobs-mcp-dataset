@@ -81,6 +81,9 @@ def apply(args):
     ids = all_ids()
     applier_holds = read(Path(args.hold)) if args.hold else {}
     overrides = read(Path(args.locator_override)) if args.locator_override else {}
+    extra = read(Path(args.extra_evidence)) if args.extra_evidence else {}
+    if set(extra) - {x["record_id"] for x in proposals}:
+        raise SystemExit(f"extra evidence for unknown record ids: {sorted(set(extra) - {x['record_id'] for x in proposals})}")
     if set(overrides) - {x["record_id"] for x in proposals}:
         raise SystemExit("--locator-override names records not in this batch")
     unknown = set(applier_holds) - {x["record_id"] for x in proposals}
@@ -104,6 +107,14 @@ def apply(args):
         if sid in new_sources:
             sources[sid] = new_sources[sid]
         evidence = [{"source_id": sid, "locator": overrides.get(prop["record_id"], prop["source"]["locator"])}]
+        if prop["record_id"] in extra:
+            ex = extra[prop["record_id"]]
+            if ex["source_id"] not in sources and ex["source_id"] not in new_sources:
+                raise SystemExit(f"extra evidence cites an unregistered source: {ex['source_id']}")
+            if ex["source_id"] in new_sources:
+                sources[ex["source_id"]] = new_sources[ex["source_id"]]
+            used.add(ex["source_id"])
+            evidence.append({"source_id": ex["source_id"], "locator": ex["locator"]})
         path = repo / prop["record_path"]
         field = prop["field_path"]
         if args.mode == "new_role":
@@ -203,6 +214,7 @@ def apply(args):
         "held_by_reviewer": held,
         "held_by_applier": held_by_applier,
         "locator_overrides": overrides,
+        "extra_evidence": extra,
         "held_before_review": str(batch.relative_to(repo) / "held.json") if (batch / "held.json").exists() else None,
     }
     # Everything checked; write records, sources and receipt together.
@@ -227,5 +239,6 @@ if __name__ == "__main__":
     p.add_argument("--method")
     p.add_argument("--review-note", required=True)
     p.add_argument("--locator-override", help="JSON file {record_id: locator} replacing the proposer's locator with reviewer-confirmed text")
+    p.add_argument("--extra-evidence", help="JSON file {record_id: {source_id, locator}} adding a second evidence entry (for example a geocoder lookup) to that line")
     p.add_argument("--hold", help="JSON file {record_id: reason} of accepted lines the applier holds back")
     apply(p.parse_args())
