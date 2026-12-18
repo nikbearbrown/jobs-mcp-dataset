@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An MIT department that innovates in aerospace technologies and systems and educates engineers, researchers, entrepreneurs and leaders for the future of aerospace.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-aeroastro-about",
+        "locator": "About page, opening paragraph of body text (the first under the heading \"Our Mission\"), beginning \"In the MIT\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://aeroastro.mit.edu/",
@@ -216,7 +221,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

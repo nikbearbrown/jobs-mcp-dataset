@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A dental school offering a Doctor of Dental Medicine program, an advanced standing program for dentists trained abroad, and specialty certificates and degrees.",
+    "evidence": [
+      {
+        "source_id": "org-page-bu-dental-about",
+        "locator": "About page, sixth paragraph of body text (the first under the heading \"A place to launch or advance your career\"), beginning \"The Henry M.\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.bu.edu/dental/",
@@ -197,7 +202,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An MIT department that studies the human-built environment, its complex infrastructure systems and human effects on the natural world, and educates researchers and engineers.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-cee-about",
+        "locator": "About page, second paragraph of body text (the first under the heading \"MISSION\"), beginning \"In the MIT\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://cee.mit.edu/",
@@ -216,7 +221,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",
