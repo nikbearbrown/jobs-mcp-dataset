@@ -74,7 +74,7 @@
     "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
     "source_type": "government_dataset",
     "checked_on": "2026-12-18",
-    "reuse": "Public U.S. government institutional directory (HD2024.csv and its HD2024_Dict.zip data dictionary). Used: UNITID, reviewed name and website; IALIAS (institution name alias), split into separate aliases only where each piece is a whole name, each alias checked by hand; CITY, STABBR and FIPS state for headquarters area; CONTROL and SECTOR codes with their published dictionary value labels; HLOFFER, and CARNEGIERSCH (Carnegie Classification 2025: Research Activity Designation), codes with their published dictionary value labels. Not used: street address, ZIP, telephone, chief administrator name or title, or any other individual contact information. EIN used only as a join key to the IRS exempt-organization file."
+    "reuse": "Public U.S. government institutional directory (HD2024.csv and its HD2024_Dict.zip data dictionary). Used: UNITID, reviewed name and website; IALIAS (institution name alias), split into separate aliases only where each piece is a whole name, each alias checked by hand; CITY, STABBR and FIPS state for headquarters area; CONTROL and SECTOR codes with their published dictionary value labels; HLOFFER, and CARNEGIERSCH (Carnegie Classification 2025: Research Activity Designation), codes with their published dictionary value labels. ADDR (only when it is a street address, never a post office box), ZIP and COUNTYNM used only as location evidence: quoted in an evidence locator and sent to the U.S. Census Bureau Geocoder to find an institution's physical locality, never as a field value; where CITY is a postal locality rather than the physical locality, it is kept in the evidence only. Not used: telephone, chief administrator name or title, or any other individual contact information. EIN used only as a join key to the IRS exempt-organization file."
   },
   "lex-verified-apache-airflow": {
     "title": "Apache Airflow: What is Airflow?",
@@ -9910,5 +9910,12 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph of main content and the heading above it) only; no other page text."
+  },
+  "census-geocoder-2026-12-18": {
+    "title": "U.S. Census Bureau Geocoder: geographies by one-line address (benchmark Public_AR_Current, vintage Current_Current)",
+    "url": "https://geocoding.geo.census.gov/geocoder/",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-18",
+    "reuse": "Matched address and the state, county, county subdivision and incorporated or census-designated place names and GEOIDs returned for the institutional address named in the locator only; no other returned geographies used. U.S. government public data."
   }
 }

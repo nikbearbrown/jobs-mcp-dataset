@@ -36,12 +36,21 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Newton",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "ipeds-hd2024",
+        "locator": "HD2024.csv: UNITID 164924 | INSTNM Boston College | ADDR 140 Commonwealth Avenue | CITY Chestnut Hill (postal locality) | STABBR MA | ZIP 02467 | COUNTYNM Middlesex County"
+      },
+      {
+        "source_id": "census-geocoder-2026-12-18",
+        "locator": "geocoder/geographies/onelineaddress, address '140 Commonwealth Avenue, Chestnut Hill, MA 02467' (IPEDS HD2024 UNITID 164924 ADDR, CITY, STABBR, ZIP), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 3a645073957dbadc…): one match '140 COMMONWEALTH AVE, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -276,7 +285,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

@@ -1,0 +1,50 @@
+{
+  "receipt": "96-university-headquarters-physical-locality",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "906f9034693ae8377dc6220cb2db7cd95e99f0f0",
+  "batch": "review/batches/2026-12-18/96-university-headquarters-physical-locality",
+  "family": "university",
+  "field": "headquarters_area",
+  "sources": {
+    "census-geocoder-2026-12-18": {
+      "url": "https://geocoding.geo.census.gov/geocoder/",
+      "reuse": "Matched address and the state, county, county subdivision and incorporated or census-designated place names and GEOIDs returned for the institutional address named in the locator only; no other returned geographies used. U.S. government public data."
+    },
+    "ipeds-hd2024": {
+      "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+      "reuse": "Public U.S. government institutional directory (HD2024.csv and its HD2024_Dict.zip data dictionary). Used: UNITID, reviewed name and website; IALIAS (institution name alias), split into separate aliases only where each piece is a whole name, each alias checked by hand; CITY, STABBR and FIPS state for headquarters area; CONTROL and SECTOR codes with their published dictionary value labels; HLOFFER, and CARNEGIERSCH (Carnegie Classification 2025: Research Activity Designation), codes with their published dictionary value labels. ADDR (only when it is a street address, never a post office box), ZIP and COUNTYNM used only as location evidence: quoted in an evidence locator and sent to the U.S. Census Bureau Geocoder to find an institution's physical locality, never as a field value; where CITY is a postal locality rather than the physical locality, it is kept in the evidence only. Not used: telephone, chief administrator name or title, or any other individual contact information. EIN used only as a join key to the IRS exempt-organization file."
+    }
+  },
+  "source_releases": [
+    "IPEDS HD2024 directory file (archive sha256 d98425c123d7c0e872aec6e83960dfb501884818bf17385c340790f3d1f28345); dictionary HD2024_Dict.zip (sha256 a68c38003a9e56b1b5f444377540d5120d86cecc35855f84f1393480b862487d): ADDR 'Institution (entity) street address or post office box', CITY 'City location of institution'"
+  ],
+  "review": "Physical-locality rule of 2026-12-18: IPEDS HD2024 gives Boston College's street address with the postal locality Chestnut Hill; the U.S. Census Bureau Geocoder places the address (and IPEDS's own coordinates) in Newton city, Massachusetts. A separate reviewer re-downloaded IPEDS, reran the geocoder and accepted the line. Postal locality kept in the evidence.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-college",
+      "record_path": "dataset/records/organizations/universities/boston-college/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "HD2024.csv: UNITID 164924 | INSTNM Boston College | ADDR 140 Commonwealth Avenue | CITY Chestnut Hill (postal locality) | STABBR MA | ZIP 02467 | COUNTYNM Middlesex County"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "boston-college": "HD2024.csv: UNITID 164924 | INSTNM Boston College | ADDR 140 Commonwealth Avenue | CITY Chestnut Hill (postal locality) | STABBR MA | ZIP 02467 | COUNTYNM Middlesex County"
+  },
+  "extra_evidence": {
+    "boston-college": {
+      "source_id": "census-geocoder-2026-12-18",
+      "locator": "geocoder/geographies/onelineaddress, address '140 Commonwealth Avenue, Chestnut Hill, MA 02467' (IPEDS HD2024 UNITID 164924 ADDR, CITY, STABBR, ZIP), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 3a645073957dbadc…): one match '140 COMMONWEALTH AVE, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+    }
+  },
+  "held_before_review": "review/batches/2026-12-18/96-university-headquarters-physical-locality/held.json"
+}

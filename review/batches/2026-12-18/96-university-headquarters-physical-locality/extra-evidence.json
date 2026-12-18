@@ -1,0 +1,6 @@
+{
+ "boston-college": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '140 Commonwealth Avenue, Chestnut Hill, MA 02467' (IPEDS HD2024 UNITID 164924 ADDR, CITY, STABBR, ZIP), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 3a645073957dbadc\u2026): one match '140 COMMONWEALTH AVE, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+ }
+}
