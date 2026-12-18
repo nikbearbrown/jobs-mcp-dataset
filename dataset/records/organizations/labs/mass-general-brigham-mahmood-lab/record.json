@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that aims to develop data fusion, machine learning and imaging analysis methods that help pathologists diagnose cancer, predict prognosis and find biomarkers objectively.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-mass-general-brigham-mahmood-lab",
+        "locator": "Homepage, first paragraph under the heading \"Multimodal, Generative & Agentic AI for Pathology\", beginning \"Mahmood Lab aims\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://faisal.ai/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

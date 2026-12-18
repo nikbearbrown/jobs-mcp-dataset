@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab combining clinical, translational and transcriptomic studies to understand what drives intimal hyperplasia and to develop therapies that keep bypass grafts open.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-beth-israel-deaconess-medical-center-liang-lab",
+        "locator": "Homepage, first paragraph under the heading \"What we do\", beginning \"Through a combination\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://research.bidmc.org/patric-liang",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

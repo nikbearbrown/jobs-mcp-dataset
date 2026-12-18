@@ -1,0 +1,62 @@
+[
+ {
+  "record_id": "beth-israel-deaconess-medical-center-fehnel-lab",
+  "reason": "Promotional line only: the homepage's one describing sentence is promotional ('leading the way'), and the research-area blurbs each describe one project."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-nazarian-lab",
+  "reason": "Mission wording without a subject: the homepage paragraph promises innovative solutions 'regardless of specialty field'; the musculoskeletal focus appears only in a heading."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-parsons-lab",
+  "reason": "Single program: the homepage opens with background on one robotic acute care surgery program; the rest is the lab head's name and publications."
+ },
+ {
+  "record_id": "boston-university-diet-quality-and-healthy-aging-lab",
+  "reason": "Head only: the homepage describes the lab head's research goal and biography; no paragraph describes the lab as a whole."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-ramesh-shivdasani-lab",
+  "reason": "No paragraph: the homepage has only headings and a recruiting line in its served HTML."
+ },
+ {
+  "record_id": "harvard-gsd-real",
+  "reason": "News teasers only: the homepage body is cut-off news and project teasers ('[…]'); no About page is linked."
+ },
+ {
+  "record_id": "mass-general-brigham-artzi-lab",
+  "reason": "script-rendered: the homepage is a Wix page whose 'Our Focus' section has no text in the served HTML; only a video caption and news captions are readable."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-anderson-lab",
+  "reason": "Head only: the lab page opens with the head's biography and his treatments; the later sections are single research topics."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-hwang-lab",
+  "reason": "No paragraph: the lab page only links to a separate lab homepage on another host and lists publications."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-nadkarni-lab",
+  "reason": "Head only: the lab page has the head's biography and a publication list."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-redmond-lab",
+  "reason": "Head only: the lab page describes the head's background and research interests in the third person."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-tearney-lab",
+  "reason": "Head only: the lab page describes the head's research interests and achievements in the third person."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-wu-lab",
+  "reason": "Single projects only: the lab page lists project sections (influenza vaccines, cutaneous vaccination) with no whole-lab statement."
+ },
+ {
+  "record_id": "mit-jwel",
+  "reason": "Mission wording and identity change: the homepage says J-WEL is now part of J-PAL and its only describing paragraph is mission wording; the organizational change should be reviewed before a description is written."
+ },
+ {
+  "record_id": "mit-media-lab-tangible-media",
+  "reason": "No plain statement: the overview paragraphs are background, praise for the head's past visions, and one new research vision."
+ }
+]

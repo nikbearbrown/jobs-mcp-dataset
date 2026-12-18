@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab working to better understand and treat cancer-related pain by combining opioid therapy with psychological and behavioral therapies, and developing scalable self-management interventions.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-desiree-azizoddin-lab-home",
+        "locator": "Homepage, first paragraph under the heading \"Building Foundations, Advancing Research\", beginning \"Dr. Desiree Azizoddin\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/azizoddinlab/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

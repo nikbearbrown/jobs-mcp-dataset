@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how protein homeostasis is regulated in plasma cells and shapes their fate, to inform treatment of plasma cell disorders including myeloma.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-giada-bianchi-lab-home",
+        "locator": "Homepage, first paragraph under the heading \"The Bianchi Lab\", beginning \"The research interest\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://labs.dana-farber.org/bianchilab/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

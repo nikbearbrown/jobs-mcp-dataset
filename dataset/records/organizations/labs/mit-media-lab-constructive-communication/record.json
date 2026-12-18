@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research center combining lessons from human conversation with new digital tools to build trust and shared understanding instead of divisive side-taking.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-media-lab-constructive-communication-overview",
+        "locator": "Overview page, first paragraph of the group's overview text (after the \"In this Group:\" and \"Group Contact:\" labels; the image-credit and caption paragraphs above it are not counted), beginning \"Informed by years\" (under the h1 heading \"Prototyping a better future for communication through human-led, AI-assisted systems for collective listening, understanding, and action\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.media.mit.edu/groups/center-for-constructive-communication/overview/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

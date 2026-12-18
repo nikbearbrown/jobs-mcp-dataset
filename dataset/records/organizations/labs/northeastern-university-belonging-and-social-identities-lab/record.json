@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab investigating how people with multiple social identities, such as biracial or bicultural people, experience those identities and how others perceive them.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-belonging-and-social-identities-lab-home",
+        "locator": "Homepage, first paragraph under the heading \"Welcome to the Belonging and Social Identities Lab!\", beginning \"The Belonging and\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://basil.sites.northeastern.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

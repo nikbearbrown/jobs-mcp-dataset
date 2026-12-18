@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying how cells behave and respond to treatment in inflammation and cancer, using imaging-guided pharmacology to study and design therapies.",
+    "evidence": [
+      {
+        "source_id": "org-page-massachusetts-general-hospital-miller-lab-home",
+        "locator": "Lab page, first paragraph under the heading \"Laboratory for Precision Therapeutics and Microenvironmental Dynamics\", beginning \"Our lab studies\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://csb.mgh.harvard.edu/miller",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

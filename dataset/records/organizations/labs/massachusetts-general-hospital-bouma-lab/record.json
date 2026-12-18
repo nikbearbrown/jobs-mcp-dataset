@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab developing new optical instruments and methods for medical diagnosis and therapy, with much of its work on coronary artery disease.",
+    "evidence": [
+      {
+        "source_id": "org-page-massachusetts-general-hospital-bouma-lab-home",
+        "locator": "Lab page, second paragraph under the heading \"Brett Bouma, PhD\", beginning \"My focus in\"; and the fourth paragraph, beginning \"Cardiovascular disease remains\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://wellman.massgeneral.org/brett_bouma",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

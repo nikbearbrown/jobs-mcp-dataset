@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An interdisciplinary lab of faculty and students developing core principles for manufacturing processes, systems and machines, applying them in industry and educating students and professionals.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-lmp-home",
+        "locator": "Homepage, second paragraph of body text (no h1–h3 heading above it), beginning \"The MIT Laboratory\", and the three-item goals list that follows it, beginning \"the development of\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://lmp.mit.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
