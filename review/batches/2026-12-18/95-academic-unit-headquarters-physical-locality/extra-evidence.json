@@ -1,0 +1,18 @@
+{
+ "bc-engineering": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '245 Beacon Street, Chestnut Hill, MA 02467' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 c2ac0549f9f7ddc1…): one match '245 BEACON ST, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+ },
+ "bc-computer-science": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '245 Beacon Street, Chestnut Hill, MA 02467' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 c2ac0549f9f7ddc1…): one match '245 BEACON ST, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+ },
+ "tufts-vet": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '200 Westboro Road, North Grafton, MA 01536' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 a09e4179f4793e8a…): one match '200 WESTBORO RD, NORTH GRAFTON, MA, 01536'; no incorporated or census-designated place; County Subdivisions 'Grafton town' (GEOID 2502726430); Counties 'Worcester County' (GEOID 25027); States 'Massachusetts' (GEOID 25)"
+ },
+ "tufts-vet-cp": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '200 Westboro Road, North Grafton, MA 01536' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 a09e4179f4793e8a…): one match '200 WESTBORO RD, NORTH GRAFTON, MA, 01536'; no incorporated or census-designated place; County Subdivisions 'Grafton town' (GEOID 2502726430); Counties 'Worcester County' (GEOID 25027); States 'Massachusetts' (GEOID 25)"
+ }
+}

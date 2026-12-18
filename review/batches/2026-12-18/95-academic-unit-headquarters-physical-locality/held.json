@@ -1,0 +1,298 @@
+[
+ {
+  "record_id": "bc-biology",
+  "reason": "Held: the department's only street address (on its About page) is labelled 'Mailing Address' (140 Commonwealth Avenue, Chestnut Hill); its own block on the website_url page gives a building only, and the college footer names Morrissey College, not the department. Owner rule: no headquarters from a mailing address."
+ },
+ {
+  "record_id": "bc-carroll-bls",
+  "reason": "Held: the department's own Contact block gives a building only (Fulton Hall), with no street or city; the only address is the Carroll School footer, which does not name the department."
+ },
+ {
+  "record_id": "bc-carroll-mo",
+  "reason": "Held: the department's own Contact block gives a building only (Fulton Hall), with no street or city; the only address is the Carroll School footer, which does not name the department."
+ },
+ {
+  "record_id": "bc-chemistry",
+  "reason": "Held: the department's Contact page gives its own street address (2609 Beacon Street, Chestnut Hill, MA 02467), but the Census Geocoder returned no match for it (2026-12-18 17:47 UTC), so the physical municipality behind the Chestnut Hill postal locality is not established."
+ },
+ {
+  "record_id": "bc-math",
+  "reason": "Held: the department's blocks (website_url page and Contact page) give a building and the postal locality Chestnut Hill with no street address, so the physical municipality cannot be geocoded; the college footer names Morrissey College, not the department."
+ },
+ {
+  "record_id": "bc-physics",
+  "reason": "Held: the department's Contact page gives its campus address as a building only and labels the street address (140 Commonwealth Ave, Chestnut Hill) 'Mailing Address'; a rideshare drop-off street in the directions is not the unit's address block. Owner rule: no headquarters from a mailing address."
+ },
+ {
+  "record_id": "bc-political-science",
+  "reason": "Held: the department's blocks give a building only, with no street or city line; the only address is the Morrissey College footer, which does not name the department."
+ },
+ {
+  "record_id": "bc-psychology-neuroscience",
+  "reason": "Held: the department's Contact page labels its only street address (140 Commonwealth Ave, Chestnut Hill) 'Department Mailing Address'. Owner rule: no headquarters from a mailing address."
+ },
+ {
+  "record_id": "bu-ece",
+  "reason": "Held: the website_url page has only the College of Engineering footer; no department-specific contact page is linked (only the college-wide contacts directory)."
+ },
+ {
+  "record_id": "bu-me",
+  "reason": "Held: the website_url page has only the College of Engineering footer; no department-specific contact page is linked (only the college-wide contacts directory)."
+ },
+ {
+  "record_id": "bu-mse",
+  "reason": "Held: the division's own Contact Us page lists people and emails but no address; the only address is the College of Engineering footer."
+ },
+ {
+  "record_id": "bu-questrom-is",
+  "reason": "Held: the website_url page has only the Questrom School footer, which does not name the department; no department contact page is linked."
+ },
+ {
+  "record_id": "bu-questrom-mo",
+  "reason": "Held: the website_url page has only the Questrom School footer, which does not name the department; no department contact page is linked."
+ },
+ {
+  "record_id": "bu-questrom-mppl",
+  "reason": "Held: the website_url page has only the Questrom School footer, which does not name the department; no department contact page is linked."
+ },
+ {
+  "record_id": "bu-questrom-otm",
+  "reason": "Held: the website_url page has only the Questrom School footer, which does not name the department; no department contact page is linked."
+ },
+ {
+  "record_id": "bu-questrom-si",
+  "reason": "Held: the website_url page has only the Questrom School footer, which does not name the department; no department contact page is linked."
+ },
+ {
+  "record_id": "bu-se",
+  "reason": "Held: the division's own Contact Us page lists people and emails but no address; the only address is the College of Engineering footer."
+ },
+ {
+  "record_id": "bu-sph-globalhealth",
+  "reason": "Held: the website_url page has only the School of Public Health footer and links no department contact page; the guessed /contact/ path redirects to the Biostatistics contact page, which is not this department's."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "Held: the website_url page has only the School of Public Health footer and links no department contact page; the guessed /contact/ path redirects to the Biostatistics contact page, which is not this department's."
+ },
+ {
+  "record_id": "bu-ssw",
+  "reason": "Held: two campuses. The footer gives Boston, MA, but the page invites visitors to a Boston campus and a Worcester hybrid campus."
+ },
+ {
+  "record_id": "dana-farber-cancer-biology",
+  "reason": "Held: the website_url page has only the Dana-Farber-wide footer; no department contact block. Not pursued further in this batch."
+ },
+ {
+  "record_id": "dana-farber-data-science",
+  "reason": "Held: the website_url page has only the Dana-Farber-wide footer; no department contact block. Not pursued further in this batch."
+ },
+ {
+  "record_id": "harvard-hsph-iid",
+  "reason": "Held: the department's header panel gives an email but no location block; the only address is the Harvard Chan School-wide footer."
+ },
+ {
+  "record_id": "harvard-hsph-molecular-metabolism",
+  "reason": "Held: the department's header-panel Location block gives a street and building but no city line; the only city is the Harvard Chan School-wide footer, which does not name the department."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Held: batch 84 got a Cloudflare bot check on this host; not retried, per batch rules."
+ },
+ {
+  "record_id": "harvard-scrb",
+  "reason": "Held: two cities. The footer gives the department's administration in Cambridge but also lists department sites in Boston; owner rule: two cities for the unit are held."
+ },
+ {
+  "record_id": "harvard-seas",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-applied-math",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-applied-physics",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-bioengineering",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-cs",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-ece",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-ese",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "harvard-seas-msme",
+  "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
+ },
+ {
+  "record_id": "mit-be",
+  "reason": "Held: batch 84 got a Cloudflare bot check on this host; not retried, per batch rules."
+ },
+ {
+  "record_id": "mit-dusp",
+  "reason": "Held: the website_url page has only the School of Architecture + Planning footer and links no department contact page."
+ },
+ {
+  "record_id": "mit-hst",
+  "reason": "Held: two cities. The footer gives an office in Cambridge, MA and a second office in Boston, MA (Longwood)."
+ },
+ {
+  "record_id": "mit-linguistics",
+  "reason": "Held: batch 84 got HTTP 403 (nginx) on this host; not retried, per batch rules."
+ },
+ {
+  "record_id": "mit-physics",
+  "reason": "Held: batch 84 got a Cloudflare bot check on this host; not retried, per batch rules."
+ },
+ {
+  "record_id": "mit-sloan-applied-economics",
+  "reason": "Held: the website_url page has only the MIT Sloan-wide 'Find Us' footer, which does not name the group; no group contact block."
+ },
+ {
+  "record_id": "mit-sloan-gem",
+  "reason": "Held: the website_url page has only the MIT Sloan-wide 'Find Us' footer, which does not name the group; no group contact block."
+ },
+ {
+  "record_id": "mit-sloan-it",
+  "reason": "Held: the website_url page has only the MIT Sloan-wide 'Find Us' footer, which does not name the group; no group contact block."
+ },
+ {
+  "record_id": "mit-sloan-ties",
+  "reason": "Held: the website_url page has only the MIT Sloan-wide 'Find Us' footer, which does not name the group; no group contact block."
+ },
+ {
+  "record_id": "mit-sloan-wos",
+  "reason": "Held: the website_url page has only the MIT Sloan-wide 'Find Us' footer, which does not name the group; no group contact block."
+ },
+ {
+  "record_id": "northeastern-bouve",
+  "reason": "Held: two cities. The college footer gives Boston, MA, but the college runs a Speech-Language Center in Charlotte, NC."
+ },
+ {
+  "record_id": "northeastern-coe",
+  "reason": "Held: the college's Visit page gives a Boston address but says the college is located in Boston and across the university's global network, with graduate programmes at other Northeastern locations; several campuses, so held as for Khoury."
+ },
+ {
+  "record_id": "northeastern-csd",
+  "reason": "Held: two cities. The page gives the department's clinic locations in Boston, MA and Charlotte, NC."
+ },
+ {
+  "record_id": "northeastern-khoury",
+  "reason": "Held: the footer gives Boston, MA, but the page refers to Khoury's Seattle campus; the college runs several campuses."
+ },
+ {
+  "record_id": "northeastern-mes",
+  "reason": "Held: two cities. The department contact block is in Boston, MA, but the page places the department's teaching and research at Nahant, MA (Marine Science Center)."
+ },
+ {
+  "record_id": "northeastern-nursing",
+  "reason": "Held: several cities. The page lists the school's programmes in Burlington, MA, Fall River, MA and Charlotte, NC as well as Boston."
+ },
+ {
+  "record_id": "northeastern-pharm-sci",
+  "reason": "Held: the only address block is the School of Pharmacy's, labelled 'Mailing Address' (with administrative offices elsewhere), and it does not name the department."
+ },
+ {
+  "record_id": "tufts-bme",
+  "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-cbe",
+  "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-cee",
+  "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-cs",
+  "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-dental-bcts",
+  "reason": "Held: the website_url page (one same-site redirect) has only the School of Dental Medicine footer, which does not name the department."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-ece",
+  "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-engineering",
+  "reason": "Held: the footer gives Medford, MA, but the school's menu has an Atlanta Campus page; two campuses."
+ },
+ {
+  "record_id": "tufts-immunology",
+  "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-me",
+  "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-medicine",
+  "reason": "Held: the footer gives Boston, MA, but the page features the school's DPT programme in Seattle; the school has a site outside Boston."
+ },
+ {
+  "record_id": "tufts-neuroscience",
+  "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-phcm",
+  "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
+ },
+ {
+  "record_id": "tufts-vet-idgh",
+  "reason": "Held: the department's own contact block gives a different street from the school footer (20 Wildlife Drive, North Grafton, MA 01536), and the Census Geocoder returned no match for it (2026-12-18 17:47 UTC); the school footer's 200 Westboro Road does not name the department."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-biology",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-chemistry",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-engineering",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-mathematics",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-physics",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ },
+ {
+  "record_id": "umass-boston-school-for-environment",
+  "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
+ }
+]

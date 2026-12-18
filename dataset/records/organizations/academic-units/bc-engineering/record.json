@@ -36,12 +36,21 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Newton",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-home-bc-engineering",
+        "locator": "page body, contact block just above the site footer naming the Engineering Department (Hayden Hall): street line \"245 Beacon St.\" and postal city line \"Chestnut Hill, MA 02467\" (room omitted)"
+      },
+      {
+        "source_id": "census-geocoder-2026-12-18",
+        "locator": "geocoder/geographies/onelineaddress, address '245 Beacon Street, Chestnut Hill, MA 02467' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-18 (response sha256 c2ac0549f9f7ddc1…): one match '245 BEACON ST, CHESTNUT HILL, MA, 02467'; Incorporated Places 'Newton city' (GEOID 2545560); County Subdivisions 'Newton city' (GEOID 2501745560); Counties 'Middlesex County' (GEOID 25017); States 'Massachusetts' (GEOID 25)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +208,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
