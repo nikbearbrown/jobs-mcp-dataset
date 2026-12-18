@@ -1,0 +1,450 @@
+[
+ {
+  "record_id": "bc-carroll-bls",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:00 UTC, HTTP 200. The only recruiting link is \"Faculty Openings\" to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html in the Carroll School site-wide main navigation (school header), not a department menu. Lead: shared_or_parent_route to that page (proposed for bc-carroll in this batch). 'Jobs at BC' is the BC-wide header."
+ },
+ {
+  "record_id": "bc-carroll-mo",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:08 UTC, HTTP 200. The only recruiting link is \"Faculty Openings\" to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html in the Carroll School site-wide main navigation (school header), not a department menu. Lead: shared_or_parent_route to that page (proposed for bc-carroll in this batch). 'Jobs at BC' is the BC-wide header."
+ },
+ {
+  "record_id": "brandeis-biochemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:50 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (the parent's own route, already on the brandeis-university record); no unit-level link. Only the homepage was checked."
+ },
+ {
+  "record_id": "brandeis-biology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:01 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (the parent's own route, already on the brandeis-university record); no unit-level link. Also checked, same site: https://www.brandeis.edu/biology/faculty/index.html, https://www.brandeis.edu/biology/contact.html."
+ },
+ {
+  "record_id": "brandeis-chemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:09 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (the parent's own route, already on the brandeis-university record); no unit-level link. Also checked, same site: https://www.brandeis.edu/chemistry/resources/index.html, https://www.brandeis.edu/chemistry/faculty/index.html."
+ },
+ {
+  "record_id": "brandeis-computer-science",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:17 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (the parent's own route, already on the brandeis-university record); no unit-level link. Also checked, same site: https://www.brandeis.edu/computer-science/people/index.html, https://www.brandeis.edu/computer-science/contact.html."
+ },
+ {
+  "record_id": "brandeis-physics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:30 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (the parent's own route, already on the brandeis-university record); no unit-level link. Also checked, same site: https://www.brandeis.edu/physics/people/index.html, https://www.brandeis.edu/physics/people/staff.html."
+ },
+ {
+  "record_id": "brandeis-psychology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:37 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (the parent's own route, already on the brandeis-university record); no unit-level link. Also checked, same site: https://www.brandeis.edu/psychology/masters/resources.html, https://www.brandeis.edu/psychology/people/index.html."
+ },
+ {
+  "record_id": "bu-anatneuro",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:51 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bumc.bu.edu/anatneuro/faculty."
+ },
+ {
+  "record_id": "bu-astronomy",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:02 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bu.edu/astronomy/people/, https://www.bu.edu/astronomy/people/faculty/."
+ },
+ {
+  "record_id": "bu-cas",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:10 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bu.edu/cas/faculty-staff/, https://www.bu.edu/cas/contact-information/. 'Career Development' links are student resources."
+ },
+ {
+  "record_id": "bu-dental",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:24 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bu.edu/dental/about/, https://www.bu.edu/dental/community/."
+ },
+ {
+  "record_id": "bu-gms",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:31 UTC, HTTP 200. 'Networking and Job Opportunities' sits under Professional Development and is a student resource, not a recruiting page. Also checked, same site: https://www.bumc.bu.edu/gms/about/, https://www.bumc.bu.edu/gms/about/contact-us/."
+ },
+ {
+  "record_id": "bu-pardee",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:38 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bu.edu/pardeeschool/academics/faculty/core-faculty/, https://www.bu.edu/pardeeschool/about/. 'Career Services' is a student resource."
+ },
+ {
+  "record_id": "bu-physics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:46 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bu.edu/physics/people/, https://www.bu.edu/physics/people/faculty-lecturers/."
+ },
+ {
+  "record_id": "bu-ppb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:53 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bumc.bu.edu/ppb/about/, https://www.bumc.bu.edu/ppb/about/map-directions/. 'Career Development' links are trainee resources."
+ },
+ {
+  "record_id": "bu-questrom-is",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:59 UTC, HTTP 200: no department-level recruiting link (the 'Recruit' and 'Post Jobs & Internships' links are for employers hiring students). The Questrom-wide main navigation 'Faculty' page links BU's SilkRoad board (proposed for bu-questrom in this batch); that is parent-school navigation, not the department's."
+ },
+ {
+  "record_id": "bu-questrom-mo",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:05 UTC, HTTP 200: no department-level recruiting link (the 'Recruit' and 'Post Jobs & Internships' links are for employers hiring students). The Questrom-wide main navigation 'Faculty' page links BU's SilkRoad board (proposed for bu-questrom in this batch); that is parent-school navigation, not the department's."
+ },
+ {
+  "record_id": "bu-questrom-mppl",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:11 UTC, HTTP 200: no department-level recruiting link (the 'Recruit' and 'Post Jobs & Internships' links are for employers hiring students). The Questrom-wide main navigation 'Faculty' page links BU's SilkRoad board (proposed for bu-questrom in this batch); that is parent-school navigation, not the department's."
+ },
+ {
+  "record_id": "bu-questrom-otm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:17 UTC, HTTP 200: no department-level recruiting link (the 'Recruit' and 'Post Jobs & Internships' links are for employers hiring students). The Questrom-wide main navigation 'Faculty' page links BU's SilkRoad board (proposed for bu-questrom in this batch); that is parent-school navigation, not the department's."
+ },
+ {
+  "record_id": "bu-questrom-si",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:22 UTC, HTTP 200: no department-level recruiting link (the 'Recruit' and 'Post Jobs & Internships' links are for employers hiring students). The Questrom-wide main navigation 'Faculty' page links BU's SilkRoad board (proposed for bu-questrom in this batch); that is parent-school navigation, not the department's."
+ },
+ {
+  "record_id": "bu-sph-biostatistics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:33 UTC, HTTP 200. The only candidate is the SPH-wide navigation under 'Careers & Practicum': \"For Faculty & Staff\" to https://www.bu.edu/sph/careers/for-faculty-staff/ (HTTP 200). That page tells SPH faculty and staff how to post practicums and jobs for students (Handshake); it is not a recruiting page for SPH positions."
+ },
+ {
+  "record_id": "bu-sph-chs",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:35 UTC, HTTP 200. The only candidate is the SPH-wide navigation under 'Careers & Practicum': \"For Faculty & Staff\" to https://www.bu.edu/sph/careers/for-faculty-staff/ (HTTP 200). That page tells SPH faculty and staff how to post practicums and jobs for students (Handshake); it is not a recruiting page for SPH positions."
+ },
+ {
+  "record_id": "bu-sph-envhealth",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:38 UTC, HTTP 200. The only candidate is the SPH-wide navigation under 'Careers & Practicum': \"For Faculty & Staff\" to https://www.bu.edu/sph/careers/for-faculty-staff/ (HTTP 200). That page tells SPH faculty and staff how to post practicums and jobs for students (Handshake); it is not a recruiting page for SPH positions."
+ },
+ {
+  "record_id": "bu-sph-epi",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:40 UTC, HTTP 200. The only candidate is the SPH-wide navigation under 'Careers & Practicum': \"For Faculty & Staff\" to https://www.bu.edu/sph/careers/for-faculty-staff/ (HTTP 200). That page tells SPH faculty and staff how to post practicums and jobs for students (Handshake); it is not a recruiting page for SPH positions."
+ },
+ {
+  "record_id": "bu-sph-globalhealth",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:41 UTC, HTTP 200. The only candidate is the SPH-wide navigation under 'Careers & Practicum': \"For Faculty & Staff\" to https://www.bu.edu/sph/careers/for-faculty-staff/ (HTTP 200). That page tells SPH faculty and staff how to post practicums and jobs for students (Handshake); it is not a recruiting page for SPH positions."
+ },
+ {
+  "record_id": "bu-sph-hlpm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:43 UTC, HTTP 200. The only candidate is the SPH-wide navigation under 'Careers & Practicum': \"For Faculty & Staff\" to https://www.bu.edu/sph/careers/for-faculty-staff/ (HTTP 200). That page tells SPH faculty and staff how to post practicums and jobs for students (Handshake); it is not a recruiting page for SPH positions."
+ },
+ {
+  "record_id": "bu-vim",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:47 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.bumc.bu.edu/virol-immunol-microbio/about/, https://www.bumc.bu.edu/virol-immunol-microbio/people/faculty/."
+ },
+ {
+  "record_id": "bu-wheelock",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:49 UTC, HTTP 200. 'Explore Career Options' is an academic page for prospective students; no recruiting link. Also checked, same site: https://www.bu.edu/wheelock/about/contact/, https://www.bu.edu/wheelock/news/."
+ },
+ {
+  "record_id": "dana-farber-cancer-biology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:52 UTC, HTTP 200. The only recruiting link is \"Careers\" to https://careers.dana-farber.org/ in the Dana-Farber site-wide header (the parent's own route, already on the dana-farber-cancer-institute record); no department-level link."
+ },
+ {
+  "record_id": "dana-farber-data-science",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:11 UTC, HTTP 200. The only recruiting link is \"Careers\" to https://careers.dana-farber.org/ in the Dana-Farber site-wide header (the parent's own route, already on the dana-farber-cancer-institute record); no department-level link."
+ },
+ {
+  "record_id": "harvard-government",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:04 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://www.gov.harvard.edu/people/, https://www.gov.harvard.edu/undergraduate/. 'Job Market Candidates' links are PhD placement pages."
+ },
+ {
+  "record_id": "harvard-hls",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:31 UTC, HTTP 200. Only a footer link: \"Work at HLS\" to https://hls.harvard.edu/staff-dashboard/human-resources/careers-at-hls/ (not fetched). The menu's 'Private Sector Jobs' and 'Public Sector Jobs' links are student job resources. No About or People page was linked in a form the crawl picked up."
+ },
+ {
+  "record_id": "harvard-hms-bcmp",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:33 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://bcmp.hms.harvard.edu/about-us, https://bcmp.hms.harvard.edu/people."
+ },
+ {
+  "record_id": "harvard-hms-genetics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:40 UTC, HTTP 200. Main navigation links \"Postdoctoral Positions at HMS\" to https://postdoc.hms.harvard.edu/postdocopps, which answered HTTP 403 'Access Denied'. Stopped for that host. It would in any case be a school-level postdoc listing, not a unit route."
+ },
+ {
+  "record_id": "harvard-hms-ghsm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:42 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://ghsm.hms.harvard.edu/about, https://ghsm.hms.harvard.edu/about/contact-us."
+ },
+ {
+  "record_id": "harvard-hms-immunology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:46 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://immunology.hms.harvard.edu/welcome, https://immunology.hms.harvard.edu/people/faculty."
+ },
+ {
+  "record_id": "harvard-hms-microbiology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:48 UTC, HTTP 200. Main navigation 'Research Positions' (under Academics) goes to https://micro.hms.harvard.edu/academics/research-positions (HTTP 200), which only points graduate students to a career-navigator job list. Student resource, not a recruiting route."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:50 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://neuro.hms.harvard.edu/people, https://neuro.hms.harvard.edu/life-department/about-us."
+ },
+ {
+  "record_id": "harvard-hms-sysbio",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:51 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://sysbio.med.harvard.edu/community, https://sysbio.med.harvard.edu/contact-us."
+ },
+ {
+  "record_id": "harvard-hsph-environmental-health",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:52 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/environmental-health/about/."
+ },
+ {
+  "record_id": "harvard-hsph-epidemiology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:53 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/epidemiology/staff/."
+ },
+ {
+  "record_id": "harvard-hsph-hpm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:55 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/health-policy-management/staff/."
+ },
+ {
+  "record_id": "harvard-hsph-iid",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:56 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/immunology-infectious-diseases/staff/."
+ },
+ {
+  "record_id": "harvard-hsph-molecular-metabolism",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:56 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/molecular-metabolism/faculty/."
+ },
+ {
+  "record_id": "harvard-hsph-nutrition",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:57 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/nutrition/staff/."
+ },
+ {
+  "record_id": "harvard-hsph-sbs",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:58 UTC, HTTP 200. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the HSPH site-wide footer; no department-level link. Also checked, same site: https://hsph.harvard.edu/department/social-behavioral-sciences/staff/."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:59 UTC, HTTP 403: access denied with a browser-challenge page (title 'Just a moment...'). Stopped for that site; not retried."
+ },
+ {
+  "record_id": "harvard-radcliffe",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:00 UTC, HTTP 200. Only a footer link: \"Careers\" to https://www.radcliffe.harvard.edu/radcliffe-careers (HTTP 200, title 'Radcliffe Careers'). Also checked, same site: https://www.radcliffe.harvard.edu/about-the-institute. Lead for review: the target is the unit's own careers page."
+ },
+ {
+  "record_id": "harvard-scrb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:00 UTC, HTTP 200. Only a footer link: \"Career Opportunities\" to https://hscrb.harvard.edu/jobs/ (HTTP 200, title 'Career Opportunities'). Also checked, same site: https://hscrb.harvard.edu/people/, https://hscrb.harvard.edu/labs/administration/. Lead for review: the target is the unit's own page."
+ },
+ {
+  "record_id": "harvard-seas-applied-math",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:02 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-applied-physics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:03 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-bioengineering",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:03 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-cs",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:04 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-ece",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:05 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-ese",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:06 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-msme",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:09:07 UTC, HTTP 200. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas 'Shortcuts' menu, not in the department's own navigation or body. Lead: shared_or_parent_route to that SEAS page (proposed for harvard-seas in this batch) if parent-site navigation is accepted."
+ },
+ {
+  "record_id": "mit-anthropology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:57 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://anthropology.mit.edu/about, https://anthropology.mit.edu/people/faculty."
+ },
+ {
+  "record_id": "mit-cmsw",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:05 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://cmsw.mit.edu/contact/, https://cmsw.mit.edu/about/."
+ },
+ {
+  "record_id": "mit-economics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:13 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://economics.mit.edu/contact, https://economics.mit.edu/about. 'Job Market' links are PhD placement pages."
+ },
+ {
+  "record_id": "mit-history",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:19 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://history.mit.edu/faculty/, https://history.mit.edu/administration/."
+ },
+ {
+  "record_id": "mit-hst",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:26 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://hst.mit.edu/about/contact-us, https://hst.mit.edu/about."
+ },
+ {
+  "record_id": "mit-linguistics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:33 UTC, HTTP 403: access denied (page title '403 Forbidden'). Stopped for that site; not retried."
+ },
+ {
+  "record_id": "mit-literature",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:40 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://lit.mit.edu/about/, https://lit.mit.edu/our-people/. The only other match is a mailing-list sign-up."
+ },
+ {
+  "record_id": "mit-mta",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:49 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. No About or People link was found in the homepage navigation, so only the homepage was checked."
+ },
+ {
+  "record_id": "mit-philosophy",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:55 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. No About or People link was found in the homepage navigation, so only the homepage was checked."
+ },
+ {
+  "record_id": "mit-polisci",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:02 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://polisci.mit.edu/graduate/opportunities, https://polisci.mit.edu/people/faculty. 'Job Placement' links are PhD placement pages."
+ },
+ {
+  "record_id": "mit-shass",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:08 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://shass.mit.edu/meet-our-community/staff/, https://shass.mit.edu/for-faculty-staff/resources/."
+ },
+ {
+  "record_id": "mit-sloan-applied-economics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:14 UTC, HTTP 200. Only the MIT Sloan site-wide footer link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (the parent school's page); no group-level link."
+ },
+ {
+  "record_id": "mit-sloan-gem",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:19 UTC, HTTP 200. Only the MIT Sloan site-wide footer link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (the parent school's page); no group-level link."
+ },
+ {
+  "record_id": "mit-sloan-it",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:24 UTC, HTTP 200. Only the MIT Sloan site-wide footer link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (the parent school's page); no group-level link."
+ },
+ {
+  "record_id": "mit-sloan-ties",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:28 UTC, HTTP 200. Only the MIT Sloan site-wide footer link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (the parent school's page); no group-level link."
+ },
+ {
+  "record_id": "mit-sloan-wos",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:32 UTC, HTTP 200. Only the MIT Sloan site-wide footer link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (the parent school's page); no group-level link."
+ },
+ {
+  "record_id": "mit-sloan",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:35 UTC, HTTP 200. Only a footer link: \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200, title 'Work at MIT Sloan'). Also checked, same site: https://mitsloan.mit.edu/faculty/faculty-directory, https://mitsloan.mit.edu/about/why-mit-sloan. Lead for review: the target is the unit's own page."
+ },
+ {
+  "record_id": "mit-sts",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:37 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://sts-program.mit.edu/people/, https://sts-program.mit.edu/about-us/."
+ },
+ {
+  "record_id": "northeastern-applied-psych",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:58 UTC, HTTP 200. Only the Bouvé College site-wide footer link \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (the parent school's page); the header 'Career Advice' link is a news category. No unit-level link."
+ },
+ {
+  "record_id": "northeastern-biology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:06 UTC, HTTP 200. A body button \"view openings\" links the parent's Workday board as a keyword search, https://northeastern.wd1.myworkdayjobs.com/careers?q=biology. The Workday host answered HTTP 429 with a 'Security Check' page (rate limit / bot check), so the target was not confirmed. Lead: shared_or_parent_route (parent, Workday) once the board can be fetched; the parent board without the query is already on the northeastern-university record."
+ },
+ {
+  "record_id": "northeastern-bouve",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:13 UTC, HTTP 200. Only a footer link: \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (HTTP 200, title 'Bouvé Human Resources') in the Bouvé site footer. Also checked, same site: https://bouve.northeastern.edu/about/, https://bouve.northeastern.edu/directory/. Lead for review: the target is the unit's own HR page."
+ },
+ {
+  "record_id": "northeastern-chemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:20 UTC, HTTP 200. A body button \"view open positions\" links the parent's Workday board as a keyword search, https://northeastern.wd1.myworkdayjobs.com/careers?q=chemistry. The Workday host answered HTTP 429 with a 'Security Check' page (rate limit / bot check), so the target was not confirmed. Lead: shared_or_parent_route (parent, Workday) once the board can be fetched; the parent board without the query is already on the northeastern-university record."
+ },
+ {
+  "record_id": "northeastern-cos",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:27 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://cos.northeastern.edu/about/contact-information/, https://cos.northeastern.edu/about/."
+ },
+ {
+  "record_id": "northeastern-csd",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:34 UTC, HTTP 200. Only the Bouvé College site-wide footer link \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (the parent school's page); the header 'Career Advice' link is a news category. No unit-level link."
+ },
+ {
+  "record_id": "northeastern-dmsb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:43 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. No About or People link was found in the homepage navigation, so only the homepage was checked. Career links are student career centers."
+ },
+ {
+  "record_id": "northeastern-mes",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:49 UTC, HTTP 200. A body button \"view open positions\" links the parent's Workday board as a keyword search, https://northeastern.wd1.myworkdayjobs.com/careers?q=marine+science. The Workday host answered HTTP 429 with a 'Security Check' page (rate limit / bot check), so the target was not confirmed. Lead: shared_or_parent_route (parent, Workday) once the board can be fetched; the parent board without the query is already on the northeastern-university record."
+ },
+ {
+  "record_id": "northeastern-nursing",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:56 UTC, HTTP 200. Only the Bouvé College site-wide footer link \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (the parent school's page); the header 'Career Advice' link is a news category. No unit-level link."
+ },
+ {
+  "record_id": "northeastern-pharm-sci",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:03 UTC, HTTP 200. Only the Bouvé College site-wide footer link \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (the parent school's page); the header 'Career Advice' link is a news category. No unit-level link."
+ },
+ {
+  "record_id": "northeastern-physics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:09 UTC, HTTP 200. A body button \"view open positions\" links the parent's Workday board as a keyword search, https://northeastern.wd1.myworkdayjobs.com/careers?q=physics. The Workday host answered HTTP 429 with a 'Security Check' page (rate limit / bot check), so the target was not confirmed. Lead: shared_or_parent_route (parent, Workday) once the board can be fetched; the parent board without the query is already on the northeastern-university record."
+ },
+ {
+  "record_id": "northeastern-policyschool",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:14 UTC, HTTP 200. The only recruiting link is \"Faculty Hiring\" to https://cssh.northeastern.edu/cssh-people/faculty-positions/ (HTTP 200) in the CSSH college-wide table-of-contents menu (parent college chrome). Lead: shared_or_parent_route to that page, as on other CSSH unit records."
+ },
+ {
+  "record_id": "northeastern-psychology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:20 UTC, HTTP 200. A body button \"view openings\" links the parent's Workday board as a keyword search, https://northeastern.wd1.myworkdayjobs.com/careers?q=psychology. The Workday host answered HTTP 429 with a 'Security Check' page (rate limit / bot check), so the target was not confirmed. Lead: shared_or_parent_route (parent, Workday) once the board can be fetched; the parent board without the query is already on the northeastern-university record."
+ },
+ {
+  "record_id": "northeastern-pt",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:25 UTC, HTTP 200. Only the Bouvé College site-wide footer link \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (the parent school's page); the header 'Career Advice' link is a news category. No unit-level link."
+ },
+ {
+  "record_id": "northeastern-public-health",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:29 UTC, HTTP 200. Only the Bouvé College site-wide footer link \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ (the parent school's page); the header 'Career Advice' link is a news category. No unit-level link."
+ },
+ {
+  "record_id": "tufts-as",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:59 UTC, HTTP 200. Lead: the About page https://as.tufts.edu/about (HTTP 200) has a body link \"Careers at A&S\" to https://as.tufts.edu/about/working-arts-and-sciences. Not proposed: as.tufts.edu then answered HTTP 403 'Access Denied' for https://as.tufts.edu/resources-staff, so fetching on that host was stopped and the target was not fetched."
+ },
+ {
+  "record_id": "tufts-dental-bcts",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:07 UTC, HTTP 200 after one redirect. The only recruiting link is \"Careers\" to https://dental.tufts.edu/about/careers (HTTP 200) in the Tufts Dental site-wide main navigation, which is the parent school's page already on the tufts-dental record. No department-level link."
+ },
+ {
+  "record_id": "tufts-dmcb",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:14 UTC, HTTP 200: no recruiting link on the department page ('Career Pathways & Outcomes' links are program outcomes). The School of Medicine 'Staff' page (https://medicine.tufts.edu/information/staff) links \"Careers at Tufts\" to https://jobs.tufts.edu/, which timed out; that is school-wide, not the department's."
+ },
+ {
+  "record_id": "tufts-friedman",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:21 UTC, HTTP 200. Only a footer link \"Careers\" to https://careers.nutrition.tufts.edu, which is the school's career services center for students (title 'Ellie Block and Family Career Services Center'), not a recruiting page. Also checked, same site: https://nutrition.tufts.edu/alumni/resources, https://nutrition.tufts.edu/alumni/contact."
+ },
+ {
+  "record_id": "tufts-gsbs",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:28 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://gsbs.tufts.edu/about, https://gsbs.tufts.edu/about/staff. 'Career Coaching' and 'Career Events' are student career development."
+ },
+ {
+  "record_id": "tufts-immunology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:35 UTC, HTTP 200: no recruiting link on the department page ('Career Pathways & Outcomes' links are program outcomes). The School of Medicine 'Staff' page (https://medicine.tufts.edu/information/staff) links \"Careers at Tufts\" to https://jobs.tufts.edu/, which timed out; that is school-wide, not the department's."
+ },
+ {
+  "record_id": "tufts-mbm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:43 UTC, HTTP 200: no recruiting link on the department page ('Career Pathways & Outcomes' links are program outcomes). The School of Medicine 'Staff' page (https://medicine.tufts.edu/information/staff) links \"Careers at Tufts\" to https://jobs.tufts.edu/, which timed out; that is school-wide, not the department's."
+ },
+ {
+  "record_id": "tufts-medicine",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:50 UTC, HTTP 200: no recruiting link in navigation or body. The school's Staff page https://medicine.tufts.edu/information/staff (HTTP 200, linked as 'Staff') has a body link \"Careers at Tufts\" to https://jobs.tufts.edu/, which timed out (25 s) at 18:15 UTC, as it did for batch 26. Unreachable, not absent."
+ },
+ {
+  "record_id": "tufts-neuroscience",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:57 UTC, HTTP 200: no recruiting link on the department page ('Career Pathways & Outcomes' links are program outcomes). The School of Medicine 'Staff' page (https://medicine.tufts.edu/information/staff) links \"Careers at Tufts\" to https://jobs.tufts.edu/, which timed out; that is school-wide, not the department's."
+ },
+ {
+  "record_id": "tufts-phcm",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:04 UTC, HTTP 200: no recruiting link on the department page ('Career Pathways & Outcomes' links are program outcomes). The School of Medicine 'Staff' page (https://medicine.tufts.edu/information/staff) links \"Careers at Tufts\" to https://jobs.tufts.edu/, which timed out; that is school-wide, not the department's."
+ },
+ {
+  "record_id": "tufts-polisci",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:10 UTC, HTTP 200: no recruiting link. About page https://as.tufts.edu/politicalscience/about (HTTP 200): none. as.tufts.edu answered HTTP 403 'Access Denied' for https://as.tufts.edu/resources-staff (linked as 'Staff'); fetching on that host was stopped."
+ },
+ {
+  "record_id": "tufts-tisch",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:16 UTC, HTTP 200: no link to a jobs, careers, employment or open-positions page in the unit's navigation or body. Also checked, same site: https://tischcollege.tufts.edu/about, https://tischcollege.tufts.edu/about/staff."
+ },
+ {
+  "record_id": "tufts-vet-idgh",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:08:21 UTC, HTTP 200. Only the Cummings School footer link \"Careers\" to https://jobs.tufts.edu/jobs?tags4=Grafton&page=1 (parent ATS search; jobs.tufts.edu timed out today). The school's Faculty Resources page (https://vet.tufts.edu/faculty-resources) links \"Open Faculty Positions\" to the school page already on the tufts-vet record; that is a school-wide page, not the unit's."
+ },
+ {
+  "record_id": "umass-boston-biochemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:06:59 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/biochemistry/faculty-staff/."
+ },
+ {
+  "record_id": "umass-boston-biology",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:08 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/biology/faculty-staff/."
+ },
+ {
+  "record_id": "umass-boston-chemistry",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:15 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/chemistry/faculty-staff/."
+ },
+ {
+  "record_id": "umass-boston-computer-science",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:22 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/."
+ },
+ {
+  "record_id": "umass-boston-engineering",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:28 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/engineering/faculty-staff/."
+ },
+ {
+  "record_id": "umass-boston-mathematics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:36 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/mathematics/faculty-staff/."
+ },
+ {
+  "record_id": "umass-boston-mccormack",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:44 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Only the homepage was checked."
+ },
+ {
+  "record_id": "umass-boston-physics",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:51 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Also checked, same site: https://www.umb.edu/science-mathematics/academic-departments/physics/about/, https://www.umb.edu/science-mathematics/academic-departments/physics/contact/. The department's \"Career Opportunities\" link (https://www.umb.edu/science-mathematics/academic-departments/physics/career-opportunities/, HTTP 200) is a student career-advising page, not a recruiting page."
+ },
+ {
+  "record_id": "umass-boston-school-for-environment",
+  "reason": "Homepage (record website_url) fetched with curl 2026-12-18 18:07:58 UTC, HTTP 200. The only recruiting link is \"Employment\" to https://hr.umb.edu/ in the UMass Boston site-wide footer (the parent's own route). Only the homepage was checked."
+ }
+]

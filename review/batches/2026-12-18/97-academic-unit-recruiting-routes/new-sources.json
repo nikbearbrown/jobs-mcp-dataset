@@ -1,0 +1,58 @@
+{
+ "org-page-bc-chemistry-home": {
+  "title": "Department of Chemistry (Boston College): homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-bc-math-home": {
+  "title": "Department of Mathematics (Boston College): homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/math.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-bc-physics-home": {
+  "title": "Department of Physics (Boston College): homepage",
+  "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-bu-cds-join-us": {
+  "title": "Faculty of Computing & Data Sciences (Boston University): Join Us page",
+  "url": "https://www.bu.edu/cds-faculty/culture-community/join-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-harvard-gsd-home": {
+  "title": "Harvard Graduate School of Design (Harvard University): unit web page",
+  "url": "https://www.gsd.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-harvard-hbs-faculty-research": {
+  "title": "Harvard Business School (Harvard University): Faculty & Research page",
+  "url": "https://www.hbs.edu/faculty",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-harvard-hms-cellbio-home": {
+  "title": "Department of Cell Biology (Harvard Medical School): unit web page",
+  "url": "https://cellbio.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ },
+ "org-page-harvard-seas-home": {
+  "title": "Harvard John A. Paulson School of Engineering and Applied Sciences (Harvard University): unit web page",
+  "url": "https://seas.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+ }
+}
