@@ -10974,5 +10974,12 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph under the heading \"PFAS Lab\") only; no other page text."
+  },
+  "org-page-bc-computer-science-home": {
+    "title": "Department of Computer Science (Boston College): homepage",
+    "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
   }
 }

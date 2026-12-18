@@ -1,0 +1,47 @@
+{
+  "receipt": "94b-academic-unit-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "ebacda78d9a25ba9770524c324c6b37a0561bcd3",
+  "batch": "review/batches/2026-12-18/94b-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-bc-computer-science-home": {
+      "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 17:43:52 UTC (HTTP 200; html sha256 f23363d1dc245ae0…)",
+    "Live page fetched with curl 2026-12-18 17:43:55 UTC (HTTP 200; html sha256 7a9b87e08ae29592…)"
+  ],
+  "review": "Two batch 94 academic-unit descriptions rejected for wording, re-proposed with that reviewer's sentences and checked by a second, different reviewer: 1 accepted; 1 rejected again (aims stated as fact), re-proposed as 94c.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bc-computer-science",
+      "record_path": "dataset/records/organizations/academic-units/bc-computer-science/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, opening paragraph of body text (first <p> in main#pagecontent, div.bc-text, before any h1-h3 heading), beginning \"Welcome to the\""
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "harvard-seas-applied-math",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-math/record.json",
+      "verdict": "rejected",
+      "reason": "Refetched https://seas.harvard.edu/applied-mathematics with curl (generic browser User-Agent) 2026-12-18 18:09:14 UTC: HTTP 200, no redirect, no bot check, html sha256 b138d5e880c12ee1… (differs from the proposal's 7a9b87e0…; the cited paragraph and heading are as the locator says, so the difference is elsewhere in the page). The unit's own page on the SEAS site, the record's website_url. Locator exact: the paragraph is the second <p> under h2 'What is Applied Mathematics?', directly after the h1 'Applied Mathematics'. Most of the line is fine: dropping Harvard SEAS is right (the cited paragraph names only 'the University'); 'unit' is defensible because no visible page text gives a kind noun; 'studying how models relate to observations' restates 'the study of relations between models and observations'; longest shared run computed: 3 words ('faculty and students', 'and control phenomena'); no promotion, names, years or counts; record at HEAD ebacda78 has description null and not_researched; new source org-page-harvard-seas-applied-math-home is not in dataset/sources.json (URL normalised, id unused) and its title and reuse line are accurate. Rejected on one rule: aims stay aims. The paragraph says faculty and students 'seek to quantitatively describe, predict, design and control phenomena'; 'use mathematics to model, predict and control phenomena' turns that aim into a statement of what they do (in particular, that they control phenomena). Exact replacement, checked against the same paragraph (longest shared run 3 words, same two runs): \"An applied mathematics unit whose faculty and students aim to describe, predict and control phenomena quantitatively, studying how models relate to observations.\""
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/94b-academic-unit-description-reworded/held.json"
+}
