@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "An interdisciplinary research group at MIT studying how power and institutions shape social and economic life and how policy and planning interventions affect those outcomes.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-dusp-political-economy-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:59 UTC: Home page, first paragraph under the H1 heading \"ABOUT\", beginning \"A research group\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.politicaleconomylab.mit.edu/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

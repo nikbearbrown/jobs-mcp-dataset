@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab studying the role of BRCA1 and of cell cycle checkpoints in breast, endometrial and ovarian cancers, using cell lines, mouse models and microscopy.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-sarah-hill-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:46 UTC: Home page, third and fourth text blocks under the H2 heading \"Welcome to the Hill Lab\" (text blocks, not <p> elements), beginning \"In pursuit of\" and \"We utilize molecular/cellular\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hilllab.dana-farber.org/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

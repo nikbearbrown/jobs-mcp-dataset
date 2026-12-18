@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab using chemistry and biochemistry to study platelet and clotting-factor glycoproteins, aiming to improve health for patients who have bleeding or clotting disorders.",
+    "evidence": [
+      {
+        "source_id": "lab-site-mass-general-brigham-the-hollenhorst-laboratory",
+        "locator": "Rendered in a browser 2026-12-18 17:56 UTC: Home page, second non-empty paragraph, beginning \"We are driven\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://hollenhorst.bwh.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

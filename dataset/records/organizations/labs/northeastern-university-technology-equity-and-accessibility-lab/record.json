@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A human-computer interaction and accessible computing lab that studies, designs and builds accessible technologies for learning, creativity and collaboration, with a focus on accessible work.",
+    "evidence": [
+      {
+        "source_id": "org-page-northeastern-university-technology-equity-and-accessibility-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 18:04 UTC: Home page, first non-empty paragraph (above the H2 heading \"Featured Projects\"), beginning \"At the Technology,\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://tealab.sites.northeastern.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

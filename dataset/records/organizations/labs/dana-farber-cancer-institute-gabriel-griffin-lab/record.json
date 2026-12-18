@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that aims to find better immunotherapies for cancer and immune disease, combining computational biology, genome editing, tumor immunology and cancer epigenetics.",
+    "evidence": [
+      {
+        "source_id": "org-page-dana-farber-cancer-institute-gabriel-griffin-lab-research",
+        "locator": "Rendered in a browser 2026-12-18 17:43 UTC: Research page (linked from the homepage, whose rendered body has only a tagline), first and second text blocks under the heading \"Research in the Griffin Lab\" (text blocks, not <p> elements), beginning \"Our lab seeks\" and \"To achieve this\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://griffin-lab.dana-farber.org/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

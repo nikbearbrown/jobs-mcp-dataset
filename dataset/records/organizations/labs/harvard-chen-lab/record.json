@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab developing technologies that combine genomics, microscopy, synthetic biology and computation to map the spatial organization and timing of gene activity in complex tissues.",
+    "evidence": [
+      {
+        "source_id": "org-page-harvard-chen-lab-home",
+        "locator": "Rendered in a browser 2026-12-18 17:46 UTC: Home page, tenth non-empty paragraph (the first after the nine dated news items), under the H4 heading \"We are interested in decoding the spatial organization and temporal dynamics of complex tissues.\" (below the H1 \"Featured Publications\"), beginning \"Our laboratory, at\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.insitubiology.org/",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab combining data science, toxicology and analytical chemistry to study environmental contaminants posing risks to the health of people and wildlife.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-northeastern-university-tian-research-laboratory",
+        "locator": "Rendered in a browser 2026-12-18 18:04 UTC: Home page, first paragraph under the H2 heading \"Research Interests\" (below the H1 \"Welcome to the Tian Research Lab\"), beginning \"Our research is\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://tianlab.sites.northeastern.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",
