@@ -1,0 +1,16 @@
+{
+ "org-page-mit-media-lab-sculpting-evolution-overview": {
+  "title": "Media Lab: Sculpting Evolution: Overview page",
+  "url": "https://www.media.mit.edu/groups/sculpting-evolution/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (overview page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-ssl-home": {
+  "title": "Sustainable Solutions Lab: Homepage",
+  "url": "https://www.umb.edu/ssl/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph and the heading above it) only; no other page text."
+ }
+}
