@@ -4855,7 +4855,7 @@
     "url": "https://labs.dana-farber.org/manciaslab/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first paragraph under the heading \"Welcome to the Mancias Lab\") only; no street address, room, phone or other page text."
   },
   "lab-loc-dana-farber-cancer-institute-judith-agudo-lab": {
     "title": "Judith Agudo Lab: lab website contact page",
@@ -10978,6 +10978,55 @@
   "org-page-bc-computer-science-home": {
     "title": "Department of Computer Science (Boston College): homepage",
     "url": "https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+  },
+  "org-page-harvard-gsd-vibe-home": {
+    "title": "Laboratory for Values in the Built Environment (Harvard GSD): Home page",
+    "url": "https://research.gsd.harvard.edu/vibelab/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (homepage h4 text block (no h1–h3 heading above it)) only; no other page text."
+  },
+  "org-page-mass-general-brigham-bo-xia-lab-home": {
+    "title": "Bo Xia Lab: Home page",
+    "url": "https://www.boxialab.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (homepage second paragraph (no h1–h3 heading above it)) only; no other page text."
+  },
+  "org-page-massachusetts-general-hospital-castro-lab-home": {
+    "title": "Castro Lab: Lab page",
+    "url": "https://csb.mgh.harvard.edu/cesar_castro",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (lab page first paragraph under the heading \"Castro Lab\") only; no other page text."
+  },
+  "org-page-mit-media-lab-camera-culture-overview": {
+    "title": "Media Lab: Camera Culture: Overview page",
+    "url": "https://www.media.mit.edu/groups/camera-culture/overview/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (overview page, first and second paragraphs of the group's overview text after the \"Group Contact:\" label) only; no other page text."
+  },
+  "org-page-mit-media-lab-signal-kinetics-overview": {
+    "title": "Media Lab: Signal Kinetics: Overview page",
+    "url": "https://www.media.mit.edu/groups/signal-kinetics/overview/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (overview page, first paragraph of the group's overview text after the \"Group Contact:\" label) only; no other page text."
+  },
+  "org-page-mit-sloan-cryptoeconomics-home": {
+    "title": "Cryptoeconomics Lab: Welcome page",
+    "url": "https://mitsloan.mit.edu/centers-initiatives/cryptoeconomics-lab/welcome-mit-cryptoeconomics-lab",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-18",
+    "reuse": "Name, link and a short paraphrased self-description (welcome page first paragraph under the heading \"MIT Cryptoeconomics Lab\" and the second paragraph) only; no other page text."
+  },
+  "org-page-harvard-seas-applied-math-home": {
+    "title": "Applied Mathematics (Harvard SEAS): homepage",
+    "url": "https://seas.harvard.edu/applied-mathematics",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."

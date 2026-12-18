@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab researching cryptoeconomics, which draws on computer science and economics to study the decentralized markets and applications that pairing cryptography with economic incentives makes possible.",
+    "evidence": [
+      {
+        "source_id": "org-page-mit-sloan-cryptoeconomics-home",
+        "locator": "Welcome page, first paragraph under the heading \"MIT Cryptoeconomics Lab\", beginning \"The objective of\"; and the second paragraph, beginning \"Cryptoeconomics brings together\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://mitsloan.mit.edu/centers-initiatives/cryptoeconomics-lab/welcome-mit-cryptoeconomics-lab",
@@ -187,7 +192,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",

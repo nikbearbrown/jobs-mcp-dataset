@@ -1,0 +1,39 @@
+{
+  "receipt": "94c-academic-unit-description-reworded",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "6c40fa121bfdaa349670e2252ae43114252a7674",
+  "batch": "review/batches/2026-12-18/94c-academic-unit-description-reworded",
+  "family": "academic_unit",
+  "field": "description",
+  "sources": {
+    "org-page-harvard-seas-applied-math-home": {
+      "url": "https://seas.harvard.edu/applied-mathematics",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 17:43:55 UTC (HTTP 200; html sha256 7a9b87e08ae29592…)"
+  ],
+  "review": "Lines rejected for wording in an earlier review, re-proposed with that reviewer's sentences and accepted by a third, different reviewer who refetched every page.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-seas-applied-math",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-math/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second body paragraph under the h2 \"What is Applied Mathematics?\", beginning \"Working individually and\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/94c-academic-unit-description-reworded/held.json"
+}
