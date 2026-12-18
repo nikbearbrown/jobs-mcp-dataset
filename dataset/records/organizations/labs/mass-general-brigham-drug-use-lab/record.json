@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A lab that combines real-world clinical evidence, molecular research and analytical methods to study the use, safety, effectiveness and personalization of biologic therapies.",
+    "evidence": [
+      {
+        "source_id": "lab-site-mass-general-brigham-drug-use-lab",
+        "locator": "Homepage, fourth paragraph of body text, beginning \"By combining real-world\" (under the heading \"Transforming the Future of Severe Asthma Treatment\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://druguselab.bwh.harvard.edu/",
@@ -192,7 +197,7 @@
   "external_ids": [],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

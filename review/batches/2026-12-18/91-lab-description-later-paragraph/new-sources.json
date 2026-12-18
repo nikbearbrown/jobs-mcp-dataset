@@ -1,0 +1,184 @@
+{
+ "org-page-mass-general-brigham-diaz-cuadros-lab-home": {
+  "title": "Diaz Cuadros Lab: Faculty page",
+  "url": "https://mol.bio/faculty/3217",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (faculty page first paragraph, the sentences named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-feany-lab-home": {
+  "title": "Feany Lab: Homepage",
+  "url": "https://feany-lab.bwh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-gazzaniga-lab-research": {
+  "title": "Gazzaniga Lab: Research page",
+  "url": "https://www.gazzanigalab.org/research",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (research page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-neurorehabilitation-lab-home": {
+  "title": "Neurorehabilitation Lab: Homepage",
+  "url": "https://neurorehablab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-ruvkun-lab-home": {
+  "title": "Ruvkun Lab: Faculty page",
+  "url": "https://mol.bio/faculty/268",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (faculty page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab-home": {
+  "title": "The Developmental Risk and Cultural Resilience Lab: Homepage",
+  "url": "https://www.drcrlab.com/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mass-general-brigham-walt-lab-home": {
+  "title": "Walt Lab: Homepage",
+  "url": "https://waltlab.bwh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mit-chakraborty-lab-home": {
+  "title": "Chakraborty Lab: Homepage",
+  "url": "https://chakrabortygroup.mit.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph, last two sentences named in the locator) only; no other page text."
+ },
+ "org-page-mit-d-lab-about": {
+  "title": "MIT D-Lab: About page",
+  "url": "https://d-lab.mit.edu/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (About page mission statement set as the h2 heading named in the locator) only; no other page text."
+ },
+ "org-page-mit-media-lab-critical-matter-overview": {
+  "title": "Media Lab: Critical Matter: Overview page",
+  "url": "https://www.media.mit.edu/groups/critical-matter/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (overview page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mit-media-lab-sculpting-evolution-overview": {
+  "title": "Media Lab: Sculpting Evolution: Overview page",
+  "url": "https://www.media.mit.edu/groups/sculpting-evolution/overview/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (overview page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-mit-sloan-behavioral-lab-about": {
+  "title": "MIT Behavioral Research Lab: About page",
+  "url": "https://mitsloan.mit.edu/centers-initiatives/behavioral-research-lab/about",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (about page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-altin-yavuzarslan-engineered-living-systems-lab-home": {
+  "title": "Altin-Yavuzarslan Engineered Living Systems Lab: Homepage",
+  "url": "https://altinyavuzarslanlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-autonomy-and-intelligence-laboratory-home": {
+  "title": "Autonomy and Intelligence Laboratory: Homepage",
+  "url": "https://neu-autonomy.github.io/lab_website/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-biointeractive-design-laboratory-home": {
+  "title": "BioInteractive Design Laboratory: Homepage",
+  "url": "https://biointeractive.lab.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-developmental-neuropsychobiology-laboratory-home": {
+  "title": "Developmental Neuropsychobiology Laboratory: Homepage",
+  "url": "https://brenhouse.lab.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-earth-surface-systems-lab-home": {
+  "title": "Earth Surface Systems Lab: Homepage",
+  "url": "https://munoz.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-geisinger-laboratory-home": {
+  "title": "Geisinger Laboratory: Homepage",
+  "url": "https://geisingerlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-ionescu-laboratory-home": {
+  "title": "Ionescu Laboratory: Homepage",
+  "url": "https://ionesculab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-language-acquisition-and-brain-laboratory-home": {
+  "title": "Language Acquisition and Brain Laboratory: Homepage",
+  "url": "https://qlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-language-and-mind-lab-home": {
+  "title": "Language and Mind Lab: Homepage",
+  "url": "https://berentlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage second paragraph and the two list items below it, named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-neurai-lab-research": {
+  "title": "NEURAI Lab: Research page",
+  "url": "https://neurai.sites.northeastern.edu/research/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (research page paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-peltier-research-group-home": {
+  "title": "Peltier Research Group: Homepage",
+  "url": "https://peltierlab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab-welcome": {
+  "title": "Socio-ecological Dynamics, Plant Ecology, and the Science-policy Lab: Welcome page",
+  "url": "https://www.gabrielamgarcia.com/welcome",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (Welcome page h3 statement named in the locator) only; no other page text."
+ },
+ "org-page-northeastern-university-synergetic-media-learning-lab-home": {
+  "title": "Synergetic Media Learning Lab: Homepage",
+  "url": "https://fulab.sites.northeastern.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+ },
+ "org-page-umass-boston-ssl-home": {
+  "title": "Sustainable Solutions Lab: Homepage",
+  "url": "https://www.umb.edu/ssl/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-18",
+  "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph and the heading above it) only; no other page text."
+ }
+}

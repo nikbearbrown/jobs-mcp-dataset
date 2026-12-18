@@ -15,9 +15,14 @@
     "review_status": "source_checked"
   },
   "description": {
-    "value": null,
-    "evidence": [],
-    "review_status": null
+    "value": "A research and development laboratory that creates advanced technology for national security needs and emphasizes building working prototypes of the systems it designs.",
+    "evidence": [
+      {
+        "source_id": "lab-loc-mit-lincoln-lab",
+        "locator": "Homepage, paragraph under the heading \"Technology for National Security\", beginning \"MIT Lincoln Laboratory researches\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "website_url": {
     "value": "https://www.ll.mit.edu/",
@@ -236,7 +241,7 @@
   ],
   "value_status": {
     "display_name": "populated",
-    "description": "not_researched",
+    "description": "populated",
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",

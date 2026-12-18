@@ -1,0 +1,525 @@
+{
+  "receipt": "91-lab-description-later-paragraph",
+  "checked_on": "2026-12-18",
+  "input_dataset_commit": "906f9034693ae8377dc6220cb2db7cd95e99f0f0",
+  "batch": "review/batches/2026-12-18/91-lab-description-later-paragraph",
+  "family": "lab",
+  "field": "description",
+  "sources": {
+    "lab-loc-mass-general-brigham-morris-lab": {
+      "url": "https://morrislab.io/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first paragraph of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-soumya-raychauduhuri-lab": {
+      "url": "https://raychaudhurilab.broadinstitute.org/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first paragraph of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mass-general-brigham-the-petti-lab": {
+      "url": "https://pettilab.mgh.harvard.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage second paragraph of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-mit-lincoln-lab": {
+      "url": "https://www.ll.mit.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage paragraph under the heading \"Technology for National Security\") only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-booth-lab": {
+      "url": "https://boothlab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage second paragraph of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-copos-laboratory": {
+      "url": "https://calinacopos.github.io/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first paragraph of body text and the list of methods after it) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-mind-lab-music-imaging-and-n": {
+      "url": "https://mindlab.sites.northeastern.edu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage first and second paragraphs of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-ondrechen-research-group": {
+      "url": "https://theorg.sites.northeastern.edu",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage second paragraph of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-loc-northeastern-university-the-northeastern-university": {
+      "url": "https://seclab.nu/",
+      "reuse": "Lab location city and state, and a short paraphrased self-description (homepage eighth paragraph of body text named in the locator) only; no street address, room, phone or other page text."
+    },
+    "lab-site-harvard-university-woo-research-group": {
+      "url": "https://www.woolab.org/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage fourth paragraph of body text named in the locator); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-drug-use-lab": {
+      "url": "https://druguselab.bwh.harvard.edu/",
+      "reuse": "Host affiliation restated as an organization ID, and a short paraphrased self-description (homepage fourth paragraph of body text named in the locator); a short identifying phrase quoted in the locator; no other page text or media."
+    },
+    "lab-site-mass-general-brigham-serrano-pozo-lab": {
+      "url": "https://www.serranopozolab.org/",
+      "reuse": "Host affiliation restated as an organization ID, the lab's location city and state, and a short paraphrased self-description (homepage second paragraph of body text named in the locator); a short identifying phrase quoted in the locator; no street address, room, other page text, contact details or media."
+    },
+    "org-page-mass-general-brigham-diaz-cuadros-lab-home": {
+      "url": "https://mol.bio/faculty/3217",
+      "reuse": "Name, link and a short paraphrased self-description (faculty page first paragraph, the sentences named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-feany-lab-home": {
+      "url": "https://feany-lab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-gazzaniga-lab-research": {
+      "url": "https://www.gazzanigalab.org/research",
+      "reuse": "Name, link and a short paraphrased self-description (research page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-neurorehabilitation-lab-home": {
+      "url": "https://neurorehablab.org/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-ruvkun-lab-home": {
+      "url": "https://mol.bio/faculty/268",
+      "reuse": "Name, link and a short paraphrased self-description (faculty page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab-home": {
+      "url": "https://www.drcrlab.com/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mass-general-brigham-walt-lab-home": {
+      "url": "https://waltlab.bwh.harvard.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mit-chakraborty-lab-home": {
+      "url": "https://chakrabortygroup.mit.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph, last two sentences named in the locator) only; no other page text."
+    },
+    "org-page-mit-d-lab-about": {
+      "url": "https://d-lab.mit.edu/about",
+      "reuse": "Name, link and a short paraphrased self-description (About page mission statement set as the h2 heading named in the locator) only; no other page text."
+    },
+    "org-page-mit-media-lab-critical-matter-overview": {
+      "url": "https://www.media.mit.edu/groups/critical-matter/overview/",
+      "reuse": "Name, link and a short paraphrased self-description (overview page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-mit-sloan-behavioral-lab-about": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/behavioral-research-lab/about",
+      "reuse": "Name, link and a short paraphrased self-description (about page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-altin-yavuzarslan-engineered-living-systems-lab-home": {
+      "url": "https://altinyavuzarslanlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-autonomy-and-intelligence-laboratory-home": {
+      "url": "https://neu-autonomy.github.io/lab_website/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-biointeractive-design-laboratory-home": {
+      "url": "https://biointeractive.lab.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-developmental-neuropsychobiology-laboratory-home": {
+      "url": "https://brenhouse.lab.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-earth-surface-systems-lab-home": {
+      "url": "https://munoz.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-geisinger-laboratory-home": {
+      "url": "https://geisingerlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-ionescu-laboratory-home": {
+      "url": "https://ionesculab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-language-acquisition-and-brain-laboratory-home": {
+      "url": "https://qlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-language-and-mind-lab-home": {
+      "url": "https://berentlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage second paragraph and the two list items below it, named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-neurai-lab-research": {
+      "url": "https://neurai.sites.northeastern.edu/research/",
+      "reuse": "Name, link and a short paraphrased self-description (research page paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-peltier-research-group-home": {
+      "url": "https://peltierlab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab-welcome": {
+      "url": "https://www.gabrielamgarcia.com/welcome",
+      "reuse": "Name, link and a short paraphrased self-description (Welcome page h3 statement named in the locator) only; no other page text."
+    },
+    "org-page-northeastern-university-synergetic-media-learning-lab-home": {
+      "url": "https://fulab.sites.northeastern.edu/",
+      "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-18 17:40:54 UTC (HTTP 200; html sha256 b38a941d6604117c…)",
+    "Live page fetched with curl 2026-12-18 17:40:56 UTC (HTTP 200; html sha256 9e3b0eb1882ded5d…)",
+    "Live page fetched with curl 2026-12-18 17:40:57 UTC (HTTP 200; html sha256 2343b0d3b5f4b045…)",
+    "Live page fetched with curl 2026-12-18 17:41:00 UTC (HTTP 200; html sha256 1c29077bec515de0…)",
+    "Live page fetched with curl 2026-12-18 17:41:02 UTC (HTTP 200; html sha256 4d2f845ab3e38003…)",
+    "Live page fetched with curl 2026-12-18 17:41:07 UTC (HTTP 200; html sha256 2f3dd98cfc919858…); redirected from https://www.neurorehablab.org/",
+    "Live page fetched with curl 2026-12-18 17:41:14 UTC (HTTP 200; html sha256 485cfae8c70e7b35…)",
+    "Live page fetched with curl 2026-12-18 17:41:14 UTC (HTTP 200; html sha256 f4b4ab96cd73c481…)",
+    "Live page fetched with curl 2026-12-18 17:41:15 UTC (HTTP 200; html sha256 29407b2dbe9594b3…)",
+    "Live page fetched with curl 2026-12-18 17:41:16 UTC (HTTP 200; html sha256 a21d54df114e4fe1…)",
+    "Live page fetched with curl 2026-12-18 17:41:17 UTC (HTTP 200; html sha256 a8da8a8a0478a08b…)",
+    "Live page fetched with curl 2026-12-18 17:41:18 UTC (HTTP 200; html sha256 f0c2fbeb43379c62…)",
+    "Live page fetched with curl 2026-12-18 17:41:26 UTC (HTTP 200; html sha256 0b0529e0aa14f74f…)",
+    "Live page fetched with curl 2026-12-18 17:41:29 UTC (HTTP 200; html sha256 fd0742f0ccb7bc33…)",
+    "Live page fetched with curl 2026-12-18 17:41:31 UTC (HTTP 200; html sha256 6447c7bc647c92ea…)",
+    "Live page fetched with curl 2026-12-18 17:41:33 UTC (HTTP 200; html sha256 bca2bc48c5e9f0fc…)",
+    "Live page fetched with curl 2026-12-18 17:41:34 UTC (HTTP 200; html sha256 3442de33ce7d8ff9…)",
+    "Live page fetched with curl 2026-12-18 17:41:34 UTC (HTTP 200; html sha256 48303693a3982f36…)",
+    "Live page fetched with curl 2026-12-18 17:41:35 UTC (HTTP 200; html sha256 98a3eb05d0022113…)",
+    "Live page fetched with curl 2026-12-18 17:41:37 UTC (HTTP 200; html sha256 7be0f92c0f7a08d2…)",
+    "Live page fetched with curl 2026-12-18 17:41:39 UTC (HTTP 200; html sha256 1ca8c9c2c4391ba5…)",
+    "Live page fetched with curl 2026-12-18 17:41:40 UTC (HTTP 200; html sha256 420137295f545b0a…)",
+    "Live page fetched with curl 2026-12-18 17:41:42 UTC (HTTP 200; html sha256 d18a568fb7466293…)",
+    "Live page fetched with curl 2026-12-18 17:41:45 UTC (HTTP 200; html sha256 3e45a18114fa1cf7…); redirected from https://web.northeastern.edu/munoz",
+    "Live page fetched with curl 2026-12-18 17:41:46 UTC (HTTP 200; html sha256 c02b0f30eaa26ffa…)",
+    "Live page fetched with curl 2026-12-18 17:41:48 UTC (HTTP 200; html sha256 4373b889b4607aec…)",
+    "Live page fetched with curl 2026-12-18 17:41:49 UTC (HTTP 200; html sha256 3b3ee2b1f8205f9c…)",
+    "Live page fetched with curl 2026-12-18 17:41:50 UTC (HTTP 200; html sha256 bf241bf6bde543af…); redirected from https://web.northeastern.edu/berentlab/",
+    "Live page fetched with curl 2026-12-18 17:41:53 UTC (HTTP 200; html sha256 b89e588dc4570008…)",
+    "Live page fetched with curl 2026-12-18 17:41:55 UTC (HTTP 200; html sha256 0316c0e1bb776dd2…)",
+    "Live page fetched with curl 2026-12-18 17:41:55 UTC (HTTP 200; html sha256 b79e87342d61944e…)",
+    "Live page fetched with curl 2026-12-18 17:41:59 UTC (HTTP 200; html sha256 24d4089641bbc46e…)",
+    "Live page fetched with curl 2026-12-18 17:42:00 UTC (HTTP 200; html sha256 4139a35c5e037efb…)",
+    "Live page fetched with curl 2026-12-18 17:42:02 UTC (HTTP 200; html sha256 5359421f7c91c158…)",
+    "Live page fetched with curl 2026-12-18 17:44:34 UTC (HTTP 200; html sha256 6bdfcad696248fdc…)",
+    "Live page fetched with curl 2026-12-18 17:44:35 UTC (HTTP 200; html sha256 11513a64ca4a7315…)",
+    "Live page fetched with curl 2026-12-18 17:44:35 UTC (HTTP 200; html sha256 d0a4e6d06e7c9c2c…)",
+    "Live page fetched with curl 2026-12-18 17:44:38 UTC (HTTP 200; html sha256 7868e1b26208455d…)",
+    "Live page fetched with curl 2026-12-18 17:44:39 UTC (HTTP 200; html sha256 0c80adb0c99869d6…)"
+  ],
+  "review": "Later-paragraph pass for labs held because the opening paragraph covered one project, background, the lab head or a mission line: one plain sentence from a later paragraph or another same-site page that describes the lab as a whole. A separate reviewer refetched every page; 36 accepted (8 with corrected locators), 2 rejected for wording (re-proposed in 91b), 1 not verified (HTTP 521). Reuse lines of 12 reused sources widened to name the paragraph.",
+  "counts": {
+    "proposed": 39,
+    "accepted_and_applied": 36,
+    "held_by_reviewer": 3,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-university-woo-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-woo-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, fourth paragraph of body text, beginning \"We are an\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "mass-general-brigham-diaz-cuadros-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-diaz-cuadros-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Faculty page, first paragraph of body text, beginning \"Even though early\" (under the heading \"Margarete Diaz Cuadros, Ph.D.\"): the question sentence beginning \"How species-specific rates\" and the sentences from \"The Diaz Cuadros lab\" to the sentence on the segmentation clock"
+    },
+    {
+      "record_id": "mass-general-brigham-drug-use-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-drug-use-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, fourth paragraph of body text, beginning \"By combining real-world\" (under the heading \"Transforming the Future of Severe Asthma Treatment\")"
+    },
+    {
+      "record_id": "mass-general-brigham-feany-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-feany-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"In our laboratory\" (no heading above it)"
+    },
+    {
+      "record_id": "mass-general-brigham-gazzaniga-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-gazzaniga-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, second paragraph of body text, beginning \"The Gazzaniga Lab\" (under the heading \"Research\")"
+    },
+    {
+      "record_id": "mass-general-brigham-morris-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-morris-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The Morris Lab\" (under the heading \"Engineering Cell Identity, Illuminating Biology.\")"
+    },
+    {
+      "record_id": "mass-general-brigham-neurorehabilitation-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-neurorehabilitation-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The mission of\" (under the heading \"Mission\")"
+    },
+    {
+      "record_id": "mass-general-brigham-ruvkun-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-ruvkun-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Faculty page, first paragraph of body text, beginning \"The Ruvkun lab\" (under the heading \"Gary Ruvkun, Ph.D.\")"
+    },
+    {
+      "record_id": "mass-general-brigham-serrano-pozo-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-serrano-pozo-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"We are interested\" (under the heading \"Research\")"
+    },
+    {
+      "record_id": "mass-general-brigham-soumya-raychauduhuri-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-soumya-raychauduhuri-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"At the Raychaudhuri\" (under the heading \"The Raychaudhuri Lab\")"
+    },
+    {
+      "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The DRCR Laboratory\" (under the heading \"Our Mission\")"
+    },
+    {
+      "record_id": "mass-general-brigham-the-petti-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-the-petti-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"We study the\" (under the heading \"Overview\")"
+    },
+    {
+      "record_id": "mass-general-brigham-walt-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-walt-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"The Walt lab\" (under the heading \"About us\")"
+    },
+    {
+      "record_id": "mit-chakraborty-lab",
+      "record_path": "dataset/records/organizations/labs/mit-chakraborty-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The adaptive immune\" (under the heading \"Understanding the Adaptive Immune Response to Pathogens\"), its last two sentences, from \"Our group is\""
+    },
+    {
+      "record_id": "mit-d-lab",
+      "record_path": "dataset/records/organizations/labs/mit-d-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, the mission statement set as the h2 heading beginning \"Mission: MIT D-Lab\" (under the h1 page title)"
+    },
+    {
+      "record_id": "mit-lincoln-lab",
+      "record_path": "dataset/records/organizations/labs/mit-lincoln-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, paragraph under the heading \"Technology for National Security\", beginning \"MIT Lincoln Laboratory researches\""
+    },
+    {
+      "record_id": "mit-media-lab-critical-matter",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-critical-matter/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Overview page, fifth paragraph of the overview text, beginning \"The Critical Matter Group at\" (the last paragraph before the heading \"CRITICAL MATTER RESEARCH THEMES\")"
+    },
+    {
+      "record_id": "mit-sloan-behavioral-lab",
+      "record_path": "dataset/records/organizations/labs/mit-sloan-behavioral-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "About page, second paragraph of body text, beginning \"The mission of\" (under the heading \"History and Mission\")"
+    },
+    {
+      "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-altin-yavuzarslan-engineered-living-systems-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"We fabricate 3D-engineered\" (under the heading \"ALTIN-YAVUZARSLAN ENGINEERED LIVING SYSTEMS LAB\")"
+    },
+    {
+      "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-autonomy-and-intelligence-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Our research lies\" (under the heading \"Autonomy & Intelligence Laboratory\")"
+    },
+    {
+      "record_id": "northeastern-university-biointeractive-design-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-biointeractive-design-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"We design biology-mediated\" (under the opening heading that begins \"At Northeastern’s BioInteractive\")"
+    },
+    {
+      "record_id": "northeastern-university-booth-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-booth-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Our group focuses\" (under the heading \"About us\")"
+    },
+    {
+      "record_id": "northeastern-university-copos-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-copos-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"Our group is broadly\" (under the heading \"Calina Copos\"), and the list of methods that follows it"
+    },
+    {
+      "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-developmental-neuropsychobiology-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"We study the\" (under the heading \"Welcome to the Brenhouse Lab!\")"
+    },
+    {
+      "record_id": "northeastern-university-earth-surface-systems-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-earth-surface-systems-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first and second paragraphs of body text, beginning \"The Earth Surface\" and \"We are interested\" (no heading above them)"
+    },
+    {
+      "record_id": "northeastern-university-geisinger-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-geisinger-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Our lab addresses\" (under the heading \"Lab Mission\")"
+    },
+    {
+      "record_id": "northeastern-university-ionescu-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ionescu-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"Our research centers\" (under the heading \"About Us\")"
+    },
+    {
+      "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-language-acquisition-and-brain-laboratory/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The Language Acquisition\" (under the heading \"Welcome to the QLAB!\")"
+    },
+    {
+      "record_id": "northeastern-university-language-and-mind-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-language-and-mind-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, under the heading \"Welcome to the Language & Mind Lab\": the second paragraph, beginning \"The Language & Mind Lab seeks\", and the two list items below it, beginning \"First, we explore\" and \"A second line\""
+    },
+    {
+      "record_id": "northeastern-university-mind-lab-music-imaging-and-neural-dynamics",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-mind-lab-music-imaging-and-neural-dynamics/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first and second paragraphs of body text, beginning \"Research at the\" and \"Tools for this\" (under the heading \"Welcome to the MIND Lab\")"
+    },
+    {
+      "record_id": "northeastern-university-neurai-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-neurai-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Research page, first paragraph of body text, beginning \"At NEURAI, we\" (under the heading \"Research @ NEURAI\")"
+    },
+    {
+      "record_id": "northeastern-university-ondrechen-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ondrechen-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, second paragraph of body text, beginning \"Our work spans\" (under the heading \"Welcome to our group website!\")"
+    },
+    {
+      "record_id": "northeastern-university-peltier-research-group",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-peltier-research-group/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, first paragraph of body text, beginning \"The Peltier group\" (under the heading \"Our Research\")"
+    },
+    {
+      "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Welcome page, the h3 statement beginning \"We conduct cutting-edge\" (below the h3 lines giving the lab head's name, title and affiliation, and above the h3 beginning \"Through cross-disciplinary, participatory\")"
+    },
+    {
+      "record_id": "northeastern-university-synergetic-media-learning-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-synergetic-media-learning-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, third paragraph of body text, beginning \"SMILE lab focuses\" (no heading above it)"
+    },
+    {
+      "record_id": "northeastern-university-the-northeastern-university-systems-security-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-the-northeastern-university-systems-security-lab/record.json",
+      "fields": [
+        "description"
+      ],
+      "locator": "Homepage, eighth paragraph of body text, beginning \"Our lab has\" (under the heading \"Research\")"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mass-general-brigham-orefice-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-orefice-lab/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Not verified: https://mol.bio/faculty/2680 returned HTTP 521 (origin unreachable via Cloudflare) at 17:50:19, 17:51:13 and 17:56:45 UTC on 2026-12-18, while the other two mol.bio faculty pages returned 200. Not a bot check; re-fetch and review in a later pass before applying. The reuse widening for lab-site-mass-general-brigham-orefice-lab should wait with it."
+    },
+    {
+      "record_id": "mit-media-lab-sculpting-evolution",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-sculpting-evolution/record.json",
+      "verdict": "rejected",
+      "reason": "Wording: the paragraph says tools for 'precisely intervening in the evolution of ecosystems'; 'precisely steering ecosystem evolution' claims control of direction that the paragraph does not state. Reworded (longest run 3): 'A lab that aims to explain why systems evolve as they do and to build tools for precise intervention in how ecosystems evolve, guided by interested local communities.' Use the locator override in review-notes (the 'In this Group:' heading is a sidebar; the paragraph is the second of the overview text)."
+    },
+    {
+      "record_id": "umass-boston-ssl",
+      "record_path": "dataset/records/organizations/labs/umass-boston-ssl/record.json",
+      "verdict": "rejected",
+      "reason": "Wording: the paragraph says research led by 'historically and currently excluded communities'; dropping 'currently' narrows it to past exclusion. Also 'climate justice' comes from the heading 'Pursuing Climate Justice', not the paragraph, so the reuse line must name the heading. Reworded (longest run 2): 'A climate justice lab that works across sectors, convenes collaborators and supports transdisciplinary research centered on and led by communities that have been and still are excluded.'"
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mass-general-brigham-diaz-cuadros-lab": "Faculty page, first paragraph of body text, beginning \"Even though early\" (under the heading \"Margarete Diaz Cuadros, Ph.D.\"): the question sentence beginning \"How species-specific rates\" and the sentences from \"The Diaz Cuadros lab\" to the sentence on the segmentation clock",
+    "mit-lincoln-lab": "Homepage, paragraph under the heading \"Technology for National Security\", beginning \"MIT Lincoln Laboratory researches\"",
+    "mit-media-lab-critical-matter": "Overview page, fifth paragraph of the overview text, beginning \"The Critical Matter Group at\" (the last paragraph before the heading \"CRITICAL MATTER RESEARCH THEMES\")",
+    "mit-media-lab-sculpting-evolution": "Overview page, second paragraph of the overview text, beginning \"Our laboratory seeks\" (the last paragraph before the heading \"Sculpting Evolution in the news\")",
+    "northeastern-university-biointeractive-design-laboratory": "Homepage, first paragraph of body text, beginning \"We design biology-mediated\" (under the opening heading that begins \"At Northeastern’s BioInteractive\")",
+    "northeastern-university-copos-laboratory": "Homepage, first paragraph of body text, beginning \"Our group is broadly\" (under the heading \"Calina Copos\"), and the list of methods that follows it",
+    "northeastern-university-language-and-mind-lab": "Homepage, under the heading \"Welcome to the Language & Mind Lab\": the second paragraph, beginning \"The Language & Mind Lab seeks\", and the two list items below it, beginning \"First, we explore\" and \"A second line\"",
+    "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab": "Welcome page, the h3 statement beginning \"We conduct cutting-edge\" (below the h3 lines giving the lab head's name, title and affiliation, and above the h3 beginning \"Through cross-disciplinary, participatory\")"
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/91-lab-description-later-paragraph/held.json"
+}

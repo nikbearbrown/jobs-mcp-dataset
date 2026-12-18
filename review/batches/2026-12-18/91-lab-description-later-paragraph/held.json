@@ -1,0 +1,98 @@
+[
+  {
+    "record_id": "dana-farber-cancer-institute-alec-kimmelman-lab",
+    "reason": "Held: host conflict. Batch 58 found the lab's site placing it at NYU Langone, while its tag names Dana-Farber; settle the host first. (kept held without fetching in batch 91: identity or host conflict that needs a person)"
+  },
+  {
+    "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+    "reason": "Not proposed: the homepage still has only truncated research teasers run together with 'more info' link text and news items; no same-site About or Research link was found."
+  },
+  {
+    "record_id": "harvard-university-xu-research-lab-topoxu-lab",
+    "reason": "Not proposed: the Research page is split into three topic sections that each open with field background; no paragraph describes the lab as a whole (the About page is on lab culture)."
+  },
+  {
+    "record_id": "mass-general-brigham-hamed-khalili-lab",
+    "reason": "Not proposed: the homepage has only link labels and news announcements naming people; no same-site About or Research link was found."
+  },
+  {
+    "record_id": "mass-general-brigham-kean-lab",
+    "reason": "Not proposed: the Research page has only a one-line heading naming two broad topics, followed by general immunology background; no paragraph says what the lab does."
+  },
+  {
+    "record_id": "mass-general-brigham-kim-lab",
+    "reason": "Held: the tag describes a lab in MIT's Department of Biology, while the record id ties it to Mass General Brigham; settle the host first. (kept held without fetching in batch 91: identity or host conflict that needs a person)"
+  },
+  {
+    "record_id": "mass-general-brigham-neural-prosthetic-lab",
+    "reason": "Not proposed: the homepage is a list of separate project summaries; no lab-wide paragraph, and the Research Projects page opens with one project."
+  },
+  {
+    "record_id": "mass-general-brigham-sampson-lab-for-kidney-genomics",
+    "reason": "Held: the tag places the lab at Boston Children's Hospital, while the record id ties it to Mass General Brigham; settle the host first. (kept held without fetching in batch 91: identity or host conflict that needs a person)"
+  },
+  {
+    "record_id": "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab",
+    "reason": "Not proposed: the homepage has only one-line project captions; no lab-wide paragraph and no same-site About or Research link was found."
+  },
+  {
+    "record_id": "mass-general-brigham-the-wei-lab",
+    "reason": "Not proposed: the one allowed retry of the homepage again failed with HTTP 000 (no response) on 2026-12-18; not retried further."
+  },
+  {
+    "record_id": "mit-media-lab-biomechatronics",
+    "reason": "Not proposed: the overview page's later paragraphs are a values statement and truncated research-track teasers; no paragraph says what the group studies as a whole."
+  },
+  {
+    "record_id": "mit-media-lab-city-science",
+    "reason": "Not proposed: the overview page has only truncated theme teasers and a network blurb; no paragraph describes the group as a whole."
+  },
+  {
+    "record_id": "mit-media-lab-lifelong-kindergarten",
+    "reason": "Not proposed: the overview page's only describing paragraph is the opening one already judged mainly promotional; there is no later paragraph to use."
+  },
+  {
+    "record_id": "northeastern-university-aramaki-lab",
+    "reason": "Not proposed: the homepage is a first-person account of the lab head's research and projects; no paragraph describes the lab, and no same-site Research link was found."
+  },
+  {
+    "record_id": "northeastern-university-bowen-laboratory",
+    "reason": "Not proposed: the homepage has only news items naming people; its Research link goes to a publications page and its About link to the lab head."
+  },
+  {
+    "record_id": "northeastern-university-dai-lab",
+    "reason": "Not proposed: the homepage opens with field background, then a template placeholder ('Highlight one of your favorite projects'); the Research page is also placeholder text."
+  },
+  {
+    "record_id": "northeastern-university-generative-ai-research-group",
+    "reason": "Not proposed: the homepage has only a one-line generic goal and project teasers; no paragraph says what the group studies as a whole."
+  },
+  {
+    "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+    "reason": "Not proposed: each homepage paragraph describes one research area under its own heading; no paragraph describes the group as a whole."
+  },
+  {
+    "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+    "reason": "Not proposed: the homepage is a land acknowledgement, and the Research page is a series of project sections with figure captions; no lab-wide paragraph."
+  },
+  {
+    "record_id": "northeastern-university-mig-lab",
+    "reason": "Not proposed: the homepage's opening is generic promotion and a quotation; no paragraph says what the lab studies."
+  },
+  {
+    "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+    "reason": "Not proposed: the homepage has no body paragraph readable without scripts, and the Research page is a series of topic sections; no lab-wide paragraph."
+  },
+  {
+    "record_id": "northeastern-university-ries-lab",
+    "reason": "Not proposed: the homepage paragraph describes the lab head's research program; the Research page opens with one project."
+  },
+  {
+    "record_id": "northeastern-university-sherbo-laboratory",
+    "reason": "script-rendered: the Wix homepage HTML has no paragraph text (content likely loads with JavaScript); the Research page read in an earlier batch opens with one project."
+  },
+  {
+    "record_id": "northeastern-university-venkatachalam-lab",
+    "reason": "Not proposed: the homepage opens with field background, then the lab's building and department; no paragraph says what the lab studies."
+  }
+]
