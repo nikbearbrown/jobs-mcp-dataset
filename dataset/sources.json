@@ -5541,7 +5541,7 @@
     "url": "https://mrl.mit.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Lab location city and state only; no street address, room, phone or other page text."
+    "reuse": "Lab location city and state, and a short paraphrased self-description (Home page footer paragraph named in the locator, read in a browser) only; no street address, room, phone or other page text."
   },
   "lab-loc-mit-mtl": {
     "title": "Microsystems Technology Laboratories (MTL): lab website home page",
