@@ -1,0 +1,23 @@
+{
+  "org-page-code-metal-company": {
+    "title": "Code Metal: Company page",
+    "url": "https://www.codemetal.ai/company",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-dephy-about": {
+    "title": "Dephy: About page (site footer navigation)",
+    "url": "https://dephy.com/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-luminous-careers": {
+    "title": "Luminous Robotics: Careers page",
+    "url": "https://luminousrobotics.com/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  }
+}

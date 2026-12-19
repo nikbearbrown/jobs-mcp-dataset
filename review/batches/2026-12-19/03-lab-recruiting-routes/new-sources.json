@@ -1,0 +1,23 @@
+{
+  "org-page-northeastern-university-autonomy-and-intelligence-laboratory-joinus": {
+    "title": "Autonomy & Intelligence Laboratory (Northeastern): Join Us page",
+    "url": "https://neu-autonomy.github.io/lab_website/joinus",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-harvard-university-balskus-research-group-job-postings": {
+    "title": "Balskus Lab: Job Postings page",
+    "url": "https://www.microbialchemist.com/job-postings",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-harvard-government-performance-lab-working-at-gpl": {
+    "title": "Harvard Kennedy School Government Performance Lab: Working at the GPL",
+    "url": "https://govlab.hks.harvard.edu/working-at-gpl/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  }
+}

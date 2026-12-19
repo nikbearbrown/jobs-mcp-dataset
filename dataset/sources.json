@@ -6528,7 +6528,7 @@
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Credential name, issuer and exam code only; no other page text."
+    "reuse": "Credential name, issuer, exam code and renewal period restated as a fact only; no other page text."
   },
   "org-home-project-management-institute": {
     "title": "Project Management Institute: homepage",
@@ -9720,7 +9720,7 @@
     "url": "https://axoft.us/about",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (About page third paragraph) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (About page third paragraph), and a public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
   },
   "org-page-cor-platform-about": {
     "title": "COR-Platform: About page",
@@ -11646,5 +11646,68 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Name, link and a short paraphrased self-description (Welcome page, paragraph beginning \"Cummings School of\") only; no other page text."
+  },
+  "org-page-code-metal-company": {
+    "title": "Code Metal: Company page",
+    "url": "https://www.codemetal.ai/company",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-dephy-about": {
+    "title": "Dephy: About page (site footer navigation)",
+    "url": "https://dephy.com/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-luminous-careers": {
+    "title": "Luminous Robotics: Careers page",
+    "url": "https://luminousrobotics.com/careers",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-northeastern-university-autonomy-and-intelligence-laboratory-joinus": {
+    "title": "Autonomy & Intelligence Laboratory (Northeastern): Join Us page",
+    "url": "https://neu-autonomy.github.io/lab_website/joinus",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-harvard-university-balskus-research-group-job-postings": {
+    "title": "Balskus Lab: Job Postings page",
+    "url": "https://www.microbialchemist.com/job-postings",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-harvard-government-performance-lab-working-at-gpl": {
+    "title": "Harvard Kennedy School Government Performance Lab: Working at the GPL",
+    "url": "https://govlab.hks.harvard.edu/working-at-gpl/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+  },
+  "org-page-northeastern-university-autonomy-and-intelligence-laboratory-research": {
+    "title": "Autonomy & Intelligence Laboratory (Northeastern): Research page",
+    "url": "https://neu-autonomy.github.io/lab_website/research/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Own normalized subject tags drawn from the headings or sentence named in the locator only; no other page text."
+  },
+  "org-page-mit-mrl-about": {
+    "title": "MIT Materials Research Laboratory: About MRL",
+    "url": "https://mrl.mit.edu/about-mrl",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Own normalized subject tags drawn from the headings or sentence named in the locator only; no other page text."
+  },
+  "org-page-mit-mtl-mission": {
+    "title": "MIT Microsystems Technology Laboratories: Mission",
+    "url": "https://www.mtl.mit.edu/mission",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Own normalized subject tags drawn from the headings or sentence named in the locator only; no other page text."
   }
 }

@@ -50,9 +50,19 @@
   },
   "office_areas": [],
   "focus_areas": {
-    "value": [],
-    "evidence": [],
-    "review_status": null
+    "value": [
+      "Integrated circuits",
+      "Microelectromechanical systems",
+      "Nanotechnology",
+      "Photonic devices"
+    ],
+    "evidence": [
+      {
+        "source_id": "org-page-mit-mtl-mission",
+        "locator": "Mission → paragraph outlining circuits, devices, MEMS and nanotechnology."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "recruiting_routes": [],
   "legal_name": {
@@ -201,7 +211,7 @@
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",
-    "focus_areas": "not_researched",
+    "focus_areas": "populated",
     "recruiting_routes": "not_researched",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",

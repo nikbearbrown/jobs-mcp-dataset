@@ -57,16 +57,21 @@
     },
     "renewal": {
       "value": {
-        "value": null,
-        "unit": null
+        "value": 1,
+        "unit": "years"
       },
-      "evidence": [],
-      "review_status": null,
-      "as_of": null,
+      "evidence": [
+        {
+          "source_id": "ms-cert-azure-administrator-associate",
+          "locator": "Microsoft Learn credential page → At a glance → Renewal Frequency: 12 months."
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": "2026-12-19",
       "verification": {
-        "as_of": null,
-        "authority": null,
-        "method": null
+        "as_of": "2026-12-19",
+        "authority": "Issuing organization's official certification page (see evidence)",
+        "method": "Validity or maintenance cycle stated on the issuer page; reopened by a separate reviewer"
       }
     },
     "eligibility": [],
@@ -123,7 +128,7 @@
     "facts.issuer_name": "populated",
     "facts.exam_code": "populated",
     "facts.issuer_organization_id": "populated",
-    "facts.renewal": "not_researched",
+    "facts.renewal": "populated",
     "facts.eligibility": "not_researched",
     "facts.cost": "not_researched",
     "facts.scope": "not_researched",

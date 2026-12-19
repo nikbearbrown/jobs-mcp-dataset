@@ -1,0 +1,65 @@
+{
+  "receipt": "2026-12-19-03-lab-recruiting-routes",
+  "checked_on": "2026-12-19",
+  "input_dataset_commit": "8b9b1aba3ef9ed963147ef97769ce37dddd2df6c",
+  "batch": "review/batches/2026-12-19/03-lab-recruiting-routes",
+  "family": "lab",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-page-harvard-government-performance-lab-working-at-gpl": {
+      "url": "https://govlab.hks.harvard.edu/working-at-gpl/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+    },
+    "org-page-harvard-university-balskus-research-group-job-postings": {
+      "url": "https://www.microbialchemist.com/job-postings",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+    },
+    "org-page-northeastern-university-autonomy-and-intelligence-laboratory-joinus": {
+      "url": "https://neu-autonomy.github.io/lab_website/joinus",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details, names or contact data."
+    }
+  },
+  "source_releases": [
+    "not stated"
+  ],
+  "review": "Separate reviewer (Claude Code, not the overnight proposer) refetched every linking page and route target with curl on 2026-12-19 16:52 UTC and read anchors, landmarks, titles and headings; route fields completed with verified_on and verification_status from that fetch. Details: review/batches/2026-12-19/review-notes.md. 3 accepted (link_ownership employer for two labs' own pages; Balskus locator replaced).",
+  "counts": {
+    "proposed": 3,
+    "accepted_and_applied": 3,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-autonomy-and-intelligence-laboratory/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "lab navbar (div#navbar) link 'Join Us' -> https://neu-autonomy.github.io/lab_website/joinus; page heading 'Open positions' (HTTP 200, 2026-12-19)"
+    },
+    {
+      "record_id": "harvard-university-balskus-research-group",
+      "record_path": "dataset/records/organizations/labs/harvard-university-balskus-research-group/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "lab homepage main link 'Join our team!' -> https://microbialchemist.com/job-postings; page heading 'Join the team!' (HTTP 200, 2026-12-19)"
+    },
+    {
+      "record_id": "harvard-government-performance-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-government-performance-lab/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "header#top nav#nav link 'Working at the GPL' -> https://govlab.hks.harvard.edu/working-at-gpl/; sections 'Roles at the GPL' and 'The Hiring Process' (HTTP 200, 2026-12-19)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-university-balskus-research-group": "Job Postings page, heading 'Join the team!'; linked as 'Join our team!' from the lab homepage main content"
+  },
+  "extra_evidence": {},
+  "held_before_review": null
+}

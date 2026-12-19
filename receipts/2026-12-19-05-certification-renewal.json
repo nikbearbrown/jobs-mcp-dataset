@@ -1,0 +1,39 @@
+{
+  "receipt": "2026-12-19-05-certification-renewal",
+  "checked_on": "2026-12-19",
+  "input_dataset_commit": "8b9b1aba3ef9ed963147ef97769ce37dddd2df6c",
+  "batch": "review/batches/2026-12-19/05-certification-renewal",
+  "family": "certification",
+  "field": "facts.renewal",
+  "sources": {
+    "ms-cert-azure-administrator-associate": {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "reuse": "Credential name, issuer, exam code and renewal period restated as a fact only; no other page text."
+    }
+  },
+  "source_releases": [
+    "not stated"
+  ],
+  "review": "Separate reviewer (Claude Code) refetched the Microsoft Learn credential page with curl on 2026-12-19 and read 'Renewal Frequency: 12 months' under At a glance. Details: review/batches/2026-12-19/review-notes.md. 1 accepted.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "microsoft-certified-azure-administrator-associate",
+      "record_path": "dataset/records/certifications/microsoft-certified-azure-administrator-associate/record.json",
+      "fields": [
+        "facts.renewal"
+      ],
+      "locator": "At a glance -> 'Renewal Frequency: 12 months' (HTTP 200, 2026-12-19)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": null
+}

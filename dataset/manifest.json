@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0-public",
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-19",
   "record_count": 3420,
   "records_by_type": {
     "ability": 52,
@@ -27,7 +27,7 @@
     "technology": 19,
     "university": 8
   },
-  "source_count": 1664,
+  "source_count": 1673,
   "paths": [
     "abilities/ability-written-comprehension/record.json",
     "abilities/arm-hand-steadiness/record.json",

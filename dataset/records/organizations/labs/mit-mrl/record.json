@@ -50,9 +50,17 @@
   },
   "office_areas": [],
   "focus_areas": {
-    "value": [],
-    "evidence": [],
-    "review_status": null
+    "value": [
+      "Materials science",
+      "Materials engineering"
+    ],
+    "evidence": [
+      {
+        "source_id": "org-page-mit-mrl-about",
+        "locator": "About MRL → opening paragraphs and Mission."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "recruiting_routes": [],
   "legal_name": {
@@ -201,7 +209,7 @@
     "website_url": "populated",
     "headquarters_area": "populated",
     "office_areas": "not_researched",
-    "focus_areas": "not_researched",
+    "focus_areas": "populated",
     "recruiting_routes": "not_researched",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",

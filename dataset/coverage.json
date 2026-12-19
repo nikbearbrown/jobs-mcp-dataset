@@ -92,8 +92,7 @@
       "populated": 4
     },
     "facts.renewal": {
-      "populated": 3,
-      "not_researched": 1
+      "populated": 4
     },
     "facts.eligibility": {
       "not_researched": 3,
@@ -586,8 +585,8 @@
       "populated": 1
     },
     "recruiting_routes": {
-      "populated": 82,
-      "unknown": 21,
+      "populated": 86,
+      "unknown": 17,
       "not_researched": 89
     },
     "legal_name": {
@@ -785,11 +784,12 @@
       "not_researched": 511
     },
     "focus_areas": {
-      "not_researched": 511
+      "not_researched": 508,
+      "populated": 3
     },
     "recruiting_routes": {
-      "not_researched": 504,
-      "populated": 7
+      "not_researched": 501,
+      "populated": 10
     },
     "legal_name": {
       "not_researched": 511

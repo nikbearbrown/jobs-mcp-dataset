@@ -1,0 +1,23 @@
+{
+  "org-page-northeastern-university-autonomy-and-intelligence-laboratory-research": {
+    "title": "Autonomy & Intelligence Laboratory (Northeastern): Research page",
+    "url": "https://neu-autonomy.github.io/lab_website/research/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Own normalized subject tags drawn from the headings or sentence named in the locator only; no other page text."
+  },
+  "org-page-mit-mrl-about": {
+    "title": "MIT Materials Research Laboratory: About MRL",
+    "url": "https://mrl.mit.edu/about-mrl",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Own normalized subject tags drawn from the headings or sentence named in the locator only; no other page text."
+  },
+  "org-page-mit-mtl-mission": {
+    "title": "MIT Microsystems Technology Laboratories: Mission",
+    "url": "https://www.mtl.mit.edu/mission",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Own normalized subject tags drawn from the headings or sentence named in the locator only; no other page text."
+  }
+}
