@@ -1,0 +1,166 @@
+{
+  "describe_coverage": {
+    "snapshot_id": "jobs-mcp-pilot-2026-12-18-v2",
+    "source_date": "2026-12-18",
+    "served": {
+      "organizations": 1066,
+      "types": [
+        "academic_unit",
+        "company",
+        "government_agency",
+        "healthcare_organization",
+        "lab",
+        "nonprofit",
+        "research_institute",
+        "university"
+      ],
+      "with_careers_route": 230,
+      "with_location": 598,
+      "with_topic": 2
+    },
+    "upstream": {
+      "records": 3420,
+      "manifest": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/8b9b1aba3ef9ed963147ef97769ce37dddd2df6c/dataset/manifest.json",
+      "commit": "8b9b1aba3ef9ed963147ef97769ce37dddd2df6c"
+    },
+    "not_served": [
+      "current vacancies",
+      "role details",
+      "occupation details",
+      "sponsorship eligibility"
+    ],
+    "note": "Limited preview. A recruiting route does not verify vacancies."
+  },
+  "list_organization_facets": {
+    "snapshot_id": "jobs-mcp-pilot-2026-12-18-v2",
+    "organization_types": [
+      "academic_unit",
+      "company",
+      "government_agency",
+      "healthcare_organization",
+      "lab",
+      "nonprofit",
+      "research_institute",
+      "university"
+    ],
+    "cities": [
+      "Aventura",
+      "Bedford",
+      "Boston",
+      "Bradford",
+      "Brookline",
+      "Burlington",
+      "Cambridge",
+      "Framingham",
+      "Grafton",
+      "Lexington",
+      "London",
+      "Medford",
+      "Mount Pearl",
+      "Nahant",
+      "New York",
+      "Newton",
+      "North Reading",
+      "Pleasanton",
+      "Portland",
+      "Portsmouth",
+      "Redmond",
+      "San Francisco",
+      "San Jose",
+      "San Rafael",
+      "Santa Clara",
+      "Seattle",
+      "Somerville",
+      "Sunnyvale",
+      "Waltham",
+      "Watertown",
+      "Westford",
+      "Weston",
+      "Woburn"
+    ],
+    "topics": [
+      "Mobile robotics",
+      "Physical AI",
+      "Robotics"
+    ]
+  },
+  "name_luminous": {
+    "snapshot_id": "jobs-mcp-pilot-2026-12-18-v2",
+    "status": "no_matches_in_pilot",
+    "results": [],
+    "next_cursor": null
+  },
+  "name_gpl": {
+    "snapshot_id": "jobs-mcp-pilot-2026-12-18-v2",
+    "status": "ok",
+    "results": [
+      {
+        "id": "harvard-government-performance-lab",
+        "name": "Government Performance Lab",
+        "type": "lab",
+        "matched_topic": null,
+        "locations": [
+          {
+            "city": "Cambridge",
+            "region": "Massachusetts",
+            "country_code": "US",
+            "sources": [
+              {
+                "url": "https://govlab.hks.harvard.edu/",
+                "checked_on": "2026-12-18"
+              }
+            ]
+          }
+        ],
+        "careers_route_available": false,
+        "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/8b9b1aba3ef9ed963147ef97769ce37dddd2df6c/dataset/records/organizations/labs/harvard-government-performance-lab/record.json"
+      }
+    ],
+    "next_cursor": null
+  },
+  "topic_robotics": {
+    "snapshot_id": "jobs-mcp-pilot-2026-12-18-v2",
+    "status": "ok",
+    "results": [
+      {
+        "id": "massrobotics",
+        "name": "MassRobotics",
+        "type": "nonprofit",
+        "matched_topic": {
+          "value": [
+            "Robotics",
+            "Physical AI"
+          ],
+          "sources": [
+            {
+              "url": "https://www.massrobotics.org/",
+              "checked_on": "2026-12-12"
+            }
+          ]
+        },
+        "locations": [
+          {
+            "city": "Boston",
+            "region": "Massachusetts",
+            "country_code": "US",
+            "sources": [
+              {
+                "url": "https://www.massrobotics.org/",
+                "checked_on": "2026-12-12"
+              }
+            ]
+          }
+        ],
+        "careers_route_available": true,
+        "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/8b9b1aba3ef9ed963147ef97769ce37dddd2df6c/dataset/records/organizations/nonprofits/massrobotics/record.json"
+      }
+    ],
+    "next_cursor": null
+  },
+  "topic_data_science": {
+    "snapshot_id": "jobs-mcp-pilot-2026-12-18-v2",
+    "status": "no_matches_in_pilot",
+    "results": [],
+    "next_cursor": null
+  }
+}
