@@ -1,0 +1,10 @@
+# Boston student recruiting follow-up, Dec 19
+
+Four candidates, tracked separately from the structured proposal count. Checked the branch's existing overnight receipts and public record paths for duplicates. Reopened issuer pages on Dec 19. Store public links and factual scope only; no live vacancy, personal data, or organization-wide eligibility inference. No dataset writes.
+
+- MERL: new corporate research lab candidate (no matching public manifest path). [Company](https://www.merl.com/company/) and [research](https://www.merl.com/research/) establish identity and subject leads; [internships](https://www.merl.com/employment/internship) describes research training and typical participant profile, not a universal degree requirement. Check organization family and stable parent relationship.
+- Symbotic: new company candidate (no matching public manifest path). [Student and Grad Opportunities](https://www.symbotic.com/student-and-grad-opportunities/) → Student Opportunities covers robotics and AI internships, separate from [general careers](https://www.symbotic.com/careers/jobs/). Resolve exact registry identity before adding.
+- MIT Lincoln Laboratory: existing lab route is not checked. [Official careers](https://www.ll.mit.edu/careers) and [Summer Research Program](https://www.ll.mit.edu/careers/student-opportunities/summer-research-program) → eligibility section. U.S. citizenship applies to that named program only. Do not associate other program or organization-wide eligibility with this URL.
+- Draper: existing nonprofit route is not checked. [Official careers](https://www.draper.com/careers) and [Student Opportunities](https://www.draper.com/education-programs/student-opportunities) → undergraduate/graduate co-ops and internships, View Student Portal. No evidence of organization-wide sponsorship.
+
+Next review: split into one organization family and field per proposal batch. Confirm lab/company identities, exact public recruiting destinations, correct route subtype, and program scope. Do not present any candidate as deployed.
