@@ -1,0 +1,39 @@
+{
+  "receipt": "109-academic-unit-recruiting-routes-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "68d6de5b1c009d6dc1873dd16f93249957bdc006",
+  "batch": "review/batches/2026-12-18/109-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "unit-page-bu-questrom-faculty": {
+      "url": "https://www.bu.edu/questrom/faculty/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-20 21:12:31 UTC (HTTP 200; html sha256 183d2b498b32140b)"
+  ],
+  "review": "Batch 109 (academic-unit recruiting_routes, second pass: Boston University). Proposed by one agent and reviewed by a separate agent that refetched the cited page and the route target on 2026-12-20: 1 accepted (bu-questrom, with the reviewer's sharper scope); 21 held by the proposer.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bu-questrom",
+      "record_path": "dataset/records/organizations/academic-units/bu-questrom/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Questrom Faculty page (reached from the Questrom homepage main navigation in the site header, nav#site-navigation, top-level item \"Faculty\"), page body (main), \"Join Questrom\" section (div#recruit): button link \"Adjunct faculty Recruitment\" to https://www.bu.edu/questrom/faculty/adjunct-recruitment/ (HTTP 200 on 2026-12-20, title 'Faculty Recruitment | Questrom School of Business', heading 'Adjunct Faculty Recruitment', no redirect)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/109-academic-unit-recruiting-routes-second-pass/held.json"
+}
