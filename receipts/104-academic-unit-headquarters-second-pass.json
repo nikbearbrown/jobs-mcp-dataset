@@ -1,0 +1,83 @@
+{
+  "receipt": "104-academic-unit-headquarters-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "ea0311861cd9ef659077a9f430f9b8227ac05ec2",
+  "batch": "review/batches/2026-12-18/104-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "unit-page-harvard-scrb-contact": {
+      "url": "https://hscrb.harvard.edu/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-harvard-seas-visit-us": {
+      "url": "https://seas.harvard.edu/about-us/visit-us",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T17:18:30Z (HTTP 200, no redirect); html sha256 prefix a60c335d8e35",
+    "Live page fetched 2026-12-20T17:20:04Z (HTTP 200, no redirect); html sha256 prefix 0d48601506f1"
+  ],
+  "review": "Independent reviewer refetched the cited pages on 2026-12-20 and accepted 4 of 6: Applied Mathematics, Applied Physics and Environmental Science and Engineering (the SEAS visitor page makes Cambridge home for all of each area's faculty, backed by the SEAS Cambridge campus page) and Stem Cell and Regenerative Biology (its own 'Getting here' sentence, with its administration in the same Cambridge complex). Bioengineering and Computer Science need more evidence: a SEAS page still gives each a Cambridge building.",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-seas-applied-math",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-math/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "SEAS Visit Us page (linked as \"Visit Us\" in the site footer of the area's own page), page body, last paragraphs below the list of buildings: sentence \"Cambridge is home for all SEAS faculty in Applied Mathematics, Applied Physics, and Environmental Science and Engineering.\" The state comes from the same page's site footer, school-wide line \"29 Oxford Street, Cambridge, MA 02138\" (used for the state only)."
+    },
+    {
+      "record_id": "harvard-seas-applied-physics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-physics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "SEAS Visit Us page (linked as \"Visit Us\" in the site footer of the area's own page), page body, last paragraphs below the list of buildings: sentence \"Cambridge is home for all SEAS faculty in Applied Mathematics, Applied Physics, and Environmental Science and Engineering.\" The state comes from the same page's site footer, school-wide line \"29 Oxford Street, Cambridge, MA 02138\" (used for the state only)."
+    },
+    {
+      "record_id": "harvard-seas-ese",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-ese/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "SEAS Visit Us page (linked as \"Visit Us\" in the site footer of the area's own page), page body, last paragraphs below the list of buildings: sentence \"Cambridge is home for all SEAS faculty in Applied Mathematics, Applied Physics, and Environmental Science and Engineering.\" The state comes from the same page's site footer, school-wide line \"29 Oxford Street, Cambridge, MA 02138\" (used for the state only)."
+    },
+    {
+      "record_id": "harvard-scrb",
+      "record_path": "dataset/records/organizations/academic-units/harvard-scrb/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Getting here\" section: sentence \"The [building name omitted] building complex is located on Harvard’s Cambridge campus.\" (the building name contains a person's full name, so it is left out here); and the site footer on the same page, \"Where We Are\" block, visible entry headed \"Contact us\" whose first line is \"HSCRB Administration\", followed by the same building complex (used only to show that the department's administration is in that complex; the entry's street and city lines, \"7 Divinity Avenue\" and \"Cambridge, MA 02138\", repeat the street line the page body labels \"Mailing address\" and are not used as location evidence). State: from the same footer's list of HSCRB locations (screen-reader text \"Map and addresses of HSCRB locations\", also the map pins), entry \"Harvard University - Northwest Building\", city line \"Cambridge, MA 02138\" (used for the state only)."
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "harvard-seas-bioengineering",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-bioengineering/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Refetched https://seas.harvard.edu/about-us/visit-us at 2026-12-20T17:28:26Z: HTTP 200, no redirect, html sha256 prefix a60c335d8e35 (byte-identical to the proposer's). The quoted Allston sentence is on the page, but official SEAS pages, including the area's own page, give Bioengineering a current home in Cambridge as well, and none marks Allston as its main or home location (owner rule 7: hold). (1) The area's own page (https://seas.harvard.edu/bioengineering, 17:30:32Z, HTTP 200): \"Bioengineering at the Harvard School of Engineering is inherently interdisciplinary and combines faculty and research centers from across our campuses and Harvard teaching hospitals.\" (2) The SEAS Cambridge page (https://seas.harvard.edu/about-us/our-campus/cambridge, 17:28:55Z, HTTP 200): the Engineering Sciences Lab at 58 Oxford Street \"now supports laboratory-intensive research and teaching, particularly in Bioengineering and Environmental Science and Engineering\", and SEAS spaces in the Northwest Building (52 Oxford Street) \"include administrative offices and academic and research areas serving Bioengineering, ...\". (3) The Visit Us page's own building list says the Engineering Sciences Lab was renovated \"to provide facilities for laboratory-intensive bioengineering work\". Against this, \"Allston houses the ... Bioengineering ... programs\" (Visit Us and the Allston page) and the SEC page's \"Areas/Offices\" list say where the program is housed, not that Allston is the area's main location, and unlike the Cambridge sentence they do not say \"all\". I do not read the Cambridge space as mere lab space: the area page itself speaks of faculty across campuses, and the Cambridge page uses area-level wording (\"academic and research areas serving Bioengineering\"). Boston may well be the main location; what would settle it is an official page marking Allston as the Bioengineering area's main or home location, or saying all its faculty are in Allston. Base record all null, not_researched; current_value matches."
+    },
+    {
+      "record_id": "harvard-seas-cs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-cs/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Refetched https://seas.harvard.edu/about-us/visit-us at 2026-12-20T17:28:26Z: HTTP 200, no redirect, html sha256 prefix a60c335d8e35 (byte-identical to the proposer's). The quoted Allston sentence is on the page, but another official SEAS page puts a current home for Computer Science in Cambridge, and no page marks Allston as the area's main or home location (owner rule 7: hold). The SEAS Cambridge page (https://seas.harvard.edu/about-us/our-campus/cambridge, linked as \"Cambridge\" from the Visit Us menu; 17:28:55Z, HTTP 200), on Maxwell Dworkin at 33 Oxford Street, Cambridge: \"Today, Maxwell Dworkin accommodates classrooms, teaching laboratories, faculty offices, graduate student areas, and SEAS administrative offices. In addition to its primary role supporting Computer Science and Electrical Engineering, the building includes Applied Mathematics offices ...\". That is a present-tense statement that a Cambridge building with faculty offices has, as its primary role, supporting Computer Science. The Allston statements (Visit Us and the Allston page: \"Allston houses the ... Computer Science ... programs\"; the SEC page's \"Areas/Offices: ... Computer Science\") say where the program is housed but not that Allston is its main location, and do not say \"all\" as the Cambridge sentence does for three other areas. The SEAS pages disagree (the Visit Us page's own Maxwell Dworkin entry no longer mentions Computer Science), so I cannot treat the Cambridge text as stale. The area's own page (17:30:34Z) has no location statement. What would settle it: an official SEAS page saying the Computer Science area or all its faculty are in Allston, or marking Allston as its home. Base record all null, not_researched; current_value matches."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "harvard-scrb": "page body, \"Getting here\" section: sentence \"The [building name omitted] building complex is located on Harvard’s Cambridge campus.\" (the building name contains a person's full name, so it is left out here); and the site footer on the same page, \"Where We Are\" block, visible entry headed \"Contact us\" whose first line is \"HSCRB Administration\", followed by the same building complex (used only to show that the department's administration is in that complex; the entry's street and city lines, \"7 Divinity Avenue\" and \"Cambridge, MA 02138\", repeat the street line the page body labels \"Mailing address\" and are not used as location evidence). State: from the same footer's list of HSCRB locations (screen-reader text \"Map and addresses of HSCRB locations\", also the map pins), entry \"Harvard University - Northwest Building\", city line \"Cambridge, MA 02138\" (used for the state only)."
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/104-academic-unit-headquarters-second-pass/held.json"
+}

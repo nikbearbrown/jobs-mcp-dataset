@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-harvard-seas-visit-us",
+        "locator": "SEAS Visit Us page (linked as \"Visit Us\" in the site footer of the area's own page), page body, last paragraphs below the list of buildings: sentence \"Cambridge is home for all SEAS faculty in Applied Mathematics, Applied Physics, and Environmental Science and Engineering.\" The state comes from the same page's site footer, school-wide line \"29 Oxford Street, Cambridge, MA 02138\" (used for the state only)."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +204,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
