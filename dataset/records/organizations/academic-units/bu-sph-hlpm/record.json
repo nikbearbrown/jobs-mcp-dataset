@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-bu-sph-hlpm-faculty-staff",
+        "locator": "page body, address block directly under the page heading \"Faculty & Staff.\" on the Department of Health Law, Policy & Management's own Faculty & Staff page (linked under \"In this section\" on the department page; the page's \"Related to Faculty & Staff\" menu lists it under Academic Departments > Health Law, Policy & Management): street line \"715 Albany Street\", building line \"Talbot Building\" (wing code omitted), city line \"Boston, MA 02118\" (phone omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
