@@ -5226,6 +5226,1084 @@
    "reason": "Held: no department address. https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-sciences/ (website_url; redirects within the site to …/pharmaceutical-and-biomedical-sciences/), 'Contact Information' section: 'Department of Pharmaceutical and Biomedical Sciences' / 'Department Office' with a phone number only; then, for the School of Pharmacy and Pharmaceutical Sciences, a line saying the school's administrative offices are located at a Fenway street number (the school's, not the department's, and no city) and a school block labelled 'Mailing Address' (Boston, MA; excluded as a mailing address). The department's Faculty & Staff page (…/pharmaceutical-and-biomedical-sciences/faculty-and-staff-directory/) gives individual offices only (excluded)."
   },
   {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-eps",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://eps.harvard.edu/ (21:11:35 UTC, sha256 8e5bbac1656ce6ad, the same bytes as batch 97), https://eps.harvard.edu/about/employment-opportunities/ (21:11:40 UTC, sha256 c7c053b055077382, also unchanged), https://eps.harvard.edu/about/, https://eps.harvard.edu/people/ and https://eps.harvard.edu/about/resources/. The only recruiting link is \"Employment Opportunities\" to https://eps.harvard.edu/about/employment-opportunities/. It sits in the site header main navigation under \"About\" and in the body of the About, People and Community Resources pages. That page still has only two postdoctoral fellowship programmes and an undergraduate student employment section, which batch 97's reviewer rejected. No faculty or staff positions page was found. Re-propose only if that page later carries faculty or staff positions."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-government",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://www.gov.harvard.edu/, https://www.gov.harvard.edu/about/administrative-offices/, https://www.gov.harvard.edu/about/contact/ and https://www.gov.harvard.edu/about/department-life/. Batch 97 also read /people/ and /undergraduate/. None of these places has a jobs, careers, employment or positions link: the department's main navigation (nav#navbar-main), the mobile slide-in menu, the sidebars, the body or the footer. \"Job Market Candidates\" (main navigation under Graduate, plus a homepage body button) is a PhD placement page. \"Research Opportunities\" in the Department Life sidebar is for undergraduates."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-bcmp",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://bcmp.hms.harvard.edu/, https://bcmp.hms.harvard.edu/resources/administrative-support and https://bcmp.hms.harvard.edu/resources/resources-post-docs-and-grad-students. Batch 97 also read /about-us and /people. The department's main navigation, body and footer have no jobs, careers or positions link. \"Resources for Trainees\" (main navigation under Resources) gives career-development links for current postdocs and graduate students; it is not a recruiting page. \"New Employee Information\" on the Administrative Support page is onboarding material."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-genetics",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://genetics.hms.harvard.edu/, https://genetics.hms.harvard.edu/resources, https://genetics.hms.harvard.edu/resources/business-office and https://genetics.hms.harvard.edu/resources/links. The only recruiting link is \"Postdoctoral Positions at HMS\" to https://postdoc.hms.harvard.edu/postdocopps. It is in the department's own main navigation (under Resources) and in the Resources section sidebar menu. The target is on postdoc.hms.harvard.edu, a host excluded from this run after an earlier HTTP 403, so it was not fetched. It looks like a school-wide postdoc listing, so it would be a shared_or_parent_route, not the unit's own page. Lead for a pass that can reach that host."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-ghsm",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://ghsm.hms.harvard.edu/ and https://ghsm.hms.harvard.edu/people. Batch 97 also read /about and /about/contact-us. The department's main navigation, body and footer have no jobs, careers or positions link. The Education menu's Fellowships items are fellowship programmes. \"Postdoctoral Fellows Office\" goes to the HMS postdoc office home (postdoc.hms.harvard.edu, an excluded host), not to a positions page."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-immunology",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://immunology.hms.harvard.edu/, https://immunology.hms.harvard.edu/postdoctoral-fellows and https://immunology.hms.harvard.edu/people/staff. Batch 97 also read /welcome and /people/faculty. The department's main navigation, body and footer have no jobs, careers or positions link. The \"Postdoctoral Fellows\" page (main navigation under Training) only points to the HMS Office for Postdoctoral Fellows (postdoc.hms.harvard.edu, an excluded host). It lists no positions and gives no application instructions."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-microbiology",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://micro.hms.harvard.edu/, https://micro.hms.harvard.edu/academics/research-positions, https://micro.hms.harvard.edu/resources/administrative-support and https://micro.hms.harvard.edu/bulletin-board/resources (1 redirect to /resources-0). The main navigation link \"Research Positions\" (under Academics) goes to https://micro.hms.harvard.edu/academics/research-positions. That page's only content points life-sciences graduate students to the HMS Program in Graduate Education career navigator (careernavigator.gradeducation.hms.harvard.edu). It is a student-facing resource, as batch 97's reviewer also found. No faculty, staff or postdoc positions page was found."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-neurobiology",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://neuro.hms.harvard.edu/ and https://neuro.hms.harvard.edu/life-department. Batch 97 also read /people and /life-department/about-us. The homepage body link \"Prospective Department Members\" goes to the Life in the Department page. Neither that page's navigation, sidebar or body nor the homepage has a jobs, careers or positions link. \"Fellowship Opportunities\" (navigation under Centers and Initiatives, Harvard Mahoney Neuroscience Institute) is a fellowship programme."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hms-sysbio",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://sysbio.med.harvard.edu/, https://sysbio.med.harvard.edu/staff-overview, https://sysbio.med.harvard.edu/postdocoverview and https://sysbio.med.harvard.edu/about-our-faculty. Batch 97 also read /community and /contact-us. The department's header menus (Department, Faculty, Postdocs, Graduate Students, Initiatives, Facilities, Internal), body and footer have no jobs, careers or positions link. The Staff, Postdoc and Faculty overview pages describe those groups but link to no recruiting page. The pages' JSON includes reCAPTCHA settings, but every page answered HTTP 200 with full content and no challenge."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-environmental-health",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/environmental-health/, .../about/, .../about/staff/ and .../faculty-researchers/ (all under https://hsph.harvard.edu/department/environmental-health). The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-epidemiology",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/epidemiology/, .../faculty/ and .../t32-funding-opportunities/ (all under https://hsph.harvard.edu/department/epidemiology). Batch 97 also read .../staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"T32 Funding Opportunities\" (subpages menu under Research) is a postdoctoral training-grant fellowship programme with third-party application forms, so it is excluded as a fellowship programme."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-hpm",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/health-policy-management/ and https://hsph.harvard.edu/department/health-policy-management/staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-iid",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/immunology-infectious-diseases/, .../postdoctoral-training/ and .../short-term-research-opportunities/ (all under https://hsph.harvard.edu/department/immunology-infectious-diseases). Batch 97 also read .../staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"Postdoctoral Training\" (subpages menu under Training) is a page headed \"Postdoctoral Training\". It tells prospective postdocs to contact lab heads directly and lists postdoc resources. Its title does not say positions or employment, so it is held as a lead rather than proposed. \"Short-Term Research Opportunities\" lists undergraduate and post-baccalaureate programmes."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-molecular-metabolism",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/molecular-metabolism/, .../researchers/ and .../staff/ (all under https://hsph.harvard.edu/department/molecular-metabolism). Batch 97 also read .../faculty/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-nutrition",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/nutrition/, .../fellowships/ and .../staff/ (all under https://hsph.harvard.edu/department/nutrition). The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"Fellowships\" (subpages menu) and a homepage body link describe a postdoctoral training grant with an application form, so they are excluded as a fellowship programme."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-hsph-sbs",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/social-behavioral-sciences/ and https://hsph.harvard.edu/department/social-behavioral-sciences/staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"Educational Program in Cancer Prevention\" in the homepage body is a fellowship programme."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-math",
+   "title": null,
+   "code": null,
+   "reason": "Not fetched. The record's website https://www.math.harvard.edu/ is on a host excluded from this run: in batch 97 it answered HTTP 403 with a browser challenge titled 'Just a moment...'. No page read in this batch links another official host of the department."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-radcliffe",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://www.radcliffe.harvard.edu/, https://www.radcliffe.harvard.edu/opportunities-for-researchers, https://www.radcliffe.harvard.edu/about-the-institute, https://www.radcliffe.harvard.edu/about-the-institute/contact and the target https://www.radcliffe.harvard.edu/radcliffe-careers. On every page read, the only recruiting link is \"Careers\" to https://www.radcliffe.harvard.edu/radcliffe-careers in the Radcliffe site footer (footer.g-footer, in the list with Give Now, Contact, Visit, Careers and Housing). The header navigation (including Opportunities: For Students, For Researchers, For Educators), the About page body and the Contact page have none. The target answered HTTP 200 at 21:09:42 UTC (sha256 c65fb4e11d65c51e) with title 'Radcliffe Careers | Radcliffe Institute for Advanced Study at Harvard University' and H1 'Radcliffe Careers'. It is the unit's own careers page and points to the university careers site. Held because footer-only links are excluded until the owner decides. Lead: official_careers_page / employer if the unit's own footer is accepted, or if the target page itself (its H1 names the unit) may be cited."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-applied-math",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/applied-mathematics and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/applied-mathematics/people and https://seas.harvard.edu/applied-mathematics/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-applied-physics",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/applied-physics and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/applied-physics/people and https://seas.harvard.edu/applied-physics/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-bioengineering",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/bioengineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/bioengineering/people and https://seas.harvard.edu/bioengineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-cs",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/computer-science and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/computer-science/people and https://seas.harvard.edu/computer-science/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. The body \"Careers\" link goes to the undergraduate programme's careers page, which is for students. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-ece",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/electrical-computer-engineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/electrical-engineering/people and https://seas.harvard.edu/electrical-engineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-ese",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/environmental-science-engineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/environmental-science-engineering/people and https://seas.harvard.edu/environmental-science-engineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "108-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "harvard-seas-msme",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/materials-science-mechanical-engineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/materials-science-mechanical-engineering/people and https://seas.harvard.edu/materials-science-mechanical-engineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-anatneuro",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bumc.bu.edu/anatneuro/ (HTTP 200); its navigation bar is injected by the unit's own script https://www.bumc.bu.edu/anatneuro/files/2025/05/nav-5-2025.js (read statically, HTTP 200; menus Home, People, Research, Graduate Programs, Apply Now, Resources, DEIJ); https://www.bumc.bu.edu/anatneuro/postdocs/ (People > Postdocs, a people listing); https://www.bumc.bu.edu/anatneuro/staff-resources/ and https://www.bumc.bu.edu/anatneuro/faculty-resources/ (Resources menu; links to BU HR, benefits, forms and manager resources, and a \"Career Development\" page for faculty) (each one 301 to the trailing-slash URL, then HTTP 200). No link to a jobs, careers, employment or open-positions page in the unit's navigation, body or footer. 'Apply Now' is graduate admissions. Batch 97 also checked /faculty."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-astronomy",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bu.edu/astronomy/ and https://www.bu.edu/astronomy/about/ (both HTTP 200; the About sidebar lists only About and Give to Astronomy). The primary navigation (Undergraduate, Graduate, People, Research, Centers & Initiatives, Community), the segmentation and utility navigation (Contact / Directions, Give, Current Students, Faculty), the body and the footer carry no jobs, careers, employment or positions link. The utility-navigation \"Faculty\" link, https://www.bu.edu/astronomy/faculty-resources/, redirects to the BU single sign-on (login wall). Batch 97 also checked /people/ and /people/faculty/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-cas",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bu.edu/cas/, https://www.bu.edu/cas/faculty-staff/ (Resources-menu \"Faculty & Staff\"; its only body link goes to an internal SharePoint intranet), https://www.bu.edu/cas/about/ and https://www.bu.edu/cas/about/dean-of-arts-sciences/ (all HTTP 200). The primary-navigation \"Career Development\" menu (Undergraduate and Graduate Career Development) is student-facing. Its \"Society of Fellows\" item, https://www.bu.edu/cas/career-development-resources/society-of-fellows/ (HTTP 200), is a fellowship programme page (postdoctoral, faculty and PhD dissertation fellow tracks), not a standing positions page; batch 97's reviewer excluded fellowship-programme pages (harvard-eps). No jobs, careers or employment link in the CAS navigation, body or footer. Batch 97 also checked /contact-information/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-dental",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bu.edu/dental/; the utility-navigation page \"Faculty & Staff\" https://www.bu.edu/dental/faculty-staff/ (one 301 from /faculty-staff; sidebar Faculty, Faculty Appointments, Faculty Promotion, Faculty & Staff Resources, Faculty Onboarding, Staff, plus a \"BU Human Resources\" link to http://www.bu.edu/hr/); https://www.bu.edu/dental/faculty-staff/faculty-appointments/ (criteria and process for faculty appointments, not a positions page); https://www.bu.edu/dental/about/ (all HTTP 200). \"Faculty & Staff Resources\", https://www.bu.edu/dental/faculty-staff/resources/, redirects to the BU single sign-on (login wall). The sidebar link text \"BU Human Resources\" names HR, not jobs or careers, and goes to the university HR homepage, so it is not a route under the rules. Batch 97 also checked /community/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-gms",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bumc.bu.edu/gms/; https://www.bumc.bu.edu/gms/students/postdoc-database/ (Current Students menu; the page body is empty); https://www.bumc.bu.edu/gms/academics/gms-postdoc-appointment-process/ (Professional Development menu \"Postdoctoral Trainees\"; an administrative page on how postdoctoral appointments are processed, not a positions page) (all HTTP 200). The primary-navigation \"Faculty/Staff\" page, https://www.bumc.bu.edu/gms/faculty-staff/, redirects to the BU medical campus single sign-on (login wall). \"Networking and Job Opportunities\" and \"Opportunities & Announcements\" are student resources (batch 97). No unit recruiting link. Batch 97 also checked /about/ and /about/contact-us/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-pardee",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bu.edu/pardeeschool/, https://www.bu.edu/pardeeschool/about/our-people/ (cards for Leadership, Dean's Advisory Board, Faculty and Staff directories), https://www.bu.edu/pardeeschool/about/contact/ and https://www.bu.edu/pardeeschool/academics/visiting-professors-and-lecturers/ (a people listing) (all HTTP 200). No jobs, careers, employment or positions link in the support navigation, primary navigation, body, Quicklinks footbar or footer; \"Career Services\" in the Quicklinks footbar is a student resource. Batch 97 also checked /about/ and /academics/faculty/core-faculty/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-physics",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bu.edu/physics/, https://www.bu.edu/physics/about/contact/ (About section: About, Letter from the Chair, a second letter, Contact Us), https://www.bu.edu/physics/administrative/ (segmentation-navigation \"Administrative\") and https://www.bu.edu/physics/administrative/hiring-postdoctoral-associates-visiting-researchers/ (all HTTP 200). The last is an internal guide telling faculty what paperwork is needed to appoint postdoctoral associates and visiting researchers, not a page for applicants. The segmentation-navigation \"Faculty\" link, /physics/faculty-resources/, was not fetched (the same-named Astronomy page sits behind the BU single sign-on). No unit recruiting link. Batch 97 also checked /people/ and /people/faculty-lecturers/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-ppb",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bumc.bu.edu/ppb/, https://www.bumc.bu.edu/ppb/people/ (directory index: Faculty, Graduate Students, Administrative Staff, Research Staff, Alumni) and https://www.bumc.bu.edu/ppb/resources-2/ (policies, handbooks and forms for current members; cards for Career Development, Community Building, Sponsored Programs) (all HTTP 200). No jobs, careers, employment or positions link in the primary navigation, body or footer. \"Career Development\" (resources-2/career-development/) is a trainee resource (batch 97). Batch 97 also checked /about/ and /about/map-directions/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-questrom-is",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/questrom/faculty/academic-departments/information-systems/ (HTTP 200). The department's own content (body, and the in-page section navigation listing Questrom departments and the Faculty Directory) has no jobs, careers, employment or positions link. The only recruiting links on the Questrom site are on the school-level Faculty page https://www.bu.edu/questrom/faculty/ (Questrom main navigation \"Faculty\"; also the department page's breadcrumb \"Faculty\"), in its \"Join Questrom\" section: \"Adjunct faculty Recruitment\" to https://www.bu.edu/questrom/faculty/adjunct-recruitment/ (proposed for bu-questrom in this batch) and \"Open Full-Time FACULTY POSITIONS\" to the legacy bu.silkroad.com ePostings board rejected in batch 97. That is a parent-school page reached only through Questrom-wide navigation, not the department's own. \"Recruiters\", \"RECRUIT\" and \"Post Jobs & Internships\" in the Questrom header are for employers hiring students. Lead, if parent-school navigation is accepted later: shared_or_parent_route to the adjunct recruitment page (adjunct teaching only)."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-questrom-mo",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/questrom/faculty/academic-departments/management-organizations/ (HTTP 200). The department's own content (body, and the in-page section navigation listing Questrom departments and the Faculty Directory) has no jobs, careers, employment or positions link (its other body link goes to the Institute for Leadership & Work). The only recruiting links on the Questrom site are on the school-level Faculty page https://www.bu.edu/questrom/faculty/ (Questrom main navigation \"Faculty\"; also the department page's breadcrumb \"Faculty\"), in its \"Join Questrom\" section: \"Adjunct faculty Recruitment\" to https://www.bu.edu/questrom/faculty/adjunct-recruitment/ (proposed for bu-questrom in this batch) and \"Open Full-Time FACULTY POSITIONS\" to the legacy bu.silkroad.com ePostings board rejected in batch 97. That is a parent-school page reached only through Questrom-wide navigation, not the department's own. \"Recruiters\", \"RECRUIT\" and \"Post Jobs & Internships\" in the Questrom header are for employers hiring students. Lead, if parent-school navigation is accepted later: shared_or_parent_route to the adjunct recruitment page (adjunct teaching only)."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-questrom-mppl",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/questrom/faculty/academic-departments/markets-public-policy-law/ (HTTP 200). The department's own content (body, and the in-page section navigation listing Questrom departments and the Faculty Directory) has no jobs, careers, employment or positions link (its other body links go to articles on BU's Insights at Questrom site (insights.bu.edu)). The only recruiting links on the Questrom site are on the school-level Faculty page https://www.bu.edu/questrom/faculty/ (Questrom main navigation \"Faculty\"; also the department page's breadcrumb \"Faculty\"), in its \"Join Questrom\" section: \"Adjunct faculty Recruitment\" to https://www.bu.edu/questrom/faculty/adjunct-recruitment/ (proposed for bu-questrom in this batch) and \"Open Full-Time FACULTY POSITIONS\" to the legacy bu.silkroad.com ePostings board rejected in batch 97. That is a parent-school page reached only through Questrom-wide navigation, not the department's own. \"Recruiters\", \"RECRUIT\" and \"Post Jobs & Internships\" in the Questrom header are for employers hiring students. Lead, if parent-school navigation is accepted later: shared_or_parent_route to the adjunct recruitment page (adjunct teaching only)."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-questrom-otm",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/questrom/faculty/academic-departments/operations-technology-management/ (HTTP 200). The department's own content (body, and the in-page section navigation listing Questrom departments and the Faculty Directory) has no jobs, careers, employment or positions link. The only recruiting links on the Questrom site are on the school-level Faculty page https://www.bu.edu/questrom/faculty/ (Questrom main navigation \"Faculty\"; also the department page's breadcrumb \"Faculty\"), in its \"Join Questrom\" section: \"Adjunct faculty Recruitment\" to https://www.bu.edu/questrom/faculty/adjunct-recruitment/ (proposed for bu-questrom in this batch) and \"Open Full-Time FACULTY POSITIONS\" to the legacy bu.silkroad.com ePostings board rejected in batch 97. That is a parent-school page reached only through Questrom-wide navigation, not the department's own. \"Recruiters\", \"RECRUIT\" and \"Post Jobs & Internships\" in the Questrom header are for employers hiring students. Lead, if parent-school navigation is accepted later: shared_or_parent_route to the adjunct recruitment page (adjunct teaching only)."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-questrom-si",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/questrom/faculty/academic-departments/strategy-innovation/ (HTTP 200). The department's own content (body, and the in-page section navigation listing Questrom departments and the Faculty Directory) has no jobs, careers, employment or positions link (its other body link goes to BU's Innovate at BU site (www.bu.edu/innovate/)). The only recruiting links on the Questrom site are on the school-level Faculty page https://www.bu.edu/questrom/faculty/ (Questrom main navigation \"Faculty\"; also the department page's breadcrumb \"Faculty\"), in its \"Join Questrom\" section: \"Adjunct faculty Recruitment\" to https://www.bu.edu/questrom/faculty/adjunct-recruitment/ (proposed for bu-questrom in this batch) and \"Open Full-Time FACULTY POSITIONS\" to the legacy bu.silkroad.com ePostings board rejected in batch 97. That is a parent-school page reached only through Questrom-wide navigation, not the department's own. \"Recruiters\", \"RECRUIT\" and \"Post Jobs & Internships\" in the Questrom header are for employers hiring students. Lead, if parent-school navigation is accepted later: shared_or_parent_route to the adjunct recruitment page (adjunct teaching only)."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-sph-biostatistics",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/sph/departments/biostatistics/, https://www.bu.edu/sph/departments/biostatistics/faculty-staff/ (directory), https://www.bu.edu/sph/departments/biostatistics/contact/ and https://www.bu.edu/sph/departments/biostatistics/resources/ (external research resources) (all HTTP 200). The department's body links and its sidebar section menu (Research, Faculty & Staff, Students, Resources for Faculty / Students / Everyone, SIBS, training programme, seminars, collaboration, awards, Contact) carry no jobs, careers, employment or positions link; \"Resources for Faculty\" was not fetched (internal faculty resources). The only candidate remains the SPH-wide mega-menu in the site header (div#sph-mega-menu), item \"For Faculty & Staff\" under \"Careers & Practicum\" (https://www.bu.edu/sph/careers/for-faculty-staff/), which batch 97 found tells SPH faculty and staff how to post practicums and jobs for students; it is parent-school chrome in any case. The SPH footbar \"Faculty & Staff\" link (https://www.bu.edu/sph/faculty-staff/) is also school-wide and was not followed."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-sph-chs",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/sph/departments/community-health-sciences/, https://www.bu.edu/sph/departments/community-health-sciences/contact/ and https://www.bu.edu/sph/departments/community-health-sciences/faculty-staff/ (directory) (all HTTP 200). The department's body links and its sidebar section menu (Faculty & Staff, Courses, Degrees & Programs, Research, Contact) carry no jobs, careers, employment or positions link. The only candidate remains the SPH-wide mega-menu in the site header (div#sph-mega-menu), item \"For Faculty & Staff\" under \"Careers & Practicum\" (https://www.bu.edu/sph/careers/for-faculty-staff/), which batch 97 found tells SPH faculty and staff how to post practicums and jobs for students; it is parent-school chrome in any case. The SPH footbar \"Faculty & Staff\" link (https://www.bu.edu/sph/faculty-staff/) is also school-wide and was not followed."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-sph-envhealth",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/sph/departments/environmental-health/, https://www.bu.edu/sph/departments/environmental-health/contact/ and https://www.bu.edu/sph/departments/environmental-health/faculty-staff/ (directory with faculty, staff and advisory board) (all HTTP 200). The department's body links and its sidebar section menu (Faculty, Staff, and Advisory Board; Courses; Research; Diversity, Equity, and Inclusion; a seminar series; a lectureship; Contact) carry no jobs, careers, employment or positions link. The only candidate remains the SPH-wide mega-menu in the site header (div#sph-mega-menu), item \"For Faculty & Staff\" under \"Careers & Practicum\" (https://www.bu.edu/sph/careers/for-faculty-staff/), which batch 97 found tells SPH faculty and staff how to post practicums and jobs for students; it is parent-school chrome in any case. The SPH footbar \"Faculty & Staff\" link (https://www.bu.edu/sph/faculty-staff/) is also school-wide and was not followed."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-sph-epi",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/sph/departments/epidemiology/, https://www.bu.edu/sph/departments/epidemiology/contact/ and https://www.bu.edu/sph/departments/epidemiology/faculty-staff/ (directory) (all HTTP 200). The department's body links and its sidebar section menu (Faculty & Staff, Current Doctoral Students, Courses, Degrees & Programs, Research Clusters, Contact) carry no jobs, careers, employment or positions link. The only candidate remains the SPH-wide mega-menu in the site header (div#sph-mega-menu), item \"For Faculty & Staff\" under \"Careers & Practicum\" (https://www.bu.edu/sph/careers/for-faculty-staff/), which batch 97 found tells SPH faculty and staff how to post practicums and jobs for students; it is parent-school chrome in any case. The SPH footbar \"Faculty & Staff\" link (https://www.bu.edu/sph/faculty-staff/) is also school-wide and was not followed."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-sph-globalhealth",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/sph/departments/global-health/ and https://www.bu.edu/sph/departments/global-health/faculty-staff/ (directory) (both HTTP 200). The department's body links (degrees, admissions, research projects, partners, seminars, Faculty & Staff, Global Health Research Projects) and its sidebar section menu (Faculty & Staff, Courses, Degrees & Programs, Global Health Research Projects) carry no jobs, careers, employment or positions link. The only candidate remains the SPH-wide mega-menu in the site header (div#sph-mega-menu), item \"For Faculty & Staff\" under \"Careers & Practicum\" (https://www.bu.edu/sph/careers/for-faculty-staff/), which batch 97 found tells SPH faculty and staff how to post practicums and jobs for students; it is parent-school chrome in any case. The SPH footbar \"Faculty & Staff\" link (https://www.bu.edu/sph/faculty-staff/) is also school-wide and was not followed."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-sph-hlpm",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: department page https://www.bu.edu/sph/departments/health-law-policy-and-management/ and https://www.bu.edu/sph/departments/health-law-policy-and-management/faculty-staff/ (directory) (both HTTP 200). The department's body links and its sidebar section menu (Faculty & Staff, Golden Oldies, Courses, Publications, Archive, Degrees & Programs, Medicaid Policy Lab, HLPM Advisory Board) carry no jobs, careers, employment or positions link. The only candidate remains the SPH-wide mega-menu in the site header (div#sph-mega-menu), item \"For Faculty & Staff\" under \"Careers & Practicum\" (https://www.bu.edu/sph/careers/for-faculty-staff/), which batch 97 found tells SPH faculty and staff how to post practicums and jobs for students; it is parent-school chrome in any case. The SPH footbar \"Faculty & Staff\" link (https://www.bu.edu/sph/faculty-staff/) is also school-wide and was not followed."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-vim",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: homepage https://www.bumc.bu.edu/virol-immunol-microbio/; https://www.bumc.bu.edu/virol-immunol-microbio/education-and-training/postdoctoral-scholars/ (Education and Training menu \"Postdoctoral scholars\"; resources for current postdoctoral scholars, linking BU's postdoctoral affairs office, not a positions page); https://www.bumc.bu.edu/virol-immunol-microbio/people/ (VIM Community directory index); https://www.bumc.bu.edu/virol-immunol-microbio/contact-us/ (footer \"Contact\") (all HTTP 200). No jobs, careers, employment or positions link in the primary navigation, body, footbar or footer. Batch 97 also checked /about/ and /people/faculty/."
+  },
+  {
+   "batch": "109-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "bu-wheelock",
+   "title": null,
+   "code": null,
+   "reason": "Read 2026-12-20: the record website_url https://www.bu.edu/sed/ answers 301 to http://www.bu.edu/wheelock/ (non-https, not followed); the unit was read at https://www.bu.edu/wheelock/ (HTTP 200), plus https://www.bu.edu/wheelock/about/, https://www.bu.edu/wheelock/about/offices-services/, https://www.bu.edu/wheelock/about/offices-services/research/ and https://www.bu.edu/wheelock/about/offices-services/research/becoming-a-visiting-researcher/ (all HTTP 200). The last is a page on visiting researcher appointments that need a faculty sponsor and outside funding, not a positions page. The Resources-menu \"Faculty & Staff\" page, https://www.bu.edu/wheelock/resources/faculty-staff/, redirects to the BU single sign-on (login wall). \"Explore Career Options\" (primary navigation) is for prospective students (batch 97). No unit recruiting link. Batch 97 also checked /about/contact/ and /news/."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-anthropology",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://anthropology.mit.edu/ (homepage), https://anthropology.mit.edu/people/visitors (\"Postdocs and Visitors\", main navigation under People: a people directory), https://anthropology.mit.edu/people/administration (\"Staff\" directory), https://anthropology.mit.edu/faq (footer \"FAQ\"; general and student questions, no positions content). Batch 97 also read /about and /people/faculty. The main navigation (header > nav#block-primarynav), the People sidebar menu (nav#block-secondarynav-people), body and footer have no jobs, careers, employment, openings or faculty-search link."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-economics",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://economics.mit.edu/ (homepage), https://economics.mit.edu/people (People index), https://economics.mit.edu/people/staff (Staff directory), https://economics.mit.edu/people/visitors (Visitors directory). Batch 97 also read /contact and /about. The only job-worded links are \"Job Market\" (main navigation under Academics > PhD Program, and a homepage body card) to https://economics.mit.edu/academic-programs/phd-program/job-market, the PhD placement page for the department's own graduates (student-facing). No jobs, careers, employment or openings link in the utility menu, main navigation, body or footer."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-history",
+   "title": null,
+   "code": null,
+   "reason": "No qualifying route. Read 2026-12-20 (all HTTP 200): https://history.mit.edu/ (homepage), https://history.mit.edu/postdocs/ (\"Postdocs\" people directory, main navigation under People), https://history.mit.edu/about/ (About), https://history.mit.edu/the-history-of-now/postdoctoral-fellowship-program/ (\"Postdoctoral Fellowship Program\", main navigation under The History of Now). Batch 97 also read /faculty/ and /administration/. The fellowship page describes a named postdoctoral fellowship programme and its current cohort, with no application link or standing positions instructions; fellowship programmes are excluded (batch 97 rejected harvard-eps for a similar fellowship page). \"Affiliated Lecturers\" (/position/affiliated-lecturers/) is a people-directory category. No jobs, careers, employment or openings link in the header navigation, body or footer."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-hst",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://hst.mit.edu/ (homepage), https://hst.mit.edu/about/leadership-staff (Leadership & Staff), https://hst.mit.edu/about/administrative-resources (Administrative Resources), https://hst.mit.edu/faculty-research (Faculty & Research, with its sidebar menu). Batch 97 also read /about and /about/contact-us. Opportunity-worded links are student-facing: \"Research Opportunities for New Students\" and \"Entrepreneurial Opportunities\" (main navigation and Faculty & Research sidebar), \"Public Service Opportunities\" (homepage body, student life), plus the \"Admissions\" menu. No jobs, careers, employment or openings link in the masthead, main navigation, body or footer."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-linguistics",
+   "title": null,
+   "code": null,
+   "reason": "Not fetched: the unit's site linguistics.mit.edu is on this run's do-not-fetch list (it answered HTTP 403 in batch 97). No other official host of the unit was found: the Philosophy site (https://philosophy.mit.edu/, read 2026-12-20) links the Linguistics Section only to http://linguistics.mit.edu and https://linguistics.mit.edu (header and footer), so nothing else was followed. Held for a run that can reach the unit's own site."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-literature",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://lit.mit.edu/ (homepage), https://lit.mit.edu/our-people/fellows-researchers-scholars/ (\"Fellows, Researchers, & Scholars\" people directory, header menu under People), https://lit.mit.edu/our-people/staff/ (Staff and Technical Instructors directory), https://lit.mit.edu/contact/ (footer \"Contact Us\"). Batch 97 also read /about/ and /our-people/. The only match in the header menu, body or footer is the footer \"Join our Mailing List\" sign-up (not a route)."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-mta",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://mta.mit.edu/ (homepage: a hub whose main navigation and body link the section's three programme sites), https://music.mit.edu/ (Music at MIT), https://theater.mit.edu/ (Theater at MIT), https://music.mit.edu/people/staff/ (Music staff directory), https://theater.mit.edu/people/ (Theater people directory), https://theater.mit.edu/program/about/ (Theater About). None of the header menus, focus-area menus, bodies or footers has a jobs, careers, employment, openings or faculty-search link; the footer \"Section Administration\" link on the MTA and Music sites goes to the MIT offices directory. musictech.mit.edu was not read."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-philosophy",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200, the three http links redirecting once to https): https://philosophy.mit.edu/ (homepage), https://philosophy.mit.edu/people/ (People), https://philosophy.mit.edu/staff/ (Staff directory), https://philosophy.mit.edu/visitorprogram/ (\"Visitor Program\", main menu under Programs). The Visitor Program page explains visiting appointments (visiting scholars, externally funded postdoctoral fellows, visiting and exchange students) with an application section; these are self-funded visiting appointments, not job openings, and the page links no jobs page. \"Placement etc.\" (main menu under Programs) is PhD placement (student-facing). No jobs, careers, employment or openings link in the header, main menu, body or footer."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-polisci",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://polisci.mit.edu/ (homepage), https://polisci.mit.edu/about (About), https://polisci.mit.edu/about/contact (Contact Us), https://polisci.mit.edu/people/staff (Staff directory), https://polisci.mit.edu/people/visitors (Visitors directory). Batch 97 also read /graduate/opportunities and /people/faculty. Job-worded links are student-facing: \"Job Placement\" and \"Locations\" (main navigation under Graduate; PhD placement), \"Hire an MIT PhD\" (main navigation under People and the unit footer menu; for employers hiring the department's PhDs), \"Internships\" and \"Scholarships + Fellowships\" (student pages). No jobs, careers, employment or openings link for positions in the department."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sloan",
+   "title": null,
+   "code": null,
+   "reason": "Footer-only. Read 2026-12-20 (all HTTP 200): https://mitsloan.mit.edu/ (homepage: header main navigation and academics overlay), https://mitsloan.mit.edu/about/staff-directory (header \"contact\"), https://mitsloan.mit.edu/about/why-mit-sloan (header \"About\"), https://mitsloan.mit.edu/faculty/faculty-directory (header \"Faculty\"). On every page the only recruiting link is the MIT Sloan site footer (footer.footer > section.footer--links > nav.footer--nav[aria-label=footer]) link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-20, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan'). That page is the unit's own careers page: its body links \"MIT Sloan Faculty Openings\" to https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings (HTTP 200, H1 'MIT Sloan Faculty Openings') and \"MIT Staff Openings\" to http://hr.mit.edu/careers. No header, academics-overlay or body link to either page was found. Held because footer-only links are excluded this pass; strongest lead in the batch if the owner accepts a unit's own footer (official_careers_page, employer, https://mitsloan.mit.edu/work-mit-sloan)."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sloan-applied-economics",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 (all HTTP 200): https://mitsloan.mit.edu/faculty/academic-groups/applied-economics/about-applied-economics (record website_url, group About page) and https://mitsloan.mit.edu/faculty/academic-groups/applied-economics/faculty (the group's \"Faculty\" page, from the group's local menu). The group's local menu (main > header.flexmenu > nav) has only About Us, Faculty, Courses, Publications and Working Papers, and Applied Economics Seminars; no group-level jobs, careers, openings or faculty-search link in the menu or body. Only recruiting link on both pages: the MIT Sloan site-wide footer (footer.footer > section.footer--links > nav.footer--nav[aria-label=footer]) link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-20, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', the parent school's own careers page, whose body links \"MIT Sloan Faculty Openings\" to https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings (HTTP 200, H1 'MIT Sloan Faculty Openings') and \"MIT Staff Openings\" to http://hr.mit.edu/careers). That footer is the parent school's site-wide chrome shown on every MIT Sloan page, so the line is held under the parent-footer rule (same position as batch 97 found). Lead if the owner accepts school-wide footers: shared_or_parent_route to the MIT Sloan Faculty Openings page or the Work at MIT Sloan page."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sloan-gem",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 (all HTTP 200): https://mitsloan.mit.edu/faculty/academic-groups/global-economics-management/about-us (record website_url, group About page) and https://mitsloan.mit.edu/faculty/academic-groups/global-economics-management/faculty (the group's \"Faculty\" page, from the group's local menu). The group's local menu (main > header.flexmenu > nav) has only About Us, Faculty, Courses & Programs, Publications and Working Papers, and a podcast page; no group-level jobs, careers, openings or faculty-search link in the menu or body. Only recruiting link on both pages: the MIT Sloan site-wide footer (footer.footer > section.footer--links > nav.footer--nav[aria-label=footer]) link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-20, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', the parent school's own careers page, whose body links \"MIT Sloan Faculty Openings\" to https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings (HTTP 200, H1 'MIT Sloan Faculty Openings') and \"MIT Staff Openings\" to http://hr.mit.edu/careers). That footer is the parent school's site-wide chrome shown on every MIT Sloan page, so the line is held under the parent-footer rule (same position as batch 97 found). Lead if the owner accepts school-wide footers: shared_or_parent_route to the MIT Sloan Faculty Openings page or the Work at MIT Sloan page."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sloan-it",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 (all HTTP 200): https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us (record website_url, group About page) and https://mitsloan.mit.edu/faculty/academic-groups/information-technology/faculty-research-centers (the group's \"Faculty & Research Centers\" page, from the group's local menu). The group's local menu (main > header.flexmenu > nav) has only About Us, Faculty & Research Centers, Courses and Programs, PhD Students, and Publications and Working Papers; no group-level jobs, careers, openings or faculty-search link in the menu or body. Only recruiting link on both pages: the MIT Sloan site-wide footer (footer.footer > section.footer--links > nav.footer--nav[aria-label=footer]) link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-20, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', the parent school's own careers page, whose body links \"MIT Sloan Faculty Openings\" to https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings (HTTP 200, H1 'MIT Sloan Faculty Openings') and \"MIT Staff Openings\" to http://hr.mit.edu/careers). That footer is the parent school's site-wide chrome shown on every MIT Sloan page, so the line is held under the parent-footer rule (same position as batch 97 found). Lead if the owner accepts school-wide footers: shared_or_parent_route to the MIT Sloan Faculty Openings page or the Work at MIT Sloan page."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sloan-ties",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 (all HTTP 200): https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us (record website_url, group About page) and https://mitsloan.mit.edu/faculty/academic-groups/ties/faculty-centers-initiatives (the group's \"Faculty, Centers & Initiatives\" page, from the group's local menu). The group's local menu (main > header.flexmenu > nav) has only About Us, Faculty, Centers & Initiatives, PhD Program, Courses and Programs, Publications and Working Papers, and Seminars; no group-level jobs, careers, openings or faculty-search link in the menu or body. Only recruiting link on both pages: the MIT Sloan site-wide footer (footer.footer > section.footer--links > nav.footer--nav[aria-label=footer]) link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-20, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', the parent school's own careers page, whose body links \"MIT Sloan Faculty Openings\" to https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings (HTTP 200, H1 'MIT Sloan Faculty Openings') and \"MIT Staff Openings\" to http://hr.mit.edu/careers). That footer is the parent school's site-wide chrome shown on every MIT Sloan page, so the line is held under the parent-footer rule (same position as batch 97 found). Lead if the owner accepts school-wide footers: shared_or_parent_route to the MIT Sloan Faculty Openings page or the Work at MIT Sloan page."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sloan-wos",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 (all HTTP 200): https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us (record website_url, group About page) and https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/faculty-research-centers (the group's \"Faculty & Research Centers\" page, from the group's local menu). The group's local menu (main > header.flexmenu > nav) has only About Us, Faculty & Research Centers, Courses and Programs, PhD Students, Publications and Working Papers, and Seminars; no group-level jobs, careers, openings or faculty-search link in the menu or body. Only recruiting link on both pages: the MIT Sloan site-wide footer (footer.footer > section.footer--links > nav.footer--nav[aria-label=footer]) link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-20, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', the parent school's own careers page, whose body links \"MIT Sloan Faculty Openings\" to https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings (HTTP 200, H1 'MIT Sloan Faculty Openings') and \"MIT Staff Openings\" to http://hr.mit.edu/careers). That footer is the parent school's site-wide chrome shown on every MIT Sloan page, so the line is held under the parent-footer rule (same position as batch 97 found). Lead if the owner accepts school-wide footers: shared_or_parent_route to the MIT Sloan Faculty Openings page or the Work at MIT Sloan page. The Faculty & Research Centers body links research centres (an employment-research institute and a jobs-research initiative) by name; these are research programmes, not routes."
+  },
+  {
+   "batch": "110-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "mit-sts",
+   "title": null,
+   "code": null,
+   "reason": "No recruiting link on the unit's pages. Read 2026-12-20 (all HTTP 200): https://sts-program.mit.edu/ (homepage: top menu, utility menu and off-canvas menu), https://sts-program.mit.edu/people/ (redirects once to the Faculty page, which lists the People sub-pages), https://sts-program.mit.edu/people/visitors-affiliates-research/ (\"Affiliates, Research, and Visitors\" directory), https://sts-program.mit.edu/people/administration/ (Staff directory), https://sts-program.mit.edu/contact/ (Contact). Batch 97 also read /about-us/. No jobs, careers, employment, openings or faculty-search link in any menu, body or footer."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "reviewer_rejected",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-bouve",
+   "reason": "The link exists as described, but the target is not a standing positions page of the unit. Linking page https://bouve.northeastern.edu/about/ (HTTP 200, 0 redirects, 2026-12-20T21:18:52Z, sha256 ddd0042203f15233; differs from the proposer's 9d64d9811da8bb79 because the page carries per-request markup, same menu content): anchor 'Bouvé Human Resources' sits in the college's own About-section secondary menu in the page body (main#main > nav.wp-block-bouve-navigation[aria-label='Secondary menu'], submenu toggle 'Bouvé Human Resources'). That is the unit's own navigation, not Northeastern-wide chrome; the Bouvé site footer also links the page as 'Careers'. Target https://bouve.northeastern.edu/about/bouve-human-resources/ (HTTP 200, 0 redirects, 2026-12-20T21:19:13Z, sha256 4a2d7374d38f3d5e): title 'Bouvé Human Resources - Bouvé College of Health Sciences', H1 'Bouvé Human Resources'. It is the college HR office page: mission, hiring philosophy, guidance for hiring managers (search training, candidate care, onboarding), the HR team, and resources for current employees (benefits, intranet, councils). Its only applicant-facing element is a sidebar heading 'Work at Bouvé' with one button, 'See all job openings', to the university-wide Workday board https://northeastern.wd1.myworkdayjobs.com/careers (excluded host, not contacted; already a verified_board route on the northeastern-university record). Neither the title nor the H1 says positions, employment or careers, and the page has no faculty or staff positions content or applicant instructions of its own, so under the brief (and batch 97's standard: accepted targets were pages titled Open Positions, Work with Us, Careers or Employment Opportunities) it is an HR office page, not an official_careers_page. Lead for a later pass: a shared_or_parent_route / parent, ats_provider 'Workday', route_url https://northeastern.wd1.myworkdayjobs.com/careers, cited from this HR page's body button 'See all job openings', once that host can be checked. Record at base 68d6de5b: recruiting_routes [] and value_status not_researched, organization_id matches, no diff. Do not add unit-page-northeastern-bouve-about (no accepted line uses it)."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-applied-psych",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the department page https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/applied-psychology/ and its \"Faculty & Staff\" page https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/applied-psychology/faculty-and-staff-directory/ (from the department's own secondary menu, which otherwise lists degree programmes and About Us / Contact Us anchors). Neither page has a link to jobs, careers, employment or positions in the department's secondary menu or body. The only recruiting link on these pages is \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ in the Bouvé College site-wide footer (footer.site-footer, widget menu ul#menu-footer-widget-4), shared by every page of the college site; the header link \"Career Advice\" (Bouvé primary menu, under News and Events) is a news category. The college's About-section secondary menu also links that page, but that menu appears only on the college's own About pages (read: https://bouve.northeastern.edu/about/), not on this unit's pages. Held: parent footer link only."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-biology",
+   "title": null,
+   "code": null,
+   "reason": "Page read 2026-12-20 with curl: https://cos.northeastern.edu/biology (HTTP 200, 1 redirect to https://cos.northeastern.edu/biology/). The department's site is this single page: its in-page navigation links only to anchors on the same page (such as Faculty, Research, Education, Experiential Learning, Events, News and Contact), so there are no deeper unit pages to read. The page body has a block \"Interested in working with us?\" with the button \"view openings\" to https://northeastern.wd1.myworkdayjobs.com/careers?q=biology (the university's Workday board, keyword search). The host northeastern.wd1.myworkdayjobs.com is excluded for this run (HTTP 429 'Security Check' in batch 97) and was not contacted, so the target cannot be checked; it is also a keyword-search URL, not a standing board. A body section \"Postdoctoral Training Program\" links \"Learn more\" to the College of Science page https://cos.northeastern.edu/research/postdoctoral-training-program/ (a parent page, proposed in this batch as northeastern-cos's own route); the link words do not say jobs, careers, employment, positions or openings, so it is not used. The COS-wide header menu link \"Postdoctoral Training\" to the same page is parent chrome. Lead: shared_or_parent_route (parent, Workday) from the body button, if the Workday target can be checked and a keyword-search URL is acceptable."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-chemistry",
+   "title": null,
+   "code": null,
+   "reason": "Page read 2026-12-20 with curl: https://cos.northeastern.edu/chemistry-chemical-biology/ (HTTP 200, no redirect). The department's site is this single page: its in-page navigation links only to anchors on the same page (such as Faculty, Research, Education, Experiential Learning, Events, News and Contact), so there are no deeper unit pages to read. The page body has a block \"Interested in working with us?\" with the button \"view open positions\" to https://northeastern.wd1.myworkdayjobs.com/careers?q=chemistry (the university's Workday board, keyword search). The host northeastern.wd1.myworkdayjobs.com is excluded for this run (HTTP 429 'Security Check' in batch 97) and was not contacted, so the target cannot be checked; it is also a keyword-search URL, not a standing board. A body section \"Postdoctoral Training Program\" links \"Learn more\" to the College of Science page https://cos.northeastern.edu/research/postdoctoral-training-program/ (a parent page, proposed in this batch as northeastern-cos's own route); the link words do not say jobs, careers, employment, positions or openings, so it is not used. The COS-wide header menu link \"Postdoctoral Training\" to the same page is parent chrome. The body link \"Beckman Scholars Program\" is a student research programme. Lead: shared_or_parent_route (parent, Workday) from the body button, if the Workday target can be checked and a keyword-search URL is acceptable."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-csd",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the department page https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/communication-sciences-and-disorders/, its \"Faculty & Staff\" page https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/communication-sciences-and-disorders/faculty-and-staff-directory/ and its \"Research\" page https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/communication-sciences-and-disorders/research/ (both from the department's own secondary menu; the research page links only to lab sites and publications). No link to jobs, careers, employment or positions in the department's secondary menu or body. The only recruiting link on these pages is \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ in the Bouvé College site-wide footer (footer.site-footer, widget menu ul#menu-footer-widget-4), shared by every page of the college site; the header link \"Career Advice\" (Bouvé primary menu, under News and Events) is a news category. The college's About-section secondary menu also links that page, but that menu appears only on the college's own About pages (read: https://bouve.northeastern.edu/about/), not on this unit's pages. Held: parent footer link only."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-dmsb",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the homepage https://damore-mckim.northeastern.edu/, https://damore-mckim.northeastern.edu/explore/ (\"Introduction\" under About in the school's header mega menu), https://damore-mckim.northeastern.edu/offices-and-locations/ (\"Offices & locations\" under About), https://damore-mckim.northeastern.edu/resources/ (footer \"Resources\") and one academic group page, https://damore-mckim.northeastern.edu/finance/ (header Research > Academic groups). None has a link to a faculty, staff or research positions page. The school's header mega menu, under \"Information for\" > \"Faculty & staff\", links \"Human Resources\" to https://hr.northeastern.edu/ (the university HR homepage; the link text does not say jobs, careers or positions and the target is not a positions page; not fetched). Other career links are for students or employers hiring students (\"Undergraduate career development\", \"Graduate Career Center\", \"Hire our students\", the co-op and career resources on the Resources page). Held: no recruiting link on the unit's pages."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-mes",
+   "title": null,
+   "code": null,
+   "reason": "Page read 2026-12-20 with curl: https://cos.northeastern.edu/marine-environmental-sciences/ (HTTP 200, no redirect). The department's site is this single page: its in-page navigation links only to anchors on the same page (such as Faculty, Research, Education, Experiential Learning, Events, News and Contact), so there are no deeper unit pages to read. The page body has a block \"Interested in working with us?\" with the button \"view open positions\" to https://northeastern.wd1.myworkdayjobs.com/careers?q=marine+science (the university's Workday board, keyword search). The host northeastern.wd1.myworkdayjobs.com is excluded for this run (HTTP 429 'Security Check' in batch 97) and was not contacted, so the target cannot be checked; it is also a keyword-search URL, not a standing board. A body section \"Postdoctoral Training Research\" links \"Learn More\" to the College of Science page https://cos.northeastern.edu/research/postdoctoral-training-program/ (a parent page, proposed in this batch as northeastern-cos's own route); the link words do not say jobs, careers, employment, positions or openings, so it is not used. The COS-wide header menu link \"Postdoctoral Training\" to the same page is parent chrome. Body links \"Learn more\" to the Marine Science Center site (https://cos.northeastern.edu/marinescience/) go to a separate research centre, not this unit, and were not followed. Lead: shared_or_parent_route (parent, Workday) from the body button, if the Workday target can be checked and a keyword-search URL is acceptable."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-nursing",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the school page https://bouve.northeastern.edu/academics/school-of-nursing/, its \"Faculty and Staff\" page https://bouve.northeastern.edu/academics/school-of-nursing/faculty-and-staff-directory/ and its \"Research\" page https://bouve.northeastern.edu/academics/school-of-nursing/nursing-research/ (both from the school's own secondary menu; the research page links to research offices and funding sources). No link to jobs, careers, employment or positions in the school's secondary menu or body. The only recruiting link on these pages is \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ in the Bouvé College site-wide footer (footer.site-footer, widget menu ul#menu-footer-widget-4), shared by every page of the college site; the header link \"Career Advice\" (Bouvé primary menu, under News and Events) is a news category. The college's About-section secondary menu also links that page, but that menu appears only on the college's own About pages (read: https://bouve.northeastern.edu/about/), not on this unit's pages. Held: parent footer link only."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-pharm-sci",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the record's website_url https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-sciences/ (1 redirect to https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-and-biomedical-sciences/) and its \"Faculty & Staff\" page https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-and-biomedical-sciences/faculty-and-staff-directory/ (from the department's own secondary menu). No link to jobs, careers, employment or positions in the department's secondary menu or body; a body \"LEARN MORE\" link goes to the school's Pharmaceutical Industry Fellowships programme page, a fellowship programme (excluded, not fetched). The only recruiting link on these pages is \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ in the Bouvé College site-wide footer (footer.site-footer, widget menu ul#menu-footer-widget-4), shared by every page of the college site; the header link \"Career Advice\" (Bouvé primary menu, under News and Events) is a news category. The college's About-section secondary menu also links that page, but that menu appears only on the college's own About pages (read: https://bouve.northeastern.edu/about/), not on this unit's pages. Held: parent footer link only."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-physics",
+   "title": null,
+   "code": null,
+   "reason": "Page read 2026-12-20 with curl: https://cos.northeastern.edu/physics/ (HTTP 200, no redirect). The department's site is this single page: its in-page navigation links only to anchors on the same page (such as Faculty, Research, Education, Experiential Learning, Events, News and Contact), so there are no deeper unit pages to read. The page body has a block \"Interested in working with us?\" with the button \"view open positions\" to https://northeastern.wd1.myworkdayjobs.com/careers?q=physics (the university's Workday board, keyword search). The host northeastern.wd1.myworkdayjobs.com is excluded for this run (HTTP 429 'Security Check' in batch 97) and was not contacted, so the target cannot be checked; it is also a keyword-search URL, not a standing board. A body section \"Postdoctoral Training Program\" links \"Learn more\" to the College of Science page https://cos.northeastern.edu/research/postdoctoral-training-program/ (a parent page, proposed in this batch as northeastern-cos's own route); the link words do not say jobs, careers, employment, positions or openings, so it is not used. The COS-wide header menu link \"Postdoctoral Training\" to the same page is parent chrome. Lead: shared_or_parent_route (parent, Workday) from the body button, if the Workday target can be checked and a keyword-search URL is acceptable."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-policyschool",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://cssh.northeastern.edu/policyschool/, and from the school's own menu https://cssh.northeastern.edu/policyschool/about/, https://cssh.northeastern.edu/policyschool/people/ (a people-search page whose results load by script; no recruiting link), https://cssh.northeastern.edu/policyschool/university-resources/ (student services, including the university's career services) and https://cssh.northeastern.edu/policyschool/opportunities/ (\"Professional Opportunities\" under the school's Resources menu, beside admissions and scholarship pages: a board of professional postings, mostly from outside organisations, for the school's students and alumni; not a route to positions at the unit). The only link to positions at Northeastern is \"Faculty Hiring\" to https://cssh.northeastern.edu/cssh-people/faculty-positions/ in the CSSH college-wide table-of-contents dialog (nav.toc.js--toc[role=dialog]), shared by every CSSH page; it is not in the school's own menu or body (target not fetched in this batch; batch 97 had HTTP 200). Held: parent navigation only. Lead: shared_or_parent_route (parent) to the CSSH faculty positions page if school-wide navigation is accepted; other CSSH units already carry that URL as a Research Jobs route."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-psychology",
+   "title": null,
+   "code": null,
+   "reason": "Page read 2026-12-20 with curl: https://cos.northeastern.edu/psychology (HTTP 200, 1 redirect to https://cos.northeastern.edu/psychology/). The department's site is this single page: its in-page navigation links only to anchors on the same page (such as Faculty, Research, Education, Experiential Learning, Events, News and Contact), so there are no deeper unit pages to read. The page body has a block \"Interested in working with us?\" with the button \"view openings\" to https://northeastern.wd1.myworkdayjobs.com/careers?q=psychology (the university's Workday board, keyword search). The host northeastern.wd1.myworkdayjobs.com is excluded for this run (HTTP 429 'Security Check' in batch 97) and was not contacted, so the target cannot be checked; it is also a keyword-search URL, not a standing board. A body section \"Postdoctoral Training Program\" links \"Learn more\" to the College of Science page https://cos.northeastern.edu/research/postdoctoral-training-program/ (a parent page, proposed in this batch as northeastern-cos's own route); the link words do not say jobs, careers, employment, positions or openings, so it is not used. The COS-wide header menu link \"Postdoctoral Training\" to the same page is parent chrome. Lead: shared_or_parent_route (parent, Workday) from the body button, if the Workday target can be checked and a keyword-search URL is acceptable."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-pt",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the department page https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/, its \"Faculty and Staff\" page https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy/faculty-and-staff-directory/ and its \"Research\" page https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences/physical-therapy-movement-and-rehabilitation-sciences-research/ (both from the department's own secondary menu; the research page links only to lab sites). No link to jobs, careers, employment or positions in the department's secondary menu, on-page menu or body. The only recruiting link on these pages is \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ in the Bouvé College site-wide footer (footer.site-footer, widget menu ul#menu-footer-widget-4), shared by every page of the college site; the header link \"Career Advice\" (Bouvé primary menu, under News and Events) is a news category. The college's About-section secondary menu also links that page, but that menu appears only on the college's own About pages (read: https://bouve.northeastern.edu/about/), not on this unit's pages. Held: parent footer link only."
+  },
+  {
+   "batch": "111-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "northeastern-public-health",
+   "title": null,
+   "code": null,
+   "reason": "Pages read 2026-12-20 with curl, all HTTP 200: the department page https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/public-health-and-health-sciences/, its \"Faculty & Staff\" page https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/public-health-and-health-sciences/faculty-and-staff-directory/ and its \"Research\" page https://bouve.northeastern.edu/academics/school-of-community-health-and-behavioral-sciences/public-health-and-health-sciences/health-sciences-research/ (both from the department's own secondary menu; the research page links to labs, centres and institutes). No link to jobs, careers, employment or positions in the department's secondary menu or body. The only recruiting link on these pages is \"Careers\" to https://bouve.northeastern.edu/about/bouve-human-resources/ in the Bouvé College site-wide footer (footer.site-footer, widget menu ul#menu-footer-widget-4), shared by every page of the college site; the header link \"Career Advice\" (Bouvé primary menu, under News and Events) is a news category. The college's About-section secondary menu also links that page, but that menu appears only on the college's own About pages (read: https://bouve.northeastern.edu/about/), not on this unit's pages. Held: parent footer link only."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "bc-carroll-bls",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/business-law-and-society.html (curl 21:08:42 UTC, HTTP 200, no redirect, sha256 50e21df193acf88d). The department has no navigation or sub-pages of its own: the page's menus are the Carroll School header (header.school-header > nav#mainNav), a department switcher inside the breadcrumb nav (nav#nav, aria-label 'Breadcrumb', listing the six Carroll departments) and the Carroll footer; the body (main#pagecontent) has only contact, concentration, study-abroad, news and 'Why the Carroll School?' links. The only recruiting link is 'Faculty Openings' under 'Faculty' in the Carroll School site-wide main navigation (header.school-header > nav#mainNav) to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html (HTTP 200 at 21:13:38 UTC, title 'Faculty Openings - Carroll School of Management - Boston College', no redirect; already the verified route on bc-carroll; the page names each Carroll department, this one included). 'Jobs at BC' is in the Boston College-wide 'BC.EDU LINKS' panel of the same header. Held under rule 2: only a parent school's site-wide navigation link. Lead: shared_or_parent_route to the Carroll Faculty Openings page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "bc-carroll-mo",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/Management-and-Organization.html (curl 21:08:54 UTC, HTTP 200, no redirect, sha256 47048a727ff5c02b). Same layout as Business Law & Society: no department navigation or sub-pages; menus are the Carroll School header (nav#mainNav), the breadcrumb department switcher (nav#nav) and the Carroll footer; the body (main#pagecontent) has a faculty profile link, the Organization Studies PhD programme page, concentration and minor tabs with declaration forms, study-abroad and news links, nothing about positions. The only recruiting link is 'Faculty Openings' under 'Faculty' in the Carroll School site-wide main navigation (header.school-header > nav#mainNav) to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html (HTTP 200 at 21:13:38 UTC, no redirect; already the verified route on bc-carroll; the page names each Carroll department, this one included). 'Jobs at BC' is in the BC-wide 'BC.EDU LINKS' header panel. Held under rule 2: only a parent school's site-wide navigation link. Lead: shared_or_parent_route to that page if school-wide navigation is accepted."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "bc-computer-science",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: homepage https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science.html (21:08:59 UTC, HTTP 200, sha256 f23363d1dc245ae0, the same bytes batch 97 saw), About https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science/about.html (21:09:07 UTC, HTTP 200), People https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science/people.html (21:09:10 UTC, HTTP 200), and the target https://www.bc.edu/content/bc-web/schools/morrissey/departments/computer-science/about/job-openings.html (21:09:03 UTC, HTTP 200, no redirect, sha256 6825be205094268f, byte-identical to the copy batch 97's reviewer rejected). 'Job Openings' is in the department's own header navigation (header > nav#mainNav, under 'About') and in the About page's body section menu. The target still carries only student employment information for enrolled CS majors and minors and a pointer to the Career Center for student jobs and internships, plus BC's employer boilerplate; no faculty, staff or postdoctoral recruiting content. The About and People pages have no other recruiting link (People has only in-page section anchors). 'Jobs at BC' is in the BC-wide 'BC.EDU LINKS' header panel. Held under rule 2: student-facing page only. Re-propose if the page later carries faculty or staff positions."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-as",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Not fetched: the unit's only site, as.tufts.edu, is on the brief's do-not-fetch list (it answered HTTP 403 'Access Denied' in batch 97), and no other official host of the School of Arts and Sciences appears on any page read in this batch. Batch 97's lead stands: the About page https://as.tufts.edu/about has a body link 'Careers at A&S' to https://as.tufts.edu/about/working-arts-and-sciences (target never fetched). Held: unit host excluded from fetching."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-dental-bcts",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://dental.tufts.edu/academics-admissions/departments/department-basic-clinical-translational-sciences (21:09:18 UTC, HTTP 200 after 1 redirect to https://dental.tufts.edu/academics/departments/basic-clinical-translational-sciences, sha256 bed8ef7c69d0d1c6). The department has no navigation or sub-pages of its own: its sidebar (main > aside.internal--sidebar > nav#block-tufts-school-mainnavigation) is the school's 'Departments' section menu listing the sibling departments, and its body has faculty cards, research-centre and focus-area links and news. The only recruiting link is 'Careers' to https://dental.tufts.edu/about/careers in the Tufts Dental site-wide header main menu (header > nav#block-tufts-school-main-menu, under 'About'), its off-canvas copy, and the school footer (footer > nav#block-tufts-school-footergetintouch). Target HTTP 200 at 21:13:40 UTC, title 'Careers | Tufts University School of Dental Medicine', no redirect: a school-wide page, already the route on tufts-dental. 'Career Services' in the header is for students; 'Staff' under 'Resources For' is the school's staff-resources page. Held under rule 2: only parent school navigation and footer."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-dmcb",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://medicine.tufts.edu/about/departments-offices/academic-departments/developmental-molecular-chemical-biology (21:09:45 UTC, HTTP 200, no redirect, sha256 38d38eb2291ed612). The department has no navigation of its own (only the breadcrumb Home > Academic Departments) and no sub-pages linked; its body (main#main-content) has research stories, lab papers, faculty and lab-member profiles, GSBS degree-programme pages, the NMR Center and an events link, and no jobs, careers, employment or positions link. The School of Medicine's header utility menu (header > nav#block-utility > nav#secondary-menu-utiltiy, under 'Information For') links 'Staff' to https://medicine.tufts.edu/information/staff, a school-wide page whose body links 'Careers at Tufts' to https://jobs.tufts.edu/; that is school chrome, not the department's, and jobs.tufts.edu timed out twice on 2026-12-20 (21:11:02 and 21:11:45 UTC). 'Career Pathways & Outcomes' links in the school's main navigation are programme-outcome pages for students. Held: no recruiting link on the unit's pages."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-immunology",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://medicine.tufts.edu/about/departments-offices/academic-departments/immunology (21:10:15 UTC, HTTP 200, no redirect, sha256 34497683fafde03f). No department navigation (breadcrumb only) and no sub-pages; the body links core facilities and GSBS PhD programmes, and the page sidebar (main > aside.main__sidebar) lists only two core facilities. No jobs, careers, employment or positions link. The School of Medicine's header utility menu (header > nav#block-utility > nav#secondary-menu-utiltiy, under 'Information For') links 'Staff' to https://medicine.tufts.edu/information/staff, a school-wide page whose body links 'Careers at Tufts' to https://jobs.tufts.edu/; that is school chrome, not the department's, and jobs.tufts.edu timed out twice on 2026-12-20 (21:11:02 and 21:11:45 UTC). 'Career Pathways & Outcomes' links in the school's main navigation are programme-outcome pages for students. Held: no recruiting link on the unit's pages."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-mbm",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://medicine.tufts.edu/about/departments-offices/academic-departments/molecular-biology-and-microbiology (21:10:17 UTC, HTTP 200, no redirect, sha256 e38f3ba1641951f8). No department navigation (breadcrumb only) and no sub-pages; the body has research stories, GSBS PhD programme pages, a reagent-ordering site, a newsletter folder, an events link and a giving link. No jobs, careers, employment or positions link. The School of Medicine's header utility menu (header > nav#block-utility > nav#secondary-menu-utiltiy, under 'Information For') links 'Staff' to https://medicine.tufts.edu/information/staff, a school-wide page whose body links 'Careers at Tufts' to https://jobs.tufts.edu/; that is school chrome, not the department's, and jobs.tufts.edu timed out twice on 2026-12-20 (21:11:02 and 21:11:45 UTC). 'Career Pathways & Outcomes' links in the school's main navigation are programme-outcome pages for students. Held: no recruiting link on the unit's pages."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-neuroscience",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://medicine.tufts.edu/about/departments-offices/academic-departments/neuroscience (21:10:19 UTC, HTTP 200, no redirect, sha256 4dc39505b68b690b) and its body-linked sub-page 'Neuroscience Retreat' https://medicine.tufts.edu/about/academic-departments/basic-science-departments/neuroscience/about-our-department/neuroscience-retreat (21:10:31 UTC, HTTP 200). Neither has department navigation (breadcrumb only); the body links research stories, PhD/MS programme pages, the retreat page, events, a research core and giving. No jobs, careers, employment or positions link. The School of Medicine's header utility menu (header > nav#block-utility > nav#secondary-menu-utiltiy, under 'Information For') links 'Staff' to https://medicine.tufts.edu/information/staff, a school-wide page whose body links 'Careers at Tufts' to https://jobs.tufts.edu/; that is school chrome, not the department's, and jobs.tufts.edu timed out twice on 2026-12-20 (21:11:02 and 21:11:45 UTC). 'Career Pathways & Outcomes' links in the school's main navigation are programme-outcome pages for students. Held: no recruiting link on the unit's pages."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-phcm",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://medicine.tufts.edu/about/departments-offices/academic-departments/public-health-community-medicine (21:10:21 UTC, HTTP 200, no redirect, sha256 8cc98825b50b7c97) and one body-linked research-area sub-page https://medicine.tufts.edu/about/departments-offices/academic-departments/public-health-community-medicine/clinical-research-public-health (21:10:40 UTC, HTTP 200). No department navigation (breadcrumb only); the body links research areas, degree programmes, a clinical centre, a faculty directory listing and faculty profiles. No jobs, careers, employment or positions link. The School of Medicine's header utility menu (header > nav#block-utility > nav#secondary-menu-utiltiy, under 'Information For') links 'Staff' to https://medicine.tufts.edu/information/staff, a school-wide page whose body links 'Careers at Tufts' to https://jobs.tufts.edu/; that is school chrome, not the department's, and jobs.tufts.edu timed out twice on 2026-12-20 (21:11:02 and 21:11:45 UTC). 'Career Pathways & Outcomes' links in the school's main navigation are programme-outcome pages for students. Held: no recruiting link on the unit's pages."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-medicine",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: homepage https://medicine.tufts.edu/ (21:10:44 UTC, HTTP 200, sha256 2b70b877a6139d05); Staff page https://medicine.tufts.edu/information/staff (21:10:47 UTC, HTTP 200, no redirect, sha256 6338498b0839c362), linked as 'Staff' under 'Information For' in the school's header utility menu and from body cards on the homepage; Faculty page https://medicine.tufts.edu/information/faculty (21:10:58 UTC, HTTP 200); Office of Faculty Affairs https://medicine.tufts.edu/about/departments-offices/faculty-affairs (21:13:53 UTC, HTTP 200). Candidate found: the Staff page body has a section headed 'Working at Tufts School of Medicine' (main#main-content > div#paragraph-30966 > div.text__body) that points readers to the university jobs site to explore and apply for positions, with the link 'Careers at Tufts' to https://jobs.tufts.edu/. That fits rule 1 (the unit's own body content links the university's positions site), but the target could not be confirmed: jobs.tufts.edu (DNS: CNAME to jobs.tufts.edu.jibeapply.com) timed out on connect after 30 s at 21:11:02 UTC and again at 21:11:45 UTC after a 10 s wait, as in batches 26 and 97. The Faculty and Faculty Affairs pages have no positions link. Held: target unreachable. Lead: shared_or_parent_route https://jobs.tufts.edu/ (link_ownership parent; the Jibe CNAME suggests an ats_provider, not verified), citing the Staff page, once jobs.tufts.edu answers."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-friedman",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: homepage https://nutrition.tufts.edu/ (21:12:21 UTC, HTTP 200, sha256 9d9d5f9067b58299), About https://nutrition.tufts.edu/about (21:12:33 UTC, HTTP 200), Staff and Administration https://nutrition.tufts.edu/about/staff-administration (21:12:30 UTC, HTTP 200) and Postdoctoral Scholars https://nutrition.tufts.edu/research/postdoctoral-scholars (21:12:26 UTC, HTTP 200). Every 'career' link goes to the student career services site careers.nutrition.tufts.edu: 'Careers' in the footer (nav#block-friedman-footergetintouch), 'Block Career Services Center' under 'Student Experience' and 'Explore Careers in Nutrition' under 'Admissions' in the header main menu (nav#block-friedman-main-menu). The Postdoctoral Scholars page (header main menu, under 'Research') is a resource page for current postdocs and for faculty onboarding a hire (offer and onboarding steps, handbook, benefits, funding); it lists no positions and gives no application route. Staff and Administration links internal SharePoint sites and the directory; 'Faculty' under 'Resources For' is a SharePoint site (sign-in, not fetched). Held under rule 2: student-facing career links only; no recruiting page of the unit."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-gsbs",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: homepage https://gsbs.tufts.edu/ (21:12:38 UTC, HTTP 200, sha256 13a68b11d30f00b1), Faculty & Research https://gsbs.tufts.edu/faculty-research (21:12:44 UTC, HTTP 200) and Tufts IRACDA Program https://gsbs.tufts.edu/academics/tufts-iracda-program (21:12:51 UTC, HTTP 200); batch 97 read /about and /about/staff. The primary navigation's 'Career Development' section (Alumni Careers, Career Coaching, Career Fair, Career Events, Applying for Fellowships) is career development for students. 'Tufts IRACDA Program' (primary navigation, under 'Academics'; also the footer and an 'IRACDA Postdoctoral Scholars' body link on Faculty & Research) is a postdoctoral training programme described as preparing postdocs for academic careers, i.e. a fellowship programme, excluded under rule 2. No jobs, employment or open-positions link in the unit's navigation or body. Held: student-facing and programme links only."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-polisci",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Not fetched: the department's site is on as.tufts.edu, which is on the brief's do-not-fetch list (HTTP 403 'Access Denied' in batch 97), and no other official host of the department appears on any page read in this batch. Batch 97 found no recruiting link on the homepage https://as.tufts.edu/politicalscience or the About page; its 'Staff' link to https://as.tufts.edu/resources-staff was the request that got 403. Held: unit host excluded from fetching."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-tisch",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: homepage https://tischcollege.tufts.edu/ (21:12:55 UTC, HTTP 200, sha256 561dbab99c9b5941), Research & Faculty https://tischcollege.tufts.edu/research-faculty (21:12:59 UTC, HTTP 200) and Contact Us https://tischcollege.tufts.edu/about/contact-us (21:13:03 UTC, HTTP 200); batch 97 read /about and /about/staff. None has a jobs, careers, employment, positions or work-with-us link in the primary navigation (nav#primary-menu: About, Programs & Major, Research & Faculty, Community, Take Action, News & Events) or the body; 'Volunteer Opportunities' and 'Funding' under 'Take Action' are for students and the community. A fourth request, for the body-linked page https://tischcollege.tufts.edu/research-faculty/fellows, got HTTP 403 (site-themed 'Access Denied' page) at 21:14:42 UTC, so fetching on tischcollege.tufts.edu stopped. Held: no recruiting link on the unit's pages read; host stopped after a 403."
+  },
+  {
+   "batch": "112-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": null,
+   "field": null,
+   "record_id": "tufts-vet-idgh",
+   "title": null,
+   "code": null,
+   "reason": "Second pass 2026-12-20. Read: the department page (record website_url) https://vet.tufts.edu/infectious-disease-global-health (21:13:07 UTC, HTTP 200, no redirect, sha256 458bd98fe7b58fab) and its body-linked sub-page https://vet.tufts.edu/infectious-disease-global-health/research-department-infectious-disease-and-global-health (21:13:16 UTC, HTTP 200). The department has no navigation of its own (breadcrumb only); the bodies link concentrations, labs on sites.tufts.edu, faculty profiles and research topics. Recruiting links appear only in Cummings School chrome: 'Working at Cummings School' in the school-wide main navigation (nav aria-label 'Main Navigation', under About > Cummings School) to https://vet.tufts.edu/working-cummings-school (HTTP 200 at 21:13:41 UTC, title 'Working at Cummings School | Cummings School of Veterinary Medicine', no redirect; a school-wide page), and 'Careers' in the school footer (footer > nav) to https://jobs.tufts.edu/jobs?tags4=Grafton&page=1 (jobs.tufts.edu timed out twice today). 'Faculty' under 'Information for' in the header utility menu goes to the school's Faculty Resources page, whose 'Open Faculty Positions' link batch 97 traced to the school page already on the tufts-vet record. 'Career Services' is for students. Held under rule 2: only parent school navigation and footer."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "brandeis-biochemistry",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header link. Pages read 2026-12-20: https://www.brandeis.edu/biochemistry/prospective-majors/bs-biochem.html (record website_url), https://www.brandeis.edu/biochemistry/index.html (department home), https://www.brandeis.edu/biochemistry/faculty/index.html, https://www.brandeis.edu/biochemistry/contact.html. The department's own navigation (Faculty, Prospective Majors, Current Majors, Graduate Program in Biochemistry & Biophysics, Diversity Inclusion and Equity, Events, Contact Us, Department News) has no positions item, and no body or sidebar link leads to faculty, staff or postdoctoral positions. The only recruiting link on every page read is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (div#header-trap.header-container > div.menu.menu--large, \"Popular Resources\" submenu), which is shared by every brandeis.edu page (the parent's own route, already on the brandeis-university record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "brandeis-biology",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header link. Pages read 2026-12-20: https://www.brandeis.edu/biology/index.html, https://www.brandeis.edu/biology/department-values/index.html, https://www.brandeis.edu/biology/graduate-programs/index.html (batch 97 also read the Faculty and Contact pages). The department's own navigation and sidebar (Faculty, Undergraduate Program, Graduate Programs, Department Values, Contact Us) have no positions item; \"Finding Research Opportunities\" sits under Undergraduate Program and is student-facing. The only recruiting link on every page read is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (div#header-trap.header-container > div.menu.menu--large, \"Popular Resources\" submenu), which is shared by every brandeis.edu page (the parent's own route, already on the brandeis-university record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "brandeis-chemistry",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header link. Pages read 2026-12-20: https://www.brandeis.edu/chemistry/index.html, https://www.brandeis.edu/chemistry/faculty/grad-students/index.html, https://www.brandeis.edu/chemistry/faculty/research.html, https://www.brandeis.edu/chemistry/contact-us.html, https://www.brandeis.edu/chemistry/research/index.html (batch 97 also read Resources and People). The department's own navigation (Graduate Programs, Undergraduate Programs, Faculty Research Areas & Facilities, Resources, People, Events, Chemistry News, Contact Us) has no positions item. The Contact Us page has a \"Postdoctoral Contact Information\" accordion section in the body that tells postdoctoral enquirers to contact research faculty directly; it gives no positions page or link. \"Research Opportunities for Undergraduates\" is student-facing. The only recruiting link on every page read is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (div#header-trap.header-container > div.menu.menu--large, \"Popular Resources\" submenu), which is shared by every brandeis.edu page (the parent's own route, already on the brandeis-university record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "brandeis-computer-science",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header link. Pages read 2026-12-20: https://www.brandeis.edu/computer-science/index.html, https://www.brandeis.edu/computer-science/research/index.html, https://www.brandeis.edu/computer-science/career-guide/index.html (batch 97 also read People and Contact). The department's own navigation has no positions item; its top-level \"Career Guide\" page is a career checklist for students (student-facing, not a recruiting page). The only recruiting link on every page read is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (div#header-trap.header-container > div.menu.menu--large, \"Popular Resources\" submenu), which is shared by every brandeis.edu page (the parent's own route, already on the brandeis-university record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "brandeis-physics",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header link. Pages read 2026-12-20: https://www.brandeis.edu/physics/index.html, https://www.brandeis.edu/physics/people/research-scientists.html, https://www.brandeis.edu/physics/research/index.html, https://www.brandeis.edu/physics/contact.html, https://www.brandeis.edu/physics/undergraduate/research-jobs.html (batch 97 also read People and Staff). The department's own navigation has no positions item. \"Undergraduate Research\" (research-jobs.html, under Undergraduate Program) is an undergraduate research page and \"Careers in Physics and Beyond\" sits under Undergraduate Program; both are student-facing. The only recruiting link on every page read is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (div#header-trap.header-container > div.menu.menu--large, \"Popular Resources\" submenu), which is shared by every brandeis.edu page (the parent's own route, already on the brandeis-university record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "brandeis-psychology",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header link. Pages read 2026-12-20: https://www.brandeis.edu/psychology/index.html, https://www.brandeis.edu/psychology/people/staff.html, https://www.brandeis.edu/psychology/people/postdocs-researchscientists.html (a people directory), https://www.brandeis.edu/psychology/research.html, https://www.brandeis.edu/psychology/contact.html, https://www.brandeis.edu/psychology/undergraduate/resources/careers.html (batch 97 also read People and the master's Resources page). The department's own navigation has no positions item. \"Career and Education Opportunities\" (under Undergraduate Program > Resources and Forms) is a career page for students, and \"Dissertations and Job Placements\" (under Doctoral Program) is about graduate outcomes; both are student-facing. The only recruiting link on every page read is \"Employment\" to https://www.brandeis.edu/human-resources/careers/index.html in the Brandeis-wide header menu (div#header-trap.header-container > div.menu.menu--large, \"Popular Resources\" submenu), which is shared by every brandeis.edu page (the parent's own route, already on the brandeis-university record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "dana-farber-cancer-biology",
+   "title": null,
+   "code": null,
+   "reason": "Only a parent-wide header (and footer) link. Pages read 2026-12-20: https://www.dana-farber.org/research/departments-centers/cancer-biology (record website_url) and https://www.dana-farber.org/research/departments-centers/cancer-biology/faculty (linked from the body as \"Meet Our Faculty\"). Unlike Cancer Immunology and Virology, this department's page has no department navigation menu and no link to a department careers page or a department website; its body links only research-area anchors, the faculty page, faculty profiles, a PubMed search, news items and contact email addresses. The only recruiting link is \"Careers\" to https://careers.dana-farber.org/ in the Dana-Farber site-wide header (eyebrow navigation, header > nav[aria-label=eyebrow]) and the site-wide footer, shared by every www.dana-farber.org page (the parent's own route, already on the dana-farber-cancer-institute record)."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-biochemistry",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/biochemistry/ (record website_url) and https://www.umb.edu/science-mathematics/academic-departments/biochemistry/research-impact/ (batch 97 also read https://www.umb.edu/science-mathematics/academic-departments/biochemistry/faculty-staff/). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu in the college sidebar (Faculty & Staff, Research & Impact, Student Resources) has no positions item, and no body link leads to faculty, staff or postdoctoral positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-biology",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/biology/ (record website_url) and https://www.umb.edu/science-mathematics/academic-departments/biology/research-impact/ (batch 97 also read https://www.umb.edu/science-mathematics/academic-departments/biology/faculty-staff/). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu in the college sidebar (Faculty & Staff, Research & Impact, Student Resources) has no positions item, and no body link leads to faculty, staff or postdoctoral positions. The body link \"Initiative For Maximizing Student Development\" (student-resources/undergraduate-research-opportunities) is student-facing. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-chemistry",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/chemistry/ (record website_url) and https://www.umb.edu/science-mathematics/academic-departments/chemistry/research-impact/ (batch 97 also read https://www.umb.edu/science-mathematics/academic-departments/chemistry/faculty-staff/). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu in the college sidebar (Faculty & Staff, Research & Impact, Student Resources) has no positions item, and no body link leads to faculty, staff or postdoctoral positions. The homepage body card \"Research Opportunities\" links to the research-areas section of the Research & Impact page, not to positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-computer-science",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/computer-science/ (record website_url) and https://www.umb.edu/science-mathematics/academic-departments/computer-science/research-impact/ (batch 97 also read https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu in the college sidebar (Faculty & Staff, Research & Impact, Student Resources) has no positions item, and no body link leads to faculty, staff or postdoctoral positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-engineering",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/engineering/ (record website_url) and https://www.umb.edu/science-mathematics/academic-departments/engineering/research-impact/ (batch 97 also read https://www.umb.edu/science-mathematics/academic-departments/engineering/faculty-staff/). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu in the college sidebar (ABET Accreditation, Faculty & Staff, Research & Impact, Resources for Students) has no positions item, and no body link leads to faculty, staff or postdoctoral positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-mathematics",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/mathematics/ (record website_url) and https://www.umb.edu/science-mathematics/academic-departments/mathematics/research-impact/ (batch 97 also read https://www.umb.edu/science-mathematics/academic-departments/mathematics/faculty-staff/). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu in the college sidebar (Faculty & Staff, Research & Impact, Student Resources, Math Tutoring & Advising) has no positions item, and no body link leads to faculty, staff or postdoctoral positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-physics",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/science-mathematics/academic-departments/physics/ (record website_url), https://www.umb.edu/science-mathematics/academic-departments/physics/faculty-staff/, https://www.umb.edu/science-mathematics/academic-departments/physics/research-publications/ (batch 97 also read About, Contact and Career Opportunities). Also read the College of Science and Mathematics pages linked from the college-wide sidebar: https://www.umb.edu/science-mathematics/faculty--staff/ and https://www.umb.edu/science-mathematics/deans-office/ (no recruiting link in either body). The department's own submenu (About, Career Opportunities, Contact, Faculty Staff, Quantum Information Certificate, Research Publications, Supercomputing Facilities) has no positions item; \"Career Opportunities\" is the student career-advising page batch 97 read. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-mccormack",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/mccormack/ (record website_url), https://www.umb.edu/mccormack/research/, https://www.umb.edu/mccormack/academics/. The school's own sidebar (Academics, Research, Conflict Resolution Human Security & Governance, Public Policy & Public Affairs, and their submenus such as McCormack Institutes, Special Projects, Take a Class, Student Success, McCormack Scholars) has no positions, employment or faculty/staff item, and no body link leads to positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
+   "batch": "113-academic-unit-recruiting-routes-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "recruiting_routes",
+   "record_id": "umass-boston-school-for-environment",
+   "title": null,
+   "code": null,
+   "reason": "Only parent-wide header and footer links. Pages read 2026-12-20: https://www.umb.edu/environment/ (record website_url), https://www.umb.edu/environment/faculty-staff/, https://www.umb.edu/environment/research/. The school's own sidebar (Academics, Research, Institutes Centers & Facilities, Urban Planning & Community Development, Our Faculty & Staff, Beacon Lab, Student Success & Advising Resources, Nantucket) has no positions item, and no body link leads to positions. The only recruiting links on every page read are UMass Boston site-wide chrome to https://hr.umb.edu/: \"Human Resources\" in the site-wide header (\"About\" submenu) and \"Employment\" in the site-wide footer (div#nav-footer, footer menu). Batch 97 recorded only the footer link; the header link is also parent chrome."
+  },
+  {
    "batch": "12-knowledge-evidence-examples",
    "kind": "held_before_review",
    "family": "knowledge",

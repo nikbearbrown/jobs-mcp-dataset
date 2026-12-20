@@ -198,6 +198,28 @@
   "held_before_review": 13
  },
  {
+  "batch": "108-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 25
+ },
+ {
+  "batch": "109-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "proposed": 1,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 21
+ },
+ {
   "batch": "11-ability-evidence-examples",
   "family": "ability",
   "field": "facts.evidence_examples",
@@ -207,6 +229,50 @@
   "not_accepted_by_reviewer": 0,
   "held_by_applier": 0,
   "held_before_review": 0
+ },
+ {
+  "batch": "110-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 16
+ },
+ {
+  "batch": "111-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 1,
+  "held_by_applier": 0,
+  "held_before_review": 13
+ },
+ {
+  "batch": "112-academic-unit-recruiting-routes-second-pass",
+  "family": null,
+  "field": null,
+  "proposed": 0,
+  "reviewed": false,
+  "applied": false,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 16
+ },
+ {
+  "batch": "113-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "proposed": 1,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 16
  },
  {
   "batch": "12-knowledge-evidence-examples",
