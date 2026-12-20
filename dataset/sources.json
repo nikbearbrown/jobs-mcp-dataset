@@ -11919,5 +11919,12 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-20",
     "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+  },
+  "unit-page-northeastern-cos-home": {
+    "title": "College of Science (Northeastern University): homepage",
+    "url": "https://cos.northeastern.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-20",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
   }
 }

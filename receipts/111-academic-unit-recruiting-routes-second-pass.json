@@ -1,0 +1,47 @@
+{
+  "receipt": "111-academic-unit-recruiting-routes-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "68d6de5b1c009d6dc1873dd16f93249957bdc006",
+  "batch": "review/batches/2026-12-18/111-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "unit-page-northeastern-cos-home": {
+      "url": "https://cos.northeastern.edu/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-20 21:08:48 UTC (HTTP 200; html sha256 9d64d9811da8bb79…)",
+    "Live page fetched with curl 2026-12-20 21:10:51 UTC (HTTP 200; html sha256 a565dc97bf8063b1…)"
+  ],
+  "review": "Batch 111 (academic-unit recruiting_routes, second pass: Northeastern). Proposed by one agent and reviewed by a separate agent that refetched the cited pages and route targets on 2026-12-20: 1 accepted (northeastern-cos), 1 rejected (northeastern-bouve: the target is the college HR office page, not a positions page); 13 held by the proposer.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "northeastern-cos",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-cos/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Homepage, site header primary navigation (header.site-header > nav.site-header__navigation > ul#primary-nav), under the \"Research\" menu: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-20, title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "northeastern-bouve",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-bouve/record.json",
+      "verdict": "rejected",
+      "reason": "The link exists as described, but the target is not a standing positions page of the unit. Linking page https://bouve.northeastern.edu/about/ (HTTP 200, 0 redirects, 2026-12-20T21:18:52Z, sha256 ddd0042203f15233; differs from the proposer's 9d64d9811da8bb79 because the page carries per-request markup, same menu content): anchor 'Bouvé Human Resources' sits in the college's own About-section secondary menu in the page body (main#main > nav.wp-block-bouve-navigation[aria-label='Secondary menu'], submenu toggle 'Bouvé Human Resources'). That is the unit's own navigation, not Northeastern-wide chrome; the Bouvé site footer also links the page as 'Careers'. Target https://bouve.northeastern.edu/about/bouve-human-resources/ (HTTP 200, 0 redirects, 2026-12-20T21:19:13Z, sha256 4a2d7374d38f3d5e): title 'Bouvé Human Resources - Bouvé College of Health Sciences', H1 'Bouvé Human Resources'. It is the college HR office page: mission, hiring philosophy, guidance for hiring managers (search training, candidate care, onboarding), the HR team, and resources for current employees (benefits, intranet, councils). Its only applicant-facing element is a sidebar heading 'Work at Bouvé' with one button, 'See all job openings', to the university-wide Workday board https://northeastern.wd1.myworkdayjobs.com/careers (excluded host, not contacted; already a verified_board route on the northeastern-university record). Neither the title nor the H1 says positions, employment or careers, and the page has no faculty or staff positions content or applicant instructions of its own, so under the brief (and batch 97's standard: accepted targets were pages titled Open Positions, Work with Us, Careers or Employment Opportunities) it is an HR office page, not an official_careers_page. Lead for a later pass: a shared_or_parent_route / parent, ats_provider 'Workday', route_url https://northeastern.wd1.myworkdayjobs.com/careers, cited from this HR page's body button 'See all job openings', once that host can be checked. Record at base 68d6de5b: recruiting_routes [] and value_status not_researched, organization_id matches, no diff. Do not add unit-page-northeastern-bouve-about (no accepted line uses it)."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/111-academic-unit-recruiting-routes-second-pass/held.json"
+}
