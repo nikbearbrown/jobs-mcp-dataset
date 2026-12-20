@@ -7809,7 +7809,7 @@
     "url": "https://dataplusfeminism.mit.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and the lab's city and state from the footer address block named in the locator (street address kept only as location evidence); no other page text."
   },
   "org-home-mit-media-lab": {
     "title": "MIT Media Lab: lab website homepage",
@@ -11646,5 +11646,12 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
     "reuse": "Name, link and a short paraphrased self-description (Welcome page, paragraph beginning \"Cummings School of\") only; no other page text."
+  },
+  "lab-page-mit-dusp-civic-data-design-contact": {
+    "title": "Civic Data Design Lab: Contact page",
+    "url": "https://civicdatadesignlab.mit.edu/contact",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
   }
 }

@@ -1,0 +1,52 @@
+{
+  "receipt": "102-lab-headquarters-browser-rendered",
+  "checked_on": "2026-12-19",
+  "input_dataset_commit": "8b9b1aba3ef9ed963147ef97769ce37dddd2df6c",
+  "batch": "review/batches/2026-12-18/102-lab-headquarters-browser-rendered",
+  "family": "lab",
+  "field": "headquarters_area",
+  "sources": {
+    "lab-page-mit-dusp-civic-data-design-contact": {
+      "url": "https://civicdatadesignlab.mit.edu/contact",
+      "reuse": "Name, link, and the lab's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-home-mit-dusp-data-feminism": {
+      "url": "https://dataplusfeminism.mit.edu/",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and the lab's city and state from the footer address block named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Page rendered in a browser 2026-12-20T03:22:36Z; the reviewer found the same block in the served HTML (curl 2026-12-20T03:25:34Z, HTTP 200, html sha256 prefix 39b33aa3d544). Only the home and Menu pages need scripts.",
+    "Page rendered in a browser 2026-12-20T03:22:40Z (the site is a script-built single page; the home page served to curl has no readable text); read from the rendered page text, no hash of the rendered page kept"
+  ],
+  "review": "Lab headquarters_area from pages read in a browser, under the 2026-12-18 owner decision that official public pages needing scripts may be read in a normal browser with the URL, date and page section recorded. A separate reviewer reopened each page in a browser: 2 accepted (Cambridge, from the lab's own Contact block and from a footer block carrying the lab's name and email), 1 hold confirmed (no location on the group's own site).",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-dusp-civic-data-design",
+      "record_path": "dataset/records/organizations/labs/mit-dusp-civic-data-design/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page (linked as \"Contact\" from the site's Menu page), the block under the heading \"Contact\" that begins \"Civic Data Design Lab\": lines \"MIT Department of Urban Studies and Planning\", \"77 Massachusetts Avenue\", \"Cambridge, MA 02142 USA\" (room line omitted)"
+    },
+    {
+      "record_id": "mit-dusp-data-feminism",
+      "record_path": "dataset/records/organizations/labs/mit-dusp-data-feminism/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Home page, site footer block at the end of the page that begins \"Data + Feminism Lab\" and ends with the lab's own contact email: lines \"Department of Urban Studies and Planning\", \"Massachusetts Institute of Technology\", \"77 Massachusetts Avenue\", \"Cambridge, MA 02139 USA\" (room line and email omitted)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/102-lab-headquarters-browser-rendered/held.json"
+}
