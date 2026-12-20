@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-mass-general-brigham-ruvkun-lab-home",
+        "locator": "home page of the lab's own website (site header \"RUVKUN LAB\"): site footer address block, street line \"185 Cambridge Street\" and city line \"Boston, MA 02114\" (building name omitted); the page-top contact block under the lab head's name (name, title and email omitted) gives \"Department of Molecular Biology, Massachusetts General Hospital\" and \"185 Cambridge Street, Boston, MA 02114\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -189,7 +194,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-mass-general-brigham-orefice-lab-contact",
+        "locator": "\"Contact Us\" page of the lab's own website, block headed \"Orefice Lab\" and \"DEPARTMENT OF MOLECULAR BIOLOGY, MGH\": street line \"185 Cambridge Street\" (building name omitted) and city line \"Boston, Ma 02114\" (email omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -189,7 +194,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

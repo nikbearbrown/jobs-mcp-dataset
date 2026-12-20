@@ -1,0 +1,210 @@
+[
+ {
+  "record_id": "mass-general-brigham-cuenca-lab",
+  "reason": "Read the lab's overview, 'Meet Our Team' and 'Educational Opportunities' pages on the Boston Children's research site: no lab address or location sentence; the only city line is the hospital-wide footer (with switchboard numbers), which does not name the lab. Held."
+ },
+ {
+  "record_id": "mass-general-brigham-kim-lab",
+  "reason": "Read https://kimlab.mit.edu/ and its People page: the home page's text, including its contact details, is images (an image with alt text 'contact'), and the People page gives no location. The site is titled 'The Kim Lab @ MIT' and links MIT Biology, while the record id names Mass General Brigham; reviewer may want to check the host link. Held: no readable location."
+ },
+ {
+  "record_id": "mass-general-brigham-lee-lab",
+  "reason": "Read the mol.bio profile (department's standard contact block only) and the lab's own site it links as 'Website' (http://www.x-inactivation-lee-lab.org/, HTTP 200 at 03:10:09Z): its home page has a block labelled 'Laboratory of' the lab head with the city line 'Boston, MA 02114 USA' and 'Copyright 2018 | Lee Lab', which would qualify. But the site answers only over http: two https requests (03:16:44Z and 03:16:59Z, 10 s apart) failed with a TLS handshake error, and the proposal schema requires an https source URL. Held: needs an https-reachable copy of that block or an owner decision on http sources."
+ },
+ {
+  "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+  "reason": "Read the home page (titled 'Welcome to NSRL @ MIT' in its menu) and the Lab Members page: no lab address or location sentence; only people's MIT titles. Held."
+ },
+ {
+  "record_id": "mass-general-brigham-sadreyev-lab",
+  "reason": "Read the mol.bio profile (first request HTTP 521, retried after 10 s: HTTP 200): it shows only the department's standard contact block, identical on every faculty profile. Its 'Website' link (https://molbio.mgh.harvard.edu/sadreyevweb/) returned HTTP 404. Held."
+ },
+ {
+  "record_id": "mass-general-brigham-stott-lab",
+  "reason": "Read the home page and the Lab Members page: no address or location sentence (people's MGH titles only). Held."
+ },
+ {
+  "record_id": "mass-general-brigham-xavier-lab",
+  "reason": "Read the mol.bio profile (department's standard contact block only) and the lab page it links as 'Website' (https://ccib.mgh.harvard.edu/xavier): it describes 'The Xavier Laboratory at the Massachusetts General Hospital and Broad Institute' (two institutions, no city, neither marked main); the only city line is the CCIB/MGH site footer, which does not name the lab. Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-anderson-lab",
+  "reason": "Read the lab's page on the Wellman Center site, its People page, and the center Contact pages (/contact-us and /about_us/contact, same content): the lab pages give no address, location sentence or lab website link; the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown (host page not naming the lab; two municipalities). Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-bouma-lab",
+  "reason": "Read the lab's page on the Wellman Center site: no address or location sentence. Its 'Group Website' link (https://octresearch.org/) did not resolve (DNS failure, 2026-12-20T03:08:48Z); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-redmond-lab",
+  "reason": "Read the lab's page on the Wellman Center site: no address, location sentence or link to a separate lab website (its menu has only About, People, Publications and News); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-tsao-lab",
+  "reason": "Read the lab's page on the Wellman Center site: it says the lab's research platform is anchored in the Wellman Center and two MGH programs (no city), with no address or lab website link; the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-vakoc-lab",
+  "reason": "Read the lab's page on the Wellman Center site: no address, location sentence or link to a separate lab website (its menu has only About, People, Publications and News); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-wu-lab",
+  "reason": "Read the lab's page on the Wellman Center site: no address, location sentence or link to a separate lab website (its menu has only About, People, Publications and News); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-yun-lab",
+  "reason": "Read the lab's Wellman page and the lab website it links (http://www.intelon.org/, then its Location page): the Bio-Optics Lab states it has two locations, the MGH main campus in Boston and a site in Cambridge, with neither marked as the main location (the head's office is said to be at the Cambridge site). Owner rule 7: two cities, held."
+ },
+ {
+  "record_id": "mit-arch-design-intelligence",
+  "reason": "Read the home and About pages: no address or location sentence; the footer shows an MIT logo only. Held."
+ },
+ {
+  "record_id": "mit-arch-self-assembly-lab",
+  "reason": "Read the home, Contact (a form only) and 'Lab & Team' (/about) pages: the About page says the lab is located in MIT's Morningside Academy for Design, an institution with no city (owner rule 4). Held."
+ },
+ {
+  "record_id": "mit-dusp-civic-data-design",
+  "reason": "needs browser rendering: https://civicdatadesignlab.mit.edu/ (served HTML has only a menu link and the MIT accessibility link; no readable text)."
+ },
+ {
+  "record_id": "mit-dusp-data-feminism",
+  "reason": "needs browser rendering: https://dataplusfeminism.mit.edu/ (2.8 KB JavaScript shell; only the page title is readable)."
+ },
+ {
+  "record_id": "mit-dusp-political-economy-lab",
+  "reason": "Read the home and People pages: the only address is the generic MIT identity footer (the institute's name with its main street address in Cambridge, MA), which names MIT, not the lab (host boilerplate, owner rule 2); the home page's 'CONTACT US' is a heading with no address. Held."
+ },
+ {
+  "record_id": "mit-lmp",
+  "reason": "Read the home page (it has no Contact or About link): the only address is the generic MIT identity footer (the institute's name with its main street address in Cambridge, MA, USA), which does not name the lab; the page lists member groups and contact emails only. Held."
+ },
+ {
+  "record_id": "mit-media-lab-affective-computing",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-biomechatronics",
+  "reason": "Read the group's Media Lab overview page; its 'Group Website' link (http://biomech.media.mit.edu/) redirects back to the same Media Lab overview page, which gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-camera-culture",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-city-science",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-critical-matter",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-cyborg-psychology",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-fluid-interfaces",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-future-sketches",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-lifelong-kindergarten",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-molecular-machines",
+  "reason": "Read the group's Media Lab overview page; its 'Group Website' link (http://www.media.mit.edu/molecular/) redirects back to the same Media Lab overview page, which gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-multisensory-intelligence",
+  "reason": "Read the group's Media Lab overview page: no group website link and no location; its only off-site link is the group head's personal publications page, cited for publications (a person's page, not the group's site; not read). Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-nano-cybernetic-biotrek",
+  "reason": "Read the Media Lab overview page and the group website it links ('Group Website', https://web.mit.edu/deblina-sarkar/) home and Contact pages: the Contact page gives only the lab head's titles and emails (and an assistant's email), no address or city. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-opera-of-the-future",
+  "reason": "Read the Media Lab overview page (no location). Its 'Group Website' link (https://opera-beta.media.mit.edu/) did not resolve (DNS failure, 2026-12-20T03:07:05Z); not retried (not a 5xx or TLS error). Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-personal-robots",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-responsive-environments",
+  "reason": "needs browser rendering: http://resenv.media.mit.edu/ (the 'Group Website' linked from the Media Lab overview page; it redirects to https://resenv.media.mit.edu/ and its served HTML has only the menu, one tagline and 'MIT Media Lab © 2020', with Projects/People sections filled in by JavaScript and no contact link). The overview page itself gives no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-sculpting-evolution",
+  "reason": "Read the Media Lab overview page (no location) and the group's own site it links (https://www.sculptingevolution.org/research/publications, then the site home /esvelt-lab from its menu): the site menu has no contact page and neither page gives an address or city. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-signal-kinetics",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-social-algorithms",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-space-enabled",
+  "reason": "Read the group's Media Lab overview page: no group website link; the only place names are event locations in the events and news listings ('Cambridge, MA' under events), not a statement of where the group sits. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-tangible-media",
+  "reason": "Read the Media Lab overview page (no location) and the group website it links ('Group Website', https://tangible.media.mit.edu/) home and 'about & contact' pages: contacts are email addresses only; the footer names MIT and its School of Architecture and Planning with no address. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-media-lab-viral-communications",
+  "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+ },
+ {
+  "record_id": "mit-sloan-cryptoeconomics",
+  "reason": "Read the lab's About page and People page on the MIT Sloan site: no lab address or location sentence; the only city line is the school-wide 'Find Us' footer, which does not name the lab. Held."
+ },
+ {
+  "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+  "reason": "Read the home, Join Us and Team pages: the only place statement is the footer '© 2025 Autonomy & Intelligence Laboratory at Northeastern University' (institution without a city, owner rule 4). Held."
+ },
+ {
+  "record_id": "northeastern-university-climate-dynamics-lab",
+  "reason": "Read the home, Join and People pages: the only city is in the lab head's own biography on the People page (assistant professor at Northeastern University in Boston), which owner rule 3 excludes. Held."
+ },
+ {
+  "record_id": "umass-boston-ssl",
+  "reason": "Read the lab's home and People pages on the UMass Boston site: the lab's 'Contact Us' block names the lab, a library building, floor and room, and 'UMass Boston' but has no city line; the only city line is the university-wide footer. Institution without a city (owner rule 4). Held."
+ },
+ {
+  "record_id": "whitehead-institute-for-biomedical-research-page-lab",
+  "reason": "Read the home, Contact and About pages: contacts are emails and phone numbers only; no address or location sentence. Held."
+ },
+ {
+  "record_id": "mass-general-brigham-elia-lab",
+  "reason": "Read the home, Join Us and Team pages: they say the lab is part of the Center for Cancer Research and Department of Radiation Oncology at Massachusetts General Hospital (no city) and end with 'Copyright © 2021 Elia Lab, MGH'; no address. Institution without a city (owner rule 4). Held."
+ },
+ {
+  "record_id": "mass-general-brigham-riella-lab",
+  "reason": "Read the home page and the Lab page: no lab address or location sentence (a contact form only); place names appear in news and in former members' current positions. Held."
+ },
+ {
+  "record_id": "mit-jones-lab-at-mit",
+  "reason": "Read the home, Contact and Team pages: the Contact page says 'We are located in the Koch Institute for Integrative Cancer Research at MIT' (institution without a city, owner rule 4); no address. Held."
+ },
+ {
+  "record_id": "northeastern-university-interact-animal-lab",
+  "reason": "Read the home and Team pages: the Team page says the lab is led at Northeastern University (no city); other place names are in press, talk and members' listings. Held."
+ },
+ {
+  "record_id": "northeastern-university-slavov-laboratory",
+  "reason": "Read the home and People pages: no lab address or location sentence (degrees and fellowships only). Held."
+ },
+ {
+  "record_id": "northeastern-university-water-resources-ecohydrology-lab",
+  "reason": "Read the home, Team and Open Positions pages: the home page says the lab is located at Northeastern University (no city); Open Positions says students may be housed in either of two departments and that a postdoc would be based at Northeastern's Nahant campus. No single city stated for the lab. Held."
+ }
+]
