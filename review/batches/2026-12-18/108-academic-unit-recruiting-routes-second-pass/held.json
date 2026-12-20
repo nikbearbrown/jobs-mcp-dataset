@@ -1,0 +1,102 @@
+[
+ {
+  "record_id": "harvard-eps",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://eps.harvard.edu/ (21:11:35 UTC, sha256 8e5bbac1656ce6ad, the same bytes as batch 97), https://eps.harvard.edu/about/employment-opportunities/ (21:11:40 UTC, sha256 c7c053b055077382, also unchanged), https://eps.harvard.edu/about/, https://eps.harvard.edu/people/ and https://eps.harvard.edu/about/resources/. The only recruiting link is \"Employment Opportunities\" to https://eps.harvard.edu/about/employment-opportunities/. It sits in the site header main navigation under \"About\" and in the body of the About, People and Community Resources pages. That page still has only two postdoctoral fellowship programmes and an undergraduate student employment section, which batch 97's reviewer rejected. No faculty or staff positions page was found. Re-propose only if that page later carries faculty or staff positions."
+ },
+ {
+  "record_id": "harvard-government",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://www.gov.harvard.edu/, https://www.gov.harvard.edu/about/administrative-offices/, https://www.gov.harvard.edu/about/contact/ and https://www.gov.harvard.edu/about/department-life/. Batch 97 also read /people/ and /undergraduate/. None of these places has a jobs, careers, employment or positions link: the department's main navigation (nav#navbar-main), the mobile slide-in menu, the sidebars, the body or the footer. \"Job Market Candidates\" (main navigation under Graduate, plus a homepage body button) is a PhD placement page. \"Research Opportunities\" in the Department Life sidebar is for undergraduates."
+ },
+ {
+  "record_id": "harvard-hms-bcmp",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://bcmp.hms.harvard.edu/, https://bcmp.hms.harvard.edu/resources/administrative-support and https://bcmp.hms.harvard.edu/resources/resources-post-docs-and-grad-students. Batch 97 also read /about-us and /people. The department's main navigation, body and footer have no jobs, careers or positions link. \"Resources for Trainees\" (main navigation under Resources) gives career-development links for current postdocs and graduate students; it is not a recruiting page. \"New Employee Information\" on the Administrative Support page is onboarding material."
+ },
+ {
+  "record_id": "harvard-hms-genetics",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://genetics.hms.harvard.edu/, https://genetics.hms.harvard.edu/resources, https://genetics.hms.harvard.edu/resources/business-office and https://genetics.hms.harvard.edu/resources/links. The only recruiting link is \"Postdoctoral Positions at HMS\" to https://postdoc.hms.harvard.edu/postdocopps. It is in the department's own main navigation (under Resources) and in the Resources section sidebar menu. The target is on postdoc.hms.harvard.edu, a host excluded from this run after an earlier HTTP 403, so it was not fetched. It looks like a school-wide postdoc listing, so it would be a shared_or_parent_route, not the unit's own page. Lead for a pass that can reach that host."
+ },
+ {
+  "record_id": "harvard-hms-ghsm",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://ghsm.hms.harvard.edu/ and https://ghsm.hms.harvard.edu/people. Batch 97 also read /about and /about/contact-us. The department's main navigation, body and footer have no jobs, careers or positions link. The Education menu's Fellowships items are fellowship programmes. \"Postdoctoral Fellows Office\" goes to the HMS postdoc office home (postdoc.hms.harvard.edu, an excluded host), not to a positions page."
+ },
+ {
+  "record_id": "harvard-hms-immunology",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://immunology.hms.harvard.edu/, https://immunology.hms.harvard.edu/postdoctoral-fellows and https://immunology.hms.harvard.edu/people/staff. Batch 97 also read /welcome and /people/faculty. The department's main navigation, body and footer have no jobs, careers or positions link. The \"Postdoctoral Fellows\" page (main navigation under Training) only points to the HMS Office for Postdoctoral Fellows (postdoc.hms.harvard.edu, an excluded host). It lists no positions and gives no application instructions."
+ },
+ {
+  "record_id": "harvard-hms-microbiology",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://micro.hms.harvard.edu/, https://micro.hms.harvard.edu/academics/research-positions, https://micro.hms.harvard.edu/resources/administrative-support and https://micro.hms.harvard.edu/bulletin-board/resources (1 redirect to /resources-0). The main navigation link \"Research Positions\" (under Academics) goes to https://micro.hms.harvard.edu/academics/research-positions. That page's only content points life-sciences graduate students to the HMS Program in Graduate Education career navigator (careernavigator.gradeducation.hms.harvard.edu). It is a student-facing resource, as batch 97's reviewer also found. No faculty, staff or postdoc positions page was found."
+ },
+ {
+  "record_id": "harvard-hms-neurobiology",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://neuro.hms.harvard.edu/ and https://neuro.hms.harvard.edu/life-department. Batch 97 also read /people and /life-department/about-us. The homepage body link \"Prospective Department Members\" goes to the Life in the Department page. Neither that page's navigation, sidebar or body nor the homepage has a jobs, careers or positions link. \"Fellowship Opportunities\" (navigation under Centers and Initiatives, Harvard Mahoney Neuroscience Institute) is a fellowship programme."
+ },
+ {
+  "record_id": "harvard-hms-sysbio",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://sysbio.med.harvard.edu/, https://sysbio.med.harvard.edu/staff-overview, https://sysbio.med.harvard.edu/postdocoverview and https://sysbio.med.harvard.edu/about-our-faculty. Batch 97 also read /community and /contact-us. The department's header menus (Department, Faculty, Postdocs, Graduate Students, Initiatives, Facilities, Internal), body and footer have no jobs, careers or positions link. The Staff, Postdoc and Faculty overview pages describe those groups but link to no recruiting page. The pages' JSON includes reCAPTCHA settings, but every page answered HTTP 200 with full content and no challenge."
+ },
+ {
+  "record_id": "harvard-hsph-environmental-health",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/environmental-health/, .../about/, .../about/staff/ and .../faculty-researchers/ (all under https://hsph.harvard.edu/department/environmental-health). The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page."
+ },
+ {
+  "record_id": "harvard-hsph-epidemiology",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/epidemiology/, .../faculty/ and .../t32-funding-opportunities/ (all under https://hsph.harvard.edu/department/epidemiology). Batch 97 also read .../staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"T32 Funding Opportunities\" (subpages menu under Research) is a postdoctoral training-grant fellowship programme with third-party application forms, so it is excluded as a fellowship programme."
+ },
+ {
+  "record_id": "harvard-hsph-hpm",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/health-policy-management/ and https://hsph.harvard.edu/department/health-policy-management/staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page."
+ },
+ {
+  "record_id": "harvard-hsph-iid",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/immunology-infectious-diseases/, .../postdoctoral-training/ and .../short-term-research-opportunities/ (all under https://hsph.harvard.edu/department/immunology-infectious-diseases). Batch 97 also read .../staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"Postdoctoral Training\" (subpages menu under Training) is a page headed \"Postdoctoral Training\". It tells prospective postdocs to contact lab heads directly and lists postdoc resources. Its title does not say positions or employment, so it is held as a lead rather than proposed. \"Short-Term Research Opportunities\" lists undergraduate and post-baccalaureate programmes."
+ },
+ {
+  "record_id": "harvard-hsph-molecular-metabolism",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/molecular-metabolism/, .../researchers/ and .../staff/ (all under https://hsph.harvard.edu/department/molecular-metabolism). Batch 97 also read .../faculty/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page."
+ },
+ {
+  "record_id": "harvard-hsph-nutrition",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/nutrition/, .../fellowships/ and .../staff/ (all under https://hsph.harvard.edu/department/nutrition). The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"Fellowships\" (subpages menu) and a homepage body link describe a postdoctoral training grant with an application form, so they are excluded as a fellowship programme."
+ },
+ {
+  "record_id": "harvard-hsph-sbs",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://hsph.harvard.edu/department/social-behavioral-sciences/ and https://hsph.harvard.edu/department/social-behavioral-sciences/staff/. The only recruiting link is \"Jobs\" to https://hsph.harvard.edu/office/human-resources/ in the Harvard Chan School site-wide footer (footer#footer.site__footer), which is shared by every page of hsph.harvard.edu. The department's own subpages menu (nav.wp-block-hsph-subpages-menu) and body have no jobs, careers or positions link. \"Career Development\" in the school header navigation is a student career page. \"Educational Program in Cancer Prevention\" in the homepage body is a fellowship programme."
+ },
+ {
+  "record_id": "harvard-math",
+  "reason": "Not fetched. The record's website https://www.math.harvard.edu/ is on a host excluded from this run: in batch 97 it answered HTTP 403 with a browser challenge titled 'Just a moment...'. No page read in this batch links another official host of the department."
+ },
+ {
+  "record_id": "harvard-radcliffe",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://www.radcliffe.harvard.edu/, https://www.radcliffe.harvard.edu/opportunities-for-researchers, https://www.radcliffe.harvard.edu/about-the-institute, https://www.radcliffe.harvard.edu/about-the-institute/contact and the target https://www.radcliffe.harvard.edu/radcliffe-careers. On every page read, the only recruiting link is \"Careers\" to https://www.radcliffe.harvard.edu/radcliffe-careers in the Radcliffe site footer (footer.g-footer, in the list with Give Now, Contact, Visit, Careers and Housing). The header navigation (including Opportunities: For Students, For Researchers, For Educators), the About page body and the Contact page have none. The target answered HTTP 200 at 21:09:42 UTC (sha256 c65fb4e11d65c51e) with title 'Radcliffe Careers | Radcliffe Institute for Advanced Study at Harvard University' and H1 'Radcliffe Careers'. It is the unit's own careers page and points to the university careers site. Held because footer-only links are excluded until the owner decides. Lead: official_careers_page / employer if the unit's own footer is accepted, or if the target page itself (its H1 names the unit) may be cited."
+ },
+ {
+  "record_id": "harvard-seas-applied-math",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/applied-mathematics and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/applied-mathematics/people and https://seas.harvard.edu/applied-mathematics/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-applied-physics",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/applied-physics and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/applied-physics/people and https://seas.harvard.edu/applied-physics/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-bioengineering",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/bioengineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/bioengineering/people and https://seas.harvard.edu/bioengineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-cs",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/computer-science and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/computer-science/people and https://seas.harvard.edu/computer-science/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. The body \"Careers\" link goes to the undergraduate programme's careers page, which is for students. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-ece",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/electrical-computer-engineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/electrical-engineering/people and https://seas.harvard.edu/electrical-engineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-ese",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/environmental-science-engineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/environmental-science-engineering/people and https://seas.harvard.edu/environmental-science-engineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ },
+ {
+  "record_id": "harvard-seas-msme",
+  "reason": "Pages read 2026-12-20 with curl, all HTTP 200: https://seas.harvard.edu/materials-science-mechanical-engineering and the department's People and Faculty & Research pages, both linked from its own page body: https://seas.harvard.edu/materials-science-mechanical-engineering/people and https://seas.harvard.edu/materials-science-mechanical-engineering/faculty-research. The only recruiting link is \"Employment & Jobs\" to https://seas.harvard.edu/about-us/employment-jobs in the SEAS site-wide off-canvas \"Shortcuts\" menu (aside#left-off-canvas-menu > nav#block-shortcuts), which is shared by every SEAS page. The department's own page navigation and body have none. Its \"Research Opportunities\", \"Senior Thesis\" and \"How to Apply\" links are student pages. Lead: shared_or_parent_route to the SEAS page if school-wide navigation is accepted."
+ }
+]
