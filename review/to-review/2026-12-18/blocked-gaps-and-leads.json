@@ -10,8 +10,8 @@
   {
    "kind": "blocked_source",
    "target": "tufts-university recruiting_routes",
-   "detail": "https://jobs.tufts.edu/ timed out on 2026-12-18 from curl and the built-in browser.",
-   "next": "Retry from another network."
+   "detail": "https://jobs.tufts.edu/ timed out on 2026-12-18 from curl and the built-in browser, and again twice on 2026-12-20 (batch 112). It also blocks tufts-medicine: the school's own Staff page has a body section 'Working at Tufts School of Medicine' linking 'Careers at Tufts' to it.",
+   "next": "Retry from another network; if it answers, propose tufts-medicine as a shared_or_parent_route from the Staff page and tufts-university's own route."
   },
   {
    "kind": "blocked_source",
@@ -615,8 +615,8 @@
   {
    "kind": "convention_needed",
    "target": "academic-unit recruiting_routes from school-wide navigation",
-   "detail": "Batch 97 held 27 units whose only recruiting link is in the parent school's site-wide navigation and 34 with only a footer link. Viable leads if school-wide navigation is accepted: 7 SEAS departments, bc-carroll-bls and bc-carroll-mo (department sections on the Carroll faculty-openings page), northeastern-policyschool, tufts-dental-bcts; harvard-scrb's 'Career Opportunities' is also in its flyout navigation.",
-   "next": "Decide whether a link in the parent school's own navigation counts as the unit's route (as shared_or_parent_route, parent)."
+   "detail": "Batch 97 held 27 units whose only recruiting link is in the parent school's site-wide navigation and 34 with only a footer link. The second pass (batches 108 to 113, 2026-12-20) read deeper on each unit's own site and found the same for most of them: the SEAS departments (school-wide Shortcuts block), the Harvard Chan departments (school-wide footer), the Bouvé departments (college footer), the UMass Boston and Brandeis departments (university header and footer), the Questrom and BU School of Public Health departments, bc-carroll-bls and bc-carroll-mo (Carroll header), northeastern-policyschool (CSSH navigation), tufts-dental-bcts and tufts-vet-idgh. harvard-scrb was accepted in batch 108 from its own flyout navigation.",
+   "next": "Decide whether a link in the parent school's or university's own site-wide navigation or footer counts as each unit's route (as shared_or_parent_route, parent). If it does, one batch can add these from the hold reasons."
   },
   {
    "kind": "value_question",
@@ -749,6 +749,60 @@
    "target": "review/dec20-overnight branch: four unit headquarters proposals",
    "detail": "The unmerged branch review/dec20-overnight (another run) queues headquarters for bu-ece (Boston), mit-dusp (Cambridge), tufts-cs (Medford) and tufts-bme (Medford). Batches 103, 106 and 107 accepted the same four values from independently reviewed evidence, so those four lines need no further review. Its route, catalog, website and certification proposals are untouched.",
    "next": "When that branch is reviewed, drop its academic-unit-headquarters-pass2.jsonl lines as already applied."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "academic-unit recruiting_routes from the unit's own footer",
+   "detail": "Batches 108 and 110: harvard-radcliffe and mit-sloan each link their own careers page ('Careers' to the Radcliffe careers page; 'Careers' to 'Work at MIT Sloan') only from their own site footer, not from a header or body. Batch 97 and this pass hold footer-only links.",
+   "next": "Decide whether a unit's own footer (not a parent's) is enough; if so, both lines are ready to propose as official_careers_page, employer."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "Northeastern Workday board (northeastern.wd1.myworkdayjobs.com)",
+   "detail": "Rate-limited batch 97 with a security-check page, so batches 111 did not contact it. Waiting on it: northeastern-bouve (its HR office page's 'See all job openings' button; the reviewer rejected the HR page itself as a route) and five College of Science departments (biology, chemistry, mes, physics, psychology), whose pages carry a Workday keyword-search button.",
+   "next": "Check the board from another network or a later date; a keyword search is not a standing board, so the departments may stay held even then."
+  },
+  {
+   "kind": "blocked_source",
+   "target": "harvard-hms-genetics recruiting_routes (postdoc.hms.harvard.edu)",
+   "detail": "Batch 108: the department's own navigation links 'Postdoctoral Positions at HMS' to postdoc.hms.harvard.edu, which answered 403 in batch 97 and was not contacted.",
+   "next": "Check the target from another route; if it is a standing positions page, propose a shared_or_parent_route."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "Internet Archive captures as corroboration",
+   "detail": "Batch 110's reviewer read two Internet Archive captures (2025-06, 2026-07) of the MIT SHASS Dean's Office page to confirm its Job Opportunities section is standing, not one vacancy. The route is checked and cited on the live page; the captures are not cited. The brief did not cover archive hosts.",
+   "next": "Decide whether archive captures of the same official page may corroborate a standing section; if not, revisit mit-shass."
+  },
+  {
+   "kind": "lead",
+   "target": "review/dec20-overnight branch: eight unit recruiting-route proposals",
+   "detail": "The proposals for bu-ece, bu-me, tufts-bme, mit-be, mit-biology, mit-eecs, mit-math and mit-meche do not fill gaps: each unit already carries a Research Jobs shared_or_parent_route to the same or a neighbouring page. They would reclassify those routes as the unit's own pages (official_careers_page, employer).",
+   "next": "Review them as a correction batch (set mode on the existing item), refetching each page."
+  },
+  {
+   "kind": "value_question",
+   "target": "bu-wheelock website_url",
+   "detail": "Batch 109: the record's website_url https://www.bu.edu/sed/ answers 301 to http://www.bu.edu/wheelock/ (plain http); https://www.bu.edu/wheelock/ answers 200.",
+   "next": "Correct website_url to https://www.bu.edu/wheelock/ in a reviewed batch."
+  },
+  {
+   "kind": "note",
+   "target": "as.tufts.edu and tischcollege.tufts.edu 403s",
+   "detail": "Batch 112: tischcollege.tufts.edu answered 403 on one page with the site's own themed 'Access Denied' page and full navigation, after three normal pages; the proposer stopped contacting the host. Batch 97's as.tufts.edu 403 looked the same, so both may be restricted pages rather than bot blocks.",
+   "next": "The owner may reconsider excluding as.tufts.edu (tufts-as, tufts-polisci are on it)."
+  },
+  {
+   "kind": "value_question",
+   "target": "bu-questrom recruiting route (adjunct interest page)",
+   "detail": "Batch 109 accepted the school's own adjunct faculty recruitment page, an undated expression-of-interest form for part-time teaching linked from the Join Questrom section of its Faculty page. The applied scope says it is not a list of posted positions and does not cover full-time faculty or staff roles.",
+   "next": "If only pages listing posted positions should count as routes, remove this item in a reviewed correction."
+  },
+  {
+   "kind": "process_note",
+   "target": "login walls on single pages",
+   "detail": "Batch 109: a few BU faculty-resources pages redirect to BU sign-in. The proposer and reviewer read only the redirect, never the sign-in page's protected content, and kept reading BU's public pages; the reviewer agreed that one protected page is not the public host refusing access.",
+   "next": "Confirm this reading of 'stop at login walls', or tighten it to stop the whole host."
   }
  ]
 }
