@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-northeastern-khoury-facilities",
+        "locator": "\"Khoury College Facilities\" page (linked as \"Khoury College Facilities\" in the site's About menu), page body: section \"West Village H\", sentence \"West Village H on the Boston campus is the home of the college’s Dean and Staff Collaboration Suite, which supports all Khoury College activities.\"; the paragraph under \"A home for collaboration and innovation\" beginning \"In Boston, Khoury College has staff, faculty, and students in multiple buildings across campus, including West Village H\"; and the site footer \"Contact\" block: street line \"440 Huntington Avenue\", building line \"West Village H\" (room omitted), city line \"Boston, MA 02115\"."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -218,7 +223,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

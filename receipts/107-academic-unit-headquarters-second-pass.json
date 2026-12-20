@@ -1,0 +1,67 @@
+{
+  "receipt": "107-academic-unit-headquarters-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "ea0311861cd9ef659077a9f430f9b8227ac05ec2",
+  "batch": "review/batches/2026-12-18/107-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "unit-page-mit-dusp-about": {
+      "url": "https://dusp.mit.edu/about",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-northeastern-khoury-facilities": {
+      "url": "https://www.khoury.northeastern.edu/khoury-college-facilities/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T17:18:57Z (HTTP 200, no redirect); html sha256 prefix a39a0c2b6f36",
+    "Live page fetched 2026-12-20T17:20:06Z (HTTP 200, no redirect); html sha256 prefix 7df81a6e1a36",
+    "Live page fetched 2026-12-20T17:21:42Z (HTTP 200, no redirect); html sha256 prefix e629804e5e8e",
+    "Live page fetched 2026-12-20T17:22:44Z (HTTP 200, no redirect); html sha256 prefix 4e7cd2f48884"
+  ],
+  "review": "Independent reviewer refetched the cited pages on 2026-12-20 and accepted 2 of 4: MIT Urban Studies and Planning (its own About page, Cambridge) and Khoury College (its Facilities page names the Boston building that houses the dean and the staff suite serving the whole college). MIT Linguistics and the Northeastern School of Nursing need more evidence: their only street lines are institution-wide addresses that other pages label mailing addresses.",
+  "counts": {
+    "proposed": 4,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 2,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-dusp",
+      "record_path": "dataset/records/organizations/academic-units/mit-dusp/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "About page (linked as \"About\" in the department's main navigation), page body, \"Visit\" section: the sentence \"The Department of Urban Studies and Planning is located at the MET Warehouse (Building W41) on 134 Massachusetts Avenue, Cambridge, MA.\""
+    },
+    {
+      "record_id": "northeastern-khoury",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-khoury/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Khoury College Facilities\" page (linked as \"Khoury College Facilities\" in the site's About menu), page body: section \"West Village H\", sentence \"West Village H on the Boston campus is the home of the college’s Dean and Staff Collaboration Suite, which supports all Khoury College activities.\"; the paragraph under \"A home for collaboration and innovation\" beginning \"In Boston, Khoury College has staff, faculty, and students in multiple buildings across campus, including West Village H\"; and the site footer \"Contact\" block: street line \"440 Huntington Avenue\", building line \"West Village H\" (room omitted), city line \"Boston, MA 02115\"."
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mit-linguistics",
+      "record_path": "dataset/records/organizations/academic-units/mit-linguistics/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Refetched https://philosophy.mit.edu/ 2026-12-20T17:29:04Z (HTTP 200; sha256 prefix 97f0647ab932, differs from the proposer's 7df81a6e1a36 but the footer block reads the same). The quoted lines are there, but the evidence does not qualify, for two independent reasons. (1) Not this exact unit: the block names the joint \"Department of Linguistics and Philosophy\" (the parent of this record's Linguistics section), sits on the sibling Philosophy section's site and carries that section's own email. The page names the Linguistics section only as a \"Linguistics Section\" link under Useful Links, with no location. A parent block passed across to a sibling section is the case rule 2 excludes. (2) Mailing-format street (rule 3 sibling test): the street line is \"77 Massachusetts Avenue\" followed by a Building 32 room code. MIT's own Contact page (https://www.mit.edu/contact/) gives 77 Massachusetts Avenue, Cambridge, MA 02139 as the Institute-wide contact address, and the MIT Global Languages Contact page (https://languages.mit.edu/contact-us/, the already registered source org-page-mit-global-languages-location) labels \"77 Massachusetts Avenue\" plus a room code \"Our mailing address\" while placing that unit physically at 160 Memorial Drive. The department's own Directions page (https://philosophy.mit.edu/directions) sends visitors to Building 32, not to 77 Massachusetts Avenue. So the unlabelled copy is MIT's mailing street, as with Boston College's 140 Commonwealth Avenue (batch 95: needs_more_evidence). Cambridge is very likely correct, but a qualifying source is needed: the record's own host linguistics.mit.edu (refused to curl; a candidate for browser rendering) or an MIT page that names the Linguistics section with a physical street and city. No reuse widening for org-page-mit-philosophy-home should be applied. Note: the existing mit-philosophy value rests on this same block."
+    },
+    {
+      "record_id": "northeastern-nursing",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-nursing/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Refetched https://bouve.northeastern.edu/academics/school-of-nursing/ 2026-12-20T17:29:08Z (HTTP 200; sha256 prefix 67fb8e99d6d5, differs from the proposer's e629804e5e8e because of rotating email-protection tokens; the block reads the same). The quoted block is there and is the school's own Contact Us section (#contact): \"School of Nursing\" / \"Office of the Dean\" / [building and room] / \"360 Huntington Ave\" / \"Boston, MA 02115\". It fails rule 3's sibling test. On a sibling page of the same college's site, https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-and-biomedical-sciences/, the School of Pharmacy and Pharmaceutical Sciences block labels \"360 Huntington Avenue\" (with a room code), Boston, MA 02115 as \"Mailing Address\". The same block says that school's administrative offices are at 140 Fenway. So 360 Huntington Avenue is Northeastern's mailing street, and an unlabelled copy is not location evidence. The line also has a rule 7 problem. The page itself names a \"School of Nursing Boston campus\" and a \"School of Nursing, Charlotte campus\" (accreditation section), and lists ABSN programmes in Burlington, Charlotte and Fall River. The Charlotte ABSN page linked from the school's navigation has its own \"Northeastern University School of Nursing / Charlotte Campus\" contact block with a Charlotte, NC street and city. A block headed \"Office of the Dean\" gives the dean's office address, but nothing on the page says that office is the school's main or administrative location for all campuses (contrast Khoury's \"supports all Khoury College activities\"). I would not count the heading alone as rule 7's marking. No reuse widening for org-home-northeastern-nursing should be applied while this line is not accepted."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/107-academic-unit-headquarters-second-pass/held.json"
+}

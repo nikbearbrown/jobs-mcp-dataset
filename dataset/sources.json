@@ -11842,5 +11842,19 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-20",
     "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "unit-page-mit-dusp-about": {
+    "title": "MIT Department of Urban Studies and Planning: About page",
+    "url": "https://dusp.mit.edu/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-20",
+    "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "unit-page-northeastern-khoury-facilities": {
+    "title": "Khoury College of Computer Sciences (Northeastern University): Khoury College Facilities page",
+    "url": "https://www.khoury.northeastern.edu/khoury-college-facilities/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-20",
+    "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
   }
 }
