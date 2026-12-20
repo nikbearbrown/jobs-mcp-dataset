@@ -4,9 +4,9 @@
 
 ## Files
 
-- [batch-summary.json](batch-summary.json): one row per batch folder (161 folders), with family, field, counts, and whether it was reviewed and applied.
-- [batch-holds.json](batch-holds.json): 4302 held or not-accepted lines, each with its batch, family, field, record id and reason. By kind: applier_hold 142, held_before_review 3938, reviewer_conflict 131, reviewer_duplicate 57, reviewer_needs_evidence 17, reviewer_needs_more_evidence 11, reviewer_rejected 6.
-- [blocked-gaps-and-leads.json](blocked-gaps-and-leads.json): 120 items. By kind: blocked_source 8, conflict 4, convention_needed 26, lead 34, note 16, process_note 2, resolved 1, schema_gap 10, value_question 19.
+- [batch-summary.json](batch-summary.json): one row per batch folder (165 folders), with family, field, counts, and whether it was reviewed and applied.
+- [batch-holds.json](batch-holds.json): 4441 held or not-accepted lines, each with its batch, family, field, record id and reason. By kind: applier_hold 142, held_before_review 4075, reviewer_conflict 131, reviewer_duplicate 57, reviewer_needs_evidence 17, reviewer_needs_more_evidence 12, reviewer_rejected 7.
+- [blocked-gaps-and-leads.json](blocked-gaps-and-leads.json): 128 items. By kind: blocked_source 8, conflict 6, convention_needed 28, lead 34, note 16, process_note 2, resolved 1, schema_gap 11, value_question 22.
 
 ## How to read the hold kinds
 
@@ -82,5 +82,13 @@
 - **value question: boston-college headquarters_area evidence.** Batch 95's reviewer found Boston College labels 140 Commonwealth Avenue a mailing address on several department pages. The university's Newton value (batch 96) also rests on IPEDS's reported campus coordinates, which the batch 96 reviewer geocoded to Newton city, but the record cites only the street-address match.
 - **value question: unit_kind follows the unit's own designation.** Batches 94 and 98: bu-mse and bu-se call themselves divisions (the schema has 'division'); northeastern-policyschool and umass-boston-school-for-environment call themselves schools but are recorded as departments; mit-anthropology calls itself a program, which the schema can only record as 'other'; Harvard SEAS calls its units 'areas', which unit_kind cannot express.
 - **value question: brandeis-biochemistry website_url.** Batches 94 and 98: the record's website_url is the BS in Biochemistry program page; the department's own homepage is https://www.brandeis.edu/biochemistry/index.html. Neither page has a paragraph describing the department as a whole.
+- **conflict: massachusetts-general-hospital-hwang-lab / mass-general-brigham-hwang-lab.** Batch 100: two lab records named 'Hwang Lab', one with website_url on the MGH Center for Systems Biology site (csb.mgh.harvard.edu/hwang), one with the lab's own site (whwanglab.mgh.harvard.edu), which already backs the second record's Boston headquarters. They appear to be the same lab.
+- **conflict: mass-general-brigham-kim-lab and mass-general-brigham-neuroscience-statistics-research-lab hosts.** Batch 99: both sites present the lab as at MIT (kimlab.mit.edu, neurostat.mit.edu), but the record ids name Mass General Brigham and no host is recorded.
+- **schema gap: http-only official lab sites.** Batch 99: one mol.bio-linked lab site (Lee lab) has a qualifying Boston address block on its home page but serves only over http (https failed twice with a TLS error). check_public_dataset.py requires https source URLs.
+- **value question: labs that may sit outside their host's city.** Batch 101 holds: NEURAI and MIG (Silicon Valley or San Jose), the Generative AI group (Seattle), and the Kimbro and Garcia labs (Northeastern Marine Science Center) name places other than the host's Boston campus without an address block or a city line that qualifies. Batch 100: the Thompson lab page sits on the Harvard Forest site (footer address Petersham), while its host is Harvard University. None gets the host's city by default.
+- **convention needed: center-wide location pages for member labs.** Batches 99 and 100: the MGH Center for Systems Biology and Wellman Center contact pages give the center's Boston address but do not name the member labs, so 10 CSB labs and 5 Wellman labs stay held under the rule that a parent page must explicitly describe the exact unit.
+- **value question: mass-general-brigham-butovsky-lab.** Batch 100: the lab's only address is inside an embedded map, not visible page text.
+- **value question: dana-farber-cancer-institute-pamela-silver-lab host.** Batch 101 review: the lab's own site places it at Harvard Medical School's Department of Systems Biology and says it was at Dana-Farber in the past; the record's host is Dana-Farber. Both are in Boston, so the accepted headquarters stands.
+- **convention needed: institution names that contain a city.** Batch 99: the UMass Boston Social Science Lab's own contact block says only 'UMass Boston', with no city line; held under the rule that an institution without a city does not give a city.
 
 Treat every item as a lead. Reopen the cited source before changing any data. Unknown is not none.

@@ -3528,6 +3528,1142 @@
    "reason": "no exact 2025 National Employment Matrix code in Table 5.4"
   },
   {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "reviewer_rejected",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-eric-smith-lab",
+   "reason": "Evidence does not qualify. Refetched https://labs.dana-farber.org/ericsmithlab/ 2026-12-20T03:25:45Z, HTTP 200, no redirect, sha256 prefix e790f648a2d8 (same as the proposer's); the quoted clause is there. It is a core-values boast, not a location statement: 'as a member of Dana-Farber Cancer Institute, Harvard Medical School, the Broad Institute of Harvard and MIT, Mass General Brigham, the i3 ... Center at the Wyss Institute and situated in Boston, the greatest city in the world for academic and biotech innovation'. Its 'Boston' is the metro area that holds all five memberships, including the Broad in Cambridge (and Mass General Brigham, whose record is in Somerville); the lab's Join/Collaborate page (fetched 03:26:11Z) likewise speaks of 'the Boston area'. A Dana-Farber lab that is a Broad member can sit at the Broad in Cambridge (batch 58 accepted Cambridge for the Dana-Farber Sellers lab on that basis), so this clause cannot tell Boston from Cambridge at the municipality level the field needs. Batch 58 held the same clause as too indirect, and I agree. Nothing better on the lab's site: home, Join/Collaborate and People (03:26:12Z) give no address, city line or lab-location sentence. Boston is probably right, but keep the record not_researched until a lab-tied address or location sentence turns up. Drop org-page-dana-farber-cancer-institute-eric-smith-lab-home from reused-sources and leave its reuse line as it is."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-battelli-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home page, About and Team pages (research.bidmc.org/lorella-battelli) and the home page's 'About the CNBS' link, which redirected to a general bidmc.org research search page whose only address is the bidmc.org site footer. The lab's pages say the lab head is associated with the Berenson-Allen Center at Beth Israel Deaconess Medical Center, with no city or address; the lab's Contact link is an email address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-collier-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home page, About page (unfilled OpenScholar template text) and Team page. The home page says the lab is 'at the Beth Israel Deaconess Medical Center' (institution, no city); the footer gives a phone number and email only. The 'For Participants' page was not used (study-participant information)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-kirby-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read research.bidmc.org/james-kirby, which links to the lab's own site, and that site's home (www.kirbylab.org), Contact Info and Positions pages. The kirbylab.org home says the laboratory 'is located in the Beth Israel Deaconess Medical Center' with no city; the Contact Info page has only an embedded map (coordinates, no address text); Positions mentions Massachusetts and Boston schools only as trainees' institutions."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-meissner-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, About and Team pages. They name BIDMC's Department of Surgery (lab head's appointment) but give no city or address; the Contact link is an email address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-parsons-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact and Team pages. The home footer and the Contact page still carry unfilled site-template placeholders (a dummy street line, 'City, State', dummy phone and fax numbers); no real address or city."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-schermerhorn-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, About and Team pages; no address, city or location sentence. The Contact link is an email address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-shahawy-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, About the Lab and Contact/Support pages. The footer gives the lab email only; the Contact/Support page only points to the bidmc.org giving page (a giving route, not a location). No address or city."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "beth-israel-deaconess-medical-center-tenen-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, About Us, Contact Info and 'Who we are' (team) pages. Contact Info lists phone numbers and email addresses only; no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-christina-dieli-conwright-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact, Careers and People pages (labs.dana-farber.org/dieliconwrightlab). They name Dana-Farber Cancer Institute but give no address or city; the Contact page has email and phone only; the only other text is the Dana-Farber copyright footer."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-desiree-azizoddin-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact Us (web form only) and Lab Team pages; no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-edward-chouchani-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home (news items only), Join and People pages; the site has no contact page and gives no address or city for the lab."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-giada-bianchi-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact (web form only) and Team pages; no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-jennifer-ligibel-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact Us, Careers and Team pages. The home page says the group is 'Based at Dana-Farber Cancer Institute and Harvard Medical School' (institutions, no city). The Careers page only links to Dana-Farber job postings whose URL slugs mention Boston (job-posting locations, not a lab location statement). The Contact page gives an email only."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-rinath-jeselsohn-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact, Join Us and People pages. The Contact page gives the lab head's Dana-Farber street address and room with no city line; the other pages name Dana-Farber and Harvard Medical School without a city. An address without a city is held (rule 4)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-digital-reskilling-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab page, Contact page and People page on the host institute's site (aiinstitute.hbs.edu/digital-reskilling). None gives an address or city; the footer's 'Map & Directions' link goes to the HBS-wide maps page, which does not name the lab."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-gsd-grg",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and About pages (the only other nav items are Courses, News, Publications, Partners); 'Harvard University Graduate School of Design' is named without a city or address; only the Harvard copyright footer."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-gsd-healthy-places",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact, About and People pages; the lab is described as linking people at the Harvard Graduate School of Design, with no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-gsd-maps",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact Us (form only), About and People pages; 'a Harvard GSD research unit' with no address or city."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-gsd-real",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Lab (about) and People pages; the lab is 'at Harvard Graduate School of Design' (institution, no city); no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-gsd-vibe",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, About and People pages; no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-gse-creative-computing",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and People pages (the only other nav item is Publications). The lab is 'at the Harvard Graduate School of Education' (institution, no city); the footer is a GSE logo link only; no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-hbs-lish",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact Us ('Work With Us') and Our Team pages on aiinstitute.hbs.edu/lish. The only location is the HBS AI Institute site footer's 'Directions' line, naming the Harvard John A. Paulson School of Engineering and Applied Sciences building, its street number and a floor 'in HBS AI Institute', with no city. It is the institute's footer (repeated on its pages) and has no city, so it is held (rules 2 and 4)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-university-jacobsen-research-group",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and People pages. The site is built from images and image maps (header, body and footer are pictures; the footer image links to chemistry.harvard.edu and an email address), so no address text is present in the HTML. Batch 58 read the lab head's about page (biography). Not a JavaScript shell, so not listed for browser rendering."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-university-thompson-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab page (redirects to harvardforest.fas.harvard.edu/about/people/thompson-lab/), About the Lab, Opportunities and People pages. The About page says the lab 'nests within the Harvard Forest community' and mentions 'our remote location', but names no city. The only address (a street line and 'Petersham, MA 01366') is the Harvard Forest site-wide footer, which does not name the lab (rule 2). Likely Petersham, but the lab's own text does not say so; note also the record's host is harvard-university (Cambridge)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-butovsky-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact Us and Lab members pages. The Contact Us page lists the lab head's and lab manager's emails and phones (Ann Romney Center, Department of Neurology) with no address text. The only location is an embedded Google Map whose iframe query string holds a street address ending 'Boston, MA 02115' - not visible page text, so not used. Reviewer may decide whether an embedded map on the lab's Contact page is acceptable."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-dougan-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and Our Team pages; Massachusetts General Hospital is named (in bios and the copyright line) without a city or address; no contact page."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-fanning-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact (email only), Available Positions and Meet Our Team pages; no address, city or location sentence (cities appear only in members' education histories)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-hero-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and Team pages (no contact page in the navigation); no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-john-hanna-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Join Us and People pages; the Join Us page gives an email only; no address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact (form only), We Are Hiring and Team pages; the site names 'Brigham and Women's Hospital' (institution, no city); no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-napadow-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Lab Members and Get Involved (Patient Resources) pages. The home page says the lab 'is embedded within the Schoen and Adams Discovery Center for Chronic Pain Recovery at Spaulding Rehabilitation Hospital (SRH)' (institution, no city). Lab Members gives the lab head's office in his profile entry (Spaulding, Charlestown MA 02129) - a lab head's office, not used (rule 3). Patient Resources gives study-visit directions to Spaulding Rehabilitation Hospital (Charlestown, MA 02129) and the Martinos Center (Boston, MA 02129) - participant-visit addresses, treated like clinic-appointment addresses (rule 3). All of these are Boston; reviewer may decide whether the Patient Resources directions block can stand as the lab's location."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-rezende-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and Lab Members pages (no contact page); the lab is 'at Brigham and Women's Hospital' (institution, no city); no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and Lab Members pages (no contact page); Massachusetts General Hospital is named only in the lab head's biography; no address or city."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-walt-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and Current Members pages. The home page reads 'Advanced Diagnostics at Brigham and Women's Hospital, Harvard Medical School, and Wyss Institute' - institutions with no city (and two possible sites); no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-wein-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and Lab Members pages; no contact page, address, city or location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-carlson-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/carlson), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-castro-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/cesar_castro), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-garris-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/garris), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-higgins-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/john_higgins), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-hulsmans-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/hulsmans), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-im-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/hyungsoon_im), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-lee-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/hakho_lee), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-miller-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/miller), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-nahrendorf-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/nahrendorf), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-weissleder-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/weissleder), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact (email only) and People pages. The home page's 2025 news item says 'The lab moves to the Ragon Institute of MGB/MIT/Harvard!' - a past move naming an institution with no city; no address or current location sentence."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-brain-modulation-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home and People pages (no contact page; Patient Info not used). The home page says the lab was 're-established at the Massachusetts General Hospital in 2019' (institution, no city); no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-hamed-khalili-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact (form only), Join Us and Team pages. Join Us names Massachusetts General Hospital and the Clinical and Translational Epidemiology Unit at Mongan Institute without a city; no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact and Our Team pages; the footer gives a Gmail address only; Brigham and Women's Hospital appears only in the lab head's biography; no address or city."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-lewis-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Positions and People pages. They name MIT (programs, emails) and, in the lab head's biography, the Martinos Center at Massachusetts General Hospital; no city, address or location sentence for the lab."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Join the Lab and People pages. The home page's land acknowledgement names 'Northeastern University's Marine Science Center' without a city; no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-social-urban-networks-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact (form only) and PhD/postdoc positions pages. The lab is 'at Northeastern University's Network Science Institute (NetSI)' (institution, no city); no address."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "tufts-university-climate-policy-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab home, Contact and About pages. About says 'CPL is based in the Center for International Environment and Resource Policy (CIERP) at The Fletcher School, Tufts University' - institutions, no city; no address on any page."
+  },
+  {
+   "batch": "100-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-hwang-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held by the orchestrator before review: possible duplicate record. The lab's own site (the proposer found a Boston address block on https://whwanglab.mgh.harvard.edu/contact-2/) appears to be the same lab as mass-general-brigham-hwang-lab, whose headquarters_area already cites that site. Identity question for the owner; no value until it is settled."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "reviewer_needs_more_evidence",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-allegretti-lab",
+   "reason": "Refetched 2026-12-20T03:24:02Z, HTTP 200, no redirect, no bot check, html sha256 prefix 26fb28fbdb7e (same bytes). The Contact Us page body has only \"Contact us.\", a phone number, \"850 Boylston Street, Suite 201\" and \"Chestnut Hill, MA 02467\". The geocoder rerun reproduces the proposer's response exactly (03:25:02Z, sha256 8147872e95a212d6; one match; County Subdivision Brookline town 2502109175; CDP Brookline CDP; Norfolk County), so if the block qualifies, Brookline is the right municipality. But the block does not show it is where the lab sits. It carries no lab name, lab email, copyright line or lab-location label (only a suite and a hospital phone). The lab's own pages describe a clinical research group: the home page calls it \"a clinical and translational research lab\" led by a gastroenterologist at Brigham and Women's Hospital in Boston, Massachusetts; the lab head's page (03:24:44Z, sha 2e2578c12eff) says the lab head is Medical Director of the hospital's Crohn's and Colitis Center and built and leads its Clinical Trials Program; the team page (sha fe7161ef0e94) lists almost only clinical research coordinators; the trials page (sha 43180119a1ad) routes enquiries to hospital emails. So the one address may be the clinical centre's patient-facing address, which the rules exclude, rather than the research team's workspace; no fetched page settles which. Not rejected, because the value may well be right. To accept: a lab page that labels 850 Boylston St as the lab's (or research team's) location, or a Brigham and Women's or Mass General Brigham page naming the Allegretti Lab with that address. Record has no host to compare. Base record all null, not_researched, current_value exact. The new source lab-page-mass-general-brigham-allegretti-lab-contact and the extra-evidence line should not be registered or applied until then."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-airway-protection-research-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact Us\" (sites.bu.edu/borderslab). Contact Us gives only the lab's email and phone; the home page says only that the lab is part of the Department of Speech, Language, and Hearing Sciences in Sargent College at Boston University (institution, no city); the footer is the Boston University site-wide footer with no address. The \"Participate\" navigation page is not one of this pass's page types and was not read."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-bilingual-learning-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact Us\" (sites.bu.edu/crespolab). Contact Us gives a form, email and phone only; the home page says the lab is part of the Department of Speech, Language and Hearing Sciences at Boston University (institution, no city); no address anywhere. The \"Participate\" page was not read (not one of this pass's page types)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-diet-quality-and-healthy-aging-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"Our Team\" (the only navigation item of this pass's page types; the others are Research, Dietary Assessment Service, Collaborations, Publications, In The News). No address or lab location; \"Boston, MA\" appears only in a member's conference news item (rule 3)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-eating-patterns-metabolism-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Student Opportunities\" (HTTP 502, then 200 on one retry after 10 s) and \"Lab Members\". The home page invites people to studies \"at Boston University (TBA)\" (institution, no city); other place names are in the director's biography and members' training history (rule 3). No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-fetterman-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the host-institute lab page (bumc.bu.edu/busm-wci/labs/fetterman-lab/), the lab website it links to (sites.bu.edu/icamplab: home, Our Team, Connect With Us) and the Whitaker Cardiovascular Institute Contact Us page linked from the lab page's navigation. The iCaMP pages give no address or city. The only address (700 Albany St., Boston) is the institute's own block labelled \"Location and Mailing Address\", which names the institute, not this lab (rules 2 and 3)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-gouon-evans-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"People\" (the only navigation item of this pass's page types; others are Projects, Publications, Funding, Photos, Links). No address or city; the header names the Center for Regenerative Medicine (host, no location)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-herriges-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Lab Members\" and \"Contact Us\". Contact Us gives the lab head's email only; the home page says the lab is part of the Center for Regenerative Medicine, the Pulmonary Center and the Department of Medicine at the Boston University Chobanian & Avedisian School of Medicine (institutions, no city). No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-rehabilitation-linc-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"Our Team\" (no contact or about page in the navigation). The home page says the lab is part of the Physical Therapy Department at Boston University Sargent College (institution, no city). No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "boston-university-vanuytsel-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"People\" and \"Contact Us\". Contact Us gives an email and a link to the Center for Regenerative Medicine home page (host page; not read for a lab location). No address or city on the lab's pages."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "bu-neidl",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, About, About the Building, The NEIDL Team and Contact (www.bu.edu/neidl). About says NEIDL is \"located within BioSquare, a biomedical research and business park adjacent to the Boston University Medical Campus\" (park and campus, no city; rule 4). Contact gives a form and a media contact; the footer gives no address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-act-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"People\" (no contact, about or join page in the navigation). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact & Join Us\". The contact page has application instructions and a form only; no address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-belonging-and-social-identities-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"People\" (FAQs page not one of this pass's page types). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-civic-a-i-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"Research Team\". The only address is the site footer \"Contact\" block (440 Huntington Avenue, West Village H, Boston, MA 02115) with the college switchboard and TTY numbers: Khoury College boilerplate that does not name the lab (rule 2). The home page places the lab in Northeastern University's Khoury College (no city)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-conceptual-organization-reasoning-and-education-laboratory-core-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Team, Join and Contact. Contact says \"We are located at: 4th Floor, Nightingale Hall\" (building only, no city); the only street and city (360 Huntington Ave., Boston, MA 02115) are under the label \"Mailing Address\" (owner rule: no headquarters from a mailing address). The home page says the lab is in the Psychology Department at Northeastern University (no city)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-cram-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page is a form; no address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-dai-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page gives the lab head's email and a link to the department website; no address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the About page (website_url), Lab Members, Contact and Join Us!. The only address (360 Huntington Ave., Boston MA) is on the Contact page under the label \"Mailing Address\" and the lab head's name (rule 3: no mailing address, no lab head's office). No other location statement."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-dmas-research-group",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Team and Contact. The contact page has instructions and a form only; no address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-generative-ai-research-group",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Team and Contact. No address or lab location. The lab head's biography says the lab head is based in Seattle and a home-page news item mentions an event at the Seattle campus (biography and news; rule 3). Reviewer: the group may sit at Northeastern's Seattle campus rather than Boston, but no page states the lab's location."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-helping-hands-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Join Us and Lab (members). No address or city; the footer says only \"Northeastern University\"."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-kar-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and People. The home page says the 2DQM lab is \"Currently located at the Boston Campus of Northeastern University\" but \"will be relocated to the Innovation Campus of Northeastern at Burlington, MA, by Fall, 2024\"; that date has passed and no page says whether the move happened (rule 8). The People page's address line (360 Huntington Avenue, Boston) is the lab head's contact line in the \"About the PI\" section (rule 3); current staff are listed under EQUAL, which the home page places at Burlington."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-kimbro-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Our Team and Contact. The home page says \"We are located at Northeastern University's Marine Science Center, part of the Department of Marine and Environmental Sciences\" (institution and centre, no city; rule 4). Contact has prospective-student text and a form. Reviewer: the Marine Science Center is not in Boston (host record city), so the host city should not be assumed."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-knowledge-discovery-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"About The Club\" and \"Our Team\". No address or city (the site describes a student research club)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, People and Sign Up (linked as \"Join a study!\"). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-language-and-mind-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: the website_url redirects to berentlab.sites.northeastern.edu; read the home page and Team (People). No address or city. The \"Participate\" page was not read (not one of this pass's page types)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"Our Team\" (no contact page in the navigation). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-makowski-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page gives an email and a department link; no address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-mattos-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and \"Current Members\" (the \"People\" menu item has no page of its own). No address; \"in Boston\" appears only in a conference news item (rule 3)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-mig-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page (\"Welcome to the MIG Lab @SJ\"), \"Our Team\" and \"Contact\". No address or city; \"SJ\" is not expanded on the lab's pages, and members' biographies mention both the San Jose campus and Boston (rule 3). Reviewer: the lab may sit at a non-Boston campus."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-neurai-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Our Team and Join the Talks. The home page says \"Welcome to the NEURAI Lab at Northeastern University, Silicon Valley!\" (institution and campus, no city; rule 4); the talks page gives the talk venue \"Silicon Valley Campus, Suite 100\" (no city); San Jose appears only in a news item (rule 3). Reviewer: the lab appears to sit at the Silicon Valley campus, not Boston (host record city)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-northeastern-university-public-evaluation-lab-nu-pel",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the host college site and its People, Join Our Team (Employment Opportunities) and Contact Us pages. The only address on all four is the Bouvé College footer (Behrakis Health Sciences Center, 360 Huntington Avenue, Boston, MA 02115, with Office of the Dean and Marketing emails), which does not name the lab (rule 2). Contact Us is an inquiry form."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-okeke-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page is a form; no address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-peltier-research-group",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, \"The Team\" and \"How to Join\". No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-pfas-project-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the lab's page on the host institute site (cssh.northeastern.edu/ssehri/pfas-lab/) and the lab's own website it links to (pfasproject.com: home, About Us/Our Work, The Team). No address or city: the About text says the lab is affiliated with the Social Science Environmental Health Research Institute at Northeastern, with co-directors at Northeastern and Whitman College, and the contact is a Gmail address. The host institute's Contact page does not name the lab and was not used."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-physical-activity-brain-behavior-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Our Team, Images of the Lab and Contact. The home page FAQ says \"Our lab is located in the ISEC building on Northeastern's campus at 805 Columbus Ave.\" (building, institution and street, but no city; rule 4). Contact is a form. Reviewer: a lab location sentence missing only the city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and Group Members (no contact or about page in the navigation; \"Overview\" is the home page). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-reproduce-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Our Team and Contact. The contact page is a form; a photo caption names the Interdisciplinary Science and Engineering Center at Northeastern University (caption, no city). No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-sayre-photocatalysis-research-group",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and People (no contact page in the navigation). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-sociotechnical-equity-and-agency-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Our Team and Open Positions. The home page says \"We are currently building our lab at Northeastern University!\" (institution, no city). No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-vision-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and Current Lab Members (no contact page in the navigation). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-voice-of-women-voxx-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Team and \"Contact us\". The contact page is a form; the footer has a copyright line only. No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-williams-laboratory-for-single-molecule-biophysics",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, People and \"Contact\" (the navigation's Contact link opens the lab head's CV page). The only street address (360 Huntington Avenue, Dana Research Center, Boston, MA 02115) is the lab head's office in that CV (rule 3)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and Contact. Contact says \"We are based at the Dana-Farber Cancer Institute and the Broad Institute\": two institutions in different cities in the dataset (Boston and Cambridge), none marked main (rule 7). The address block (450 Brookline Avenue, Boston) is the lab head's own contact block with an office room (rule 3)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-blair-economics-lab-be-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Our Team and Contact. Contact is a form; the footer has a copyright line only. No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-mckinley-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and People (no contact page in the navigation; the home page's Join section gives email instructions only). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-university-bellono-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and People (no contact page in the navigation). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "harvard-university-lee-research-group",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, About Joonho and Members. The home page says the group is \"at Harvard University\" (institution, no city); About is the lab head's biography. No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "hks-public-interest-tech-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, about and people (techlab.org). No address or city; the footer \"contact\" link opens an external survey site, not the lab's site (not read)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and People (no contact page in the navigation). No address or city."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-bo-xia-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Team, About Bo Xia, Current Team and Join Us!. The home page says the lab is \"at both Broad and MGH\" and Join Us gives \"Location: Broad Institute of MIT and Harvard & Massachusetts General Hospital/Harvard Medical School\": no city written (rule 4), and two institutions that sit in different cities in the dataset (Cambridge and Boston), none marked main (rule 7)."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-chitnis-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, Join Our Team, Contact, People (redirects to the PI page) and Lab. Contact lists only clinical centres under \"Make a Clinical Appointment\" (Brigham MS Center and the Pediatric MS Center, Boston): clinic-appointment addresses (rule 3). No lab address or lab location statement."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-ott-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and Team (no contact page in the navigation). The home page reads \"Ott Laboratory for chemical Epigenomics / Massachusetts General Hospital / Harvard Medical School\" (institutions, no city; rule 4); Team gives affiliations only."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-the-wei-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: fetch failed: kevinweilab.com TLS error (curl exit 35, SSL_ERROR_SYSCALL) at 2026-12-20T03:16:09Z and again on the one allowed retry at 03:16:22Z; page not read."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-collaborative-social-systems-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page, People and Contact. The Contact page text gives only the lab director's name and email; the page embeds a map whose embed URL names a street address in Boston, but there is no address text or location sentence on the page and the map is not labelled as the lab's location, so it does not meet rule 2. Reviewer may judge the map differently."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-net-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read the home page and Team (networkscienceinstitute.org/netlab). The home page places the lab \"at the Network Science Institute at Northeastern University\" (institutions, no city). No address."
+  },
+  {
+   "batch": "101-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+   "title": null,
+   "code": null,
+   "reason": "Held: read Join the Lab (website_url), Welcome (home) and People. No address or lab location statement; the Welcome page's land acknowledgement names the territory on which Northeastern University's Marine Science Center stands (no city; not a lab location statement). Reviewer: the lab may sit at the Marine Science Center rather than Boston (host record city)."
+  },
+  {
+   "batch": "102-lab-headquarters-browser-rendered",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-responsive-environments",
+   "title": null,
+   "code": null,
+   "reason": "Rendered in a browser 2026-12-20T03:22:47Z: the group's own site https://resenv.media.mit.edu/ (linked from its Media Lab group page) shows only section links (Projects, Publications, People, Courses), external links and a copyright line naming the group and the MIT Media Lab; no address, city or location sentence. The Media Lab group page itself has no group-level location (batch 99). Held."
+  },
+  {
    "batch": "12-knowledge-evidence-examples",
    "kind": "held_before_review",
    "family": "knowledge",
@@ -32586,26 +33722,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "beth-israel-deaconess-medical-center-balk-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "beth-israel-deaconess-medical-center-banks-lab",
-   "title": null,
-   "code": null,
-   "reason": "The only location found is on a page for a core facility run on the same site (\"Energy Balance Core ... We are located in the Center for Life Science Boston\"), not a statement about the lab itself."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "beth-israel-deaconess-medical-center-battelli-lab",
    "title": null,
    "code": null,
@@ -32617,16 +33733,6 @@
    "family": "lab",
    "field": "headquarters_area",
    "record_id": "beth-israel-deaconess-medical-center-collier-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "beth-israel-deaconess-medical-center-hide-lab",
    "title": null,
    "code": null,
    "reason": "No location statement or lab address found on the home page or about page; nothing explicit, so held."
@@ -32710,16 +33816,6 @@
    "title": null,
    "code": null,
    "reason": "Home and \"Contact Us\" pages give only forms, email and phone; no address or location statement."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "boston-university-development-experience-and-motor-recovery-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page (no contact or about page link found under the lab site); nothing explicit, so held."
   },
   {
    "batch": "58-lab-headquarters-area",
@@ -32886,16 +33982,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "dana-farber-cancer-institute-pamela-silver-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or address on the home page; no contact or about link found under the lab site."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
    "title": null,
    "code": null,
@@ -32910,26 +33996,6 @@
    "title": null,
    "code": null,
    "reason": "Contact page gives a street and room but no city line; nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "dana-farber-cancer-institute-stephen-blacklow-lab",
-   "title": null,
-   "code": null,
-   "reason": "website_url is a department faculty profile page (bcmp.hms.harvard.edu); the only address seen is the department-wide footer, not a lab contact block."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "dana-farber-cancer-institute-sylvan-baca-lab",
-   "title": null,
-   "code": null,
-   "reason": "Contact page says the lab is in the Longwood Medical Area at an address whose city line reads \"Brookline, MA 02215\"; the written city and the Boston ZIP code disagree, so held rather than guessed."
   },
   {
    "batch": "58-lab-headquarters-area",
@@ -33086,36 +34152,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "mass-general-brigham-li-tdr-lab-guoping-li-phd",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page (record URL is the research page; no contact or about link found); nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mass-general-brigham-nehs-neurometabolism-lab",
-   "title": null,
-   "code": null,
-   "reason": "Home page gives the lab head's titles and institution but no city or address; no contact page link was fetched."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mass-general-brigham-orefice-lab",
-   "title": null,
-   "code": null,
-   "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "mass-general-brigham-rezende-lab",
    "title": null,
    "code": null,
@@ -33186,16 +34222,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "massachusetts-general-hospital-hasan-lab",
-   "title": null,
-   "code": null,
-   "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "massachusetts-general-hospital-higgins-lab",
    "title": null,
    "code": null,
@@ -33256,16 +34282,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "massachusetts-general-hospital-nadkarni-lab",
-   "title": null,
-   "code": null,
-   "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "massachusetts-general-hospital-nahrendorf-lab",
    "title": null,
    "code": null,
@@ -33277,16 +34293,6 @@
    "family": "lab",
    "field": "headquarters_area",
    "record_id": "massachusetts-general-hospital-redmond-lab",
-   "title": null,
-   "code": null,
-   "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "massachusetts-general-hospital-tearney-lab",
    "title": null,
    "code": null,
    "reason": "Lab page lives on the host center's site (wellman.massgeneral.org); no lab-specific address, contact block or location sentence found on it (no contact/about page under the lab path)."
@@ -33366,26 +34372,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "mit-dusp-civic-data-design",
-   "title": null,
-   "code": null,
-   "reason": "Home page served to curl is a near-empty JavaScript shell (no readable text); no location statement seen."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mit-dusp-data-feminism",
-   "title": null,
-   "code": null,
-   "reason": "Home page served to curl is a near-empty JavaScript shell (no readable text); no location statement seen."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "mit-dusp-political-economy-lab",
    "title": null,
    "code": null,
@@ -33457,26 +34443,6 @@
    "family": "lab",
    "field": "headquarters_area",
    "record_id": "mit-media-lab-city-science",
-   "title": null,
-   "code": null,
-   "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mit-media-lab-conformable-decoders",
-   "title": null,
-   "code": null,
-   "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mit-media-lab-constructive-communication",
    "title": null,
    "code": null,
    "reason": "Research-group page on the Media Lab site (media.mit.edu/groups/...); no group-specific address or location sentence; the site footer has no address. The Media Lab's own contact page is the host's, not the group's."
@@ -33656,16 +34622,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "mit-sloan-behavioral-lab",
-   "title": null,
-   "code": null,
-   "reason": "Lab page lives on the MIT Sloan school site (mitsloan.mit.edu); the only address seen is the school-wide \"Find Us\" footer (Cambridge, MA 02142), not a lab-specific location statement."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "mit-sloan-cryptoeconomics",
    "title": null,
    "code": null,
@@ -33810,16 +34766,6 @@
    "title": null,
    "code": null,
    "reason": "No lab location found; place names on the home page are in press and talk listings only."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "northeastern-university-ionescu-laboratory",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
   },
   {
    "batch": "58-lab-headquarters-area",
@@ -34016,16 +34962,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "northeastern-university-reality-design-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page or contact page; nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "northeastern-university-reproduce-laboratory",
    "title": null,
    "code": null,
@@ -34080,16 +35016,6 @@
    "title": null,
    "code": null,
    "reason": "No lab location found; place names on the home page are in publication listings only."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
   },
   {
    "batch": "58-lab-headquarters-area",
@@ -34206,16 +35132,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "harvard-university-khalil-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "harvard-university-shakhnovich-research-group",
    "title": null,
    "code": null,
@@ -34326,16 +35242,6 @@
    "kind": "held_before_review",
    "family": "lab",
    "field": "headquarters_area",
-   "record_id": "mass-general-brigham-diaz-cuadros-lab",
-   "title": null,
-   "code": null,
-   "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
    "record_id": "mass-general-brigham-dougan-lab",
    "title": null,
    "code": null,
@@ -34380,16 +35286,6 @@
    "title": null,
    "code": null,
    "reason": "No location statement or lab address found on the home page (no contact or about link found); nothing explicit, so held."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mass-general-brigham-khurana-lab",
-   "title": null,
-   "code": null,
-   "reason": "No location statement or lab address found on the home page, contact page or research page; nothing explicit, so held."
   },
   {
    "batch": "58-lab-headquarters-area",
@@ -34450,16 +35346,6 @@
    "title": null,
    "code": null,
    "reason": "No lab location found; the home page mentions the hospital only in news text; no contact page link found."
-  },
-  {
-   "batch": "58-lab-headquarters-area",
-   "kind": "held_before_review",
-   "family": "lab",
-   "field": "headquarters_area",
-   "record_id": "mass-general-brigham-ruvkun-lab",
-   "title": null,
-   "code": null,
-   "reason": "website_url is a department faculty profile (mol.bio, MGH Department of Molecular Biology); the only address is the department's standard contact block, not a lab-specific location statement."
   },
   {
    "batch": "58-lab-headquarters-area",
@@ -42292,6 +43178,506 @@
    "title": null,
    "code": null,
    "reason": "No About, Overview or Mission page is linked. The linked Research page (https://www.umb.edu/mccormack/research/, fetched with curl 2026-12-18, HTTP 200) has one promotional sentence (\"nationally and internationally recognized\", \"values-driven research\") and a list lead-in; no description of the school."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-cuenca-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's overview, 'Meet Our Team' and 'Educational Opportunities' pages on the Boston Children's research site: no lab address or location sentence; the only city line is the hospital-wide footer (with switchboard numbers), which does not name the lab. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-kim-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read https://kimlab.mit.edu/ and its People page: the home page's text, including its contact details, is images (an image with alt text 'contact'), and the People page gives no location. The site is titled 'The Kim Lab @ MIT' and links MIT Biology, while the record id names Mass General Brigham; reviewer may want to check the host link. Held: no readable location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-lee-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the mol.bio profile (department's standard contact block only) and the lab's own site it links as 'Website' (http://www.x-inactivation-lee-lab.org/, HTTP 200 at 03:10:09Z): its home page has a block labelled 'Laboratory of' the lab head with the city line 'Boston, MA 02114 USA' and 'Copyright 2018 | Lee Lab', which would qualify. But the site answers only over http: two https requests (03:16:44Z and 03:16:59Z, 10 s apart) failed with a TLS handshake error, and the proposal schema requires an https source URL. Held: needs an https-reachable copy of that block or an owner decision on http sources."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-neuroscience-statistics-research-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home page (titled 'Welcome to NSRL @ MIT' in its menu) and the Lab Members page: no lab address or location sentence; only people's MIT titles. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-sadreyev-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the mol.bio profile (first request HTTP 521, retried after 10 s: HTTP 200): it shows only the department's standard contact block, identical on every faculty profile. Its 'Website' link (https://molbio.mgh.harvard.edu/sadreyevweb/) returned HTTP 404. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-stott-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home page and the Lab Members page: no address or location sentence (people's MGH titles only). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-xavier-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the mol.bio profile (department's standard contact block only) and the lab page it links as 'Website' (https://ccib.mgh.harvard.edu/xavier): it describes 'The Xavier Laboratory at the Massachusetts General Hospital and Broad Institute' (two institutions, no city, neither marked main); the only city line is the CCIB/MGH site footer, which does not name the lab. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-anderson-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's page on the Wellman Center site, its People page, and the center Contact pages (/contact-us and /about_us/contact, same content): the lab pages give no address, location sentence or lab website link; the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown (host page not naming the lab; two municipalities). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-bouma-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's page on the Wellman Center site: no address or location sentence. Its 'Group Website' link (https://octresearch.org/) did not resolve (DNS failure, 2026-12-20T03:08:48Z); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-redmond-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's page on the Wellman Center site: no address, location sentence or link to a separate lab website (its menu has only About, People, Publications and News); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-tsao-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's page on the Wellman Center site: it says the lab's research platform is anchored in the Wellman Center and two MGH programs (no city), with no address or lab website link; the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-vakoc-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's page on the Wellman Center site: no address, location sentence or link to a separate lab website (its menu has only About, People, Publications and News); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-wu-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's page on the Wellman Center site: no address, location sentence or link to a separate lab website (its menu has only About, People, Publications and News); the Wellman Center Contact page (read once, linked from every Wellman lab page) names the center, not the lab, and lists sites in Boston, Somerville and Charlestown. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "massachusetts-general-hospital-yun-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's Wellman page and the lab website it links (http://www.intelon.org/, then its Location page): the Bio-Optics Lab states it has two locations, the MGH main campus in Boston and a site in Cambridge, with neither marked as the main location (the head's office is said to be at the Cambridge site). Owner rule 7: two cities, held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-arch-design-intelligence",
+   "title": null,
+   "code": null,
+   "reason": "Read the home and About pages: no address or location sentence; the footer shows an MIT logo only. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-arch-self-assembly-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Contact (a form only) and 'Lab & Team' (/about) pages: the About page says the lab is located in MIT's Morningside Academy for Design, an institution with no city (owner rule 4). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-dusp-political-economy-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home and People pages: the only address is the generic MIT identity footer (the institute's name with its main street address in Cambridge, MA), which names MIT, not the lab (host boilerplate, owner rule 2); the home page's 'CONTACT US' is a heading with no address. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-lmp",
+   "title": null,
+   "code": null,
+   "reason": "Read the home page (it has no Contact or About link): the only address is the generic MIT identity footer (the institute's name with its main street address in Cambridge, MA, USA), which does not name the lab; the page lists member groups and contact emails only. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-affective-computing",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-biomechatronics",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page; its 'Group Website' link (http://biomech.media.mit.edu/) redirects back to the same Media Lab overview page, which gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-camera-culture",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-city-science",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-critical-matter",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-cyborg-psychology",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-fluid-interfaces",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-future-sketches",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-lifelong-kindergarten",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-molecular-machines",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page; its 'Group Website' link (http://www.media.mit.edu/molecular/) redirects back to the same Media Lab overview page, which gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-multisensory-intelligence",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page: no group website link and no location; its only off-site link is the group head's personal publications page, cited for publications (a person's page, not the group's site; not read). Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-nano-cybernetic-biotrek",
+   "title": null,
+   "code": null,
+   "reason": "Read the Media Lab overview page and the group website it links ('Group Website', https://web.mit.edu/deblina-sarkar/) home and Contact pages: the Contact page gives only the lab head's titles and emails (and an assistant's email), no address or city. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-opera-of-the-future",
+   "title": null,
+   "code": null,
+   "reason": "Read the Media Lab overview page (no location). Its 'Group Website' link (https://opera-beta.media.mit.edu/) did not resolve (DNS failure, 2026-12-20T03:07:05Z); not retried (not a 5xx or TLS error). Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-personal-robots",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-responsive-environments",
+   "title": null,
+   "code": null,
+   "reason": "needs browser rendering: http://resenv.media.mit.edu/ (the 'Group Website' linked from the Media Lab overview page; it redirects to https://resenv.media.mit.edu/ and its served HTML has only the menu, one tagline and 'MIT Media Lab © 2020', with Projects/People sections filled in by JavaScript and no contact link). The overview page itself gives no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-sculpting-evolution",
+   "title": null,
+   "code": null,
+   "reason": "Read the Media Lab overview page (no location) and the group's own site it links (https://www.sculptingevolution.org/research/publications, then the site home /esvelt-lab from its menu): the site menu has no contact page and neither page gives an address or city. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-signal-kinetics",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-social-algorithms",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-space-enabled",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page: no group website link; the only place names are event locations in the events and news listings ('Cambridge, MA' under events), not a statement of where the group sits. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-tangible-media",
+   "title": null,
+   "code": null,
+   "reason": "Read the Media Lab overview page (no location) and the group website it links ('Group Website', https://tangible.media.mit.edu/) home and 'about & contact' pages: contacts are email addresses only; the footer names MIT and its School of Architecture and Planning with no address. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-media-lab-viral-communications",
+   "title": null,
+   "code": null,
+   "reason": "Read the group's Media Lab overview page (HTTP 200). It links to no group website of its own (only Media Lab pages, a group email and the Media Lab contact page, which is the host's) and gives no group-level location. Held: no group-level location."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-sloan-cryptoeconomics",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's About page and People page on the MIT Sloan site: no lab address or location sentence; the only city line is the school-wide 'Find Us' footer, which does not name the lab. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-autonomy-and-intelligence-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Join Us and Team pages: the only place statement is the footer '© 2025 Autonomy & Intelligence Laboratory at Northeastern University' (institution without a city, owner rule 4). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-climate-dynamics-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Join and People pages: the only city is in the lab head's own biography on the People page (assistant professor at Northeastern University in Boston), which owner rule 3 excludes. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-ssl",
+   "title": null,
+   "code": null,
+   "reason": "Read the lab's home and People pages on the UMass Boston site: the lab's 'Contact Us' block names the lab, a library building, floor and room, and 'UMass Boston' but has no city line; the only city line is the university-wide footer. Institution without a city (owner rule 4). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "whitehead-institute-for-biomedical-research-page-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Contact and About pages: contacts are emails and phone numbers only; no address or location sentence. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-elia-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Join Us and Team pages: they say the lab is part of the Center for Cancer Research and Department of Radiation Oncology at Massachusetts General Hospital (no city) and end with 'Copyright © 2021 Elia Lab, MGH'; no address. Institution without a city (owner rule 4). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mass-general-brigham-riella-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home page and the Lab page: no lab address or location sentence (a contact form only); place names appear in news and in former members' current positions. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "mit-jones-lab-at-mit",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Contact and Team pages: the Contact page says 'We are located in the Koch Institute for Integrative Cancer Research at MIT' (institution without a city, owner rule 4); no address. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-interact-animal-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home and Team pages: the Team page says the lab is led at Northeastern University (no city); other place names are in press, talk and members' listings. Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-slavov-laboratory",
+   "title": null,
+   "code": null,
+   "reason": "Read the home and People pages: no lab address or location sentence (degrees and fellowships only). Held."
+  },
+  {
+   "batch": "99-lab-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "lab",
+   "field": "headquarters_area",
+   "record_id": "northeastern-university-water-resources-ecohydrology-lab",
+   "title": null,
+   "code": null,
+   "reason": "Read the home, Team and Open Positions pages: the home page says the lab is located at Northeastern University (no city); Open Positions says students may be housed in either of two departments and that a postdoc would be based at Northeastern's Nahant campus. No single city stated for the lab. Held."
   }
  ]
 }
