@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-home-tufts-immunology",
+        "locator": "page body (main content), section headed \"Research Opportunities\", first sentence: \"We are located in Boston on the Health Sciences Campus of Tufts University.\" (the page is the Department of Immunology's own page, h1 \"Immunology\"; its \"Mission\" section opens \"The Department of Immunology maintains research programs\")"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +204,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
