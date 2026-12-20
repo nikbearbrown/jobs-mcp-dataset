@@ -1,0 +1,39 @@
+{
+  "receipt": "105-academic-unit-headquarters-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "ea0311861cd9ef659077a9f430f9b8227ac05ec2",
+  "batch": "review/batches/2026-12-18/105-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "unit-page-dana-farber-data-science-contact": {
+      "url": "https://ds.dfci.harvard.edu/about-us/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T17:22:23Z (HTTP 200, no redirect); html sha256 prefix c3ab7250d599"
+  ],
+  "review": "Independent reviewer refetched the department's own Contact & Directions page on 2026-12-20 and confirmed the 'Physical Location' lines (Boston, MA 02215), separate from the mailing lines; accepted 1 of 1.",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "dana-farber-data-science",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-data-science/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body of the department's own \"Contact & Directions\" page: opening sentence \"The Department of Data Science is located in Boston’s Longwood Medical Area.\" (the next sentence says its offices are in three buildings within a 10-minute walk of Dana-Farber's main entrance); then under \"Address & Directions\", the \"Physical Location\" lines for the Center for Life Sciences, street line \"3 Blackfan Circle\", city line \"Boston, MA 02215\", and for the Longwood Center, street line \"360 Longwood Avenue\", city line \"Boston, MA 02215\" (floors omitted; the separate \"Mailing Address\" lines are not used)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/105-academic-unit-headquarters-second-pass/held.json"
+}
