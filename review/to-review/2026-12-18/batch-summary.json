@@ -110,6 +110,39 @@
   "held_before_review": 114
  },
  {
+  "batch": "100-lab-headquarters-second-pass",
+  "family": "lab",
+  "field": "headquarters_area",
+  "proposed": 9,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 1,
+  "held_by_applier": 0,
+  "held_before_review": 54
+ },
+ {
+  "batch": "101-lab-headquarters-second-pass",
+  "family": "lab",
+  "field": "headquarters_area",
+  "proposed": 5,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 1,
+  "held_by_applier": 0,
+  "held_before_review": 57
+ },
+ {
+  "batch": "102-lab-headquarters-browser-rendered",
+  "family": "lab",
+  "field": "headquarters_area",
+  "proposed": 2,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 1
+ },
+ {
   "batch": "11-ability-evidence-examples",
   "family": "ability",
   "field": "facts.evidence_examples",
@@ -1769,5 +1802,16 @@
   "not_accepted_by_reviewer": 0,
   "held_by_applier": 0,
   "held_before_review": 0
+ },
+ {
+  "batch": "99-lab-headquarters-second-pass",
+  "family": "lab",
+  "field": "headquarters_area",
+  "proposed": 11,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 52
  }
 ]

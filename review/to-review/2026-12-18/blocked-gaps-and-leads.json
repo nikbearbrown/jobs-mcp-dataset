@@ -653,6 +653,54 @@
    "target": "brandeis-biochemistry website_url",
    "detail": "Batches 94 and 98: the record's website_url is the BS in Biochemistry program page; the department's own homepage is https://www.brandeis.edu/biochemistry/index.html. Neither page has a paragraph describing the department as a whole.",
    "next": "Update website_url in a reviewed batch, then retry the description."
+  },
+  {
+   "kind": "conflict",
+   "target": "massachusetts-general-hospital-hwang-lab / mass-general-brigham-hwang-lab",
+   "detail": "Batch 100: two lab records named 'Hwang Lab', one with website_url on the MGH Center for Systems Biology site (csb.mgh.harvard.edu/hwang), one with the lab's own site (whwanglab.mgh.harvard.edu), which already backs the second record's Boston headquarters. They appear to be the same lab.",
+   "next": "Decide whether to merge or keep both; no headquarters value is written to the first record until then."
+  },
+  {
+   "kind": "conflict",
+   "target": "mass-general-brigham-kim-lab and mass-general-brigham-neuroscience-statistics-research-lab hosts",
+   "detail": "Batch 99: both sites present the lab as at MIT (kimlab.mit.edu, neurostat.mit.edu), but the record ids name Mass General Brigham and no host is recorded.",
+   "next": "Check the host link in a reviewed batch before any headquarters value."
+  },
+  {
+   "kind": "schema_gap",
+   "target": "http-only official lab sites",
+   "detail": "Batch 99: one mol.bio-linked lab site (Lee lab) has a qualifying Boston address block on its home page but serves only over http (https failed twice with a TLS error). check_public_dataset.py requires https source URLs.",
+   "next": "Owner decision: allow http sources for official pages that have no https, or keep such lines held."
+  },
+  {
+   "kind": "value_question",
+   "target": "labs that may sit outside their host's city",
+   "detail": "Batch 101 holds: NEURAI and MIG (Silicon Valley or San Jose), the Generative AI group (Seattle), and the Kimbro and Garcia labs (Northeastern Marine Science Center) name places other than the host's Boston campus without an address block or a city line that qualifies. Batch 100: the Thompson lab page sits on the Harvard Forest site (footer address Petersham), while its host is Harvard University. None gets the host's city by default.",
+   "next": "Look for a lab-specific address on another official page (a center directory, a campus page naming the lab) in a later pass; check the host links."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "center-wide location pages for member labs",
+   "detail": "Batches 99 and 100: the MGH Center for Systems Biology and Wellman Center contact pages give the center's Boston address but do not name the member labs, so 10 CSB labs and 5 Wellman labs stay held under the rule that a parent page must explicitly describe the exact unit.",
+   "next": "Owner decision: whether a center page that says where all its labs are located may be used for a lab listed on that center's site."
+  },
+  {
+   "kind": "value_question",
+   "target": "mass-general-brigham-butovsky-lab",
+   "detail": "Batch 100: the lab's only address is inside an embedded map, not visible page text.",
+   "next": "Hold unless the lab's text gives a location."
+  },
+  {
+   "kind": "value_question",
+   "target": "dana-farber-cancer-institute-pamela-silver-lab host",
+   "detail": "Batch 101 review: the lab's own site places it at Harvard Medical School's Department of Systems Biology and says it was at Dana-Farber in the past; the record's host is Dana-Farber. Both are in Boston, so the accepted headquarters stands.",
+   "next": "Check the host link in a reviewed batch."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "institution names that contain a city",
+   "detail": "Batch 99: the UMass Boston Social Science Lab's own contact block says only 'UMass Boston', with no city line; held under the rule that an institution without a city does not give a city.",
+   "next": "Owner decision: whether an institution name that contains its city (UMass Boston) counts as naming the city."
   }
  ]
 }
