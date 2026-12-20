@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-dana-farber-data-science-contact",
+        "locator": "page body of the department's own \"Contact & Directions\" page: opening sentence \"The Department of Data Science is located in Boston’s Longwood Medical Area.\" (the next sentence says its offices are in three buildings within a 10-minute walk of Dana-Farber's main entrance); then under \"Address & Directions\", the \"Physical Location\" lines for the Center for Life Sciences, street line \"3 Blackfan Circle\", city line \"Boston, MA 02215\", and for the Longwood Center, street line \"360 Longwood Avenue\", city line \"Boston, MA 02215\" (floors omitted; the separate \"Mailing Address\" lines are not used)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +204,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
