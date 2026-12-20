@@ -1,0 +1,30 @@
+{
+ "lab-page-boston-university-development-experience-and-motor-recovery-lab-recruiting": {
+  "title": "Development, Experience, and Motor Recovery Lab: Join Our Research page",
+  "url": "https://sites.bu.edu/demrlab/we-are-recruiting-2/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-northeastern-university-ionescu-laboratory-join": {
+  "title": "Ionescu Laboratory: Join Us page",
+  "url": "https://ionesculab.sites.northeastern.edu/join-us/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-dana-farber-cancer-institute-pamela-silver-lab-join": {
+  "title": "Pamela Silver Lab: Join Us page",
+  "url": "https://www.silverlabhms.org/join-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mass-general-brigham-allegretti-lab-contact": {
+  "title": "Allegretti Lab: Contact Us page",
+  "url": "https://www.allegrettilab.com/contact-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ }
+}

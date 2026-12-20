@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-boston-university-development-experience-and-motor-recovery-lab-recruiting",
+        "locator": "\"We are recruiting!\" page (site navigation item; page heading \"Join Our Research\"), page body, \"Get involved\" section, block labelled \"Location\" next to the lab's phone and demrlab email (both omitted): line \"635 Commonwealth Ave, Boston\", next line \"5 min from Blandford St or BU East T-stop\". The same page lists study \"Visit 2 – DEMR Lab, BU\"."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

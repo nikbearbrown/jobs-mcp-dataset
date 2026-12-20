@@ -11330,7 +11330,7 @@
     "url": "https://realitydesign.sites.northeastern.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (Home page paragraph and research-focus list named in the locator, read in a browser) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (Home page paragraph and research-focus list named in the locator, read in a browser), and the lab's location city from the location sentence named in the locator (state taken from the named institution's dataset record; no street, room or phone) only; no other page text."
   },
   "org-page-northeastern-university-saavedra-laboratory-of-host-microbe-interactions-home": {
     "title": "Saavedra Laboratory of Host-Microbe Interactions: Home page",
@@ -11653,5 +11653,26 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-19",
     "reuse": "Name, link, and the lab's city and state from the address block named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-boston-university-development-experience-and-motor-recovery-lab-recruiting": {
+    "title": "Development, Experience, and Motor Recovery Lab: Join Our Research page",
+    "url": "https://sites.bu.edu/demrlab/we-are-recruiting-2/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-northeastern-university-ionescu-laboratory-join": {
+    "title": "Ionescu Laboratory: Join Us page",
+    "url": "https://ionesculab.sites.northeastern.edu/join-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-dana-farber-cancer-institute-pamela-silver-lab-join": {
+    "title": "Pamela Silver Lab: Join Us page",
+    "url": "https://www.silverlabhms.org/join-us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
   }
 }

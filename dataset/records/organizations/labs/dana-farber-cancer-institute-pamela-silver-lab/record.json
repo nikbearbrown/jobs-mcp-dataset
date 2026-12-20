@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-dana-farber-cancer-institute-pamela-silver-lab-join",
+        "locator": "\"JOIN US\" page (site navigation item), page body, contact block below the invitation to send a CV: lines \"Harvard Medical School\", \"Department of Systems Biology\", street line \"200 Longwood Ave.\", city line \"Boston, MA 02115\" (two email lines above it and the building line omitted)."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
