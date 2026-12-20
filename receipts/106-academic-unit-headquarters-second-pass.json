@@ -1,0 +1,106 @@
+{
+  "receipt": "106-academic-unit-headquarters-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "ea0311861cd9ef659077a9f430f9b8227ac05ec2",
+  "batch": "review/batches/2026-12-18/106-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "unit-page-bu-ece-contact": {
+      "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-bu-sph-globalhealth-faculty-staff": {
+      "url": "https://www.bu.edu/sph/departments/global-health/faculty-staff/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-bu-sph-hlpm-faculty-staff": {
+      "url": "https://www.bu.edu/sph/departments/health-law-policy-and-management/faculty-staff/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-bu-ssw-contact-visit": {
+      "url": "https://www.bu.edu/ssw/about/plan-your-visit/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-umass-boston-physics-contact": {
+      "url": "https://www.umb.edu/science-mathematics/academic-departments/physics/contact/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-umass-boston-school-for-environment-home": {
+      "url": "https://www.umb.edu/environment/",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T17:17:53Z (HTTP 200, no redirect); html sha256 prefix 7f952075130d",
+    "Live page fetched 2026-12-20T17:20:19Z (HTTP 200, no redirect); html sha256 prefix 8a13b0563334",
+    "Live page fetched 2026-12-20T17:20:37Z (HTTP 200, no redirect); html sha256 prefix 5aa19008c271",
+    "Live page fetched 2026-12-20T17:20:51Z (HTTP 200, no redirect); html sha256 prefix 5501db58056f",
+    "Live page fetched 2026-12-20T17:21:51Z (HTTP 200, no redirect); html sha256 prefix 941a826cb7ba",
+    "Live page fetched 2026-12-20T17:23:04Z (HTTP 200, no redirect); html sha256 prefix 68280f117e1e"
+  ],
+  "review": "Independent reviewer refetched every cited BU and UMass Boston page on 2026-12-20 (hashes matched) and accepted 6 of 6, all Boston: BU Electrical and Computer Engineering (its own Contact Us page), two BU School of Public Health departments (address blocks on their own Faculty & Staff pages), BU School of Social Work (its Contact & Visit Us page places the school on the Charles River Campus in Boston and names its other sites as off-campus campuses at host colleges), UMass Boston Physics (its own Contact page) and the UMass Boston School for the Environment (its own sentence placing its campus in Boston).",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "bu-ece",
+      "record_path": "dataset/records/organizations/academic-units/bu-ece/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body of the department's own \"Contact Us\" page (canonical URL under the Electrical & Computer Engineering section; the section menu above it is headed \"Electrical & Computer Engineering\"): first paragraph, street line \"8 Saint Mary’s Street\" (office number omitted) and city line \"Boston, MA 02215\" (phone and fax omitted); the \"Directions to Office\" text below leads to the Photonics Center at that street, where \"The main ECE office\" is (floor omitted)"
+    },
+    {
+      "record_id": "bu-sph-globalhealth",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-globalhealth/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, address block directly under the page heading \"Faculty & Staff.\" on the Department of Global Health's own Faculty & Staff page (linked under \"In this section\" on the department page; the page's \"Related to Faculty & Staff\" menu lists it under Academic Departments > Global Health), followed by the department's own email address (omitted): street line \"801 Massachusetts Avenue\", building line \"Crosstown Center\" (floor omitted), city line \"Boston, MA 02118\" (phone omitted)"
+    },
+    {
+      "record_id": "bu-sph-hlpm",
+      "record_path": "dataset/records/organizations/academic-units/bu-sph-hlpm/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, address block directly under the page heading \"Faculty & Staff.\" on the Department of Health Law, Policy & Management's own Faculty & Staff page (linked under \"In this section\" on the department page; the page's \"Related to Faculty & Staff\" menu lists it under Academic Departments > Health Law, Policy & Management): street line \"715 Albany Street\", building line \"Talbot Building\" (wing code omitted), city line \"Boston, MA 02118\" (phone omitted)"
+    },
+    {
+      "record_id": "bu-ssw",
+      "record_path": "dataset/records/organizations/academic-units/bu-ssw/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body: \"Locations and Directions\" section, first collapsible item \"Boston Campus - Charles River\": address line \"264 Bay State Road, Boston, MA 02215\" (phone omitted) and the sentence \"BU School of Social Work is centrally located in a historic limestone building within the heart of BU’s Charles River Campus in Boston.\"; the later items introduce the BUSSW Worcester, Bedford, Cape Cod and Fall River campuses as located at host colleges; and, in the \"Offices\" section's \"Departments\" list under \"Student Services\", the labels \"On-Campus (Boston -Charles River) Program\" and \"Off-Campus & Worcester Hybrid Program\" (email addresses omitted)"
+    },
+    {
+      "record_id": "umass-boston-physics",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-physics/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, \"Contact Us\" > \"Contact Information\" block on the department's own Contact page (linked as \"Contact\" from the department page): name line \"Department of Physics\", room code (omitted), \"University of Massachusetts Boston\", street line \"100 Morrissey Blvd.\" and city line \"Boston, MA 02125 -3393\" (email and phone omitted)"
+    },
+    {
+      "record_id": "umass-boston-school-for-environment",
+      "record_path": "dataset/records/organizations/academic-units/umass-boston-school-for-environment/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body, section headed \"Why Choose the School for the Environment?\": sentence \"Our campus is a living laboratory, within the major city of Boston and surrounded by coastal resources and watersheds.\""
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "bu-ssw": "page body: \"Locations and Directions\" section, first collapsible item \"Boston Campus - Charles River\": address line \"264 Bay State Road, Boston, MA 02215\" (phone omitted) and the sentence \"BU School of Social Work is centrally located in a historic limestone building within the heart of BU’s Charles River Campus in Boston.\"; the later items introduce the BUSSW Worcester, Bedford, Cape Cod and Fall River campuses as located at host colleges; and, in the \"Offices\" section's \"Departments\" list under \"Student Services\", the labels \"On-Campus (Boston -Charles River) Program\" and \"Off-Campus & Worcester Hybrid Program\" (email addresses omitted)"
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/106-academic-unit-headquarters-second-pass/held.json"
+}

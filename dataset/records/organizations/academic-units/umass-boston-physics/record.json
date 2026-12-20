@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-umass-boston-physics-contact",
+        "locator": "page body, \"Contact Us\" > \"Contact Information\" block on the department's own Contact page (linked as \"Contact\" from the department page): name line \"Department of Physics\", room code (omitted), \"University of Massachusetts Boston\", street line \"100 Morrissey Blvd.\" and city line \"Boston, MA 02125 -3393\" (email and phone omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +204,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

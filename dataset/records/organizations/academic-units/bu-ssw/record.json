@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-bu-ssw-contact-visit",
+        "locator": "page body: \"Locations and Directions\" section, first collapsible item \"Boston Campus - Charles River\": address line \"264 Bay State Road, Boston, MA 02215\" (phone omitted) and the sentence \"BU School of Social Work is centrally located in a historic limestone building within the heart of BU’s Charles River Campus in Boston.\"; the later items introduce the BUSSW Worcester, Bedford, Cape Cod and Fall River campuses as located at host colleges; and, in the \"Offices\" section's \"Departments\" list under \"Student Services\", the labels \"On-Campus (Boston -Charles River) Program\" and \"Off-Campus & Worcester Hybrid Program\" (email addresses omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -218,7 +223,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

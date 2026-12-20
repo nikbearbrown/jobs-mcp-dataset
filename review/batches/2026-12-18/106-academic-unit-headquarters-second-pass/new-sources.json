@@ -1,0 +1,44 @@
+{
+ "unit-page-bu-ece-contact": {
+  "title": "Boston University Electrical and Computer Engineering: Contact Us page",
+  "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/contact/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-20",
+  "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "unit-page-bu-sph-globalhealth-faculty-staff": {
+  "title": "Boston University School of Public Health, Department of Global Health: Faculty & Staff page",
+  "url": "https://www.bu.edu/sph/departments/global-health/faculty-staff/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-20",
+  "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "unit-page-bu-sph-hlpm-faculty-staff": {
+  "title": "Boston University School of Public Health, Department of Health Law, Policy & Management: Faculty & Staff page",
+  "url": "https://www.bu.edu/sph/departments/health-law-policy-and-management/faculty-staff/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-20",
+  "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "unit-page-bu-ssw-contact-visit": {
+  "title": "Boston University School of Social Work: Contact & Visit Us page",
+  "url": "https://www.bu.edu/ssw/about/plan-your-visit/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-20",
+  "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "unit-page-umass-boston-physics-contact": {
+  "title": "UMass Boston Department of Physics: Contact page",
+  "url": "https://www.umb.edu/science-mathematics/academic-departments/physics/contact/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-20",
+  "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "unit-page-umass-boston-school-for-environment-home": {
+  "title": "UMass Boston School for the Environment: homepage",
+  "url": "https://www.umb.edu/environment/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-20",
+  "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ }
+}

@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-bu-sph-globalhealth-faculty-staff",
+        "locator": "page body, address block directly under the page heading \"Faculty & Staff.\" on the Department of Global Health's own Faculty & Staff page (linked under \"In this section\" on the department page; the page's \"Related to Faculty & Staff\" menu lists it under Academic Departments > Global Health), followed by the department's own email address (omitted): street line \"801 Massachusetts Avenue\", building line \"Crosstown Center\" (floor omitted), city line \"Boston, MA 02118\" (phone omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +204,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
