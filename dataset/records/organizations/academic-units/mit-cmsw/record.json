@@ -54,7 +54,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://hr.mit.edu/jobs",
+      "scope": "University-wide jobs page (MIT Human Resources), linked from the unit's own postdoc and visiting-scholar page as the place its postdoctoral associate positions are listed; coverage of this unit not established. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-20",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "unit-page-mit-cmsw-join-as-visiting-scholar-postdoc",
+          "locator": "How to Join Us as a Visiting Scholar or Postdoc page (reached from the CMSW homepage https://cmsw.mit.edu/, right-hand sidebar \"Information For\" menu (aside.opinion-sidebar > div#nav_menu-3), link \"Postdocs and Visiting Scholars\"), page body (article > div.entry-content), section headed \"Postdoctoral Associates\", in-paragraph link \"job listings web site\" with href http://hr.mit.edu/careers, which redirects 302 to https://hr.mit.edu/careers and then 301 to https://hr.mit.edu/jobs (HTTP 200 on 2026-12-20, title 'Jobs at MIT | MIT Human Resources')"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -207,7 +226,7 @@
     "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
