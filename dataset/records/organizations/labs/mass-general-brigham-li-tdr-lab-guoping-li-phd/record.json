@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "org-page-mass-general-brigham-li-tdr-lab-guoping-li-phd-home",
+        "locator": "lab home page (linked from the footer \"Guoping Li Lab at MGH & HMS\" on the website_url research page): item headed \"Location\": \"Massachusetts General Hospital & Harvard Medical School, Boston\"; and block headed \"Contact the lab\": street \"60 Blossom St\" and city \"Boston, MA 02114\" (room and email omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-beth-israel-deaconess-medical-center-banks-lab-contact",
+        "locator": "lab site \"Contact\" page (linked as \"Contact\" in the lab home page navigation; page title \"Contact | Banks Lab\"), contact block naming Beth Israel Deaconess Medical Center, its Division of Endocrinology, Diabetes, and Metabolism and the Center for Life Sciences: street line \"330 Brookline Ave\", city line \"Boston, MA 02115\" (lab head's name, floor and email omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

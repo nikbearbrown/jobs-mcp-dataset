@@ -1,0 +1,6 @@
+{
+ "dana-farber-cancer-institute-sylvan-baca-lab": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '375 Longwood Avenue, Brookline, MA 02215' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-20T03:09:24Z UTC (2026-12-19 US Eastern) (response sha256 0eda6418890a8625…): one match '375 LONGWOOD AVE, BOSTON, MA, 02215'; Incorporated Places 'Boston city' (GEOID 2507000); County Subdivisions 'Boston city' (GEOID 2502507000); Counties 'Suffolk County' (GEOID 25025); States 'Massachusetts' (GEOID 25)"
+ }
+}

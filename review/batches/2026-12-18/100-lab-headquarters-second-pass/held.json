@@ -1,0 +1,218 @@
+[
+ {
+  "record_id": "beth-israel-deaconess-medical-center-battelli-lab",
+  "reason": "Held: read the lab home page, About and Team pages (research.bidmc.org/lorella-battelli) and the home page's 'About the CNBS' link, which redirected to a general bidmc.org research search page whose only address is the bidmc.org site footer. The lab's pages say the lab head is associated with the Berenson-Allen Center at Beth Israel Deaconess Medical Center, with no city or address; the lab's Contact link is an email address."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-collier-lab",
+  "reason": "Held: read the lab home page, About page (unfilled OpenScholar template text) and Team page. The home page says the lab is 'at the Beth Israel Deaconess Medical Center' (institution, no city); the footer gives a phone number and email only. The 'For Participants' page was not used (study-participant information)."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-kirby-lab",
+  "reason": "Held: read research.bidmc.org/james-kirby, which links to the lab's own site, and that site's home (www.kirbylab.org), Contact Info and Positions pages. The kirbylab.org home says the laboratory 'is located in the Beth Israel Deaconess Medical Center' with no city; the Contact Info page has only an embedded map (coordinates, no address text); Positions mentions Massachusetts and Boston schools only as trainees' institutions."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-meissner-lab",
+  "reason": "Held: read the lab home, About and Team pages. They name BIDMC's Department of Surgery (lab head's appointment) but give no city or address; the Contact link is an email address."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-parsons-lab",
+  "reason": "Held: read the lab home, Contact and Team pages. The home footer and the Contact page still carry unfilled site-template placeholders (a dummy street line, 'City, State', dummy phone and fax numbers); no real address or city."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-schermerhorn-lab",
+  "reason": "Held: read the lab home, About and Team pages; no address, city or location sentence. The Contact link is an email address."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-shahawy-lab",
+  "reason": "Held: read the lab home, About the Lab and Contact/Support pages. The footer gives the lab email only; the Contact/Support page only points to the bidmc.org giving page (a giving route, not a location). No address or city."
+ },
+ {
+  "record_id": "beth-israel-deaconess-medical-center-tenen-lab",
+  "reason": "Held: read the lab home, About Us, Contact Info and 'Who we are' (team) pages. Contact Info lists phone numbers and email addresses only; no address, city or location sentence."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-christina-dieli-conwright-lab",
+  "reason": "Held: read the lab home, Contact, Careers and People pages (labs.dana-farber.org/dieliconwrightlab). They name Dana-Farber Cancer Institute but give no address or city; the Contact page has email and phone only; the only other text is the Dana-Farber copyright footer."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-desiree-azizoddin-lab",
+  "reason": "Held: read the lab home, Contact Us (web form only) and Lab Team pages; no address, city or location sentence."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-edward-chouchani-lab",
+  "reason": "Held: read the lab home (news items only), Join and People pages; the site has no contact page and gives no address or city for the lab."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-giada-bianchi-lab",
+  "reason": "Held: read the lab home, Contact (web form only) and Team pages; no address, city or location sentence."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-jennifer-ligibel-lab",
+  "reason": "Held: read the lab home, Contact Us, Careers and Team pages. The home page says the group is 'Based at Dana-Farber Cancer Institute and Harvard Medical School' (institutions, no city). The Careers page only links to Dana-Farber job postings whose URL slugs mention Boston (job-posting locations, not a lab location statement). The Contact page gives an email only."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-rinath-jeselsohn-lab",
+  "reason": "Held: read the lab home, Contact, Join Us and People pages. The Contact page gives the lab head's Dana-Farber street address and room with no city line; the other pages name Dana-Farber and Harvard Medical School without a city. An address without a city is held (rule 4)."
+ },
+ {
+  "record_id": "harvard-digital-reskilling-lab",
+  "reason": "Held: read the lab page, Contact page and People page on the host institute's site (aiinstitute.hbs.edu/digital-reskilling). None gives an address or city; the footer's 'Map & Directions' link goes to the HBS-wide maps page, which does not name the lab."
+ },
+ {
+  "record_id": "harvard-gsd-grg",
+  "reason": "Held: read the lab home and About pages (the only other nav items are Courses, News, Publications, Partners); 'Harvard University Graduate School of Design' is named without a city or address; only the Harvard copyright footer."
+ },
+ {
+  "record_id": "harvard-gsd-healthy-places",
+  "reason": "Held: read the lab home, Contact, About and People pages; the lab is described as linking people at the Harvard Graduate School of Design, with no address, city or location sentence."
+ },
+ {
+  "record_id": "harvard-gsd-maps",
+  "reason": "Held: read the lab home, Contact Us (form only), About and People pages; 'a Harvard GSD research unit' with no address or city."
+ },
+ {
+  "record_id": "harvard-gsd-real",
+  "reason": "Held: read the lab home, Lab (about) and People pages; the lab is 'at Harvard Graduate School of Design' (institution, no city); no address."
+ },
+ {
+  "record_id": "harvard-gsd-vibe",
+  "reason": "Held: read the lab home, About and People pages; no address, city or location sentence."
+ },
+ {
+  "record_id": "harvard-gse-creative-computing",
+  "reason": "Held: read the lab home and People pages (the only other nav item is Publications). The lab is 'at the Harvard Graduate School of Education' (institution, no city); the footer is a GSE logo link only; no address."
+ },
+ {
+  "record_id": "harvard-hbs-lish",
+  "reason": "Held: read the lab home, Contact Us ('Work With Us') and Our Team pages on aiinstitute.hbs.edu/lish. The only location is the HBS AI Institute site footer's 'Directions' line, naming the Harvard John A. Paulson School of Engineering and Applied Sciences building, its street number and a floor 'in HBS AI Institute', with no city. It is the institute's footer (repeated on its pages) and has no city, so it is held (rules 2 and 4)."
+ },
+ {
+  "record_id": "harvard-university-jacobsen-research-group",
+  "reason": "Held: read the lab home and People pages. The site is built from images and image maps (header, body and footer are pictures; the footer image links to chemistry.harvard.edu and an email address), so no address text is present in the HTML. Batch 58 read the lab head's about page (biography). Not a JavaScript shell, so not listed for browser rendering."
+ },
+ {
+  "record_id": "harvard-university-thompson-lab",
+  "reason": "Held: read the lab page (redirects to harvardforest.fas.harvard.edu/about/people/thompson-lab/), About the Lab, Opportunities and People pages. The About page says the lab 'nests within the Harvard Forest community' and mentions 'our remote location', but names no city. The only address (a street line and 'Petersham, MA 01366') is the Harvard Forest site-wide footer, which does not name the lab (rule 2). Likely Petersham, but the lab's own text does not say so; note also the record's host is harvard-university (Cambridge)."
+ },
+ {
+  "record_id": "mass-general-brigham-butovsky-lab",
+  "reason": "Held: read the lab home, Contact Us and Lab members pages. The Contact Us page lists the lab head's and lab manager's emails and phones (Ann Romney Center, Department of Neurology) with no address text. The only location is an embedded Google Map whose iframe query string holds a street address ending 'Boston, MA 02115' - not visible page text, so not used. Reviewer may decide whether an embedded map on the lab's Contact page is acceptable."
+ },
+ {
+  "record_id": "mass-general-brigham-dougan-lab",
+  "reason": "Held: read the lab home and Our Team pages; Massachusetts General Hospital is named (in bios and the copyright line) without a city or address; no contact page."
+ },
+ {
+  "record_id": "mass-general-brigham-fanning-lab",
+  "reason": "Held: read the lab home, Contact (email only), Available Positions and Meet Our Team pages; no address, city or location sentence (cities appear only in members' education histories)."
+ },
+ {
+  "record_id": "mass-general-brigham-hero-lab",
+  "reason": "Held: read the lab home and Team pages (no contact page in the navigation); no address, city or location sentence."
+ },
+ {
+  "record_id": "mass-general-brigham-john-hanna-lab",
+  "reason": "Held: read the lab home, Join Us and People pages; the Join Us page gives an email only; no address, city or location sentence."
+ },
+ {
+  "record_id": "mass-general-brigham-laboratory-for-bio-micro-devices",
+  "reason": "Held: read the lab home, Contact (form only), We Are Hiring and Team pages; the site names 'Brigham and Women's Hospital' (institution, no city); no address."
+ },
+ {
+  "record_id": "mass-general-brigham-napadow-lab",
+  "reason": "Held: read the lab home, Lab Members and Get Involved (Patient Resources) pages. The home page says the lab 'is embedded within the Schoen and Adams Discovery Center for Chronic Pain Recovery at Spaulding Rehabilitation Hospital (SRH)' (institution, no city). Lab Members gives the lab head's office in his profile entry (Spaulding, Charlestown MA 02129) - a lab head's office, not used (rule 3). Patient Resources gives study-visit directions to Spaulding Rehabilitation Hospital (Charlestown, MA 02129) and the Martinos Center (Boston, MA 02129) - participant-visit addresses, treated like clinic-appointment addresses (rule 3). All of these are Boston; reviewer may decide whether the Patient Resources directions block can stand as the lab's location."
+ },
+ {
+  "record_id": "mass-general-brigham-rezende-lab",
+  "reason": "Held: read the lab home and Lab Members pages (no contact page); the lab is 'at Brigham and Women's Hospital' (institution, no city); no address."
+ },
+ {
+  "record_id": "mass-general-brigham-translational-neuro-oncology-lab",
+  "reason": "Held: read the lab home and Lab Members pages (no contact page); Massachusetts General Hospital is named only in the lab head's biography; no address or city."
+ },
+ {
+  "record_id": "mass-general-brigham-walt-lab",
+  "reason": "Held: read the lab home and Current Members pages. The home page reads 'Advanced Diagnostics at Brigham and Women's Hospital, Harvard Medical School, and Wyss Institute' - institutions with no city (and two possible sites); no address."
+ },
+ {
+  "record_id": "mass-general-brigham-wein-lab",
+  "reason": "Held: read the lab home and Lab Members pages; no contact page, address, city or location sentence."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-carlson-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/carlson), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-castro-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/cesar_castro), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-garris-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/garris), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-higgins-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/john_higgins), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-hulsmans-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/hulsmans), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-im-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/hyungsoon_im), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-lee-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/hakho_lee), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-miller-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/miller), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-nahrendorf-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/nahrendorf), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-weissleder-lab",
+  "reason": "Held: read the lab's page on the MGH Center for Systems Biology site (https://csb.mgh.harvard.edu/weissleder), plus the center's Contact Us page and home page linked from it. The lab page gives only the lab head's email (no address, city or location sentence) and links to no separate lab website. The center's Contact Us page gives the center's address (Simches Research Center, city line 'Boston, MA 02114') but does not name this lab (the labs appear only in the site navigation menu), so it is the host's general contact page, not a lab location (rule 2)."
+ },
+ {
+  "record_id": "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab",
+  "reason": "Held: read the lab home, Contact (email only) and People pages. The home page's 2025 news item says 'The lab moves to the Ragon Institute of MGB/MIT/Harvard!' - a past move naming an institution with no city; no address or current location sentence."
+ },
+ {
+  "record_id": "mass-general-brigham-brain-modulation-lab",
+  "reason": "Held: read the lab home and People pages (no contact page; Patient Info not used). The home page says the lab was 're-established at the Massachusetts General Hospital in 2019' (institution, no city); no address."
+ },
+ {
+  "record_id": "mass-general-brigham-hamed-khalili-lab",
+  "reason": "Held: read the lab home, Contact (form only), Join Us and Team pages. Join Us names Massachusetts General Hospital and the Clinical and Translational Epidemiology Unit at Mongan Institute without a city; no address."
+ },
+ {
+  "record_id": "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab",
+  "reason": "Held: read the lab home, Contact and Our Team pages; the footer gives a Gmail address only; Brigham and Women's Hospital appears only in the lab head's biography; no address or city."
+ },
+ {
+  "record_id": "mit-lewis-lab",
+  "reason": "Held: read the lab home, Positions and People pages. They name MIT (programs, emails) and, in the lab head's biography, the Martinos Center at Massachusetts General Hospital; no city, address or location sentence for the lab."
+ },
+ {
+  "record_id": "northeastern-university-marine-evolutionary-genomics-lab",
+  "reason": "Held: read the lab home, Join the Lab and People pages. The home page's land acknowledgement names 'Northeastern University's Marine Science Center' without a city; no address."
+ },
+ {
+  "record_id": "northeastern-university-social-urban-networks-lab",
+  "reason": "Held: read the lab home, Contact (form only) and PhD/postdoc positions pages. The lab is 'at Northeastern University's Network Science Institute (NetSI)' (institution, no city); no address."
+ },
+ {
+  "record_id": "tufts-university-climate-policy-lab",
+  "reason": "Held: read the lab home, Contact and About pages. About says 'CPL is based in the Center for International Environment and Resource Policy (CIERP) at The Fletcher School, Tufts University' - institutions, no city; no address on any page."
+ },
+ {
+  "record_id": "massachusetts-general-hospital-hwang-lab",
+  "reason": "Held by the orchestrator before review: possible duplicate record. The lab's own site (the proposer found a Boston address block on https://whwanglab.mgh.harvard.edu/contact-2/) appears to be the same lab as mass-general-brigham-hwang-lab, whose headquarters_area already cites that site. Identity question for the owner; no value until it is settled."
+ }
+]
