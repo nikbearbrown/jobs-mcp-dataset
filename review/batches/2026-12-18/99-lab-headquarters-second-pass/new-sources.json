@@ -1,0 +1,72 @@
+{
+ "lab-page-massachusetts-general-hospital-tearney-lab-home": {
+  "title": "Tearney Lab: website home page",
+  "url": "https://www.tearneylab.org/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-massachusetts-general-hospital-nadkarni-lab-home": {
+  "title": "Nadkarni Lab: website home page",
+  "url": "https://nadkarnilab.mgh.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-massachusetts-general-hospital-hasan-lab-contact": {
+  "title": "Hasan Laboratory: Contact page",
+  "url": "https://hasanlab.mgh.harvard.edu/contact-us-2/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mass-general-brigham-orefice-lab-contact": {
+  "title": "Orefice Lab: Contact page",
+  "url": "https://www.oreficelab.org/contact-us",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mass-general-brigham-diaz-cuadros-lab-contact": {
+  "title": "Diaz Cuadros Laboratory: Contact page",
+  "url": "https://www.diazcuadroslab.org/contact",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mass-general-brigham-ruvkun-lab-home": {
+  "title": "Ruvkun Lab: website home page",
+  "url": "https://www.ruvkun.hms.harvard.edu/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-harvard-university-khalil-lab-contact": {
+  "title": "Khalil Lab: home page contact box",
+  "url": "https://khalillab.github.io/f_contact.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mit-sloan-behavioral-lab-participants": {
+  "title": "MIT Behavioral Research Lab: For Participants page (MIT Sloan)",
+  "url": "https://mitsloan.mit.edu/centers-initiatives/behavioral-research-lab/participants",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mit-media-lab-constructive-communication-contact": {
+  "title": "MIT Center for Constructive Communication: Contact page",
+  "url": "https://www.ccc.mit.edu/contact/",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ },
+ "lab-page-mit-media-lab-conformable-decoders-contact": {
+  "title": "Conformable Decoders: Contact page (MIT Media Lab)",
+  "url": "https://conformabledecoders.media.mit.edu/contact.html",
+  "source_type": "official_organization_page",
+  "checked_on": "2026-12-19",
+  "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+ }
+}

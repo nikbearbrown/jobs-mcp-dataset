@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-massachusetts-general-hospital-nadkarni-lab-home",
+        "locator": "home page of the lab's own website: 'about us' paragraph sentence \"Our laboratory is located at the Wellman Center for Photomedicine at Massachusetts General Hospital, Harvard Medical School.\" and site footer block headed \"NADKARNI LAB\" with the line \"40 Blossom St, Boston, MA 02114\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -189,7 +194,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

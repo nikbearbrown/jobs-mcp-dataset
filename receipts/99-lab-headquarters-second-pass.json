@@ -1,0 +1,169 @@
+{
+  "receipt": "99-lab-headquarters-second-pass",
+  "checked_on": "2026-12-19",
+  "input_dataset_commit": "8b9b1aba3ef9ed963147ef97769ce37dddd2df6c",
+  "batch": "review/batches/2026-12-18/99-lab-headquarters-second-pass",
+  "family": "lab",
+  "field": "headquarters_area",
+  "sources": {
+    "lab-page-harvard-university-khalil-lab-contact": {
+      "url": "https://khalillab.github.io/f_contact.html",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-mass-general-brigham-diaz-cuadros-lab-contact": {
+      "url": "https://www.diazcuadroslab.org/contact",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-mass-general-brigham-orefice-lab-contact": {
+      "url": "https://www.oreficelab.org/contact-us",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-mass-general-brigham-ruvkun-lab-home": {
+      "url": "https://www.ruvkun.hms.harvard.edu/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-massachusetts-general-hospital-hasan-lab-contact": {
+      "url": "https://hasanlab.mgh.harvard.edu/contact-us-2/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-massachusetts-general-hospital-nadkarni-lab-home": {
+      "url": "https://nadkarnilab.mgh.harvard.edu/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-massachusetts-general-hospital-tearney-lab-home": {
+      "url": "https://www.tearneylab.org/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-mit-media-lab-conformable-decoders-contact": {
+      "url": "https://conformabledecoders.media.mit.edu/contact.html",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-mit-media-lab-constructive-communication-contact": {
+      "url": "https://www.ccc.mit.edu/contact/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-mit-sloan-behavioral-lab-participants": {
+      "url": "https://mitsloan.mit.edu/centers-initiatives/behavioral-research-lab/participants",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-northeastern-university-ubiquitous-computing-for-health-and-well-being-lab-home": {
+      "url": "https://ubiwell.github.io/",
+      "reuse": "Name, link, a short paraphrased self-description (homepage opening paragraph), and the lab's city and state from the footer location statement named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T03:07:36Z (HTTP 200, no redirect); html sha256 prefix 5079bb85b161",
+    "Live page fetched 2026-12-20T03:07:37Z (HTTP 200, no redirect); html sha256 prefix 37c3f33c1c0e",
+    "Live page fetched 2026-12-20T03:09:06Z (HTTP 200, one same-site redirect from the http link on the record's website_url page to this https address); html sha256 prefix 4409b086fd8e",
+    "Live page fetched 2026-12-20T03:09:08Z (HTTP 200, no redirect); html sha256 prefix adb7a7d4cf5e",
+    "Live page fetched 2026-12-20T03:09:22Z (HTTP 200, no redirect); html sha256 prefix 73de14607af4",
+    "Live page fetched 2026-12-20T03:10:14Z (HTTP 200, no redirect); html sha256 prefix bdab16b427fa",
+    "Live page fetched 2026-12-20T03:10:46Z (HTTP 200, no redirect); html sha256 prefix 11cfa048ccb4",
+    "Live page fetched 2026-12-20T03:10:48Z (HTTP 200, no redirect); html sha256 prefix 3a871a6cff3e",
+    "Live page fetched 2026-12-20T03:11:34Z (HTTP 200, one redirect (301) from https://ubiwell.github.io/ to https://ubiwell.io/, the lab's own domain); html sha256 prefix 02de3dee95e1",
+    "Live page fetched 2026-12-20T03:12:14Z (HTTP 200, no redirect); html sha256 prefix 527543673a43",
+    "Live page fetched 2026-12-20T03:13:33Z (HTTP 200, no redirect); html sha256 prefix ad89fb2c6ea8"
+  ],
+  "review": "Lab headquarters_area, second pass: up to six pages on each lab's own site (Contact, About, People, Join, Location), and the lab's own website where the record's page is a host or faculty profile, for MIT, Mass General and other labs whose home page gave no address in batch 58. A separate reviewer refetched every page: 11 accepted (8 Boston, 3 Cambridge). 52 labs stay held with what was read and why, including 21 Media Lab groups with no group-level location.",
+  "counts": {
+    "proposed": 11,
+    "accepted_and_applied": 11,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "massachusetts-general-hospital-tearney-lab",
+      "record_path": "dataset/records/organizations/labs/massachusetts-general-hospital-tearney-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page of the lab's own website, address block near the foot of the page headed \"The Tearney Lab\" and \"Massachusetts General Hospital\": street line \"55 Fruit Street\" (building and floor code omitted) and city line \"Boston, MA 02114\" (phone omitted)"
+    },
+    {
+      "record_id": "massachusetts-general-hospital-nadkarni-lab",
+      "record_path": "dataset/records/organizations/labs/massachusetts-general-hospital-nadkarni-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page of the lab's own website: 'about us' paragraph sentence \"Our laboratory is located at the Wellman Center for Photomedicine at Massachusetts General Hospital, Harvard Medical School.\" and site footer block headed \"NADKARNI LAB\" with the line \"40 Blossom St, Boston, MA 02114\""
+    },
+    {
+      "record_id": "massachusetts-general-hospital-hasan-lab",
+      "record_path": "dataset/records/organizations/labs/massachusetts-general-hospital-hasan-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us!\" page of the lab's own website, block headed \"Our office location\": line \"40 Blossom Street, Boston, MA 02114\" (the lab email and phone that follow are omitted); page footer \"© 2026 THE HASAN LABORATORY\""
+    },
+    {
+      "record_id": "mass-general-brigham-orefice-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-orefice-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact Us\" page of the lab's own website, block headed \"Orefice Lab\" and \"DEPARTMENT OF MOLECULAR BIOLOGY, MGH\": street line \"185 Cambridge Street\" (building name omitted) and city line \"Boston, Ma 02114\" (email omitted)"
+    },
+    {
+      "record_id": "mass-general-brigham-diaz-cuadros-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-diaz-cuadros-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Contact\" page of the lab's own website, block headed \"Diaz Cuadros Laboratory\" and \"Department of Molecular Biology, Massachusetts General Hospital\": street line \"185 Cambridge St.\" (building, floor and room omitted) and city line \"Boston, MA 02114\" (email omitted)"
+    },
+    {
+      "record_id": "mass-general-brigham-ruvkun-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-ruvkun-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page of the lab's own website (site header \"RUVKUN LAB\"): site footer address block, street line \"185 Cambridge Street\" and city line \"Boston, MA 02114\" (building name omitted); the page-top contact block under the lab head's name (name, title and email omitted) gives \"Department of Molecular Biology, Massachusetts General Hospital\" and \"185 Cambridge Street, Boston, MA 02114\""
+    },
+    {
+      "record_id": "harvard-university-khalil-lab",
+      "record_path": "dataset/records/organizations/labs/harvard-university-khalil-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"CONTACT\" box of the lab's home page (https://khalillab.github.io/ shows it as the embedded frame f_contact.html, below \"POSITIONS\"): lines \"Harvard University\", \"Harvard Science & Engineering Complex\", street line \"150 Western Ave\" (room omitted) and city line \"Allston, MA 02134\" (lab head's name and email omitted)"
+    },
+    {
+      "record_id": "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ubiquitous-computing-for-health-and-well-being-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page site footer: greeting \"Hello from Boston.\" followed by the sentence beginning \"We are located on the\" and ending \"of 216 Mass Ave.\" (floor omitted); the footer's Links list names \"Northeastern University\""
+    },
+    {
+      "record_id": "mit-sloan-behavioral-lab",
+      "record_path": "dataset/records/organizations/labs/mit-sloan-behavioral-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "lab's \"For Participants\" page (linked from the lab's section menu), \"Directions\" section: sentence beginning \"The BRL is located at 400 Main Street (MIT Building E19)\" and ending \"Cambridge, MA 02142.\" (suite omitted)"
+    },
+    {
+      "record_id": "mit-media-lab-constructive-communication",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-constructive-communication/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page of the group's own website, 'Reaching out' section, block headed \"Location:\": lines \"MIT Media Lab, CCC\", \"75 Amherst Street, E14/E15\" and \"Cambridge, MA 02139-4307 USA\"; footer \"©2026 Center for Constructive Communication\""
+    },
+    {
+      "record_id": "mit-media-lab-conformable-decoders",
+      "record_path": "dataset/records/organizations/labs/mit-media-lab-conformable-decoders/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "Contact page of the group's own website, first block headed \"Inquiries\" (the group's general-inquiries contact; person's name, title, room, phone and email omitted): lines \"MIT Media Lab\", \"Massachusetts Institute of Technology\", street line \"20 Ames Street\" and city line \"Cambridge, MA 02142\"; the second block, headed \"Press\", is the Media Lab press office and is not used"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/99-lab-headquarters-second-pass/held.json"
+}
