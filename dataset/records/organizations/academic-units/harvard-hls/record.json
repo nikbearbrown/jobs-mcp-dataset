@@ -54,7 +54,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://hls.harvard.edu/staff-dashboard/human-resources/careers-at-hls/",
+      "scope": "Unit's own careers page (under Human Resources), which sends applicants to the university careers site for current openings. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-20",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "unit-page-harvard-hls-staff-dashboard",
+          "locator": "HLS Staff Dashboard page (linked as \"Staff Dashboard\" in the top-links list of the HLS main menu, nav#menu, on the homepage https://hls.harvard.edu/), page body (main#content), card grid headed \"Explore Resources for HLS Staff\": link \"Careers at HLS\" to https://hls.harvard.edu/staff-dashboard/human-resources/careers-at-hls/ (HTTP 200 on 2026-12-20, title 'Careers at Harvard Law School - Harvard Law School | Harvard Law School', H1 'Careers at Harvard Law School', no redirect); the HLS footer also links it as \"Work at HLS\""
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -207,7 +226,7 @@
     "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",

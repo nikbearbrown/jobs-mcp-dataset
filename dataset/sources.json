@@ -7984,7 +7984,7 @@
     "url": "https://hscrb.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-home-mit-sloan-applied-economics": {
     "title": "Applied Economics Group (MIT Sloan): unit website homepage",
@@ -11937,6 +11937,13 @@
   "unit-page-mit-shass-deans-office": {
     "title": "MIT School of Humanities, Arts, and Social Sciences: Dean's Office and Leadership page",
     "url": "https://shass.mit.edu/about-the-school/deans-office-and-leadership/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-20",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+  },
+  "unit-page-harvard-hls-staff-dashboard": {
+    "title": "Harvard Law School (Harvard University): Staff Dashboard page",
+    "url": "https://hls.harvard.edu/staff-dashboard/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-20",
     "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."

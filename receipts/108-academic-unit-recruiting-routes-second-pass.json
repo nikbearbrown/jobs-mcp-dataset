@@ -1,0 +1,52 @@
+{
+  "receipt": "108-academic-unit-recruiting-routes-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "68d6de5b1c009d6dc1873dd16f93249957bdc006",
+  "batch": "review/batches/2026-12-18/108-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-home-harvard-scrb": {
+      "url": "https://hscrb.harvard.edu/",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "unit-page-harvard-hls-staff-dashboard": {
+      "url": "https://hls.harvard.edu/staff-dashboard/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-20 21:08:31 UTC (HTTP 200; html sha256 aceb13ee04616fcd)",
+    "Live page fetched with curl 2026-12-20 21:10:08 UTC (HTTP 200; html sha256 1d6b4d732cf0df73)"
+  ],
+  "review": "Batch 108 (academic-unit recruiting_routes, second pass: Harvard). Proposed by one agent and reviewed by a separate agent that refetched the cited pages and route targets on 2026-12-20: 2 accepted (harvard-hls, harvard-scrb); 25 held by the proposer.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-hls",
+      "record_path": "dataset/records/organizations/academic-units/harvard-hls/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "HLS Staff Dashboard page (linked as \"Staff Dashboard\" in the top-links list of the HLS main menu, nav#menu, on the homepage https://hls.harvard.edu/), page body (main#content), card grid headed \"Explore Resources for HLS Staff\": link \"Careers at HLS\" to https://hls.harvard.edu/staff-dashboard/human-resources/careers-at-hls/ (HTTP 200 on 2026-12-20, title 'Careers at Harvard Law School - Harvard Law School | Harvard Law School', H1 'Careers at Harvard Law School', no redirect); the HLS footer also links it as \"Work at HLS\""
+    },
+    {
+      "record_id": "harvard-scrb",
+      "record_path": "dataset/records/organizations/academic-units/harvard-scrb/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Homepage, site navigation flyout menu (aside.bc-c-flyout-wrapper > nav aria-label \"Site Navigation\", secondary menu list after the About / Faculty and Research / Education and Training / Resources groups): link \"Career Opportunities\" to https://hscrb.harvard.edu/jobs/ (HTTP 200 on 2026-12-20, title 'Career Opportunities | HSCRB', H1 'Career Opportunities', no redirect); the site footer also links it"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/108-academic-unit-recruiting-routes-second-pass/held.json"
+}
