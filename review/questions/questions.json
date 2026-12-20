@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "recruiting-mit-meche-001",
+      "status": "open",
+      "topic": "recruiting routes",
+      "title": "MIT Mechanical Engineering: which link is for hiring?",
+      "prompt": "Does the proposed MIT Mechanical Engineering faculty recruiting page replace a career guide for students? Is its scope faculty-only, broader, or unclear? Do not count live vacancies.",
+      "source_urls": [
+        "https://meche.mit.edu/faculty-positions/"
+      ],
+      "proposal_url": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4436f3392359a4179e00e5d317195fa7f1b89a7d/review/to-review/2026-12-20/mit-academic-unit-recruiting-routes.jsonl#L5"
+    },
+    {
+      "id": "location-tufts-cs-001",
+      "status": "open",
+      "topic": "organization locations",
+      "title": "Tufts Computer Science: does the page establish Medford?",
+      "prompt": "Does the Tufts Computer Science contact page identify the Joyce Cummings Center as a physical departmental location in Medford, or only a mailing address? Cite the text or map that supports your answer.",
+      "source_urls": [
+        "https://engineering.tufts.edu/cs/about/contact-information"
+      ],
+      "proposal_url": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4436f3392359a4179e00e5d317195fa7f1b89a7d/review/to-review/2026-12-20/academic-unit-headquarters-pass2.jsonl#L3"
+    },
+    {
+      "id": "website-brandeis-biochem-001",
+      "status": "open",
+      "topic": "organization websites",
+      "title": "Brandeis Biochemistry: which link represents the department?",
+      "prompt": "Does the proposed Brandeis Biochemistry link represent the department itself rather than the undergraduate major? What on the page distinguishes the two?",
+      "source_urls": [
+        "https://www.brandeis.edu/biochemistry/"
+      ],
+      "proposal_url": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4436f3392359a4179e00e5d317195fa7f1b89a7d/review/to-review/2026-12-20/academic-unit-website-corrections.jsonl#L1"
+    },
+    {
+      "id": "catalog-mit-61010-001",
+      "status": "open",
+      "topic": "course catalog",
+      "title": "MIT 6.1010: what does Fall 2026 (Archive) support?",
+      "prompt": "Does the MIT archive establish an edition for 6.1010 only in the term-specific source, or does it also establish the version of the separately linked live Bulletin? Recommend the field value or hold with a reason.",
+      "source_urls": [
+        "https://student.mit.edu/catalog/archive/fall/m6a.html"
+      ],
+      "proposal_url": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4436f3392359a4179e00e5d317195fa7f1b89a7d/review/to-review/2026-12-20/course-catalog-version-fall-2026.jsonl#L2"
+    },
+    {
+      "id": "renewal-microsoft-az104-001",
+      "status": "open",
+      "topic": "credential renewals",
+      "title": "Azure Administrator Associate: how often does it renew?",
+      "prompt": "Does the official Microsoft page say the Azure Administrator Associate credential renews every 12 months? Distinguish renewal frequency from exam cadence and cite the exact section.",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+      ],
+      "proposal_url": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/4436f3392359a4179e00e5d317195fa7f1b89a7d/review/to-review/2026-12-20/certification-renewal.jsonl#L1"
+    }
+  ]
+}
