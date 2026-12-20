@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-dana-farber-cancer-institute-stephen-blacklow-lab-contact",
+        "locator": "Blacklow Lab website \"Contact\" page (the website_url faculty profile links to \"Blacklow lab website\", https://blacklow.hms.harvard.edu/, whose navigation links to this page), two address blocks: Harvard Medical School, Department of Biological Chemistry and Molecular Pharmacology, street line \"45 Shattuck St.\", city line \"Boston, MA 02115\"; and \"Dana Farber Cancer Institute\", \"Department of Cancer Biology\", street line \"360 Longwood Ave.\", city line \"Boston, MA 02215\" (lab head's name, rooms, phone and email omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

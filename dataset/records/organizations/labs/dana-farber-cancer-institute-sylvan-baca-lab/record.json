@@ -36,12 +36,21 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-dana-farber-cancer-institute-sylvan-baca-lab-contact",
+        "locator": "lab \"Contact\" page (linked as \"CONTACT\" in the lab home page navigation), block headed \"Contact the Baca Lab\": sentence \"The Baca Lab is in the Longwood Medical Area at:\" followed by street line \"375 Longwood Avenue\" and postal city line \"Brookline, MA 02215\" (floor omitted)"
+      },
+      {
+        "source_id": "census-geocoder-2026-12-18",
+        "locator": "geocoder/geographies/onelineaddress, address '375 Longwood Avenue, Brookline, MA 02215' (street and postal city from the cited page), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-20T03:09:24Z UTC (2026-12-19 US Eastern) (response sha256 0eda6418890a8625…): one match '375 LONGWOOD AVE, BOSTON, MA, 02215'; Incorporated Places 'Boston city' (GEOID 2507000); County Subdivisions 'Boston city' (GEOID 2502507000); Counties 'Suffolk County' (GEOID 25025); States 'Massachusetts' (GEOID 25)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +203,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

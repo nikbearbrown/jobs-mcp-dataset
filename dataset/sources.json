@@ -3119,7 +3119,7 @@
     "url": "https://nehslab.mgh.harvard.edu/contact-us/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; no other page text, contact details or media."
+    "reuse": "Host affiliation restated as an organization ID; a short identifying phrase quoted in the locator; the lab's city and state from the address block named in the locator (street address kept only as location evidence); no other page text, contact details or media."
   },
   "lab-page-mass-general-brigham-tesfaigzi-lab": {
     "title": "Tesfaigzi Lab official website (team page)",
@@ -10721,14 +10721,14 @@
     "url": "https://khuranalab.bwh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage two list items in the text block under the heading \"Khurana Laboratory\") only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage two list items in the text block under the heading \"Khurana Laboratory\"), and the lab's city and state from the address block named in the locator (street address kept only as location evidence) only; no other page text."
   },
   "org-page-mass-general-brigham-li-tdr-lab-guoping-li-phd-home": {
     "title": "Li tDR Lab – Guoping Li, PhD: Home page",
     "url": "https://tdrlab.mgh.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage first paragraph under the heading \"Transfer RNA-derived small RNAs in health and disease\") only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage first paragraph under the heading \"Transfer RNA-derived small RNAs in health and disease\"), and the lab's city and state from the address block or location line named in the locator (street address kept only as location evidence) only; no other page text."
   },
   "org-page-mass-general-brigham-pourquie-laboratory-home": {
     "title": "Pourquié laboratory: Home page",
@@ -11741,6 +11741,41 @@
   "lab-page-mit-media-lab-conformable-decoders-contact": {
     "title": "Conformable Decoders: Contact page (MIT Media Lab)",
     "url": "https://conformabledecoders.media.mit.edu/contact.html",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-beth-israel-deaconess-medical-center-balk-lab-home": {
+    "title": "Balk Lab: Home page (BIDMC research site)",
+    "url": "https://research.bidmc.org/steven-balk",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-beth-israel-deaconess-medical-center-banks-lab-contact": {
+    "title": "Banks Lab: Contact page (BIDMC research site)",
+    "url": "https://research.bidmc.org/alexander-banks/contact-0",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-beth-israel-deaconess-medical-center-hide-lab-join-us": {
+    "title": "Hide Laboratory: Join Us page (BIDMC research site)",
+    "url": "https://research.bidmc.org/winston-hide/join-us",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-dana-farber-cancer-institute-sylvan-baca-lab-contact": {
+    "title": "Baca Lab: Contact page (Dana-Farber lab site)",
+    "url": "https://labs.dana-farber.org/bacalab/contact",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-19",
+    "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "lab-page-dana-farber-cancer-institute-stephen-blacklow-lab-contact": {
+    "title": "Blacklow Lab: Contact page",
+    "url": "https://blacklow.hms.harvard.edu/contact",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-19",
     "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."

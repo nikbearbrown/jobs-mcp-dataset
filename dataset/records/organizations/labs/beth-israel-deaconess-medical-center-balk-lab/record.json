@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-beth-israel-deaconess-medical-center-balk-lab-home",
+        "locator": "lab home page body, paragraph under the \"Leadership\" heading: sentence beginning \"The Steven Balk Lab in Boston, located at Beth Israel Deaconess Medical Center (BIDMC)\"; the hero line above it also reads \"Integrated basic and translational research in prostate cancer in the Center for Life Sciences at Beth Israel Deaconess Medical Center.\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
