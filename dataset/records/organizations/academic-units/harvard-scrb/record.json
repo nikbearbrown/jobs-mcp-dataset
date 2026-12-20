@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-harvard-scrb-contact",
+        "locator": "page body, \"Getting here\" section: sentence \"The [building name omitted] building complex is located on Harvard’s Cambridge campus.\" (the building name contains a person's full name, so it is left out here); and the site footer on the same page, \"Where We Are\" block, visible entry headed \"Contact us\" whose first line is \"HSCRB Administration\", followed by the same building complex (used only to show that the department's administration is in that complex; the entry's street and city lines, \"7 Divinity Avenue\" and \"Cambridge, MA 02138\", repeat the street line the page body labels \"Mailing address\" and are not used as location evidence). State: from the same footer's list of HSCRB locations (screen-reader text \"Map and addresses of HSCRB locations\", also the map pins), entry \"Harvard University - Northwest Building\", city line \"Cambridge, MA 02138\" (used for the state only)."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -199,7 +204,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
