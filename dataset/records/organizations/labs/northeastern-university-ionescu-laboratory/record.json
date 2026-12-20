@@ -36,12 +36,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "lab-page-northeastern-university-ionescu-laboratory-join",
+        "locator": "\"Join Us\" page (site navigation item), page body, \"Lab Information\" section, block headed \"Visit the Lab:\" (below the lab head's email, omitted): street line \"360 Huntington Ave\", city line \"Boston, MA 02115\" (lab room, office room and building line omitted)."
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -194,7 +199,7 @@
     "display_name": "populated",
     "description": "populated",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",

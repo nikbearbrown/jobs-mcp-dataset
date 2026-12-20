@@ -1,0 +1,86 @@
+{
+  "receipt": "101-lab-headquarters-second-pass",
+  "checked_on": "2026-12-19",
+  "input_dataset_commit": "8b9b1aba3ef9ed963147ef97769ce37dddd2df6c",
+  "batch": "review/batches/2026-12-18/101-lab-headquarters-second-pass",
+  "family": "lab",
+  "field": "headquarters_area",
+  "sources": {
+    "lab-page-boston-university-development-experience-and-motor-recovery-lab-recruiting": {
+      "url": "https://sites.bu.edu/demrlab/we-are-recruiting-2/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-dana-farber-cancer-institute-pamela-silver-lab-join": {
+      "url": "https://www.silverlabhms.org/join-us",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "lab-page-northeastern-university-ionescu-laboratory-join": {
+      "url": "https://ionesculab.sites.northeastern.edu/join-us/",
+      "reuse": "Name, link, and the lab's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "org-page-northeastern-university-reality-design-lab-home": {
+      "url": "https://realitydesign.sites.northeastern.edu/",
+      "reuse": "Name, link, a short paraphrased self-description (Home page paragraph and research-focus list named in the locator, read in a browser), and the lab's location city from the location sentence named in the locator (state taken from the named institution's dataset record; no street, room or phone) only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T03:06:32Z (HTTP 200, no redirect); html sha256 prefix 232f2265bf43",
+    "Live page fetched 2026-12-20T03:09:49Z (HTTP 200, no redirect); html sha256 prefix 8031ff21a126",
+    "Live page fetched 2026-12-20T03:12:33Z (HTTP 200, no redirect); html sha256 prefix c75fdfa2cc9c",
+    "Live page fetched 2026-12-20T03:13:34Z (HTTP 200, no redirect); html sha256 prefix 9cbf3129dc9a",
+    "Live page fetched 2026-12-20T03:14:52Z (HTTP 200, no redirect); html sha256 prefix 26fb28fbdb7e"
+  ],
+  "review": "Lab headquarters_area, second pass: up to six pages on each lab's own site (Contact, About, People, Join, Location), for labs whose home page gave no address in batch 58. A separate reviewer refetched every page and reran the geocoder: 4 accepted (Boston, from lab-tied address blocks or a location sentence naming the city), 1 needs more evidence (an unlabelled address that may be a clinic's). 57 labs stay held with what was read and why.",
+  "counts": {
+    "proposed": 5,
+    "accepted_and_applied": 4,
+    "held_by_reviewer": 1,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "boston-university-development-experience-and-motor-recovery-lab",
+      "record_path": "dataset/records/organizations/labs/boston-university-development-experience-and-motor-recovery-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"We are recruiting!\" page (site navigation item; page heading \"Join Our Research\"), page body, \"Get involved\" section, block labelled \"Location\" next to the lab's phone and demrlab email (both omitted): line \"635 Commonwealth Ave, Boston\", next line \"5 min from Blandford St or BU East T-stop\". The same page lists study \"Visit 2 – DEMR Lab, BU\"."
+    },
+    {
+      "record_id": "northeastern-university-ionescu-laboratory",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-ionescu-laboratory/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"Join Us\" page (site navigation item), page body, \"Lab Information\" section, block headed \"Visit the Lab:\" (below the lab head's email, omitted): street line \"360 Huntington Ave\", city line \"Boston, MA 02115\" (lab room, office room and building line omitted)."
+    },
+    {
+      "record_id": "northeastern-university-reality-design-lab",
+      "record_path": "dataset/records/organizations/labs/northeastern-university-reality-design-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "home page, opening sentence of the page body: \"The Reality Design is an interdisciplinary XR research group at Northeastern University, Boston campus.\""
+    },
+    {
+      "record_id": "dana-farber-cancer-institute-pamela-silver-lab",
+      "record_path": "dataset/records/organizations/labs/dana-farber-cancer-institute-pamela-silver-lab/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "\"JOIN US\" page (site navigation item), page body, contact block below the invitation to send a CV: lines \"Harvard Medical School\", \"Department of Systems Biology\", street line \"200 Longwood Ave.\", city line \"Boston, MA 02115\" (two email lines above it and the building line omitted)."
+    }
+  ],
+  "held_by_reviewer": [
+    {
+      "record_id": "mass-general-brigham-allegretti-lab",
+      "record_path": "dataset/records/organizations/labs/mass-general-brigham-allegretti-lab/record.json",
+      "verdict": "needs_more_evidence",
+      "reason": "Refetched 2026-12-20T03:24:02Z, HTTP 200, no redirect, no bot check, html sha256 prefix 26fb28fbdb7e (same bytes). The Contact Us page body has only \"Contact us.\", a phone number, \"850 Boylston Street, Suite 201\" and \"Chestnut Hill, MA 02467\". The geocoder rerun reproduces the proposer's response exactly (03:25:02Z, sha256 8147872e95a212d6; one match; County Subdivision Brookline town 2502109175; CDP Brookline CDP; Norfolk County), so if the block qualifies, Brookline is the right municipality. But the block does not show it is where the lab sits. It carries no lab name, lab email, copyright line or lab-location label (only a suite and a hospital phone). The lab's own pages describe a clinical research group: the home page calls it \"a clinical and translational research lab\" led by a gastroenterologist at Brigham and Women's Hospital in Boston, Massachusetts; the lab head's page (03:24:44Z, sha 2e2578c12eff) says the lab head is Medical Director of the hospital's Crohn's and Colitis Center and built and leads its Clinical Trials Program; the team page (sha fe7161ef0e94) lists almost only clinical research coordinators; the trials page (sha 43180119a1ad) routes enquiries to hospital emails. So the one address may be the clinical centre's patient-facing address, which the rules exclude, rather than the research team's workspace; no fetched page settles which. Not rejected, because the value may well be right. To accept: a lab page that labels 850 Boylston St as the lab's (or research team's) location, or a Brigham and Women's or Mass General Brigham page naming the Allegretti Lab with that address. Record has no host to compare. Base record all null, not_researched, current_value exact. The new source lab-page-mass-general-brigham-allegretti-lab-contact and the extra-evidence line should not be registered or applied until then."
+    }
+  ],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/101-lab-headquarters-second-pass/held.json"
+}

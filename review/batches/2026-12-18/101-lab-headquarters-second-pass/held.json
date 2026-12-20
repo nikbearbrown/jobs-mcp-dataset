@@ -1,0 +1,230 @@
+[
+ {
+  "record_id": "boston-university-airway-protection-research-lab",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact Us\" (sites.bu.edu/borderslab). Contact Us gives only the lab's email and phone; the home page says only that the lab is part of the Department of Speech, Language, and Hearing Sciences in Sargent College at Boston University (institution, no city); the footer is the Boston University site-wide footer with no address. The \"Participate\" navigation page is not one of this pass's page types and was not read."
+ },
+ {
+  "record_id": "boston-university-bilingual-learning-lab",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact Us\" (sites.bu.edu/crespolab). Contact Us gives a form, email and phone only; the home page says the lab is part of the Department of Speech, Language and Hearing Sciences at Boston University (institution, no city); no address anywhere. The \"Participate\" page was not read (not one of this pass's page types)."
+ },
+ {
+  "record_id": "boston-university-diet-quality-and-healthy-aging-lab",
+  "reason": "Held: read the home page and \"Our Team\" (the only navigation item of this pass's page types; the others are Research, Dietary Assessment Service, Collaborations, Publications, In The News). No address or lab location; \"Boston, MA\" appears only in a member's conference news item (rule 3)."
+ },
+ {
+  "record_id": "boston-university-eating-patterns-metabolism-lab",
+  "reason": "Held: read the home page, \"Student Opportunities\" (HTTP 502, then 200 on one retry after 10 s) and \"Lab Members\". The home page invites people to studies \"at Boston University (TBA)\" (institution, no city); other place names are in the director's biography and members' training history (rule 3). No address."
+ },
+ {
+  "record_id": "boston-university-fetterman-lab",
+  "reason": "Held: read the host-institute lab page (bumc.bu.edu/busm-wci/labs/fetterman-lab/), the lab website it links to (sites.bu.edu/icamplab: home, Our Team, Connect With Us) and the Whitaker Cardiovascular Institute Contact Us page linked from the lab page's navigation. The iCaMP pages give no address or city. The only address (700 Albany St., Boston) is the institute's own block labelled \"Location and Mailing Address\", which names the institute, not this lab (rules 2 and 3)."
+ },
+ {
+  "record_id": "boston-university-gouon-evans-lab",
+  "reason": "Held: read the home page and \"People\" (the only navigation item of this pass's page types; others are Projects, Publications, Funding, Photos, Links). No address or city; the header names the Center for Regenerative Medicine (host, no location)."
+ },
+ {
+  "record_id": "boston-university-herriges-lab",
+  "reason": "Held: read the home page, \"Lab Members\" and \"Contact Us\". Contact Us gives the lab head's email only; the home page says the lab is part of the Center for Regenerative Medicine, the Pulmonary Center and the Department of Medicine at the Boston University Chobanian & Avedisian School of Medicine (institutions, no city). No address."
+ },
+ {
+  "record_id": "boston-university-rehabilitation-linc-lab",
+  "reason": "Held: read the home page and \"Our Team\" (no contact or about page in the navigation). The home page says the lab is part of the Physical Therapy Department at Boston University Sargent College (institution, no city). No address."
+ },
+ {
+  "record_id": "boston-university-vanuytsel-lab",
+  "reason": "Held: read the home page, \"People\" and \"Contact Us\". Contact Us gives an email and a link to the Center for Regenerative Medicine home page (host page; not read for a lab location). No address or city on the lab's pages."
+ },
+ {
+  "record_id": "bu-neidl",
+  "reason": "Held: read the home page, About, About the Building, The NEIDL Team and Contact (www.bu.edu/neidl). About says NEIDL is \"located within BioSquare, a biomedical research and business park adjacent to the Boston University Medical Campus\" (park and campus, no city; rule 4). Contact gives a form and a media contact; the footer gives no address."
+ },
+ {
+  "record_id": "northeastern-university-act-lab",
+  "reason": "Held: read the home page and \"People\" (no contact, about or join page in the navigation). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact & Join Us\". The contact page has application instructions and a form only; no address or city."
+ },
+ {
+  "record_id": "northeastern-university-belonging-and-social-identities-lab",
+  "reason": "Held: read the home page and \"People\" (FAQs page not one of this pass's page types). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-civic-a-i-lab",
+  "reason": "Held: read the home page and \"Research Team\". The only address is the site footer \"Contact\" block (440 Huntington Avenue, West Village H, Boston, MA 02115) with the college switchboard and TTY numbers: Khoury College boilerplate that does not name the lab (rule 2). The home page places the lab in Northeastern University's Khoury College (no city)."
+ },
+ {
+  "record_id": "northeastern-university-conceptual-organization-reasoning-and-education-laboratory-core-lab",
+  "reason": "Held: read the home page, Team, Join and Contact. Contact says \"We are located at: 4th Floor, Nightingale Hall\" (building only, no city); the only street and city (360 Huntington Ave., Boston, MA 02115) are under the label \"Mailing Address\" (owner rule: no headquarters from a mailing address). The home page says the lab is in the Psychology Department at Northeastern University (no city)."
+ },
+ {
+  "record_id": "northeastern-university-cram-laboratory",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page is a form; no address or city."
+ },
+ {
+  "record_id": "northeastern-university-dai-lab",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page gives the lab head's email and a link to the department website; no address or city."
+ },
+ {
+  "record_id": "northeastern-university-developmental-neuropsychobiology-laboratory",
+  "reason": "Held: read the About page (website_url), Lab Members, Contact and Join Us!. The only address (360 Huntington Ave., Boston MA) is on the Contact page under the label \"Mailing Address\" and the lab head's name (rule 3: no mailing address, no lab head's office). No other location statement."
+ },
+ {
+  "record_id": "northeastern-university-dmas-research-group",
+  "reason": "Held: read the home page, Team and Contact. The contact page has instructions and a form only; no address or city."
+ },
+ {
+  "record_id": "northeastern-university-generative-ai-research-group",
+  "reason": "Held: read the home page, Team and Contact. No address or lab location. The lab head's biography says the lab head is based in Seattle and a home-page news item mentions an event at the Seattle campus (biography and news; rule 3). Reviewer: the group may sit at Northeastern's Seattle campus rather than Boston, but no page states the lab's location."
+ },
+ {
+  "record_id": "northeastern-university-helping-hands-lab",
+  "reason": "Held: read the home page, Join Us and Lab (members). No address or city; the footer says only \"Northeastern University\"."
+ },
+ {
+  "record_id": "northeastern-university-kar-lab",
+  "reason": "Held: read the home page and People. The home page says the 2DQM lab is \"Currently located at the Boston Campus of Northeastern University\" but \"will be relocated to the Innovation Campus of Northeastern at Burlington, MA, by Fall, 2024\"; that date has passed and no page says whether the move happened (rule 8). The People page's address line (360 Huntington Avenue, Boston) is the lab head's contact line in the \"About the PI\" section (rule 3); current staff are listed under EQUAL, which the home page places at Burlington."
+ },
+ {
+  "record_id": "northeastern-university-kimbro-lab",
+  "reason": "Held: read the home page, Our Team and Contact. The home page says \"We are located at Northeastern University's Marine Science Center, part of the Department of Marine and Environmental Sciences\" (institution and centre, no city; rule 4). Contact has prospective-student text and a form. Reviewer: the Marine Science Center is not in Boston (host record city), so the host city should not be assumed."
+ },
+ {
+  "record_id": "northeastern-university-knowledge-discovery-lab",
+  "reason": "Held: read the home page, \"About The Club\" and \"Our Team\". No address or city (the site describes a student research club)."
+ },
+ {
+  "record_id": "northeastern-university-language-acquisition-and-brain-laboratory",
+  "reason": "Held: read the home page, People and Sign Up (linked as \"Join a study!\"). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-language-and-mind-lab",
+  "reason": "Held: the website_url redirects to berentlab.sites.northeastern.edu; read the home page and Team (People). No address or city. The \"Participate\" page was not read (not one of this pass's page types)."
+ },
+ {
+  "record_id": "northeastern-university-lopez-research-group-computational-photochemistry",
+  "reason": "Held: read the home page and \"Our Team\" (no contact page in the navigation). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-makowski-lab",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page gives an email and a department link; no address or city."
+ },
+ {
+  "record_id": "northeastern-university-mattos-laboratory",
+  "reason": "Held: read the home page and \"Current Members\" (the \"People\" menu item has no page of its own). No address; \"in Boston\" appears only in a conference news item (rule 3)."
+ },
+ {
+  "record_id": "northeastern-university-mig-lab",
+  "reason": "Held: read the home page (\"Welcome to the MIG Lab @SJ\"), \"Our Team\" and \"Contact\". No address or city; \"SJ\" is not expanded on the lab's pages, and members' biographies mention both the San Jose campus and Boston (rule 3). Reviewer: the lab may sit at a non-Boston campus."
+ },
+ {
+  "record_id": "northeastern-university-neurai-lab",
+  "reason": "Held: read the home page, Our Team and Join the Talks. The home page says \"Welcome to the NEURAI Lab at Northeastern University, Silicon Valley!\" (institution and campus, no city; rule 4); the talks page gives the talk venue \"Silicon Valley Campus, Suite 100\" (no city); San Jose appears only in a news item (rule 3). Reviewer: the lab appears to sit at the Silicon Valley campus, not Boston (host record city)."
+ },
+ {
+  "record_id": "northeastern-university-northeastern-university-public-evaluation-lab-nu-pel",
+  "reason": "Held: read the lab's page on the host college site and its People, Join Our Team (Employment Opportunities) and Contact Us pages. The only address on all four is the Bouvé College footer (Behrakis Health Sciences Center, 360 Huntington Avenue, Boston, MA 02115, with Office of the Dean and Marketing emails), which does not name the lab (rule 2). Contact Us is an inquiry form."
+ },
+ {
+  "record_id": "northeastern-university-okeke-laboratory",
+  "reason": "Held: read the home page, \"Our Team\" and \"Contact\". The contact page is a form; no address or city."
+ },
+ {
+  "record_id": "northeastern-university-peltier-research-group",
+  "reason": "Held: read the home page, \"The Team\" and \"How to Join\". No address or city."
+ },
+ {
+  "record_id": "northeastern-university-pfas-project-lab",
+  "reason": "Held: read the lab's page on the host institute site (cssh.northeastern.edu/ssehri/pfas-lab/) and the lab's own website it links to (pfasproject.com: home, About Us/Our Work, The Team). No address or city: the About text says the lab is affiliated with the Social Science Environmental Health Research Institute at Northeastern, with co-directors at Northeastern and Whitman College, and the contact is a Gmail address. The host institute's Contact page does not name the lab and was not used."
+ },
+ {
+  "record_id": "northeastern-university-physical-activity-brain-behavior-lab",
+  "reason": "Held: read the home page, Our Team, Images of the Lab and Contact. The home page FAQ says \"Our lab is located in the ISEC building on Northeastern's campus at 805 Columbus Ave.\" (building, institution and street, but no city; rule 4). Contact is a form. Reviewer: a lab location sentence missing only the city."
+ },
+ {
+  "record_id": "northeastern-university-quantum-matter-and-correlated-electron-theory-lab",
+  "reason": "Held: read the home page and Group Members (no contact or about page in the navigation; \"Overview\" is the home page). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-reproduce-laboratory",
+  "reason": "Held: read the home page, Our Team and Contact. The contact page is a form; a photo caption names the Interdisciplinary Science and Engineering Center at Northeastern University (caption, no city). No address."
+ },
+ {
+  "record_id": "northeastern-university-sayre-photocatalysis-research-group",
+  "reason": "Held: read the home page and People (no contact page in the navigation). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-sociotechnical-equity-and-agency-lab",
+  "reason": "Held: read the home page, Our Team and Open Positions. The home page says \"We are currently building our lab at Northeastern University!\" (institution, no city). No address."
+ },
+ {
+  "record_id": "northeastern-university-vision-laboratory",
+  "reason": "Held: read the home page and Current Lab Members (no contact page in the navigation). No address or city."
+ },
+ {
+  "record_id": "northeastern-university-voice-of-women-voxx-lab",
+  "reason": "Held: read the home page, Team and \"Contact us\". The contact page is a form; the footer has a copyright line only. No address or city."
+ },
+ {
+  "record_id": "northeastern-university-williams-laboratory-for-single-molecule-biophysics",
+  "reason": "Held: read the home page, People and \"Contact\" (the navigation's Contact link opens the lab head's CV page). The only street address (360 Huntington Avenue, Dana Research Center, Boston, MA 02115) is the lab head's office in that CV (rule 3)."
+ },
+ {
+  "record_id": "dana-farber-cancer-institute-rameen-beroukhim-lab",
+  "reason": "Held: read the home page and Contact. Contact says \"We are based at the Dana-Farber Cancer Institute and the Broad Institute\": two institutions in different cities in the dataset (Boston and Cambridge), none marked main (rule 7). The address block (450 Brookline Avenue, Boston) is the lab head's own contact block with an office room (rule 3)."
+ },
+ {
+  "record_id": "harvard-blair-economics-lab-be-lab",
+  "reason": "Held: read the home page, Our Team and Contact. Contact is a form; the footer has a copyright line only. No address or city."
+ },
+ {
+  "record_id": "harvard-mckinley-lab",
+  "reason": "Held: read the home page and People (no contact page in the navigation; the home page's Join section gives email instructions only). No address or city."
+ },
+ {
+  "record_id": "harvard-university-bellono-lab",
+  "reason": "Held: read the home page and People (no contact page in the navigation). No address or city."
+ },
+ {
+  "record_id": "harvard-university-lee-research-group",
+  "reason": "Held: read the home page, About Joonho and Members. The home page says the group is \"at Harvard University\" (institution, no city); About is the lab head's biography. No address."
+ },
+ {
+  "record_id": "hks-public-interest-tech-lab",
+  "reason": "Held: read the home page, about and people (techlab.org). No address or city; the footer \"contact\" link opens an external survey site, not the lab's site (not read)."
+ },
+ {
+  "record_id": "mass-general-brigham-bennett-alzheimers-lab",
+  "reason": "Held: read the home page and People (no contact page in the navigation). No address or city."
+ },
+ {
+  "record_id": "mass-general-brigham-bo-xia-lab",
+  "reason": "Held: read the home page, Team, About Bo Xia, Current Team and Join Us!. The home page says the lab is \"at both Broad and MGH\" and Join Us gives \"Location: Broad Institute of MIT and Harvard & Massachusetts General Hospital/Harvard Medical School\": no city written (rule 4), and two institutions that sit in different cities in the dataset (Cambridge and Boston), none marked main (rule 7)."
+ },
+ {
+  "record_id": "mass-general-brigham-chitnis-lab",
+  "reason": "Held: read the home page, Join Our Team, Contact, People (redirects to the PI page) and Lab. Contact lists only clinical centres under \"Make a Clinical Appointment\" (Brigham MS Center and the Pediatric MS Center, Boston): clinic-appointment addresses (rule 3). No lab address or lab location statement."
+ },
+ {
+  "record_id": "mass-general-brigham-ott-lab",
+  "reason": "Held: read the home page and Team (no contact page in the navigation). The home page reads \"Ott Laboratory for chemical Epigenomics / Massachusetts General Hospital / Harvard Medical School\" (institutions, no city; rule 4); Team gives affiliations only."
+ },
+ {
+  "record_id": "mass-general-brigham-the-wei-lab",
+  "reason": "Held: fetch failed: kevinweilab.com TLS error (curl exit 35, SSL_ERROR_SYSCALL) at 2026-12-20T03:16:09Z and again on the one allowed retry at 03:16:22Z; page not read."
+ },
+ {
+  "record_id": "northeastern-university-collaborative-social-systems-lab",
+  "reason": "Held: read the home page, People and Contact. The Contact page text gives only the lab director's name and email; the page embeds a map whose embed URL names a street address in Boston, but there is no address text or location sentence on the page and the map is not labelled as the lab's location, so it does not meet rule 2. Reviewer may judge the map differently."
+ },
+ {
+  "record_id": "northeastern-university-net-lab",
+  "reason": "Held: read the home page and Team (networkscienceinstitute.org/netlab). The home page places the lab \"at the Network Science Institute at Northeastern University\" (institutions, no city). No address."
+ },
+ {
+  "record_id": "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab",
+  "reason": "Held: read Join the Lab (website_url), Welcome (home) and People. No address or lab location statement; the Welcome page's land acknowledgement names the territory on which Northeastern University's Marine Science Center stands (no city; not a lab location statement). Reviewer: the lab may sit at the Marine Science Center rather than Boston (host record city)."
+ }
+]

@@ -1,0 +1,6 @@
+{
+ "mass-general-brigham-allegretti-lab": {
+  "source_id": "census-geocoder-2026-12-18",
+  "locator": "geocoder/geographies/onelineaddress, address '850 Boylston Street, Chestnut Hill, MA 02467' (street and postal city from the cited page; suite left out), benchmark Public_AR_Current, vintage Current_Current, queried 2026-12-20T03:15:15Z (2026-12-19 US Eastern) (response sha256 8147872e95a212d6…): one match '850 BOYLSTON ST, CHESTNUT HILL, MA, 02467'; no incorporated place; Census Designated Places 'Brookline CDP' (GEOID 2509210); County Subdivisions 'Brookline town' (GEOID 2502109175); Counties 'Norfolk County' (GEOID 25021); States 'Massachusetts' (GEOID 25)"
+ }
+}
