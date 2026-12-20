@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Medford",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-tufts-bme-about",
+        "locator": "page body (main content), About, paragraph beginning \"Established at Tufts University in September 2002\": the sentence \"the Biomedical Engineering Department is located in the Science and Technology Center (4 Colby Street, Medford, MA)\"; the department site's footer \"Contact\" block on the same page also names the Department of Biomedical Engineering with street line \"4 Colby Street\" and city line \"Medford, MA 02155\" (phone, fax and email omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -213,7 +218,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

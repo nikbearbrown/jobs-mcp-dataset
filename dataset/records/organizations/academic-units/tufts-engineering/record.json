@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Medford",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-tufts-engineering-about",
+        "locator": "page body (main content) of \"About Tufts School of Engineering\", opening fact list: item \"Location: Medford, Massachusetts\" (the list's other items are the founding year and the dean); the same page's footer \"Contact\" block, headed \"School of Engineering Dean's Office\" (the school's administrative office), gives street line \"200 College Avenue\" and city line \"Medford, MA 02155\" (the complex named for a person, the hall, room and phones omitted)"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -213,7 +218,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

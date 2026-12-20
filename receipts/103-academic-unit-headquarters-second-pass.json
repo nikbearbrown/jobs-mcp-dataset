@@ -1,0 +1,145 @@
+{
+  "receipt": "103-academic-unit-headquarters-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "ea0311861cd9ef659077a9f430f9b8227ac05ec2",
+  "batch": "review/batches/2026-12-18/103-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "sources": {
+    "org-home-tufts-immunology": {
+      "url": "https://medicine.tufts.edu/about/departments-offices/academic-departments/immunology",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and the unit's city and state from the location sentence named in the locator; no other page text."
+    },
+    "unit-page-tufts-bme-about": {
+      "url": "https://engineering.tufts.edu/bme/about",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-cbe-contact": {
+      "url": "https://engineering.tufts.edu/chbe/about/contact-and-directions",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-cee-contact": {
+      "url": "https://engineering.tufts.edu/cee/about/contact-and-directions",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-cs-contact": {
+      "url": "https://engineering.tufts.edu/cs/about/contact-information",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-ece-contact": {
+      "url": "https://engineering.tufts.edu/ece/about/contact-and-visiting",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-engineering-about": {
+      "url": "https://engineering.tufts.edu/about",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-me-contact": {
+      "url": "https://engineering.tufts.edu/me/about/contact-and-directions",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    },
+    "unit-page-tufts-medicine-contact": {
+      "url": "https://medicine.tufts.edu/contact-us",
+      "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched 2026-12-20T17:18:08Z (HTTP 200, no redirect); html sha256 prefix 89f6e0c75f1c",
+    "Live page fetched 2026-12-20T17:18:12Z (HTTP 200, no redirect); html sha256 prefix 6be08eb70d64",
+    "Live page fetched 2026-12-20T17:19:20Z (HTTP 200, no redirect); html sha256 prefix a644c6aa5fc6",
+    "Live page fetched 2026-12-20T17:19:29Z (HTTP 200, no redirect); html sha256 prefix b98f530454d2",
+    "Live page fetched 2026-12-20T17:19:31Z (HTTP 200, no redirect); html sha256 prefix 5cee6e828530",
+    "Live page fetched 2026-12-20T17:19:32Z (HTTP 200, no redirect); html sha256 prefix 61e64c4c1896",
+    "Live page fetched 2026-12-20T17:19:34Z (HTTP 200, no redirect); html sha256 prefix 0fd3b635fbff",
+    "Live page fetched 2026-12-20T17:20:13Z (HTTP 200, no redirect); html sha256 prefix 34497683fafd",
+    "Live page fetched 2026-12-20T17:20:46Z (HTTP 200, no redirect); html sha256 prefix 40078f0e8a63"
+  ],
+  "review": "Independent reviewer refetched every cited Tufts page on 2026-12-20 (hashes matched) and accepted 9 of 9: seven engineering units in Medford, the medical school and Immunology in Boston. The two several-site schools rest on the school's own single location statement (engineering: About page location line and Dean's Office block in Medford; medicine: the school's 'Main Physical Address' in Boston).",
+  "counts": {
+    "proposed": 9,
+    "accepted_and_applied": 9,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "tufts-bme",
+      "record_path": "dataset/records/organizations/academic-units/tufts-bme/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), About, paragraph beginning \"Established at Tufts University in September 2002\": the sentence \"the Biomedical Engineering Department is located in the Science and Technology Center (4 Colby Street, Medford, MA)\"; the department site's footer \"Contact\" block on the same page also names the Department of Biomedical Engineering with street line \"4 Colby Street\" and city line \"Medford, MA 02155\" (phone, fax and email omitted)"
+    },
+    {
+      "record_id": "tufts-cbe",
+      "record_path": "dataset/records/organizations/academic-units/tufts-cbe/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), opening sentence \"The Department of Chemical and Biological Engineering main office is located at:\" followed by the block \"Science and Technology Center\" / street line \"4 Colby Street\" / city line \"Medford, MA 02155\" (room, phone, fax and staff name omitted); the department site's footer \"Contact\" block on the same page names the Department of Chemical and Biological Engineering with the same street and city lines"
+    },
+    {
+      "record_id": "tufts-cee",
+      "record_path": "dataset/records/organizations/academic-units/tufts-cee/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), \"Directions:\" section, paragraph headed \"For Anderson Hall\": \"The Department of Civil and Environmental Engineering is housed in Anderson Hall\" ... \"at the intersection of Boston Avenue and College Avenue in Medford.\" (the connected building complex, named for a person, and the room omitted); the department site's footer \"Contact\" block on the same page names the Department of Civil and Environmental Engineering with street line \"200 College Avenue\" and city line \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-cs",
+      "record_path": "dataset/records/organizations/academic-units/tufts-cs/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), \"Contact information\" block headed \"Department of Computer Science\" / \"School of Engineering | Tufts University\": line \"177 College Avenue, Medford, MA 02155\" (the building, named for a person, room, phone and email omitted); the department site's footer \"Contact\" block on the same page names the Department of Computer Science with street line \"177 College Avenue\" and city line \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-ece",
+      "record_path": "dataset/records/organizations/academic-units/tufts-ece/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "sidebar callout inside the main content: \"The Department of Electrical and Computer Engineering main office is located at:\" followed by \"Halligan Hall\" / street line \"171 College Avenue\" / \"Tufts University\" / city line \"Medford, MA, 02155\" (phone, fax and email omitted); the page body calls Halligan Hall \"home of the ECE department\", and the department site's footer \"Contact\" block names the department with \"171 College Avenue\" / \"Medford, MA 02155\""
+    },
+    {
+      "record_id": "tufts-me",
+      "record_path": "dataset/records/organizations/academic-units/tufts-me/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), \"Contact\" section: \"The Department of Mechanical Engineering main office is located at:\" followed by street line \"200 College Avenue\" and city line \"Medford, MA 02155\" (the building complex, named for a person, the hall, room, phone, fax and email omitted); the department site's footer \"Contact\" block on the same page names the Department of Mechanical Engineering with the same street and city lines"
+    },
+    {
+      "record_id": "tufts-engineering",
+      "record_path": "dataset/records/organizations/academic-units/tufts-engineering/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content) of \"About Tufts School of Engineering\", opening fact list: item \"Location: Medford, Massachusetts\" (the list's other items are the founding year and the dean); the same page's footer \"Contact\" block, headed \"School of Engineering Dean's Office\" (the school's administrative office), gives street line \"200 College Avenue\" and city line \"Medford, MA 02155\" (the complex named for a person, the hall, room and phones omitted)"
+    },
+    {
+      "record_id": "tufts-medicine",
+      "record_path": "dataset/records/organizations/academic-units/tufts-medicine/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), first section headed \"Tufts University School of Medicine\": block labelled \"Main Physical Address\" with street line \"145 Harrison Avenue\" and city line \"Boston, MA 02111\" (the next block, labelled \"Main Mailing Address\", 136 Harrison Avenue, is not used)"
+    },
+    {
+      "record_id": "tufts-immunology",
+      "record_path": "dataset/records/organizations/academic-units/tufts-immunology/record.json",
+      "fields": [
+        "headquarters_area"
+      ],
+      "locator": "page body (main content), section headed \"Research Opportunities\", first sentence: \"We are located in Boston on the Health Sciences Campus of Tufts University.\" (the page is the Department of Immunology's own page, h1 \"Immunology\"; its \"Mission\" section opens \"The Department of Immunology maintains research programs\")"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "tufts-engineering": "page body (main content) of \"About Tufts School of Engineering\", opening fact list: item \"Location: Medford, Massachusetts\" (the list's other items are the founding year and the dean); the same page's footer \"Contact\" block, headed \"School of Engineering Dean's Office\" (the school's administrative office), gives street line \"200 College Avenue\" and city line \"Medford, MA 02155\" (the complex named for a person, the hall, room and phones omitted)"
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/103-academic-unit-headquarters-second-pass/held.json"
+}

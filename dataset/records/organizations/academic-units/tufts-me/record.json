@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Medford",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-tufts-me-contact",
+        "locator": "page body (main content), \"Contact\" section: \"The Department of Mechanical Engineering main office is located at:\" followed by street line \"200 College Avenue\" and city line \"Medford, MA 02155\" (the building complex, named for a person, the hall, room, phone, fax and email omitted); the department site's footer \"Contact\" block on the same page names the Department of Mechanical Engineering with the same street and city lines"
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -213,7 +218,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",

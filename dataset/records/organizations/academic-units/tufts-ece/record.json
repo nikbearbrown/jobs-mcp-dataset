@@ -31,12 +31,17 @@
   },
   "headquarters_area": {
     "value": {
-      "city": null,
-      "region": null,
-      "country_code": null
+      "city": "Medford",
+      "region": "Massachusetts",
+      "country_code": "US"
     },
-    "evidence": [],
-    "review_status": null
+    "evidence": [
+      {
+        "source_id": "unit-page-tufts-ece-contact",
+        "locator": "sidebar callout inside the main content: \"The Department of Electrical and Computer Engineering main office is located at:\" followed by \"Halligan Hall\" / street line \"171 College Avenue\" / \"Tufts University\" / city line \"Medford, MA, 02155\" (phone, fax and email omitted); the page body calls Halligan Hall \"home of the ECE department\", and the department site's footer \"Contact\" block names the department with \"171 College Avenue\" / \"Medford, MA 02155\""
+      }
+    ],
+    "review_status": "source_checked"
   },
   "office_areas": [],
   "focus_areas": {
@@ -213,7 +218,7 @@
     "display_name": "populated",
     "description": "not_researched",
     "website_url": "populated",
-    "headquarters_area": "not_researched",
+    "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",
