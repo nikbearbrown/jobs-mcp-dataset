@@ -1,0 +1,52 @@
+{
+  "receipt": "110-academic-unit-recruiting-routes-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "68d6de5b1c009d6dc1873dd16f93249957bdc006",
+  "batch": "review/batches/2026-12-18/110-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "unit-page-mit-cmsw-join-as-visiting-scholar-postdoc": {
+      "url": "https://cmsw.mit.edu/how-to-join-as-visiting-scholar-postdoc/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    },
+    "unit-page-mit-shass-deans-office": {
+      "url": "https://shass.mit.edu/about-the-school/deans-office-and-leadership/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-20 21:09:03 UTC (HTTP 200; html sha256 c1ddf68a5dc1cfc4…)",
+    "Live page fetched with curl 2026-12-20 21:11:55 UTC (HTTP 200; html sha256 3e435d816937d7fb…)"
+  ],
+  "review": "Batch 110 (academic-unit recruiting_routes, second pass: MIT). Proposed by one agent and reviewed by a separate agent that refetched the cited pages and route targets on 2026-12-20: 2 accepted (mit-shass, mit-cmsw); 16 held by the proposer. For mit-shass the reviewer also read two Internet Archive captures of the same official page to confirm the Job Opportunities section is standing; the route is checked on the live page.",
+  "counts": {
+    "proposed": 2,
+    "accepted_and_applied": 2,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-cmsw",
+      "record_path": "dataset/records/organizations/academic-units/mit-cmsw/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "How to Join Us as a Visiting Scholar or Postdoc page (reached from the CMSW homepage https://cmsw.mit.edu/, right-hand sidebar \"Information For\" menu (aside.opinion-sidebar > div#nav_menu-3), link \"Postdocs and Visiting Scholars\"), page body (article > div.entry-content), section headed \"Postdoctoral Associates\", in-paragraph link \"job listings web site\" with href http://hr.mit.edu/careers, which redirects 302 to https://hr.mit.edu/careers and then 301 to https://hr.mit.edu/jobs (HTTP 200 on 2026-12-20, title 'Jobs at MIT | MIT Human Resources')"
+    },
+    {
+      "record_id": "mit-shass",
+      "record_path": "dataset/records/organizations/academic-units/mit-shass/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Dean's Office and Leadership page (reached from the SHASS homepage https://shass.mit.edu/, site header main navigation (nav#site-navigation), under \"About the School\", link \"Dean’s Office and Leadership\"), page body (main#main), \"Page Contents\" jump-links bar, link \"04. Job Opportunities\" with href #job-opportunities to the page's own section headed \"Job Opportunities\" (section#job-opportunities, h2) (page HTTP 200 on 2026-12-20, title 'Dean's Office and Leadership - MIT School of Humanities, Arts, and Social Sciences', no redirect)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/110-academic-unit-recruiting-routes-second-pass/held.json"
+}
