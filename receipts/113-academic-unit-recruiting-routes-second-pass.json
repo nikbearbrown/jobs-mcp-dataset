@@ -1,0 +1,39 @@
+{
+  "receipt": "113-academic-unit-recruiting-routes-second-pass",
+  "checked_on": "2026-12-20",
+  "input_dataset_commit": "68d6de5b1c009d6dc1873dd16f93249957bdc006",
+  "batch": "review/batches/2026-12-18/113-academic-unit-recruiting-routes-second-pass",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "unit-page-dana-farber-data-science-site-home": {
+      "url": "https://ds.dfci.harvard.edu/",
+      "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-20 21:10:12 UTC (HTTP 200; html sha256 d7c01742734e3aad)"
+  ],
+  "review": "Batch 113 (academic-unit recruiting_routes, second pass: UMass Boston, Brandeis, Dana-Farber). Proposed by one agent and reviewed by a separate agent that refetched the cited page and the route target on 2026-12-20: 1 accepted; 16 held by the proposer (link only in parent site-wide chrome).",
+  "counts": {
+    "proposed": 1,
+    "accepted_and_applied": 1,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "dana-farber-data-science",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-data-science/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Homepage of the department's own website (Dana Farber Data Science), which the department's Dana-Farber page https://www.dana-farber.org/research/departments-centers/data-science links in its page body as \"Visit our website to learn more about our team, research, events and careers.\" (href http://ds.dfci.harvard.edu/, 1 redirect to https); site header (header#header), main navigation (nav.main_menu), top-level menu item: link \"Careers\" to https://ds.dfci.harvard.edu/careers/ (HTTP 200 on 2026-12-20, title 'Dana Farber Data Science | Careers', heading 'Careers', no redirect)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/113-academic-unit-recruiting-routes-second-pass/held.json"
+}

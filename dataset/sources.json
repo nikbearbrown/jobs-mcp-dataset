@@ -11912,5 +11912,12 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-20",
     "reuse": "Name, link, and the unit's city and state from the address block or location sentence named in the locator (street address kept only as location evidence); no other page text."
+  },
+  "unit-page-dana-farber-data-science-site-home": {
+    "title": "Dana-Farber Cancer Institute Department of Data Science: department website homepage",
+    "url": "https://ds.dfci.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-20",
+    "reuse": "Public navigation link to a recruiting page named in the locator only; no posting content, vacancy details or other page text."
   }
 }
