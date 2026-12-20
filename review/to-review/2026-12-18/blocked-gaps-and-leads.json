@@ -485,9 +485,9 @@
    "detail": "Batch 83 held 35 sites with no description tag, 14 with a generic tag and 7 whose tag is news or promotion rather than a self-description; 4 were blocked (Kempner Cloudflare; Broad and NBER 403; HMS primary care Incapsula), and CMSA and JCHS were skipped after earlier bot checks. These need the about page instead (see held.json)."
   },
   {
-   "kind": "lead",
-   "target": "academic-unit headquarters_area (best next batch)",
-   "detail": "Batch 84 left 31 academic units whose own page has a contact block that does not name the unit (seven Harvard Chan \"Location\" blocks, HLS, EPS, GSD, ten Northeastern science and social-science units, five MIT units) and 47 with only a parent school or university footer. A ruling on whether an unnamed contact block on the unit's own page counts would open the 31. Two-city units (8 SEAS Allston/Cambridge, HSCRB, HST, Nahant, Worcester, Seattle, Atlanta) and Chestnut Hill (14 Boston College units) and North Grafton (3 Tufts veterinary units) wait on the postal-city and two-campus conventions."
+   "kind": "note",
+   "target": "academic-unit headquarters_area (second pass done)",
+   "detail": "Batches 103 to 107 (2026-12-20) read up to six pages per unit plus parent pages that name the unit: 22 of 79 accepted (Tufts 9, BU and UMass Boston 6, Harvard 4, MIT and Northeastern 2, Dana-Farber 1). 57 remain, each with a reason in unit_headquarters_still_held in next-batch-targets.json; the owner questions below would move most of them."
   },
   {
    "kind": "lead",
@@ -701,6 +701,54 @@
    "target": "institution names that contain a city",
    "detail": "Batch 99: the UMass Boston Social Science Lab's own contact block says only 'UMass Boston', with no city line; held under the rule that an institution without a city does not give a city.",
    "next": "Owner decision: whether an institution name that contains its city (UMass Boston) counts as naming the city."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "headquarters_area: campus-wide street labelled mailing on other pages",
+   "detail": "Batch 107 reviewer: MIT's 77 Massachusetts Avenue is the Institute-wide address (another MIT page labels it 'Our mailing address'), and Northeastern's 360 Huntington Avenue is labelled 'Mailing Address' on a Bouvé page. Values already accepted for mit-philosophy, northeastern-cos and northeastern-dmsb rest on blocks with these streets; their cities are not in doubt because each campus lies in one municipality. Held on the same ground: mit-linguistics, northeastern-nursing, northeastern-bouve, northeastern-coe, northeastern-mes.",
+   "next": "Owner decision: let a unit-named block with a single-municipality campus street stand, or replace the evidence for the accepted values and keep the holds."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "headquarters_area: building directories for building-only blocks",
+   "detail": "Many units' own blocks name only a building (the 12 Boston College units, UMass Boston departments, Harvard Chan departments). An official campus map or building directory could supply each building's street, which the Census Geocoder would then place; Boston College's campus spans Newton and Boston, so the building matters there.",
+   "next": "Owner decision: whether an official building directory may supply the street for a unit whose own block names the building."
+  },
+  {
+   "kind": "convention_needed",
+   "target": "bu-me, bu-mse, bu-se headquarters_area",
+   "detail": "Batch 106: the BU College of Engineering Offices & Leadership page names each unit with a street line (110 Cummington St.; 15 St. Mary's St.) but no city line; the only city is in the college footer.",
+   "next": "Owner decision: whether a parent page that names the unit with a street, plus the same site's footer city, is enough."
+  },
+  {
+   "kind": "value_question",
+   "target": "harvard-seas, harvard-seas-bioengineering, harvard-seas-cs headquarters_area",
+   "detail": "Batch 104: one SEAS page says Pierce Hall in Cambridge houses SEAS Administration; the Science and Engineering Complex pages say Allston (Boston) houses most administrative offices and the Dean's office. The visitor page puts Bioengineering and Computer Science faculty in Allston, but the SEAS Cambridge page still gives each a Cambridge building.",
+   "next": "Owner decision: whether the Dean's office location settles SEAS's main home; an official page naming Allston as each area's home would settle the two areas."
+  },
+  {
+   "kind": "value_question",
+   "target": "accepted rule-7 calls in batches 103, 104, 106 and 107",
+   "detail": "Several-site units accepted on a single location statement rather than the words main or headquarters: tufts-engineering (About page 'Location: Medford, Massachusetts' and the Dean's Office block; an Atlanta venue hosts two online programmes), tufts-medicine ('Main Physical Address' in Boston; physical-therapy sites elsewhere), harvard-scrb (Cambridge 'Getting here' sentence and an 'HSCRB Administration' card; it also works in Boston hospitals), bu-ssw (located on the Charles River Campus in Boston; other sites called off-campus campuses at host colleges), northeastern-khoury (Boston building home to the dean and the staff suite serving the whole college). Weakest accepted line: umass-boston-school-for-environment ('our campus' is 'within the major city of Boston').",
+   "next": "Owner check: confirm these readings, or have any of them held."
+  },
+  {
+   "kind": "value_question",
+   "target": "tufts-vet-idgh headquarters_area",
+   "detail": "Batch 103: the department's own block gives 20 Wildlife Drive, North Grafton; the Census Geocoder returns no match for either spelling. The school's 200 Westboro Road geocodes to Grafton.",
+   "next": "Owner decision: whether a school-level street on the same campus may place the department, or find a department page with a matchable street."
+  },
+  {
+   "kind": "lead",
+   "target": "bc-carroll headquarters_area",
+   "detail": "Batch 105 reviewer: the Carroll School's Visit page gives 140 Commonwealth Avenue as the Main Gate with walking directions to Fulton Hall (geocodes to Newton), and a rideshare drop-off for Fulton and Cushing Halls at 140 Beacon Street, Chestnut Hill (geocodes to Newton city). Neither is the school's own address, so the line stays held; it is the strongest Boston College case if building-level evidence is allowed.",
+   "next": "Revisit after the building-directory decision."
+  },
+  {
+   "kind": "note",
+   "target": "review/dec20-overnight branch: four unit headquarters proposals",
+   "detail": "The unmerged branch review/dec20-overnight (another run) queues headquarters for bu-ece (Boston), mit-dusp (Cambridge), tufts-cs (Medford) and tufts-bme (Medford). Batches 103, 106 and 107 accepted the same four values from independently reviewed evidence, so those four lines need no further review. Its route, catalog, website and certification proposals are untouched.",
+   "next": "When that branch is reviewed, drop its academic-unit-headquarters-pass2.jsonl lines as already applied."
   }
  ]
 }
