@@ -1,6 +1,6 @@
 # Jobs MCP overnight handoff — 2026-12-20
 
-Status: 8 precise proposals on this branch, no accepted dataset or production changes. Primary organizational pages were opened; a separate reviewer still needs to reopen and adjudicate the proposals under CONTRIBUTING.md. Batch files are separated by family and field.
+Status: 13 precise proposals on this branch, no accepted dataset or production changes. Primary organizational pages were opened; a separate reviewer still needs to reopen and adjudicate the proposals under CONTRIBUTING.md. Batch files are separated by family and field.
 
 - Four academic unit headquarters candidates: BU Electrical & Computer Engineering, MIT DUSP, Tufts Computer Science and Tufts Biomedical Engineering. Their cited pages tie the city to a named physical location. Double check actual Medford locality for Tufts CS before accepting.
 - One academic unit website correction: Brandeis Biochemistry department index, rather than the undergraduate major page.
@@ -9,3 +9,5 @@ Status: 8 precise proposals on this branch, no accepted dataset or production ch
 - Do not infer vacancies, merge, or deploy from these proposals. Keep the baseline dataset and production distinct.
 
 Second checkpoint: three official academic-unit recruiting pages, two upgrades from unchecked routes (BU ECE and MechE) and one department-level route (Tufts BME), preserving its shared parent route. None are treated as currently open jobs. Harvard SEAS already has its official hiring page, so no duplicate was proposed.
+
+Third checkpoint (02:00 Eastern review run): five MIT unit recruiting routes. Four department-owned pages were promoted from unchecked route candidates in the proposal (Biological Engineering, Biology, EECS and Mathematics); MechE's existing careers page is a student career guide, so its proposed replacement is the unit's actual faculty recruiting page. Preserve distinctions between staff, academic, and joint routes. None of these proposals are claims about open requisitions. The five original unit pages and MechE's old link were reopened. Next: an independent reviewer should check the five routes and register the exact URLs in the source registry before a maintainer applies anything. Continue in another sparse family after this scoped set.
