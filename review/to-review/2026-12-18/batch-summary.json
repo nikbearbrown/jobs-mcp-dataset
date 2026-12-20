@@ -143,6 +143,61 @@
   "held_before_review": 1
  },
  {
+  "batch": "103-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "proposed": 9,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 6
+ },
+ {
+  "batch": "104-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "proposed": 6,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 2,
+  "held_by_applier": 0,
+  "held_before_review": 7
+ },
+ {
+  "batch": "105-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "proposed": 1,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 13
+ },
+ {
+  "batch": "106-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "proposed": 6,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 0,
+  "held_by_applier": 0,
+  "held_before_review": 14
+ },
+ {
+  "batch": "107-academic-unit-headquarters-second-pass",
+  "family": "academic_unit",
+  "field": "headquarters_area",
+  "proposed": 4,
+  "reviewed": true,
+  "applied": true,
+  "not_accepted_by_reviewer": 2,
+  "held_by_applier": 0,
+  "held_before_review": 13
+ },
+ {
   "batch": "11-ability-evidence-examples",
   "family": "ability",
   "field": "facts.evidence_examples",

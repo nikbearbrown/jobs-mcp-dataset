@@ -4664,6 +4664,568 @@
    "reason": "Rendered in a browser 2026-12-20T03:22:47Z: the group's own site https://resenv.media.mit.edu/ (linked from its Media Lab group page) shows only section links (Projects, Publications, People, Courses), external links and a copyright line naming the group and the MIT Media Lab; no address, city or location sentence. The Media Lab group page itself has no group-level location (batch 99). Held."
   },
   {
+   "batch": "103-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "tufts-dental-bcts",
+   "title": null,
+   "code": null,
+   "reason": "Held: no location for the department itself. Read: the website_url (https://dental.tufts.edu/academics-admissions/departments/department-basic-clinical-translational-sciences, one same-site redirect to https://dental.tufts.edu/academics/departments/basic-clinical-translational-sciences, 2026-12-20T17:21:26Z, HTTP 200): no address or city for the department; its Core Facilities paragraph places a school clinical research clinic on 'the 14th floor of our flagship building' (a facility, no street or city). The footer gives the School of Dental Medicine's 1 Kneeland Street, Boston line, which does not name the department and which the school's Visit page (https://dental.tufts.edu/about/visit, 17:21:36Z) labels 'Mailing Address'; that page's 'Located in the heart of Boston' sentence is about the school, not the department. The school's Departments page (https://dental.tufts.edu/academics/departments, 17:21:34Z) lists names and one-line descriptions only. The 'Directions and Contact Us' link sits under Patient Care (clinic page) and was not used. Next lead: an official page that names this department with a street and city."
+  },
+  {
+   "batch": "103-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "tufts-dmcb",
+   "title": null,
+   "code": null,
+   "reason": "Held: no location for the department itself. Read: the website_url (https://medicine.tufts.edu/about/departments-offices/academic-departments/developmental-molecular-chemical-biology, 2026-12-20T17:20:11Z, HTTP 200): mission, labs, people and training sections, no address or city for the department; the page footer's only address is the School of Medicine's 136 Harrison Avenue, Boston line, which does not name the department and which the school's Contact Us page (https://medicine.tufts.edu/contact-us, 17:20:46Z) labels 'Main Mailing Address'. Parent pages read: the school's Academic Departments directory (https://medicine.tufts.edu/about/departments-offices/academic-departments, 17:20:42Z) lists department names only, no addresses; the Directions page (https://medicine.tufts.edu/directions, 17:20:44Z) gives the school's 145 Harrison Avenue but names no department; the Boston campus map linked from it (https://campusmaps.tufts.edu/boston/, 17:21:09Z) is an iframe map application with no department text in its HTML (a possible lead if rendered in a browser). The department pages link no department-specific Contact, About or Visit page."
+  },
+  {
+   "batch": "103-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "tufts-mbm",
+   "title": null,
+   "code": null,
+   "reason": "Held: no location for the department itself. Read: the website_url (https://medicine.tufts.edu/about/departments-offices/academic-departments/molecular-biology-and-microbiology, 2026-12-20T17:20:14Z, HTTP 200): the only place word is 'on our Health Sciences campus' for the graduate programme the department administers (no city, and about the programme); the page footer's only address is the School of Medicine's 136 Harrison Avenue, Boston line, which does not name the department and which the school's Contact Us page (https://medicine.tufts.edu/contact-us, 17:20:46Z) labels 'Main Mailing Address'. Parent pages read: the school's Academic Departments directory (https://medicine.tufts.edu/about/departments-offices/academic-departments, 17:20:42Z) lists department names only, no addresses; the Directions page (https://medicine.tufts.edu/directions, 17:20:44Z) gives the school's 145 Harrison Avenue but names no department; the Boston campus map linked from it (https://campusmaps.tufts.edu/boston/, 17:21:09Z) is an iframe map application with no department text in its HTML (a possible lead if rendered in a browser). The department pages link no department-specific Contact, About or Visit page."
+  },
+  {
+   "batch": "103-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "tufts-neuroscience",
+   "title": null,
+   "code": null,
+   "reason": "Held: no location for the department itself. Read: the website_url (https://medicine.tufts.edu/about/departments-offices/academic-departments/neuroscience, 2026-12-20T17:20:16Z, HTTP 200): labs, people, training, events and core facilities ('located within departmental space', no street or city), no address or city for the department; the page footer's only address is the School of Medicine's 136 Harrison Avenue, Boston line, which does not name the department and which the school's Contact Us page (https://medicine.tufts.edu/contact-us, 17:20:46Z) labels 'Main Mailing Address'. Parent pages read: the school's Academic Departments directory (https://medicine.tufts.edu/about/departments-offices/academic-departments, 17:20:42Z) lists department names only, no addresses; the Directions page (https://medicine.tufts.edu/directions, 17:20:44Z) gives the school's 145 Harrison Avenue but names no department; the Boston campus map linked from it (https://campusmaps.tufts.edu/boston/, 17:21:09Z) is an iframe map application with no department text in its HTML (a possible lead if rendered in a browser). The department pages link no department-specific Contact, About or Visit page."
+  },
+  {
+   "batch": "103-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "tufts-phcm",
+   "title": null,
+   "code": null,
+   "reason": "Held: no location for the department itself. Read: the website_url (https://medicine.tufts.edu/about/departments-offices/academic-departments/public-health-community-medicine, 2026-12-20T17:20:18Z, HTTP 200): About Us, research themes, education and service sections; 'collaborations across Tufts, Boston, the United States, and globally' is about collaborations, not where the department sits; the page footer's only address is the School of Medicine's 136 Harrison Avenue, Boston line, which does not name the department and which the school's Contact Us page (https://medicine.tufts.edu/contact-us, 17:20:46Z) labels 'Main Mailing Address'. Parent pages read: the school's Academic Departments directory (https://medicine.tufts.edu/about/departments-offices/academic-departments, 17:20:42Z) lists department names only, no addresses; the Directions page (https://medicine.tufts.edu/directions, 17:20:44Z) gives the school's 145 Harrison Avenue but names no department; the Boston campus map linked from it (https://campusmaps.tufts.edu/boston/, 17:21:09Z) is an iframe map application with no department text in its HTML (a possible lead if rendered in a browser). The department pages link no department-specific Contact, About or Visit page."
+  },
+  {
+   "batch": "103-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "tufts-vet-idgh",
+   "title": null,
+   "code": null,
+   "reason": "Held: no geocoder match for the department's own street. Read: the website_url (https://vet.tufts.edu/infectious-disease-global-health, 2026-12-20T17:21:44Z, HTTP 200, html sha256 prefix 458bd98fe7b5): page-body 'Contact Us' block naming the Department of Infectious Disease and Global Health, Cummings School of Veterinary Medicine at Tufts University, street line '20 Wildlife Drive' (building number omitted), postal city line 'North Grafton, MA 01536'. North Grafton is not a municipality, so rule 6 applies. Census Geocoder (onelineaddress, Public_AR_Current, Current_Current): '20 Wildlife Drive, North Grafton, MA 01536' at 17:21:57Z returned no match (response sha256 31aa71bff7b0..., byte-identical to batch 95's response); the one permitted retry '20 Wildlife Dr, North Grafton, MA 01536' at 17:22:00Z also returned no match (sha256 eaf4ed2db2e8...). The school footer's 200 Westboro Road (which geocodes to Grafton) does not name the department, and rule 9 puts the unit's own street first. Needs an owner decision (for example on a ZIP-only or campus-level rule) or an official source giving this building's coordinates or a geocodable street."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "reviewer_needs_more_evidence",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-seas-bioengineering",
+   "reason": "Refetched https://seas.harvard.edu/about-us/visit-us at 2026-12-20T17:28:26Z: HTTP 200, no redirect, html sha256 prefix a60c335d8e35 (byte-identical to the proposer's). The quoted Allston sentence is on the page, but official SEAS pages, including the area's own page, give Bioengineering a current home in Cambridge as well, and none marks Allston as its main or home location (owner rule 7: hold). (1) The area's own page (https://seas.harvard.edu/bioengineering, 17:30:32Z, HTTP 200): \"Bioengineering at the Harvard School of Engineering is inherently interdisciplinary and combines faculty and research centers from across our campuses and Harvard teaching hospitals.\" (2) The SEAS Cambridge page (https://seas.harvard.edu/about-us/our-campus/cambridge, 17:28:55Z, HTTP 200): the Engineering Sciences Lab at 58 Oxford Street \"now supports laboratory-intensive research and teaching, particularly in Bioengineering and Environmental Science and Engineering\", and SEAS spaces in the Northwest Building (52 Oxford Street) \"include administrative offices and academic and research areas serving Bioengineering, ...\". (3) The Visit Us page's own building list says the Engineering Sciences Lab was renovated \"to provide facilities for laboratory-intensive bioengineering work\". Against this, \"Allston houses the ... Bioengineering ... programs\" (Visit Us and the Allston page) and the SEC page's \"Areas/Offices\" list say where the program is housed, not that Allston is the area's main location, and unlike the Cambridge sentence they do not say \"all\". I do not read the Cambridge space as mere lab space: the area page itself speaks of faculty across campuses, and the Cambridge page uses area-level wording (\"academic and research areas serving Bioengineering\"). Boston may well be the main location; what would settle it is an official page marking Allston as the Bioengineering area's main or home location, or saying all its faculty are in Allston. Base record all null, not_researched; current_value matches."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "reviewer_needs_more_evidence",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-seas-cs",
+   "reason": "Refetched https://seas.harvard.edu/about-us/visit-us at 2026-12-20T17:28:26Z: HTTP 200, no redirect, html sha256 prefix a60c335d8e35 (byte-identical to the proposer's). The quoted Allston sentence is on the page, but another official SEAS page puts a current home for Computer Science in Cambridge, and no page marks Allston as the area's main or home location (owner rule 7: hold). The SEAS Cambridge page (https://seas.harvard.edu/about-us/our-campus/cambridge, linked as \"Cambridge\" from the Visit Us menu; 17:28:55Z, HTTP 200), on Maxwell Dworkin at 33 Oxford Street, Cambridge: \"Today, Maxwell Dworkin accommodates classrooms, teaching laboratories, faculty offices, graduate student areas, and SEAS administrative offices. In addition to its primary role supporting Computer Science and Electrical Engineering, the building includes Applied Mathematics offices ...\". That is a present-tense statement that a Cambridge building with faculty offices has, as its primary role, supporting Computer Science. The Allston statements (Visit Us and the Allston page: \"Allston houses the ... Computer Science ... programs\"; the SEC page's \"Areas/Offices: ... Computer Science\") say where the program is housed but not that Allston is its main location, and do not say \"all\" as the Cambridge sentence does for three other areas. The SEAS pages disagree (the Visit Us page's own Maxwell Dworkin entry no longer mentions Computer Science), so I cannot treat the Cambridge text as stale. The area's own page (17:30:34Z) has no location statement. What would settle it: an official SEAS page saying the Computer Science area or all its faculty are in Allston, or marking Allston as its home. Base record all null, not_researched; current_value matches."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-hms-cellbio",
+   "title": null,
+   "code": null,
+   "reason": "Held: no statement found of where the department physically sits. Read 2026-12-20, all HTTP 200 with no redirect. (1) https://cellbio.hms.harvard.edu/: the footer is unlabelled, \"240 Longwood Avenue,\" / \"Boston MA, 02115\". (2) https://cellbio.hms.harvard.edu/about-us/contact-us: the same street line is labelled \"Our mailing address\", so under rule 3 the footer copy is not evidence. (3) https://cellbio.hms.harvard.edu/about-us: no location statement. (4) https://cellbio.hms.harvard.edu/resources/other-campus-spaces (Conference Rooms): only building-room codes, with no street or city (rule 4). The site links no Visit, Directions or Location page. Parent: https://hms.harvard.edu/ returned an Incapsula bot-check page (HTTP 200, a 212-byte challenge shell). I did not contact hms.harvard.edu again, so I could read no HMS page that names the department with a location. Next lead: an HMS Quad building page or HMS department directory naming Cell Biology with a street and city, if a later run can read hms.harvard.edu."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-hsph-iid",
+   "title": null,
+   "code": null,
+   "reason": "Held: no location block or sentence gives the department a city. Read 2026-12-20, all HTTP 200. (1) https://hsph.harvard.edu/department/immunology-infectious-diseases/: the header panel gives an email only; the footer is the school-wide \"677 Huntington Avenue, Boston, MA 02115\". (2) The department's Staff page, https://hsph.harvard.edu/department/immunology-infectious-diseases/staff/, and its Labs and Facilities page, https://hsph.harvard.edu/department/immunology-infectious-diseases/labs-facilities/ (one same-site redirect to the trailing-slash URL): no location statement. (3) School pages: https://hsph.harvard.edu/location-and-facilities/ places the school, not the department, in Boston on the Longwood Campus. https://hsph.harvard.edu/contact/ gives the school's \"Primary Mailing Address\" and its offices, with no departments. https://hsph.harvard.edu/departments/ lists the department with a description and a link but no location. School-wide pages that do not name the unit's location do not count (rule 2). The department menu has no Contact, About, Visit or Directions page; \"About\" is a dropdown leading to History. Reviewer addition (batch 104 review): the department page's \"Team and Facilities\" paragraph names Building 1, Building 2 and the FXB Building but gives no street or city line, so the hold stands under rule 4."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-hsph-molecular-metabolism",
+   "title": null,
+   "code": null,
+   "reason": "Held: the department's Location block gives a street and building but no city. Read 2026-12-20, all HTTP 200. (1) https://hsph.harvard.edu/department/molecular-metabolism/: header panel \"Location\": \"665 Huntington Avenue\" / \"Building 2, 1st Floor\", with no city line. (2) https://hsph.harvard.edu/department/molecular-metabolism/staff/ repeats the same block. (3) The school's https://hsph.harvard.edu/location-and-facilities/, https://hsph.harvard.edu/contact/ and https://hsph.harvard.edu/departments/ do not give the department a location. The first names the school's main buildings at 651 and 677 Huntington Avenue in Boston, not 665. The city cannot come from the school footer (rule 2), and the geocoder is only for a postal locality that is not a municipality (rule 6), not for a missing city. The menu has no Contact, About, Visit or Directions page. Possible owner question: may a department block with a street but no city take its city from a school all of whose listed buildings are in Boston?"
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-math",
+   "title": null,
+   "code": null,
+   "reason": "Held: no official page I could read names the department with a location. I did not fetch www.math.harvard.edu (Cloudflare check in batch 84; the brief excludes it). Other official hosts tried on 2026-12-20: (1) https://www.harvard.edu/ (HTTP 200): it links GSAS and FAS. (2) https://gsas.harvard.edu/ (HTTP 403, Cloudflare \"Just a moment...\" challenge): I did not contact the host again. (3) https://www.harvard.edu//programs/ (HTTP 200 after a redirect to /programs/): a JavaScript shell whose program list is empty without a browser. (4) https://www.fas.harvard.edu/ (HTTP 403, \"Access Denied\"): I did not contact the host again. The SEAS Visit Us page (https://seas.harvard.edu/about-us/visit-us) says the Cambridge engineering facilities are \"adjacent or within close proximity to buildings housing the departments of\" several sciences including Mathematics. That names the department but gives only proximity, not its street or city, so I did not use it. Next lead: a GSAS or FAS page with the department's address, if a later run can read those hosts."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-seas",
+   "title": null,
+   "code": null,
+   "reason": "Held: two cities, and no page marks one as the school's main or administrative home. Read 2026-12-20, all HTTP 200 with no redirect. (1) https://seas.harvard.edu/: the footer gives \"150 Western Ave, Allston, MA 02134\" and \"29 Oxford Street, Cambridge, MA 02138\", neither labelled. (2) https://seas.harvard.edu/about-us/visit-us: the campus is \"in both Cambridge and the Allston neighborhood of Boston\". Pierce Hall (29 Oxford Street, Cambridge) \"is at the center of the SEAS campus and activities. SEAS Administration and faculty offices are housed in this building\". The closing paragraph says Allston houses \"most SEAS administrative offices\". (3) https://seas.harvard.edu/office-dean: \"Where to find us\", Location: Science and Engineering Complex, 150 Western Ave, Allston, MA 02134, but that is the Dean's office only. (4) https://seas.harvard.edu/about-us/school-overview: no location statement. The administrative statements conflict (Cambridge's Pierce Hall houses \"SEAS Administration\"; Allston houses \"most\" administrative offices and the Dean's office). Owner question: does the Dean's office location (Allston, i.e. Boston) mark the school's administrative home?"
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-seas-ece",
+   "title": null,
+   "code": null,
+   "reason": "Held: two cities for the unit. The SEAS Visit Us page (https://seas.harvard.edu/about-us/visit-us, fetched 2026-12-20T17:18:30Z, HTTP 200), linked from the area page's footer, says \"Faculty from Electrical Engineering and Materials Science/Mechanical Engineering are split between locations in Cambridge and Allston.\" and marks neither as the main location. The area's own page, https://seas.harvard.edu/electrical-computer-engineering (HTTP 200), has no location statement, and its menu has no Contact, About or Visit page. The only addresses are in the school-wide footer (Allston and Cambridge)."
+  },
+  {
+   "batch": "104-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "harvard-seas-msme",
+   "title": null,
+   "code": null,
+   "reason": "Held: two cities for the unit. The SEAS Visit Us page (https://seas.harvard.edu/about-us/visit-us, fetched 2026-12-20T17:18:30Z, HTTP 200), linked from the area page's footer, says \"Faculty from Electrical Engineering and Materials Science/Mechanical Engineering are split between locations in Cambridge and Allston.\" and marks neither as the main location. The same page's building list also has a Cambridge building used \"primarily for Applied Physics, Mechanical Engineering, and Material Sciences\". The area's own page, https://seas.harvard.edu/materials-science-mechanical-engineering (HTTP 200), has no location statement, and its menu has no Contact, About or Visit page. The only addresses are in the school-wide footer (Allston and Cambridge)."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-biology",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology.html (unit block above the footer gives a room in Higgins Hall and a phone only, no street or city; the page says the labs are all within Higgins Hall; the footer is Morrissey College's and does not name the department); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology/about.html (the only street address, 140 Commonwealth Avenue, Chestnut Hill, Mass. 02467, is under the heading 'Mailing Address'); the About page's 'Visit' link https://www.bc.edu/content/bc-web/schools/morrissey/sites/visit.html (redirects to BC Admission's Visit page; does not name the department, no address). No department street address that is not labelled mailing. Owner rule: no headquarters from a mailing address; a building name alone is held."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-carroll",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/carroll-school.html (footer block naming the school: Fulton Hall, Boston College, 140 Commonwealth Avenue, Chestnut Hill, MA 02467-3809); Contact page https://www.bc.edu/content/bc-web/schools/carroll-school/about/contact.html (block 'Contact the Carroll School': Fulton Hall, 140 Commonwealth Avenue, Chestnut Hill, MA 02467); Visit page https://www.bc.edu/content/bc-web/schools/carroll-school/about/visit.html. 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal line; sibling department pages refetched 2026-12-20 label it 'Mailing Address' (Physics Contact, Biology About) and 'Department Mailing Address' (Psychology and Neuroscience Contact), so an unlabelled copy is not location evidence (brief rule 3). The Visit page calls Fulton Hall the school's home, 'in the heart of Boston College's Chestnut Hill campus', and its GPS note says 'Boston College is located in the Chestnut Hill neighborhood of Newton, Massachusetts'. That sentence is about the university, not the school, and the same page gives the Beacon Street Garage a 'Brighton, MA 02135' (Boston) address, so the Chestnut Hill campus is not wholly in Newton. The page's rideshare drop-off address (140 Beacon Street, Chestnut Hill) is a drop-off point for two buildings, not the school's address. No street address of Fulton Hall's own was found. Owner-decision candidate: see notes.md."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-carroll-bls",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/business-law-and-society.html (its 'Contact' block gives a room in Fulton Hall and a phone only, no street or city; the footer is the Carroll School's and does not name the department); the Carroll School Contact and Visit pages linked from it (https://www.bc.edu/content/bc-web/schools/carroll-school/about/contact.html names the department only through its chair's office room in Fulton Hall, a person's office; https://www.bc.edu/content/bc-web/schools/carroll-school/about/visit.html does not name the department; both read from this run's copies fetched for bc-carroll); BC's 'Maps & Directions' link https://www.bc.edu/content/bc-web/resources/maps-directions-r.html (redirects to https://www.bc.edu/content/bc-web/about/maps-and-directions.html; university-wide, does not name the department). Building only, no department street address."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-carroll-mo",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/Management-and-Organization.html (its 'Contact' block gives a room in Fulton Hall and a phone only, no street or city; the footer is the Carroll School's and does not name the department); the Carroll School Contact and Visit pages linked from it (https://www.bc.edu/content/bc-web/schools/carroll-school/about/contact.html names the department only through its chair's and assistant's office rooms in Fulton Hall, people's offices; https://www.bc.edu/content/bc-web/schools/carroll-school/about/visit.html does not name the department; both read from this run's copies fetched for bc-carroll). Building only, no department street address."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-chemistry",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry.html (unit block above the footer: Merkert Center and a phone only; the Morrissey College footer does not name the department); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/chemistry/about/contact.html (fetched 2026-12-20T17:18:25Z, html sha256 prefix d1f4b137a534): the department's only street address (Department of Chemistry, Merkert Center, Boston College, 2609 Beacon Street, Chestnut Hill, MA 02467-3860) is under the label 'Mailing & Shipping address:', so it is barred by brief rule 3 whatever the geocoder says; the Contact page's 'Maps and Directions' link https://www.bc.edu/bc-web/about/maps-and-directions.html is university-wide and does not name the department. For the record, both permitted Census Geocoder queries returned no match on 2026-12-20: '2609 Beacon Street, Chestnut Hill, MA 02467' (17:22:54Z, response sha256 prefix 3a835f561687) and '2609 Beacon St, Chestnut Hill, MA 02467' (17:22:56Z, 434600809d70). Batch 95's reviewer matched the same street with postal city Boston in Boston city, so Newton should not be assumed for this building."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-economics",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics.html (unit block: Maloney Hall floor and a phone only; Morrissey College footer); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics/about/contact.html (block naming the Economics Department: Maloney Hall, 140 Commonwealth Avenue, Chestnut Hill, Mass. 02467-3859; 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal line; sibling department pages refetched 2026-12-20 label it 'Mailing Address' (Physics Contact, Biology About) and 'Department Mailing Address' (Psychology and Neuroscience Contact), so an unlabelled copy is not location evidence (brief rule 3); the sentence below places the department in Maloney Hall 'on Boston College's main campus', with no city); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics/about.html (photo caption naming Maloney Hall only); the Contact page's 'Campus Maps & Directions' link https://www.bc.edu/content/bc-web/about/maps-and-directions.html (says BC's main campus is in the Chestnut Hill neighborhood of Newton, but does not name the department; a parent page must name the unit, and batch 95's geocodes show the Chestnut Hill area straddles the Boston line). Building only. Owner-decision candidate: see notes.md."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-eesc",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc.html (unit block: a room in Devlin Hall, phone and email only; Morrissey College footer; the page also links BC's Weston Observatory as a research facility); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc/about/contact.html (block naming the department: Devlin Hall, 140 Commonwealth Avenue, Chestnut Hill, Massachusetts 02467; 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal line; sibling department pages refetched 2026-12-20 label it 'Mailing Address' (Physics Contact, Biology About) and 'Department Mailing Address' (Psychology and Neuroscience Contact), so an unlabelled copy is not location evidence (brief rule 3)); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/eesc/about.html (no location). No department street address that is not the campus mailing line."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-math",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/math.html (unit block: Maloney Hall floor, Boston College, Chestnut Hill, MA 02467-3806, no street); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/math/about/contact.html (sentence placing the department on the fifth floor of Maloney Hall 'on Boston College's main campus', and a block giving Maloney Hall, Boston College, Chestnut Hill, Mass. 02467-3806 with no street, so there is nothing to geocode and Chestnut Hill is not a municipality); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/math/about.html (no location). Building only. Same owner-decision candidate as bc-economics (notes.md)."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-physics",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics.html (unit block: a room in Higgins Hall, phone and email only; Morrissey College footer); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/about/contact.html: 'Campus Address' is a building and room only, and the street address (140 Commonwealth Ave, Chestnut Hill, Mass. 02467-3804) is labelled 'Mailing Address' (brief rule 3); under 'Directions', the 'Rideshare Address' (231 Beacon St. Chestnut Hill MA 02467) is a drop-off point from which an accessible route leads to Higgins Hall, not the department's address. No department street address that is not labelled mailing."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-political-science",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/political-science.html (unit block: a room in McGuinn Hall and phone numbers only; Morrissey College footer, which does not name the department); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/political-science/about/contact.html (people with office rooms only, no department address); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/political-science/about.html (no location). Building only."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-psychology-neuroscience",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience.html (unit block: a McGuinn room, phone and email only; Morrissey College footer); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience/about/contact.html (the only street address, a McGuinn room, 140 Commonwealth Ave, Chestnut Hill, MA 02467, is headed 'Department Mailing Address'; brief rule 3); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/psychology-neuroscience/about.html (no location). No department street address that is not labelled mailing."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bc-sociology",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology.html (unit block: a room in McGuinn Hall, phone and email only; Morrissey College footer); Contact page https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology/about/contact.html (block naming the Sociology Department: McGuinn Hall room, 140 Commonwealth Avenue, Chestnut Hill, Mass. 02467; 140 Commonwealth Avenue, Chestnut Hill is Boston College's campus-wide postal line; sibling department pages refetched 2026-12-20 label it 'Mailing Address' (Physics Contact, Biology About) and 'Department Mailing Address' (Psychology and Neuroscience Contact), so an unlabelled copy is not location evidence (brief rule 3)); About page https://www.bc.edu/content/bc-web/schools/morrissey/departments/sociology/about.html (photo caption calling McGuinn Hall the department's home: building only). No department street address that is not the campus mailing line."
+  },
+  {
+   "batch": "105-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "dana-farber-cancer-biology",
+   "title": null,
+   "code": null,
+   "reason": "Held (second pass, 2026-12-20). Read: website_url https://www.dana-farber.org/research/departments-centers/cancer-biology (body has no address; 'Contact Cancer Biology' is an email link only; the only address is the Dana-Farber-wide footer, 450 Brookline Avenue, Boston, MA 02215, which does not name the department; the '| Boston, MA' in the subject line of the page's 'Email' share link is a site-wide share template, not a department statement); the department's faculty page https://www.dana-farber.org/research/departments-centers/cancer-biology/faculty (people and lab links only, no location); Dana-Farber's directory https://www.dana-farber.org/research/departments-centers (names and describes the department, gives no location); Dana-Farber Contact Us https://www.dana-farber.org/contact (the institute's address; does not name the department). Unlike Data Science, the department page links no department website. Lab or faculty profile locations would be one person's or one lab's, not the department's."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-me",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Department of Mechanical Engineering with a street and city. Read 2026-12-20: the website_url (no Contact link; the department menu has Degrees, Research, News, People, Open Positions and Resources only), the department's People page (https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/people/?department=mechanical-engineering&affiliation=primary-affiliated-faculty&layout=list&num=1), Resources page (https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/resources-2/) and Open Positions page (https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/view-open-faculty-staff-positions/); none gives an address or city for the department. Parent pages read: the College of Engineering Directory (https://www.bu.edu/eng/about-eng/contacts-directory/) is a people list with no unit addresses; the ENG Offices & Leadership page (https://www.bu.edu/eng/about-eng/engineering-offices-leadership/) names the Department of Mechanical Engineering with a street line \"110 Cummington St.\" (room omitted) but no city line. The only city line on any page is the College of Engineering footer (44 Cummington Mall, Boston, MA 02215), which does not name the unit. A street with no city is not accepted, and the city is not inferred from the college footer. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-mse",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Division of Materials Science & Engineering with a street and city. Read 2026-12-20: the website_url, the division's Contact Us page (https://www.bu.edu/eng/academics/departments-and-divisions/materials-science-engineering/contact-us-mse/: people, emails and phone numbers only, no address), About MSE (https://www.bu.edu/eng/academics/departments-and-divisions/materials-science-engineering/resources/about-mse/: no location) and Resources (https://www.bu.edu/eng/academics/departments-and-divisions/materials-science-engineering/resources/: links only). Parent pages read: the College of Engineering Directory (https://www.bu.edu/eng/about-eng/contacts-directory/) is a people list with no unit addresses; the ENG Offices & Leadership page (https://www.bu.edu/eng/about-eng/engineering-offices-leadership/) names the Division of Materials Science and Engineering with a street line \"15 St. Mary’s St.\" (room omitted) but no city line. The only city line on any page is the College of Engineering footer (44 Cummington Mall, Boston, MA 02215), which does not name the unit. A street with no city is not accepted, and the city is not inferred from the college footer. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-se",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Division of Systems Engineering with a street and city. Read 2026-12-20: the website_url, the division's Contact Us page (https://www.bu.edu/eng/academics/departments-and-divisions/systems-engineering/contact-us-mse-se/: people, emails and phone numbers only, no address; shared text with MSE) and Resources (https://www.bu.edu/eng/academics/departments-and-divisions/systems-engineering/resources/: links only). Parent pages read: the College of Engineering Directory (https://www.bu.edu/eng/about-eng/contacts-directory/) is a people list with no unit addresses; the ENG Offices & Leadership page (https://www.bu.edu/eng/about-eng/engineering-offices-leadership/) names the Division of Systems Engineering with a street line \"15 St. Mary’s St.\" (room omitted) but no city line. The only city line on any page is the College of Engineering footer (44 Cummington Mall, Boston, MA 02215), which does not name the unit. A street with no city is not accepted, and the city is not inferred from the college footer. Five page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-questrom-is",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names this department with a location. Read 2026-12-20: the website_url https://www.bu.edu/questrom/faculty/academic-departments/information-systems/ (mission, research interests and chair only; the department links no contact, about, visit or directions page; the only address is the Questrom School footer, the building named there at 595 Commonwealth Avenue, Boston, MA 02215, which does not name the department). Parent pages: Questrom Contact Us (https://www.bu.edu/questrom/about/contact-us/, reached from the footer link https://www.bu.edu/questrom/about/contact-us by a same-site redirect: the school's address and a 'By Department' list of administrative offices and phone numbers, none of them an academic department) and Academic Departments (https://www.bu.edu/questrom/faculty/academic-departments/: no location for any department). The school footer is not the department's location."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-questrom-mo",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names this department with a location. Read 2026-12-20: the website_url https://www.bu.edu/questrom/faculty/academic-departments/management-organizations/ (mission, research interests and chair only; the department links no contact, about, visit or directions page; the only address is the Questrom School footer, the building named there at 595 Commonwealth Avenue, Boston, MA 02215, which does not name the department). Parent pages: Questrom Contact Us (https://www.bu.edu/questrom/about/contact-us/, reached from the footer link https://www.bu.edu/questrom/about/contact-us by a same-site redirect: the school's address and a 'By Department' list of administrative offices and phone numbers, none of them an academic department) and Academic Departments (https://www.bu.edu/questrom/faculty/academic-departments/: no location for any department). The school footer is not the department's location."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-questrom-mppl",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names this department with a location. Read 2026-12-20: the website_url https://www.bu.edu/questrom/faculty/academic-departments/markets-public-policy-law/ (mission, research interests and chair only; the department links no contact, about, visit or directions page; the only address is the Questrom School footer, the building named there at 595 Commonwealth Avenue, Boston, MA 02215, which does not name the department). Parent pages: Questrom Contact Us (https://www.bu.edu/questrom/about/contact-us/, reached from the footer link https://www.bu.edu/questrom/about/contact-us by a same-site redirect: the school's address and a 'By Department' list of administrative offices and phone numbers, none of them an academic department) and Academic Departments (https://www.bu.edu/questrom/faculty/academic-departments/: no location for any department). The school footer is not the department's location."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-questrom-otm",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names this department with a location. Read 2026-12-20: the website_url https://www.bu.edu/questrom/faculty/academic-departments/operations-technology-management/ (mission, research interests and chair only; the department links no contact, about, visit or directions page; the only address is the Questrom School footer, the building named there at 595 Commonwealth Avenue, Boston, MA 02215, which does not name the department). Parent pages: Questrom Contact Us (https://www.bu.edu/questrom/about/contact-us/, reached from the footer link https://www.bu.edu/questrom/about/contact-us by a same-site redirect: the school's address and a 'By Department' list of administrative offices and phone numbers, none of them an academic department) and Academic Departments (https://www.bu.edu/questrom/faculty/academic-departments/: no location for any department). The school footer is not the department's location."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "bu-questrom-si",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names this department with a location. Read 2026-12-20: the website_url https://www.bu.edu/questrom/faculty/academic-departments/strategy-innovation/ (mission, research interests and chair only; the department links no contact, about, visit or directions page; the only address is the Questrom School footer, the building named there at 595 Commonwealth Avenue, Boston, MA 02215, which does not name the department). Parent pages: Questrom Contact Us (https://www.bu.edu/questrom/about/contact-us/, reached from the footer link https://www.bu.edu/questrom/about/contact-us by a same-site redirect: the school's address and a 'By Department' list of administrative offices and phone numbers, none of them an academic department) and Academic Departments (https://www.bu.edu/questrom/faculty/academic-departments/: no location for any department). The school footer is not the department's location."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-biochemistry",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names this unit with a street and city. The website_url (https://www.umb.edu/science-mathematics/academic-departments/biochemistry/) describes a Biochemistry program offered by the Departments of Biology and Chemistry; its Contact block gives only the program director's own office (building and room), which is one person's office and not usable. Also read: Faculty & Staff (https://www.umb.edu/science-mathematics/academic-departments/biochemistry/faculty-staff/) and Student Resources (https://www.umb.edu/science-mathematics/academic-departments/biochemistry/student-resources/): no street or city. Parent pages read: College of Science and Mathematics Academic Departments (https://www.umb.edu/science-mathematics/academic-departments/: no location for any department), the CSM Dean's Office page (https://www.umb.edu/science-mathematics/deans-office/: a Contact Us block for the College of Science and Mathematics only, not the department) and the UMass Boston Contact page (https://www.umb.edu/contact/: university address only, read to check how the campus street line is labelled). The only city line on the unit's pages is the university footer (100 Morrissey Blvd., Boston, MA 02125), which does not name the unit; 'UMass Boston' in a name is not a city line. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-biology",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Department of Biology with a street and city. The website_url's block 'Contact the Biology Department' lists staff with building and room only. Also read: Faculty & Staff (https://www.umb.edu/science-mathematics/academic-departments/biology/faculty-staff/) and Student Resources (https://www.umb.edu/science-mathematics/academic-departments/biology/student-resources/): no street or city. Parent pages read: College of Science and Mathematics Academic Departments (https://www.umb.edu/science-mathematics/academic-departments/: no location for any department), the CSM Dean's Office page (https://www.umb.edu/science-mathematics/deans-office/: a Contact Us block for the College of Science and Mathematics only, not the department) and the UMass Boston Contact page (https://www.umb.edu/contact/: university address only, read to check how the campus street line is labelled). The only city line on the unit's pages is the university footer (100 Morrissey Blvd., Boston, MA 02125), which does not name the unit; 'UMass Boston' in a name is not a city line. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-chemistry",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Department of Chemistry with a street and city. The website_url's Contact block ('Chemistry Department', 'Location:' a building and room) gives no street or city. Also read: Faculty & Staff (https://www.umb.edu/science-mathematics/academic-departments/chemistry/faculty-staff/) and Facilities (https://www.umb.edu/science-mathematics/academic-departments/chemistry/facilities/): no street or city. Parent pages read: College of Science and Mathematics Academic Departments (https://www.umb.edu/science-mathematics/academic-departments/: no location for any department), the CSM Dean's Office page (https://www.umb.edu/science-mathematics/deans-office/: a Contact Us block for the College of Science and Mathematics only, not the department) and the UMass Boston Contact page (https://www.umb.edu/contact/: university address only, read to check how the campus street line is labelled). The only city line on the unit's pages is the university footer (100 Morrissey Blvd., Boston, MA 02125), which does not name the unit; 'UMass Boston' in a name is not a city line. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-engineering",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Department of Engineering with a street and city. The website_url's Contact block ('Engineering Department' and a building name) gives no street or city. Also read: Faculty & Staff (https://www.umb.edu/science-mathematics/academic-departments/engineering/faculty-staff/) and Resources for Students (https://www.umb.edu/science-mathematics/academic-departments/engineering/resources-for-students/): no street or city. Parent pages read: College of Science and Mathematics Academic Departments (https://www.umb.edu/science-mathematics/academic-departments/: no location for any department), the CSM Dean's Office page (https://www.umb.edu/science-mathematics/deans-office/: a Contact Us block for the College of Science and Mathematics only, not the department) and the UMass Boston Contact page (https://www.umb.edu/contact/: university address only, read to check how the campus street line is labelled). The only city line on the unit's pages is the university footer (100 Morrissey Blvd., Boston, MA 02125), which does not name the unit; 'UMass Boston' in a name is not a city line. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-mathematics",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the Department of Mathematics with a street and city. The website_url's Contact block ('Department of Mathematics', a building, floor and suite) gives no street or city; the same page's history section mentions the 1965 Park Square campus and the 1971-1976 move to Columbia Point, which are past moves, not a current location statement. Also read: Faculty & Staff (https://www.umb.edu/science-mathematics/academic-departments/mathematics/faculty-staff/) and Student Resources (https://www.umb.edu/science-mathematics/academic-departments/mathematics/student-resources/): no street or city. Parent pages read: College of Science and Mathematics Academic Departments (https://www.umb.edu/science-mathematics/academic-departments/: no location for any department), the CSM Dean's Office page (https://www.umb.edu/science-mathematics/deans-office/: a Contact Us block for the College of Science and Mathematics only, not the department) and the UMass Boston Contact page (https://www.umb.edu/contact/: university address only, read to check how the campus street line is labelled). The only city line on the unit's pages is the university footer (100 Morrissey Blvd., Boston, MA 02125), which does not name the unit; 'UMass Boston' in a name is not a city line. Six page requests used."
+  },
+  {
+   "batch": "106-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "umass-boston-mccormack",
+   "title": null,
+   "code": null,
+   "reason": "Held: no page names the McCormack Graduate School with a location. The website_url (https://www.umb.edu/mccormack/) has no Contact block at all as fetched; its only room codes are event locations, which are excluded. Its section menu links only Academics, Research and two departments; no Contact, About or Visit page is linked. Also read: Academics (https://www.umb.edu/mccormack/academics/), Research (https://www.umb.edu/mccormack/research/) and Student Success (https://www.umb.edu/mccormack/academics/student-success/): no street, city or location sentence. The only city line is the university footer (100 Morrissey Blvd., Boston, MA 02125), which does not name the school. Four page requests used; no parent page that names the school with a location was linked."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "reviewer_needs_more_evidence",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-linguistics",
+   "reason": "Refetched https://philosophy.mit.edu/ 2026-12-20T17:29:04Z (HTTP 200; sha256 prefix 97f0647ab932, differs from the proposer's 7df81a6e1a36 but the footer block reads the same). The quoted lines are there, but the evidence does not qualify, for two independent reasons. (1) Not this exact unit: the block names the joint \"Department of Linguistics and Philosophy\" (the parent of this record's Linguistics section), sits on the sibling Philosophy section's site and carries that section's own email. The page names the Linguistics section only as a \"Linguistics Section\" link under Useful Links, with no location. A parent block passed across to a sibling section is the case rule 2 excludes. (2) Mailing-format street (rule 3 sibling test): the street line is \"77 Massachusetts Avenue\" followed by a Building 32 room code. MIT's own Contact page (https://www.mit.edu/contact/) gives 77 Massachusetts Avenue, Cambridge, MA 02139 as the Institute-wide contact address, and the MIT Global Languages Contact page (https://languages.mit.edu/contact-us/, the already registered source org-page-mit-global-languages-location) labels \"77 Massachusetts Avenue\" plus a room code \"Our mailing address\" while placing that unit physically at 160 Memorial Drive. The department's own Directions page (https://philosophy.mit.edu/directions) sends visitors to Building 32, not to 77 Massachusetts Avenue. So the unlabelled copy is MIT's mailing street, as with Boston College's 140 Commonwealth Avenue (batch 95: needs_more_evidence). Cambridge is very likely correct, but a qualifying source is needed: the record's own host linguistics.mit.edu (refused to curl; a candidate for browser rendering) or an MIT page that names the Linguistics section with a physical street and city. No reuse widening for org-page-mit-philosophy-home should be applied. Note: the existing mit-philosophy value rests on this same block."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "reviewer_needs_more_evidence",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "northeastern-nursing",
+   "reason": "Refetched https://bouve.northeastern.edu/academics/school-of-nursing/ 2026-12-20T17:29:08Z (HTTP 200; sha256 prefix 67fb8e99d6d5, differs from the proposer's e629804e5e8e because of rotating email-protection tokens; the block reads the same). The quoted block is there and is the school's own Contact Us section (#contact): \"School of Nursing\" / \"Office of the Dean\" / [building and room] / \"360 Huntington Ave\" / \"Boston, MA 02115\". It fails rule 3's sibling test. On a sibling page of the same college's site, https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-and-biomedical-sciences/, the School of Pharmacy and Pharmaceutical Sciences block labels \"360 Huntington Avenue\" (with a room code), Boston, MA 02115 as \"Mailing Address\". The same block says that school's administrative offices are at 140 Fenway. So 360 Huntington Avenue is Northeastern's mailing street, and an unlabelled copy is not location evidence. The line also has a rule 7 problem. The page itself names a \"School of Nursing Boston campus\" and a \"School of Nursing, Charlotte campus\" (accreditation section), and lists ABSN programmes in Burlington, Charlotte and Fall River. The Charlotte ABSN page linked from the school's navigation has its own \"Northeastern University School of Nursing / Charlotte Campus\" contact block with a Charlotte, NC street and city. A block headed \"Office of the Dean\" gives the dean's office address, but nothing on the page says that office is the school's main or administrative location for all campuses (contrast Khoury's \"supports all Khoury College activities\"). I would not count the heading alone as rule 7's marking. No reuse widening for org-home-northeastern-nursing should be applied while this line is not accepted."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-be",
+   "title": null,
+   "code": null,
+   "reason": "Held: the unit's own host be.mit.edu was not fetched (Cloudflare bot check in batch 84; on this run's do-not-fetch list). Read official School of Engineering pages instead: https://engineering.mit.edu/ (department links; its footer gives the school's own Cambridge, MA address, which does not name Biological Engineering), https://engineering.mit.edu/department/biological-engineering (the school's page about the department: description, degrees, faculty spotlights; no address or location sentence) and https://engineering.mit.edu/contact-us/ (School of Engineering contact block only). No official MIT page read names the department with a street and city."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-hst",
+   "title": null,
+   "code": null,
+   "reason": "Held: two cities and no page marks either as the programme's main home. https://hst.mit.edu/about/contact-us says HST administrative offices are located at two sites: HST @ MIT (a building in Cambridge, MA) and HST @ HMS (a building in Boston, MA, Longwood). https://hst.mit.edu/about says HST has a home on each side of the Charles River (part of IMES at MIT; part of Harvard Medical School's Program in Medical Education at Harvard). The footer of https://hst.mit.edu (the website_url) gives one office in Cambridge, MA and one in Boston, MA."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-physics",
+   "title": null,
+   "code": null,
+   "reason": "Held: the unit's own host physics.mit.edu was not fetched (Cloudflare bot check in batch 84; on this run's do-not-fetch list). Read official School of Science pages instead: https://science.mit.edu/ (department links; school contact block 'MIT School of Science' with Cambridge, MA, which does not name Physics), https://science.mit.edu/research-and-academics-type/academic-departments/ (Physics entry: one-line description, research areas and programme links only; no location) and https://science.mit.edu/contact/ (Dean's Office location and school staff only). No official MIT page read names the Physics department with a street and city. Not followed: the web.mit.edu/physics/ research links on the departments page, which may lead to the refused host."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-sloan-applied-economics",
+   "title": null,
+   "code": null,
+   "reason": "Held: no group location. Read the website_url https://mitsloan.mit.edu/faculty/academic-groups/applied-economics/about-applied-economics (HTTP 200): its own sub-navigation offers only About Us, Faculty, Courses, Publications and Working Papers and Applied Economics Seminars, with no Contact, Visit, Location or Staff page; the only address is the MIT Sloan-wide \"Find Us\" footer (MIT Sloan School of Management, Cambridge, MA), which does not name the group. The page's only \"contact\" link goes to the school-wide staff directory https://mitsloan.mit.edu/about/staff-directory (read once for all five Sloan groups): a list of individual staff with titles, no block or address for the group. No page read names the group with a street and city; the Sloan-wide footer stays excluded (as batch 95 found)."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-sloan-gem",
+   "title": null,
+   "code": null,
+   "reason": "Held: no group location. Read the website_url https://mitsloan.mit.edu/faculty/academic-groups/global-economics-management/about-us (HTTP 200): its own sub-navigation offers only About Us, Courses & Programs, Faculty, Power and Consequences Podcast and Publications and Working Papers, with no Contact, Visit, Location or Staff page; the only address is the MIT Sloan-wide \"Find Us\" footer (MIT Sloan School of Management, Cambridge, MA), which does not name the group. The page's only \"contact\" link goes to the school-wide staff directory https://mitsloan.mit.edu/about/staff-directory (read once for all five Sloan groups): a list of individual staff with titles, no block or address for the group. No page read names the group with a street and city; the Sloan-wide footer stays excluded (as batch 95 found)."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-sloan-it",
+   "title": null,
+   "code": null,
+   "reason": "Held: no group location. Read the website_url https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us (HTTP 200): its own sub-navigation offers only About Us, Courses and Programs, Faculty & Research Centers, PhD Students and Publications and Working Papers, with no Contact, Visit, Location or Staff page; the only address is the MIT Sloan-wide \"Find Us\" footer (MIT Sloan School of Management, Cambridge, MA), which does not name the group. The page's only \"contact\" link goes to the school-wide staff directory https://mitsloan.mit.edu/about/staff-directory (read once for all five Sloan groups): a list of individual staff with titles, no block or address for the group. No page read names the group with a street and city; the Sloan-wide footer stays excluded (as batch 95 found)."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-sloan-ties",
+   "title": null,
+   "code": null,
+   "reason": "Held: no group location. Read the website_url https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us (HTTP 200): its own sub-navigation offers only About Us, Courses and Programs, Faculty, Centers & Initiatives, PhD Program, Publications and Working Papers and Seminars, with no Contact, Visit, Location or Staff page; the only address is the MIT Sloan-wide \"Find Us\" footer (MIT Sloan School of Management, Cambridge, MA), which does not name the group. The page's only \"contact\" link goes to the school-wide staff directory https://mitsloan.mit.edu/about/staff-directory (read once for all five Sloan groups): a list of individual staff with titles, no block or address for the group. No page read names the group with a street and city; the Sloan-wide footer stays excluded (as batch 95 found)."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "mit-sloan-wos",
+   "title": null,
+   "code": null,
+   "reason": "Held: no group location. Read the website_url https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us (HTTP 200): its own sub-navigation offers only About Us, Courses and Programs, Faculty & Research Centers, PhD Students, Publications and Working Papers and Seminars, with no Contact, Visit, Location or Staff page; the only address is the MIT Sloan-wide \"Find Us\" footer (MIT Sloan School of Management, Cambridge, MA), which does not name the group. The page's only \"contact\" link goes to the school-wide staff directory https://mitsloan.mit.edu/about/staff-directory (read once for all five Sloan groups): a list of individual staff with titles, no block or address for the group. No page read names the group with a street and city; the Sloan-wide footer stays excluded (as batch 95 found)."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "northeastern-bouve",
+   "title": null,
+   "code": null,
+   "reason": "Held: several campuses and no page marks Boston as the college's main, home or administrative location. https://bouve.northeastern.edu/ (website_url): the site footer gives the college's health sciences building at Northeastern University in Boston, MA, with an 'Email: Office of the Dean' link among other contact links, but the block is not headed or described as the college's main or administrative office; the same page lists the college's Speech-Language Center in Charlotte, NC. https://bouve.northeastern.edu/about/ lists staff for the Accelerated BSN programme at the 'Burlington Campus' and the 'Charlotte Campus' (with a Charlotte, NC address) and an Associate Dean of Bouvé Global Network Programs, with no location statement for the college. https://bouve.northeastern.edu/directory/ is a people directory only. Owner may decide whether the footer's Office of the Dean email link makes the block an administrative location (compare northeastern-nursing, proposed on a block headed Office of the Dean)."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "northeastern-coe",
+   "title": null,
+   "code": null,
+   "reason": "Held: several campuses and no page marks Boston as the college's main, home or administrative location. https://coe.northeastern.edu/visit/ says the college 'is located in the heart of Boston, Massachusetts and across our global university network', gives an address block (an engineering building, Northeastern University, Boston, MA) and says that, in addition to 'our Boston, Massachusetts campus', some graduate engineering programmes are offered at other Northeastern locations, with undergraduates at the London, Oakland and New York City campuses. https://coe.northeastern.edu/about/ says Northeastern's main campus is in Boston (a university statement, not the college's). https://coe.northeastern.edu/about/college-leadership/ lists Office of the Dean staff with no address. The home page https://coe.northeastern.edu/ footer has no address. Owner may judge whether the Visit page's 'In addition to our Boston, Massachusetts campus' wording amounts to 'based in Boston, with programmes in ...'."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "northeastern-csd",
+   "title": null,
+   "code": null,
+   "reason": "Held: two cities, and the only addresses are clinic addresses. https://bouve.northeastern.edu/academics/school-of-clinical-and-rehabilitation-sciences/communication-sciences-and-disorders/ (website_url) gives, under 'Speech-Language and Hearing Clinic Contacts', a 'Boston Clinic Location' (Boston, MA) and a 'Charlotte Clinic Location' (Charlotte, NC); clinic addresses are excluded. The department gives no office address or location sentence of its own; its MS programme outcome tables are labelled 'Residential Campus (Boston)' and 'Satellite Campus (Charlotte)'. The department's Faculty & Staff page (…/communication-sciences-and-disorders/faculty-and-staff-directory/) gives individual offices only, including a Charlotte Campus address. Owner may decide whether 'Residential Campus (Boston)' versus 'Satellite Campus (Charlotte)' marks Boston as the department's home; even then no non-clinic Boston address or location sentence for the department was found."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "northeastern-mes",
+   "title": null,
+   "code": null,
+   "reason": "Held: two locations, none marked main (batch 95 reviewer treated the Nahant Marine Science Center as a department site; this run's brief lists Nahant among campuses needing a main-location statement). https://cos.northeastern.edu/marine-environmental-sciences/ (website_url): the department's own 'Contact Us' section gives a Boston block (a hall at Northeastern, Boston, MA), but the page also places the Marine Biology (Three Seas) MS fieldwork at Nahant, MA (with Panama and Friday Harbor, Washington) and presents the Nahant Marine Science Center as the department's experiential-learning site; the block's 'email the department' link uses the Marine Science Center's mailbox. https://cos.northeastern.edu/about/contact-information/ gives the same Boston block for the department and no Nahant entry. No page read marks Boston as the department's main, home or administrative location."
+  },
+  {
+   "batch": "107-academic-unit-headquarters-second-pass",
+   "kind": "held_before_review",
+   "family": "academic_unit",
+   "field": "headquarters_area",
+   "record_id": "northeastern-pharm-sci",
+   "title": null,
+   "code": null,
+   "reason": "Held: no department address. https://bouve.northeastern.edu/academics/school-of-pharmacy-and-pharmaceutical-sciences/pharmaceutical-sciences/ (website_url; redirects within the site to …/pharmaceutical-and-biomedical-sciences/), 'Contact Information' section: 'Department of Pharmaceutical and Biomedical Sciences' / 'Department Office' with a phone number only; then, for the School of Pharmacy and Pharmaceutical Sciences, a line saying the school's administrative offices are located at a Fenway street number (the school's, not the department's, and no city) and a school block labelled 'Mailing Address' (Boston, MA; excluded as a mailing address). The department's Faculty & Staff page (…/pharmaceutical-and-biomedical-sciences/faculty-and-staff-directory/) gives individual offices only (excluded)."
+  },
+  {
    "batch": "12-knowledge-evidence-examples",
    "kind": "held_before_review",
    "family": "knowledge",
@@ -36950,16 +37512,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "bu-ece",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a College of Engineering-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "bu-me",
    "title": null,
    "code": null,
@@ -37040,47 +37592,7 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "bu-sph-globalhealth",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "bu-sph-hlpm",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Public Health-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "bu-ssw",
-   "title": null,
-   "code": null,
-   "reason": "Held: two campuses. The footer gives Boston, MA, but the page invites visitors to a Boston campus and a Worcester hybrid campus."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "dana-farber-cancer-biology",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Dana-Farber-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "dana-farber-data-science",
    "title": null,
    "code": null,
    "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a Dana-Farber-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
@@ -37130,36 +37642,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "harvard-scrb",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The footer lists the department's administration and several sites in Cambridge, MA and in Boston, MA."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "harvard-seas-applied-math",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "harvard-seas-applied-physics",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "harvard-seas-bioengineering",
    "title": null,
    "code": null,
@@ -37181,16 +37663,6 @@
    "family": "academic_unit",
    "field": "headquarters_area",
    "record_id": "harvard-seas-ece",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "harvard-seas-ese",
    "title": null,
    "code": null,
    "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
@@ -37224,16 +37696,6 @@
    "title": null,
    "code": null,
    "reason": "Held: the page returned HTTP 403 with a Cloudflare bot-check page (\"Just a moment...\"). Not retried, per batch rules."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "mit-dusp",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Architecture and Planning-wide footer shared with sibling units (Cambridge, MA); a unit-specific contact block should be found first."
   },
   {
    "batch": "84-academic-unit-headquarters-area",
@@ -37350,16 +37812,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "northeastern-khoury",
-   "title": null,
-   "code": null,
-   "reason": "Held: the footer gives Boston, MA, but the page refers to Khoury's Seattle campus; the college runs several campuses, so one city is not clear from this page."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "northeastern-mes",
    "title": null,
    "code": null,
@@ -37390,46 +37842,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "tufts-bme",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-cbe",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-cee",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-cs",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "tufts-dental-bcts",
    "title": null,
    "code": null,
@@ -37450,60 +37862,10 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "tufts-ece",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-engineering",
-   "title": null,
-   "code": null,
-   "reason": "Held: the footer gives Medford, MA, but the school's menu has an \"Atlanta Campus\" page; two cities."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-immunology",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "tufts-mbm",
    "title": null,
    "code": null,
    "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Medicine-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-me",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a School of Engineering (dean's office)-wide footer shared with sibling units (Medford, MA; the school menu also links an Atlanta campus); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-medicine",
-   "title": null,
-   "code": null,
-   "reason": "Held: the footer gives Boston, MA, but the page features the school's DPT programme in Seattle; the school has a site outside Boston."
   },
   {
    "batch": "84-academic-unit-headquarters-area",
@@ -37591,26 +37953,6 @@
    "family": "academic_unit",
    "field": "headquarters_area",
    "record_id": "umass-boston-mccormack",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "umass-boston-physics",
-   "title": null,
-   "code": null,
-   "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
-  },
-  {
-   "batch": "84-academic-unit-headquarters-area",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "umass-boston-school-for-environment",
    "title": null,
    "code": null,
    "reason": "Not attempted in this batch (kept near its ~50-line target). The page's only address is a UMass Boston university-wide footer shared with sibling units (Boston, MA); a unit-specific contact block should be found first."
@@ -41070,16 +41412,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "bu-ece",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the College of Engineering footer; no department-specific contact page is linked (only the college-wide contacts directory)."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "bu-me",
    "title": null,
    "code": null,
@@ -41160,47 +41492,7 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "bu-sph-globalhealth",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Public Health footer and links no department contact page; the guessed /contact/ path redirects to the Biostatistics contact page, which is not this department's."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "bu-sph-hlpm",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Public Health footer and links no department contact page; the guessed /contact/ path redirects to the Biostatistics contact page, which is not this department's."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "bu-ssw",
-   "title": null,
-   "code": null,
-   "reason": "Held: two campuses. The footer gives Boston, MA, but the page invites visitors to a Boston campus and a Worcester hybrid campus."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "dana-farber-cancer-biology",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the Dana-Farber-wide footer; no department contact block. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "dana-farber-data-science",
    "title": null,
    "code": null,
    "reason": "Held: the website_url page has only the Dana-Farber-wide footer; no department contact block. Not pursued further in this batch."
@@ -41240,37 +41532,7 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "harvard-scrb",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The footer gives the department's administration in Cambridge but also lists department sites in Boston; owner rule: two cities for the unit are held."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "harvard-seas",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "harvard-seas-applied-math",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "harvard-seas-applied-physics",
    "title": null,
    "code": null,
    "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
@@ -41310,16 +41572,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "harvard-seas-ese",
-   "title": null,
-   "code": null,
-   "reason": "Held: two cities. The SEAS footer gives two addresses, one in Allston (Boston), MA and one in Cambridge, MA."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "harvard-seas-msme",
    "title": null,
    "code": null,
@@ -41334,16 +41586,6 @@
    "title": null,
    "code": null,
    "reason": "Held: batch 84 got a Cloudflare bot check on this host; not retried, per batch rules."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "mit-dusp",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Architecture + Planning footer and links no department contact page."
   },
   {
    "batch": "95-academic-unit-headquarters-physical-locality",
@@ -41460,16 +41702,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "northeastern-khoury",
-   "title": null,
-   "code": null,
-   "reason": "Held: the footer gives Boston, MA, but the page refers to Khoury's Seattle campus; the college runs several campuses."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "northeastern-mes",
    "title": null,
    "code": null,
@@ -41500,46 +41732,6 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "tufts-bme",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-cbe",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-cee",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-cs",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "tufts-dental-bcts",
    "title": null,
    "code": null,
@@ -41560,60 +41752,10 @@
    "kind": "held_before_review",
    "family": "academic_unit",
    "field": "headquarters_area",
-   "record_id": "tufts-ece",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-engineering",
-   "title": null,
-   "code": null,
-   "reason": "Held: the footer gives Medford, MA, but the school's menu has an Atlanta Campus page; two campuses."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-immunology",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
    "record_id": "tufts-mbm",
    "title": null,
    "code": null,
    "reason": "Held: the website_url page has only the School of Medicine footer, which does not name the department; the linked /contact-us page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-me",
-   "title": null,
-   "code": null,
-   "reason": "Held: the website_url page has only the School of Engineering dean's-office footer (and the school menu links an Atlanta campus); the linked /about/contact page is the school's. Not pursued further in this batch."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "tufts-medicine",
-   "title": null,
-   "code": null,
-   "reason": "Held: the footer gives Boston, MA, but the page features the school's DPT programme in Seattle; the school has a site outside Boston."
   },
   {
    "batch": "95-academic-unit-headquarters-physical-locality",
@@ -41701,26 +41843,6 @@
    "family": "academic_unit",
    "field": "headquarters_area",
    "record_id": "umass-boston-mccormack",
-   "title": null,
-   "code": null,
-   "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "umass-boston-physics",
-   "title": null,
-   "code": null,
-   "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
-  },
-  {
-   "batch": "95-academic-unit-headquarters-physical-locality",
-   "kind": "held_before_review",
-   "family": "academic_unit",
-   "field": "headquarters_area",
-   "record_id": "umass-boston-school-for-environment",
    "title": null,
    "code": null,
    "reason": "Held: the unit's own Contact block on its page gives a building, room or people only, with no street or city; the only city is the UMass Boston university-wide footer, which does not name the unit."
