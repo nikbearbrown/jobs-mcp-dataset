@@ -10,7 +10,7 @@
   {
    "kind": "blocked_source",
    "target": "tufts-university recruiting_routes",
-   "detail": "https://jobs.tufts.edu/ timed out on 2026-12-18 from curl and the built-in browser, and again twice on 2026-12-20 (batch 112). It also blocks tufts-medicine: the school's own Staff page has a body section 'Working at Tufts School of Medicine' linking 'Careers at Tufts' to it.",
+   "detail": "https://jobs.tufts.edu/ timed out on 2026-12-18 from curl and the built-in browser, and again twice on 2026-12-20 (batch 112). It also blocks tufts-medicine: the school's own Staff page has a body section 'Working at Tufts School of Medicine' linking 'Careers at Tufts' to it. Timed out twice more on 2026-12-21 (batch 117).",
    "next": "Retry from another network; if it answers, propose tufts-medicine as a shared_or_parent_route from the Staff page and tufts-university's own route."
   },
   {
@@ -613,9 +613,9 @@
    "next": "Either drop 'computational' or widen the locator and the new source's reuse line to name the tagline (exact text in 92c-lab-description-reworded/review-notes.md), then one more independent review."
   },
   {
-   "kind": "convention_needed",
+   "kind": "resolved",
    "target": "academic-unit recruiting_routes from school-wide navigation",
-   "detail": "Batch 97 held 27 units whose only recruiting link is in the parent school's site-wide navigation and 34 with only a footer link. The second pass (batches 108 to 113, 2026-12-20) read deeper on each unit's own site and found the same for most of them: the SEAS departments (school-wide Shortcuts block), the Harvard Chan departments (school-wide footer), the Bouvé departments (college footer), the UMass Boston and Brandeis departments (university header and footer), the Questrom and BU School of Public Health departments, bc-carroll-bls and bc-carroll-mo (Carroll header), northeastern-policyschool (CSSH navigation), tufts-dental-bcts and tufts-vet-idgh. harvard-scrb was accepted in batch 108 from its own flyout navigation.",
+   "detail": "Batch 97 held 27 units whose only recruiting link is in the parent school's site-wide navigation and 34 with only a footer link. The second pass (batches 108 to 113, 2026-12-20) read deeper on each unit's own site and found the same for most of them: the SEAS departments (school-wide Shortcuts block), the Harvard Chan departments (school-wide footer), the Bouvé departments (college footer), the UMass Boston and Brandeis departments (university header and footer), the Questrom and BU School of Public Health departments, bc-carroll-bls and bc-carroll-mo (Carroll header), northeastern-policyschool (CSSH navigation), tufts-dental-bcts and tufts-vet-idgh. harvard-scrb was accepted in batch 108 from its own flyout navigation. UPDATE 2026-12-21: the owner decided that a recruiting link in a parent school's or university's site-wide navigation or footer counts as the unit's shared_or_parent_route (link_ownership parent); the target must still be a recruiting page. Batches 114 to 117 applied it: 30 parent routes accepted (seven SEAS departments, five MIT Sloan groups, two Carroll departments, Dana-Farber Cancer Biology, five College of Science departments, the Policy School, six Brandeis departments, Tufts Dental BCTS and Cummings IDGH). Still held: the Harvard Chan, UMass Boston and Bouvé departments (the link reaches an HR office page), Questrom (link one click away), BU School of Public Health (target is a page about posting student jobs).",
    "next": "Decide whether a link in the parent school's or university's own site-wide navigation or footer counts as each unit's route (as shared_or_parent_route, parent). If it does, one batch can add these from the hold reasons."
   },
   {
@@ -751,9 +751,9 @@
    "next": "When that branch is reviewed, drop its academic-unit-headquarters-pass2.jsonl lines as already applied."
   },
   {
-   "kind": "convention_needed",
+   "kind": "resolved",
    "target": "academic-unit recruiting_routes from the unit's own footer",
-   "detail": "Batches 108 and 110: harvard-radcliffe and mit-sloan each link their own careers page ('Careers' to the Radcliffe careers page; 'Careers' to 'Work at MIT Sloan') only from their own site footer, not from a header or body. Batch 97 and this pass hold footer-only links.",
+   "detail": "Batches 108 and 110: harvard-radcliffe and mit-sloan each link their own careers page ('Careers' to the Radcliffe careers page; 'Careers' to 'Work at MIT Sloan') only from their own site footer, not from a header or body. Batch 97 and this pass hold footer-only links. UPDATE 2026-12-21: taken under the owner's parent-navigation decision (a unit's own footer is stronger evidence than a parent's). Both accepted in batches 114 (harvard-radcliffe) and 115 (mit-sloan) as official_careers_page, employer.",
    "next": "Decide whether a unit's own footer (not a parent's) is enough; if so, both lines are ready to propose as official_careers_page, employer."
   },
   {
@@ -803,6 +803,36 @@
    "target": "login walls on single pages",
    "detail": "Batch 109: a few BU faculty-resources pages redirect to BU sign-in. The proposer and reviewer read only the redirect, never the sign-in page's protected content, and kept reading BU's public pages; the reviewer agreed that one protected page is not the public host refusing access.",
    "next": "Confirm this reading of 'stop at login walls', or tighten it to stop the whole host."
+  },
+  {
+   "kind": "value_question",
+   "target": "academic-unit recruiting_routes: second hop through a parent's HR office page",
+   "detail": "Batches 111, 114 and 117: the site-wide link on 22 department pages reaches an HR office page, not a recruiting page. Harvard Chan (7 departments): footer 'Jobs' to https://hsph.harvard.edu/office/human-resources/, whose subpage menu has 'Apply for Jobs' (https://hsph.harvard.edu/office/human-resources/applying-for-jobs/, not fetched). UMass Boston (9 departments): footer 'Employment' to https://hr.umb.edu/, which links the job-seekers page already on the umass-boston record. Bouvé (6 departments): footer 'Careers' to the college HR page, whose button goes to the Workday board. Batch 111 rejected northeastern-bouve's HR page as its own route on the same ground.",
+   "next": "Decide whether a site-wide link to an HR office page may stand for the recruiting page that HR page links; if so, propose the recruiting page as the parent route, citing both pages."
+  },
+  {
+   "kind": "value_question",
+   "target": "academic-unit recruiting_routes: a parent link one click away",
+   "detail": "Batch 116: the five BU Questrom departments (is, mo, mppl, otm, si) carry no recruiting link in Questrom's site-wide navigation. The adjunct recruitment page (bu-questrom's own route) is linked only from the body of the school's Faculty page, reached through the menu item 'Faculty'.",
+   "next": "Decide whether a recruiting link in the body of a parent page reached through the parent's navigation counts; if so, the five lines are ready with the adjunct-only scope."
+  },
+  {
+   "kind": "lead",
+   "target": "bc-computer-science recruiting_routes (needs browser rendering)",
+   "detail": "Batch 115: the BC-wide header link 'Jobs at BC' redirects three times to https://bc.csod.com/ux/ats/careersite/2/home?c=bc, a Cornerstone OnDemand careers site that is an empty JavaScript shell to curl. The department's own 'Job Openings' page is student-only.",
+   "next": "Read the rendered page in a browser, record URL, date and page section; if it is BC's careers site, propose shared_or_parent_route, parent, ats_provider 'Cornerstone OnDemand', for an independent review."
+  },
+  {
+   "kind": "note",
+   "target": "academic-unit recruiting_routes left out of the parent-navigation pass",
+   "detail": "Not proposed on 2026-12-21 because the site-wide link fails the target or link-text rule: the six BU School of Public Health departments (the 'For Faculty & Staff' page under Careers & Practicum tells staff how to post jobs for students), the five Tufts School of Medicine departments ('Staff' in the school's utility menu), northeastern-dmsb ('Human Resources' to the university HR homepage).",
+   "next": "Revisit only with a new owner decision or new evidence."
+  },
+  {
+   "kind": "conflict",
+   "target": "parent records whose existing routes may be wrong or loose",
+   "detail": "Found during batches 114 to 117: bu-sph carries https://www.bu.edu/sph/careers/for-faculty-staff/ as a shared_or_parent_route from the Research Jobs targets, but batch 97 and this pass found that page is about posting jobs for students. tufts-vet points at /working-cummings-school/faculty-positions while its navigation links /working-cummings-school (used for tufts-vet-idgh). northeastern-cssh, tufts-dental, bu-sph and dana-farber-cancer-institute carry routes with link_ownership null.",
+   "next": "A correction batch: re-check each parent route and set link_ownership, or retire the bu-sph route if the page is not a recruiting page."
   }
  ]
 }
