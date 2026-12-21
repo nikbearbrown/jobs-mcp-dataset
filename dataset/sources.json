@@ -6731,28 +6731,28 @@
     "url": "https://www.brandeis.edu/biochemistry/prospective-majors/bs-biochem.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-brandeis-biology-home": {
     "title": "Department of Biology (Brandeis University): unit web page",
     "url": "https://www.brandeis.edu/biology/index.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-brandeis-chemistry-home": {
     "title": "Department of Chemistry (Brandeis University): unit web page",
     "url": "https://www.brandeis.edu/chemistry/index.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"A tradition of innovation and excellence\", beginning \"As a chemistry\") only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"A tradition of innovation and excellence\", beginning \"As a chemistry\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-brandeis-computer-science-home": {
     "title": "Department of Computer Science (Brandeis University): unit web page",
     "url": "https://www.brandeis.edu/computer-science/index.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-brandeis-mathematics-undergraduate": {
     "title": "Department of Mathematics (Brandeis University): unit web page",
@@ -6766,14 +6766,14 @@
     "url": "https://www.brandeis.edu/physics/index.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-brandeis-psychology-home": {
     "title": "Department of Psychology (Brandeis University): unit web page",
     "url": "https://www.brandeis.edu/psychology/index.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-bu-anatneuro-home": {
     "title": "Department of Anatomy & Neurobiology (Boston University): unit web page",
@@ -8033,7 +8033,7 @@
     "url": "https://dental.tufts.edu/academics-admissions/departments/department-basic-clinical-translational-sciences",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-home-bc-engineering": {
     "title": "Department of Engineering: unit website homepage",
@@ -8054,7 +8054,7 @@
     "url": "https://vet.tufts.edu/infectious-disease-global-health",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-mit-cbmm-about": {
     "title": "Center for Brains, Minds and Machines (CBMM): About page",

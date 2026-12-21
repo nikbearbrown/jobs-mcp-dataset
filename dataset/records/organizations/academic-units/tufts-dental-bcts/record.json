@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://dental.tufts.edu/about/careers",
+      "scope": "Parent school's careers page (faculty positions and staff employment sections), linked from the school's site-wide header menu and footer shown on the unit's pages; covers the whole school, not this unit only. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-21",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-home-tufts-dental-bcts",
+          "locator": "Department of Basic and Clinical Translational Sciences page (record website_url, which redirects once to https://dental.tufts.edu/academics/departments/basic-clinical-translational-sciences), Tufts University School of Dental Medicine site-wide header main menu, under \"About\" (header[role=banner] > div.region.region-header > nav#block-tufts-school-main-menu > div.container.header--menu--container > ul.menu.menu-level-0 > li.menu-item.menu-item--expanded > div.menu_link_content > div.menu-dropdown__container > ul.menu.menu-level-1 > li.menu-item > a): link \"Careers\", href /about/careers (https://dental.tufts.edu/about/careers). The school's site-wide footer \"Quick Links\" menu (footer.footer[role=contentinfo] > div.footer__wrap > div.region-footer > div.region.region-footer-left > nav#block-tufts-school-footergetintouch > ul.menu.menu--level-1 > li.menu-item > a) and the off-canvas menu (div#off-canvas) carry the same link. School of Dental Medicine chrome shared by every page of dental.tufts.edu (the same header and footer menus appear on the target page); the department has no navigation of its own. Target check (05:35:30 UTC, sha256 0b61710535bd9a53): HTTP 200 on 2026-12-21, title 'Careers | Tufts University School of Dental Medicine', H1 'Careers', no redirect."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -202,7 +221,7 @@
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",

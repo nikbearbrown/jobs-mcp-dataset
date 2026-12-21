@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.brandeis.edu/human-resources/careers/index.html",
+      "scope": "Parent university's careers page (leads to its faculty, staff and executive positions pages), linked from the university's site-wide header menu shown on the unit's pages; covers the whole university, not this unit only. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-21",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-page-brandeis-computer-science-home",
+          "locator": "Michtom School of Computer Science homepage (record website_url), Brandeis University site-wide header menu, \"Popular Resources\" submenu (div#header-trap.header-container > div.menu-container > div.menu.menu--large[role=navigation][aria-label=\"global\"] > ul.menu__list[aria-label=\"Popular Resources navigation\"] > li.menu__item > ul.menu__list.menu__list--sub > li.menu__item.menu__item--sub > a.menu__link.menu__link--sub): link \"Employment\", href https://www.brandeis.edu/human-resources/careers/index.html. Brandeis-wide chrome shared by every brandeis.edu page (the same menu block on all six Brandeis department pages read for this batch and on the target page), not the department's own menu. Target check (fetched once for the batch at 05:34:02 UTC, sha256 aaf3bcea4ded779c): HTTP 200 on 2026-12-21, title 'Careers at Brandeis | Office of Human Resources | Brandeis University', H1 'Office of Human Resources', main heading 'Careers at Brandeis', no redirect."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -202,7 +221,7 @@
     "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
