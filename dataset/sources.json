@@ -7606,14 +7606,14 @@
     "url": "https://cos.northeastern.edu/biology/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, opening paragraph under \"Biology\") only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, opening paragraph under \"Biology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-northeastern-chemistry-home": {
     "title": "Department of Chemistry and Chemical Biology (Northeastern University): unit web page",
     "url": "https://cos.northeastern.edu/chemistry-chemical-biology/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Research in Chemistry and Chemical Biology\") only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"Research in Chemistry and Chemical Biology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-northeastern-cssh-home": {
     "title": "College of Social Sciences and Humanities (Northeastern University): unit web page",
@@ -7634,14 +7634,14 @@
     "url": "https://cos.northeastern.edu/physics/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Research Opportunities\") only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"Research Opportunities\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-northeastern-policyschool-home": {
     "title": "School of Public Policy and Urban Affairs (Northeastern University): unit web page",
     "url": "https://cssh.northeastern.edu/policyschool/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, and the unit's city and state only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-northeastern-polisci-home": {
     "title": "Department of Political Science (Northeastern University): unit web page",
@@ -7655,7 +7655,7 @@
     "url": "https://cos.northeastern.edu/psychology/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (homepage, second body paragraph, under \"Research in Psychology\") only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"Research in Psychology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-northeastern-sccj-home": {
     "title": "School of Criminology and Criminal Justice (Northeastern University): unit web page",
@@ -10420,7 +10420,7 @@
     "url": "https://cos.northeastern.edu/marine-environmental-sciences/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-northeastern-pharm-sci-home": {
     "title": "Department of Pharmaceutical and Biomedical Sciences: homepage",
