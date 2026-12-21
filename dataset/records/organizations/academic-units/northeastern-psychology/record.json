@@ -54,7 +54,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://cos.northeastern.edu/research/postdoctoral-training-program/",
+      "scope": "Parent college's postdoctoral training page, with links to search postdoctoral openings on the university's job board; linked from the college's site-wide header shown on the unit's pages; postdoctoral roles only, covers the whole college, not this unit only. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-21",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-page-northeastern-psychology-home",
+          "locator": "Department page https://cos.northeastern.edu/psychology/ (the record's website_url https://cos.northeastern.edu/psychology answers with 1 redirect to it), College of Science site-wide header, the same header menu that every cos.northeastern.edu page read in this batch carries (the five department pages and the college's postdoctoral page): header.site-header > div.site-header__inner > nav.site-header__navigation > div.primary-menu-container > ul#primary-nav > li#menu-item-47229 (menu button \"Research\") > ul.sub-menu > li.sub-menu--1 > ul > li#menu-item-56344 > a: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-21, fetched once for this batch at 05:36:11 UTC, sha256 88c9877b66c366ff; title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -207,7 +226,7 @@
     "headquarters_area": "populated",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",

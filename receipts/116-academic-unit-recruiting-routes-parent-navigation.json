@@ -1,0 +1,104 @@
+{
+  "receipt": "116-academic-unit-recruiting-routes-parent-navigation",
+  "checked_on": "2026-12-21",
+  "input_dataset_commit": "b3f29218a13f7f84a579d5d27f245e9af276d9c0",
+  "batch": "review/batches/2026-12-18/116-academic-unit-recruiting-routes-parent-navigation",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-page-northeastern-biology-home": {
+      "url": "https://cos.northeastern.edu/biology/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, opening paragraph under \"Biology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-chemistry-home": {
+      "url": "https://cos.northeastern.edu/chemistry-chemical-biology/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"Research in Chemistry and Chemical Biology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-mes-home": {
+      "url": "https://cos.northeastern.edu/marine-environmental-sciences/",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-northeastern-physics-home": {
+      "url": "https://cos.northeastern.edu/physics/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"Research Opportunities\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-policyschool-home": {
+      "url": "https://cssh.northeastern.edu/policyschool/",
+      "reuse": "Name, link, the unit's city and state, and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-northeastern-psychology-home": {
+      "url": "https://cos.northeastern.edu/psychology/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (homepage, second body paragraph, under \"Research in Psychology\"), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-21 05:34:48 UTC (HTTP 200; html sha256 08f05f9bdf621c48)",
+    "Live page fetched with curl 2026-12-21 05:35:47 UTC (HTTP 200; html sha256 23cc29961ce8c65f)",
+    "Live page fetched with curl 2026-12-21 05:35:50 UTC (HTTP 200; html sha256 6fa0b84fbb27710b)",
+    "Live page fetched with curl 2026-12-21 05:35:52 UTC (HTTP 200; html sha256 4e7159b5698dbf99)",
+    "Live page fetched with curl 2026-12-21 05:35:54 UTC (HTTP 200; html sha256 0579cd6e20eb909c)",
+    "Live page fetched with curl 2026-12-21 05:36:17 UTC (HTTP 200; html sha256 1af966a38d20613c)"
+  ],
+  "review": "Batch 116 (academic-unit recruiting_routes from parent site-wide navigation: Northeastern and BU Questrom). Owner decision 2026-12-21: a recruiting link in a parent's site-wide navigation or footer counts as the unit's parent route. Proposed by one agent and reviewed by a separate agent that refetched the cited pages and route targets on 2026-12-21: 6 accepted (five College of Science departments to the college's postdoctoral positions page, postdoctoral roles only; the Policy School to the CSSH faculty hiring page); 5 held by the proposer (BU Questrom departments: the adjunct recruitment link is only in the body of a parent page, not in site-wide navigation).",
+  "counts": {
+    "proposed": 6,
+    "accepted_and_applied": 6,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "northeastern-biology",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-biology/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page https://cos.northeastern.edu/biology/ (the record's website_url https://cos.northeastern.edu/biology answers with 1 redirect to it), College of Science site-wide header, the same header menu that every cos.northeastern.edu page read in this batch carries (the five department pages and the college's postdoctoral page): header.site-header > div.site-header__inner > nav.site-header__navigation > div.primary-menu-container > ul#primary-nav > li#menu-item-47229 (menu button \"Research\") > ul.sub-menu > li.sub-menu--1 > ul > li#menu-item-56344 > a: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-21, fetched once for this batch at 05:36:11 UTC, sha256 88c9877b66c366ff; title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+    },
+    {
+      "record_id": "northeastern-chemistry",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-chemistry/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page https://cos.northeastern.edu/chemistry-chemical-biology/ (the record's website_url, no redirect), College of Science site-wide header, the same header menu that every cos.northeastern.edu page read in this batch carries (the five department pages and the college's postdoctoral page): header.site-header > div.site-header__inner > nav.site-header__navigation > div.primary-menu-container > ul#primary-nav > li#menu-item-47229 (menu button \"Research\") > ul.sub-menu > li.sub-menu--1 > ul > li#menu-item-56344 > a: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-21, fetched once for this batch at 05:36:11 UTC, sha256 88c9877b66c366ff; title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+    },
+    {
+      "record_id": "northeastern-mes",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-mes/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page https://cos.northeastern.edu/marine-environmental-sciences/ (the record's website_url, no redirect), College of Science site-wide header, the same header menu that every cos.northeastern.edu page read in this batch carries (the five department pages and the college's postdoctoral page): header.site-header > div.site-header__inner > nav.site-header__navigation > div.primary-menu-container > ul#primary-nav > li#menu-item-47229 (menu button \"Research\") > ul.sub-menu > li.sub-menu--1 > ul > li#menu-item-56344 > a: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-21, fetched once for this batch at 05:36:11 UTC, sha256 88c9877b66c366ff; title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+    },
+    {
+      "record_id": "northeastern-physics",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-physics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page https://cos.northeastern.edu/physics/ (the record's website_url, no redirect), College of Science site-wide header, the same header menu that every cos.northeastern.edu page read in this batch carries (the five department pages and the college's postdoctoral page): header.site-header > div.site-header__inner > nav.site-header__navigation > div.primary-menu-container > ul#primary-nav > li#menu-item-47229 (menu button \"Research\") > ul.sub-menu > li.sub-menu--1 > ul > li#menu-item-56344 > a: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-21, fetched once for this batch at 05:36:11 UTC, sha256 88c9877b66c366ff; title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+    },
+    {
+      "record_id": "northeastern-psychology",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-psychology/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page https://cos.northeastern.edu/psychology/ (the record's website_url https://cos.northeastern.edu/psychology answers with 1 redirect to it), College of Science site-wide header, the same header menu that every cos.northeastern.edu page read in this batch carries (the five department pages and the college's postdoctoral page): header.site-header > div.site-header__inner > nav.site-header__navigation > div.primary-menu-container > ul#primary-nav > li#menu-item-47229 (menu button \"Research\") > ul.sub-menu > li.sub-menu--1 > ul > li#menu-item-56344 > a: link \"Postdoctoral Training\" to https://cos.northeastern.edu/research/postdoctoral-training-program/ (HTTP 200 on 2026-12-21, fetched once for this batch at 05:36:11 UTC, sha256 88c9877b66c366ff; title 'Postdoctoral Training Program - Northeastern University College of Science', H1 'Postdoctoral Training Program', no redirect)"
+    },
+    {
+      "record_id": "northeastern-policyschool",
+      "record_path": "dataset/records/organizations/academic-units/northeastern-policyschool/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "School homepage https://cssh.northeastern.edu/policyschool/ (the record's website_url, no redirect), College of Social Sciences and Humanities site-wide \"Explore CSSH\" table-of-contents dialog, opened by the \"Explore CSSH\" button in the page's top navigation bar and shared by CSSH pages (the same dialog is on the CSSH target page): div.base__flex > div.base__nav > nav.toc.js--toc[role=\"dialog\"] > ul.toc__list > li (list header \"People\") > div.basic-list > div.js--cursor > ul.basic-list__list > li.basic-list__list-item > a: link \"Faculty Hiring\" to https://cssh.northeastern.edu/cssh-people/faculty-positions/ (HTTP 200 on 2026-12-21 at 05:36:36 UTC, sha256 91d60411c988d00b, title 'Faculty Hiring - College of Social Sciences and Humanities - Northeastern University', H1 'Faculty Hiring', no redirect)"
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/116-academic-unit-recruiting-routes-parent-navigation/held.json"
+}
