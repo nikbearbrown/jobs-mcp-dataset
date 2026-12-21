@@ -1,0 +1,145 @@
+{
+  "receipt": "115-academic-unit-recruiting-routes-parent-navigation",
+  "checked_on": "2026-12-21",
+  "input_dataset_commit": "b3f29218a13f7f84a579d5d27f245e9af276d9c0",
+  "batch": "review/batches/2026-12-18/115-academic-unit-recruiting-routes-parent-navigation",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-home-bc-carroll-bls": {
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/business-law-and-society.html",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-home-bc-carroll-mo": {
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/Management-and-Organization.html",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-home-mit-sloan-applied-economics": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/applied-economics/about-applied-economics",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-home-mit-sloan-gem": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/global-economics-management/about-us",
+      "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-dana-farber-cancer-biology-home": {
+      "url": "https://www.dana-farber.org/research/departments-centers/cancer-biology",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-mit-sloan-home": {
+      "url": "https://mitsloan.mit.edu/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-mit-sloan-it-about": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us",
+      "reuse": "Name, link, a short paraphrased self-description (About Us page opening paragraph), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-mit-sloan-ties-about": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us",
+      "reuse": "Name, link, a short paraphrased self-description (About Us page opening paragraph), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-mit-sloan-wos-about": {
+      "url": "https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us",
+      "reuse": "Name, link, a short paraphrased self-description (About Us page opening paragraph), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-21 05:33:43 UTC (HTTP 200; html sha256 0dfe88772357332c)",
+    "Live page fetched with curl 2026-12-21 05:34:02 UTC (HTTP 200; html sha256 a1ee850e3b27e73d)",
+    "Live page fetched with curl 2026-12-21 05:34:03 UTC (HTTP 200; html sha256 6fb3a22cdae6bcc9)",
+    "Live page fetched with curl 2026-12-21 05:34:05 UTC (HTTP 200; html sha256 9f5cdd6f799ddebc)",
+    "Live page fetched with curl 2026-12-21 05:34:06 UTC (HTTP 200; html sha256 79f16331f392b91f)",
+    "Live page fetched with curl 2026-12-21 05:34:08 UTC (HTTP 200; html sha256 1cf09c2ff3ad65eb)",
+    "Live page fetched with curl 2026-12-21 05:34:15 UTC (HTTP 200; html sha256 50e21df193acf88d)",
+    "Live page fetched with curl 2026-12-21 05:34:17 UTC (HTTP 200; html sha256 47048a727ff5c02b)",
+    "Live page fetched with curl 2026-12-21 05:35:07 UTC (HTTP 200; html sha256 173e735f29eaa3b2)"
+  ],
+  "review": "Batch 115 (academic-unit recruiting_routes from parent site-wide navigation: MIT Sloan, Boston College, Dana-Farber). Owner decision 2026-12-21: a recruiting link in a parent's site-wide navigation or footer counts as the unit's parent route; a unit's own footer link to its own careers page counts as its own. Proposed by one agent and reviewed by a separate agent that refetched the cited pages and route targets on 2026-12-21: 9 accepted (mit-sloan from its own footer; five MIT Sloan groups, two Carroll School departments and Dana-Farber Cancer Biology as parent routes); 1 held by the proposer (bc-computer-science: the BC-wide jobs link lands on a careers site that needs browser rendering).",
+  "counts": {
+    "proposed": 9,
+    "accepted_and_applied": 9,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "mit-sloan",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Homepage (record website_url), MIT Sloan's own site footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the unit's own footer, shown on every mitsloan.mit.edu page read in this batch; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The homepage's header main navigation (header#site-header > nav.nav--main[aria-label=main]) and academics overlay carry no recruiting link."
+    },
+    {
+      "record_id": "mit-sloan-applied-economics",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-applied-economics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Group About page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: About Us, Faculty, Courses, Publications and Working Papers, Applied Economics Seminars) and the page body carry no recruiting link."
+    },
+    {
+      "record_id": "mit-sloan-gem",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-gem/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Group About Us page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: About Us, Faculty, Courses & Programs, Publications and Working Papers, Power and Consequences Podcast) and the page body carry no recruiting link."
+    },
+    {
+      "record_id": "mit-sloan-it",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-it/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Group About Us page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: About Us, Faculty & Research Centers, Courses and Programs, PhD Students, Publications and Working Papers) and the page body carry no recruiting link."
+    },
+    {
+      "record_id": "mit-sloan-ties",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-ties/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Group About Us page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: 'About Us'; 'Faculty, Centers & Initiatives'; 'PhD Program'; 'Courses and Programs'; 'Publications and Working Papers'; 'Seminars') and the page body carry no recruiting link."
+    },
+    {
+      "record_id": "mit-sloan-wos",
+      "record_path": "dataset/records/organizations/academic-units/mit-sloan-wos/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Group About Us page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: About Us, Faculty & Research Centers, Courses and Programs, PhD Students, Publications and Working Papers, Seminars) and the page body carry no recruiting link."
+    },
+    {
+      "record_id": "bc-carroll-bls",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll-bls/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (record website_url), Carroll School site-wide header main navigation (header.navbar.school-header[role=banner] > … > nav#mainNav[role=navigation] > ul.nav.navbar-nav > li (top-level item 'Faculty') > div.dropdown > … > ul.subnav > li > a), the parent school's chrome shared by the Carroll School pages on www.bc.edu; link \"Faculty Openings\" to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html (HTTP 200 on 2026-12-21, fetched once for this batch at 05:34:32 UTC, sha256 772342e3a3d44eaa, title 'Faculty Openings - Carroll School of Management - Boston College', H1 'Faculty Openings', no redirect). The department has no navigation of its own: the other menus are a department switcher in the breadcrumb nav (nav#nav[aria-label=Breadcrumb]) and the Carroll footer (footer.school-footer), and the body carries no recruiting link."
+    },
+    {
+      "record_id": "bc-carroll-mo",
+      "record_path": "dataset/records/organizations/academic-units/bc-carroll-mo/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (record website_url), Carroll School site-wide header main navigation (header.navbar.school-header[role=banner] > … > nav#mainNav[role=navigation] > ul.nav.navbar-nav > li (top-level item 'Faculty') > div.dropdown > … > ul.subnav > li > a), the parent school's chrome shared by the Carroll School pages on www.bc.edu; link \"Faculty Openings\" to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html (HTTP 200 on 2026-12-21, fetched once for this batch at 05:34:32 UTC, sha256 772342e3a3d44eaa, title 'Faculty Openings - Carroll School of Management - Boston College', H1 'Faculty Openings', no redirect). The department has no navigation of its own: the other menus are a department switcher in the breadcrumb nav (nav#nav[aria-label=Breadcrumb]) and the Carroll footer (footer.school-footer), and the body carries no recruiting link."
+    },
+    {
+      "record_id": "dana-farber-cancer-biology",
+      "record_path": "dataset/records/organizations/academic-units/dana-farber-cancer-biology/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (record website_url), Dana-Farber site-wide header eyebrow navigation (header > div.header-top > … > nav[role=navigation][aria-label=eyebrow] > ul > li > a, beside Education and Training, Contact Us and Donate; present in both header variants) and again in the site-wide footer's About link list (footer > div.primary-row > … > ul.coh-list-container > li > a), the parent institute's chrome shared by every page of www.dana-farber.org; link \"Careers\" to https://careers.dana-farber.org/ (HTTP 200 on 2026-12-21, fetched 05:35:11 UTC, sha256 66a104b9cd371ad5, title 'Nursing and Clinical Research Jobs | Dana-Farber Careers, Boston MA', H1 'What we do here changes lives everywhere®' (a slogan repeated in a banner carousel), no redirect). The department page has no navigation of its own and no recruiting link in its body."
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {
+    "mit-sloan-ties": "Group About Us page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: 'About Us'; 'Faculty, Centers & Initiatives'; 'PhD Program'; 'Courses and Programs'; 'Publications and Working Papers'; 'Seminars') and the page body carry no recruiting link."
+  },
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/115-academic-unit-recruiting-routes-parent-navigation/held.json"
+}

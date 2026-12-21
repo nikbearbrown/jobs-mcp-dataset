@@ -7095,7 +7095,7 @@
     "url": "https://mitsloan.mit.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-mit-sts-home": {
     "title": "Science, Technology, and Society (STS) (MIT): unit web page",
@@ -7928,14 +7928,14 @@
     "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/business-law-and-society.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-home-bc-carroll-mo": {
     "title": "Management and Organization Department (Carroll School): unit website homepage",
     "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/academic-departments/Management-and-Organization.html",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-home-bc-carroll": {
     "title": "Carroll School of Management: unit website homepage",
@@ -7991,14 +7991,14 @@
     "url": "https://mitsloan.mit.edu/faculty/academic-groups/applied-economics/about-applied-economics",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-home-mit-sloan-gem": {
     "title": "Global Economics and Management Group (MIT Sloan): unit website homepage",
     "url": "https://mitsloan.mit.edu/faculty/academic-groups/global-economics-management/about-us",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (page meta description) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-home-northeastern-bouve": {
     "title": "Bouvé College of Health Sciences: unit website homepage",
@@ -9454,21 +9454,21 @@
     "url": "https://mitsloan.mit.edu/faculty/academic-groups/information-technology/about-us",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (About Us page opening paragraph), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-mit-sloan-ties-about": {
     "title": "Technological Innovation, Entrepreneurship, and Strategic Management Group (MIT Sloan): About Us page",
     "url": "https://mitsloan.mit.edu/faculty/academic-groups/ties/about-us",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (About Us page opening paragraph), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-mit-sloan-wos-about": {
     "title": "Work and Organization Studies Group (MIT Sloan): About Us page",
     "url": "https://mitsloan.mit.edu/faculty/academic-groups/work-and-organization-studies/about-us",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (About Us page opening paragraph) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (About Us page opening paragraph), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-mit-polisci-about": {
     "title": "Department of Political Science: About page",
@@ -10350,7 +10350,7 @@
     "url": "https://www.dana-farber.org/research/departments-centers/cancer-biology",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-dana-farber-data-science-home": {
     "title": "Department of Data Science: homepage",

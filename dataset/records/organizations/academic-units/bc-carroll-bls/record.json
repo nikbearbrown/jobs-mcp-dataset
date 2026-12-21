@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html",
+      "scope": "Parent school's faculty openings page, linked from the school's site-wide main navigation shown on the department's pages; faculty positions only, covers the whole school, not this department only. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-21",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-home-bc-carroll-bls",
+          "locator": "Department page (record website_url), Carroll School site-wide header main navigation (header.navbar.school-header[role=banner] > … > nav#mainNav[role=navigation] > ul.nav.navbar-nav > li (top-level item 'Faculty') > div.dropdown > … > ul.subnav > li > a), the parent school's chrome shared by the Carroll School pages on www.bc.edu; link \"Faculty Openings\" to https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/jobs.html (HTTP 200 on 2026-12-21, fetched once for this batch at 05:34:32 UTC, sha256 772342e3a3d44eaa, title 'Faculty Openings - Carroll School of Management - Boston College', H1 'Faculty Openings', no redirect). The department has no navigation of its own: the other menus are a department switcher in the breadcrumb nav (nav#nav[aria-label=Breadcrumb]) and the Carroll footer (footer.school-footer), and the body carries no recruiting link."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -202,7 +221,7 @@
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
