@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://seas.harvard.edu/about-us/employment-jobs",
+      "scope": "Parent school's employment and jobs page, linked from the school's site-wide navigation shown on the unit's pages; links onward to the university's listings of academic and staff positions and covers the whole school, not this unit only. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-21",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-page-harvard-seas-cs-home",
+          "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -202,7 +221,7 @@
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
