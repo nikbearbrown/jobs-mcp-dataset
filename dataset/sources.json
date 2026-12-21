@@ -6976,7 +6976,7 @@
     "url": "https://www.radcliffe.harvard.edu/",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link, the unit's city and state, and a short paraphrased self-description (page meta description) only; no street address, room, other page text or contact details."
+    "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
   },
   "org-page-mit-aeroastro-home": {
     "title": "Department of Aeronautics and Astronautics (MIT): unit web page",
@@ -10371,42 +10371,42 @@
     "url": "https://seas.harvard.edu/applied-physics",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-harvard-seas-bioengineering-home": {
     "title": "Bioengineering (Harvard SEAS): homepage",
     "url": "https://seas.harvard.edu/bioengineering",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-harvard-seas-cs-home": {
     "title": "Computer Science (Harvard SEAS): homepage",
     "url": "https://seas.harvard.edu/computer-science",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-harvard-seas-ece-home": {
     "title": "Electrical and Computer Engineering (Harvard SEAS): homepage",
     "url": "https://seas.harvard.edu/electrical-computer-engineering",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-harvard-seas-ese-home": {
     "title": "Environmental Science and Engineering (Harvard SEAS): homepage",
     "url": "https://seas.harvard.edu/environmental-science-engineering",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-harvard-seas-msme-home": {
     "title": "Materials Science and Mechanical Engineering (Harvard SEAS): homepage",
     "url": "https://seas.harvard.edu/materials-science-mechanical-engineering",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-mit-dusp-home": {
     "title": "Department of Urban Studies and Planning (DUSP): homepage",
@@ -11029,7 +11029,7 @@
     "url": "https://seas.harvard.edu/applied-mathematics",
     "source_type": "official_organization_page",
     "checked_on": "2026-12-18",
-    "reuse": "Name, link and a short paraphrased self-description (homepage paragraph named in the locator) only; no other page text."
+    "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
   },
   "org-page-beth-israel-deaconess-medical-center-snyder-lab-home": {
     "title": "Snyder Lab: Home page",

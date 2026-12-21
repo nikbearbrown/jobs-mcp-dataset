@@ -1,0 +1,130 @@
+{
+  "receipt": "114-academic-unit-recruiting-routes-parent-navigation",
+  "checked_on": "2026-12-21",
+  "input_dataset_commit": "b3f29218a13f7f84a579d5d27f245e9af276d9c0",
+  "batch": "review/batches/2026-12-18/114-academic-unit-recruiting-routes-parent-navigation",
+  "family": "academic_unit",
+  "field": "recruiting_routes",
+  "sources": {
+    "org-page-harvard-radcliffe-home": {
+      "url": "https://www.radcliffe.harvard.edu/",
+      "reuse": "Name, link, the unit's city and state, a short paraphrased self-description (page meta description), and a public navigation link to a recruiting page named in the locator only; no street address, room, other page text or contact details."
+    },
+    "org-page-harvard-seas-applied-math-home": {
+      "url": "https://seas.harvard.edu/applied-mathematics",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-harvard-seas-applied-physics-home": {
+      "url": "https://seas.harvard.edu/applied-physics",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-harvard-seas-bioengineering-home": {
+      "url": "https://seas.harvard.edu/bioengineering",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-harvard-seas-cs-home": {
+      "url": "https://seas.harvard.edu/computer-science",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-harvard-seas-ece-home": {
+      "url": "https://seas.harvard.edu/electrical-computer-engineering",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-harvard-seas-ese-home": {
+      "url": "https://seas.harvard.edu/environmental-science-engineering",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    },
+    "org-page-harvard-seas-msme-home": {
+      "url": "https://seas.harvard.edu/materials-science-mechanical-engineering",
+      "reuse": "Name, link, a short paraphrased self-description (homepage paragraph named in the locator), and a public navigation link to a recruiting page named in the locator only; no other page text."
+    }
+  },
+  "source_releases": [
+    "Live page fetched with curl 2026-12-21 05:33:24 UTC (HTTP 200; html sha256 3587b149144ec398)",
+    "Live page fetched with curl 2026-12-21 05:33:46 UTC (HTTP 200; html sha256 b87abf023b84ca3e)",
+    "Live page fetched with curl 2026-12-21 05:33:48 UTC (HTTP 200; html sha256 302b079a622e507c)",
+    "Live page fetched with curl 2026-12-21 05:33:50 UTC (HTTP 200; html sha256 0f59068c14ccd839)",
+    "Live page fetched with curl 2026-12-21 05:33:51 UTC (HTTP 200; html sha256 4c3ef542af1c9b96)",
+    "Live page fetched with curl 2026-12-21 05:33:53 UTC (HTTP 200; html sha256 fb16edaa26e6fbdd)",
+    "Live page fetched with curl 2026-12-21 05:33:55 UTC (HTTP 200; html sha256 ae01cd5dcc9e9b68)",
+    "Live page fetched with curl 2026-12-21 05:35:08 UTC (HTTP 200; html sha256 495d22c5f57ddb70)"
+  ],
+  "review": "Batch 114 (academic-unit recruiting_routes from parent site-wide navigation: Harvard). Owner decision 2026-12-21: a recruiting link in a parent's site-wide navigation or footer counts as the unit's parent route; a unit's own footer link to its own careers page counts as its own. Proposed by one agent and reviewed by a separate agent that refetched the cited pages and route targets on 2026-12-21: 8 accepted (seven SEAS departments as parent routes; harvard-radcliffe from its own footer); 7 held by the proposer (Harvard Chan departments: the footer link reaches an HR office page).",
+  "counts": {
+    "proposed": 8,
+    "accepted_and_applied": 8,
+    "held_by_reviewer": 0,
+    "held_by_applier": 0
+  },
+  "applied": [
+    {
+      "record_id": "harvard-seas-applied-math",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-math/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-seas-applied-physics",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-applied-physics/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-seas-bioengineering",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-bioengineering/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-seas-cs",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-cs/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-seas-ece",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-ece/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-seas-ese",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-ese/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-seas-msme",
+      "record_path": "dataset/records/organizations/academic-units/harvard-seas-msme/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Department page (the record's website_url), in the Harvard SEAS site-wide off-canvas menu opened by the header \"Menu\" toggle: div#inner-wrap > aside#left-off-canvas-menu > div#off-canvas-menu__right > nav#block-shortcuts (visually hidden heading \"Shortcuts\") > ul.menu > li > a. This is Harvard SEAS chrome, not the department's own navigation: the identical Shortcuts block (Employment & Jobs, Visit Us, Make a Gift) is on all seven SEAS department pages read on 2026-12-21 and on the target page. Link text \"Employment & Jobs\", href \"//seas.harvard.edu/about-us/employment-jobs\" (resolved https://seas.harvard.edu/about-us/employment-jobs). Target check: HTTP 200 on 2026-12-21 (fetched once for this batch, 05:33:56 UTC, sha256 572ccfd2b8c6d1ae), title 'Employment & Jobs | Harvard John A. Paulson School of Engineering and Applied Sciences Employment & Jobs | Harvard SEAS', H1 'Employment & Jobs', no redirect."
+    },
+    {
+      "record_id": "harvard-radcliffe",
+      "record_path": "dataset/records/organizations/academic-units/harvard-radcliffe/record.json",
+      "fields": [
+        "recruiting_routes"
+      ],
+      "locator": "Homepage (the record's website_url), in the Radcliffe Institute's own site footer: div#a17 > footer.g-footer > div.g-footer__middle > div.g-row > div.g-footer__col > ul.g-footer__nav > li > a, in the list Give Now, Contact, Visit, Careers, Housing, then Site Map and accessibility, copyright and policy links. This is the unit's own site chrome (www.radcliffe.harvard.edu), not Harvard-wide chrome. Link text \"Careers\", href \"https://www.radcliffe.harvard.edu/radcliffe-careers\". Target check: HTTP 200 on 2026-12-21 (05:35:18 UTC, sha256 b4ccc1f5bd4de8b5), title 'Radcliffe Careers | Radcliffe Institute for Advanced Study at Harvard University', H1 'Radcliffe Careers', no redirect."
+    }
+  ],
+  "held_by_reviewer": [],
+  "held_by_applier": [],
+  "locator_overrides": {},
+  "extra_evidence": {},
+  "held_before_review": "review/batches/2026-12-18/114-academic-unit-recruiting-routes-parent-navigation/held.json"
+}
