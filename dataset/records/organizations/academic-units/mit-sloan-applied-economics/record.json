@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://mitsloan.mit.edu/work-mit-sloan",
+      "scope": "Parent school's careers page, linked from the school's site-wide footer shown on the group's pages; it points applicants to the school's faculty openings page and to MIT's staff openings, and covers the whole school, not this group only. Current vacancies not verified.",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-21",
+      "verification_status": "verified",
+      "geography_scope": [],
+      "evidence": [
+        {
+          "source_id": "org-home-mit-sloan-applied-economics",
+          "locator": "Group About page (record website_url), MIT Sloan School site-wide footer (footer.footer > div.footer--top > section.footer--links > nav.footer--nav[aria-label=footer] > ul.footer--nav-list > li > a), the parent school's chrome shared by every page of mitsloan.mit.edu; link \"Careers\" to https://mitsloan.mit.edu/work-mit-sloan (HTTP 200 on 2026-12-21, fetched once for this batch at 05:33:45 UTC, sha256 5cae17f7da53aa7c, title 'Work at MIT Sloan | Work at MIT Sloan | MIT Sloan', H1 'Work at MIT Sloan', no redirect). The group's own local menu (main#main-content > header.flexmenu > nav: About Us, Faculty, Courses, Publications and Working Papers, Applied Economics Seminars) and the page body carry no recruiting link."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -202,7 +221,7 @@
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
